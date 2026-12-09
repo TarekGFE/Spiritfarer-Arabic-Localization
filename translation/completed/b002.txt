@@ -1,0 +1,449 @@
+## FILE basilisk/conversations.txt  — speaker: Buck (basilisk spirit)
+
+@@ basilisk/conversations.basiliskconversation-talkattavernvalidation._independenttextbubbleloc
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-talkattavernvalidation.loctext
+أحيانا، تقع الأحداث العظيمة في أبسط الأماكن.
+{|Expression_Idle_Neutral}الهواء رطب مشبع بأبخرة شراب العسل...
+{|Expression_Idle_Neutral}الجو مشحون بالتوتر، وعيون الحاضرين تحدق في هيئتك.
+{|Expression_Idle_Neutral}إن نزل "الدب الخلد العاري" حانة رثة حقا.
+{|Expression_Idle_Neutral}وخير ما فيها أنها لا تلفت الأنظار.
+{|Expression_Idle_Neutral}كثيرون فقدوا عيونهم هنا.
+{|Expression_Idle_Neutral}يمكنك أن تشمي رائحة الدماء المسفوكة في الهواء.
+{|Expression_Idle_Neutral}إنه المكان المثالي لاجتماع "السرية الفضية"!
+{|Expression_Idle_Neutral}وبالفعل، جاء كل واحد من أبطالنا المنتقمين المجتمعين بقطعة من خطة محكمة معقدة.
+{|Expression_Pensive}فقد عثر ووردريك المنشد، أثناء بحثه، على مجلد قديم في الأرشيف العتيق لمكتبة والالبول العظيمة.
+{|Expression_Pensive}وفيه ذكر حكماء وا-إيرون كلمات كائن قديم بالغ الحكمة... كائن يدعى العراف.
+{|Expression_Pensive}أما إلبيرين، الجوال النبيل، فقد التقى بمجمع ساحرات سامدارا.
+{|Expression_Pensive}وحدثته الساحرات عن أوراق شجرة عتيقة.
+{|Expression_Pensive}وبطقسهن المحرم، طقس ألمازار، أيقظن الشجرة من سباتها الأزلي.
+{|Expression_Pensive}وأخيرا، إمداريل، ممتطيا جواده الأبيض... إمداريل...
+{|Expression_Unhappy}-=إمداريل لم يفعل شيئا سوى الجدال على الإنترنت حول جدوى تعويذة السحابة السامة من المستوى 2...=-
+{|Expression_Unhappy}-=أحسنت يا جيروم، كالعادة...=-
+{|Expression_Surprise}أيتها القائدة، لعل السرية الفضية قد كشفت أين تكون خطوتنا التالية.
+{Expression_Angry|Expression_Idle_Neutral}ارمي النرد لاختبار مهارة المعرفة!
+{Expression_Angry|Expression_Idle_Neutral}(DiceRoll)18!
+{Expression_Angry|Expression_Idle_Neutral}نجاح!
+{|Expression_Surprise}لا تستطيعين التخلص من فكرة أن العراف مختبئ حقا في ((فوروغاوا))!
+لا يمكن أن يكون هناك حل غير هذا!
+وبكل عزم، تقررين أن وقت الإبحار قد حان!
+نحو ((فوروغاوا))!
+إلى العراف!
+
+@@ basilisk/conversations.basiliskconversation-talktobasiliskabouttinyowlintroduction.loctext
+بيفرلي!
+أتحدث عنها من وراء ظهرها؟
+أقسم بنعم إيمالدا السبع!
+{|Expression_Pensive}ما كنت لأفعل ذلك أبدا. مستحيل!
+-=هممم...=-
+-=ظننت أنها تحبني.=-
+-=غريب.=-
+-=أرجو ألا أكون قد فعلت ما يزعجها.=-
+
+@@ basilisk/conversations.basiliskconversation-talktooracleintroduction._independenttextbubbleloc
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-talktooracleintroduction.loctext
+العراف كائن ذو حكمة لا حدود لها.
+ولن يحظى بقبوله إلا المختار.
+عليك أن تواجهي العراف وحدك.
+إنه قديم قدم الزمن.
+يراقبنا جميعا نحن الفانين.
+ستجدينه في ((فوروغاوا)).
+اعثري على العراف.
+
+@@ basilisk/conversations.basiliskconversation-talktooraclereminder.loctext
+عليك أن تعثري على العراف.
+ستعرفينه حين ترينه.
+
+@@ basilisk/conversations.basiliskconversation-talktooraclevalidation._commenttext
+مذهل!
+
+@@ basilisk/conversations.basiliskconversation-talktooraclevalidation.loctext
+أيتها القائدة!
+سيخلد هذا اليوم إلى الأبد في سجلات الأزمنة الغابرة!
+وسيتغنى به المنشدون في أركان الدنيا السبعة إلى الأبد!
+لقد استيقظ العراف!
+وتحدث إليك!
+قد يكون لغزه مبهما، لكنك ستجدين الحل بلا شك.
+وأنا واثق من ذلك.
+{|Expression_Idle_Neutral}ارمي...
+{|Expression_Idle_Neutral}-=لا بأس.=-
+{|Expression_Idle_Neutral}لا، أظنك قادرة على حل هذا اللغز وحدك.
+{|Expression_Idle_Neutral}حظا موفقا!
+
+@@ basilisk/conversations.basiliskconversation-toast.loctext
+نعم!
+
+@@ basilisk/conversations.basiliskconversation-toastreminder.loctext
+سيكون هذا رائعا!
+
+@@ basilisk/conversations.basiliskconversation-travelatnightintroduction._independenttextbubbleloc
+أيتها القبطانة!
+
+@@ basilisk/conversations.basiliskconversation-travelatnightintroduction.loctext
+{|Expression_Pensive}+=أررر=+!
+{|Expression_Pensive}ماذا يرى العجوز جوني ذو الساق الفضية؟
+{|Expression_Pensive}-=أجرب شخصية جديدة، جاريني فحسب!=-
+{|Expression_Idle_Neutral}لقد صعدت قريبتك على متن السفينة.
+{|Expression_Idle_Neutral}لقبطانتنا القرصانة أخت!
+{|Expression_Idle_Neutral}أم ينبغي أن أقول؟
+{|Expression_Idle_Neutral}بحارة ماهرة!
+{|Expression_Pensive}ربما تكون من يمسح سطح السفينة.
+{|Expression_Idle_Neutral}لا، لا، لا.
+{|Expression_Idle_Neutral}عذرا أيتها القبطانة القرصانة العظيمة.
+{|Expression_Pensive}ما كنا لنكلف فردا من عائلتك بمهام وضيعة كهذه.
+{|Expression_Idle_Neutral}لا سيما وقد أهدتنا هدية فاخرة كهذه.
+{|Expression_Idle_Neutral}أجل!
+{|Expression_Pensive}+=أررر=+!
+{|Expression_Pensive}-=أشعر بشيء غريب في فمي حين أصدر هذا الصوت.=-
+{|Expression_Happy}هدية عظيمة حقا.
+{|Expression_Happy}القدرة على الإبحار بسفينتك أثناء ((الليل)).
+{|Expression_Idle_Neutral}كيف يعمل ذلك؟
+{|Expression_Idle_Neutral}لا يهمني ولا أريد أن أعرف.
+{|Expression_Idle_Neutral}كل ما أعرفه هو:
+{|Expression_Pensive}الحبار المهدى لا يفحص فمه.
+{|Expression_Idle_Neutral}لم نعد مقيدين بقوانين الفانين البسطاء.
+{|Expression_Idle_Neutral}صرنا أحرارا نجوب البحار المفتوحة.
+{|Expression_Idle_Neutral}-=حتى بعد غروب الشمس.=-
+{|Expression_Idle_Neutral}نحن قراصنة!
+{|Expression_Idle_Neutral}سنعيش إلى الأبد!
+{|Expression_Pensive}الكل يعلم أن أفضل جرائم القراصنة ترتكب ليلا.
+{|Expression_Idle_Neutral}صار بوسعنا الآن أن نسرق الكنوز بدل أن نسرق ساعات النوم.
+{|Expression_Idle_Neutral}غنائم خفية تنتظر من يكتشفها.
+{|Expression_Idle_Neutral}لا مزيد من الشخير لهذا الطاقم.
+{|Expression_Idle_Neutral}إلى الأمام، أيتها القبطانة القرصانة العظيمة.
+{|Expression_Idle_Neutral}لنأخذ هذه السفينة في رحلتها الأولى عند الغسق!
+
+@@ basilisk/conversations.basiliskconversation-treasuremap01acquiredreminder.loctext
+العجوز جوني ذو الساق الفضية يعرف شيئا أو اثنين عن الكنوز المدفونة، يا هووو.
+ولا سيما هذا الكنز بالذات.
+طريق ملاحي قديم هجرته شركة كروز إند.
+ذاك الطريق مشهور بهجمات القراصنة المتكررة، أي والله.
+
+@@ basilisk/conversations.basiliskconversation-treasuremap01acquiredvalidation._independenttextbubbleloc
+عمل جيد.
+
+@@ basilisk/conversations.basiliskconversation-treasuremap01acquiredvalidation.loctext
+يا قبطانتي القرصانة العظيمة!
+{Expression_Happy}يا له من اكتشاف مدهش.
+وفي الجليد، لا أقل!
+كم من قبطان هلك في ظروف كهذه.
+إلا أنت!
+لا حاجة للمشي على اللوح!
+{Expression_Angry|Expression_Surprise}+=أررر.=+
+{|Expression_Pensive}-=الآن، علينا فقط انتظار العدد القادم من ((مجلة الناهبين الأدبية)).=-
+{|Expression_Pensive}-=أتمنى أن يحوي مقالات أكثر عن النوارس.=-
+
+@@ basilisk/conversations.basiliskconversation-treasuremap02acquiredreminder.loctext
+أي والله!
+هذا كنز عسير يا قبطانتي!
+لكن لا تشغلي بالك بذلك!
+{|Expression_Pensive}أخبرني ببغاء بسر قد يساعدك.
+على الطريق من ((الغابة الضبابية)) إلى ملاذ خفي، ثمة حطام سفينة!
+أقسم بساقي العجوز اللامعة.
+
+@@ basilisk/conversations.basiliskconversation-treasuremap02acquiredvalidation._independenttextbubbleloc
+قبطانتي!
+
+@@ basilisk/conversations.basiliskconversation-treasuremap02acquiredvalidation.loctext
+تذكرينني ببحار قرصان صغير كان يمسح سطح سفينتي السابقة.
+كانت الممسحة تطيعه كأنه ولد بها.
+لكنه كان سليط اللسان بعض الشيء، فقام قبطاني السابق...
+بمقايضته ببضعة براميل من الشراب الناري.
+هل كانت صفقة رابحة؟
+طبعا كانت!!!
+لم أعد أشعر بأصابعي لأيام.
+والآن وقد فكرت في الأمر، كانت لديه قبعة كبيرة أيضا...
+{Expression_Angry|Expression_Surprise}+=أررر.=+
+لا تقلقي يا قبطانتي، هذه سفينتك أنت.
+إن كان أحد سيقايض به، فهو أنا!
+ألا يوجد في هذه الغنيمة شيء من الشراب، بالصدفة؟
+ربما في المرة القادمة.
+{|Expression_Pensive}-=إلى أن يصدر العدد القادم من ((مجلة الناهبين الأدبية)).=-
+
+@@ basilisk/conversations.basiliskconversation-treasuremap03acquiredreminder.loctext
+{|Expression_Pensive}همم...
+{|Expression_Pensive}هذا الكنز ماكر حقا.
+وفقا لخرائطنا، ثمة بضعة حطام سفن قرب ((حوض ألبرت لبناء السفن)).
+وهذا منطقي.
+فحوض بناء السفن مركز مثالي للبضائع.
+يرى العجوز جوني ذو الساق الفضية أن عليك الإبحار بين حطامين من تلك الحطامات
+وأنا واثق أنك ستصيبين غنيمتك.
+مجرد تخمين.
+{|Expression_Headnod}تخمين في الصميم!
+
+@@ basilisk/conversations.basiliskconversation-treasuremap03acquiredvalidation._independenttextbubbleloc
+أحسنت!
+
+@@ basilisk/conversations.basiliskconversation-treasuremap03acquiredvalidation.loctext
+اكتشاف عظيم آخر، يا قرصانتي العتيدة!
+كان ((ميناء ألت)) في الماضي منتزها صغيرا لطيفا.
+محطة دافئة للسياح البخلاء والمسافرين المنهكين.
+كان فيه مقهى صغير يقدم حلويات لا تصدق.
+أعلم، أعلم... قرصان مثلي في مقهى!
+كانت فطائرهم الدنماركية تستحق أن يموت المرء من أجلها...
+ما زلت أشم رائحة حشوة التوت حتى اليوم!
+{Expression_Angry|Expression_Surprise}+=أررر.=+
+كفانا حديثا عن الماضي... أنت موهوبة بالفطرة يا قبطانتي.
+وقدوة لطاقمنا الباسل.
+أنا أتعلم منك دائما، يا قبطانتي القرصانة العظيمة.
+{|Expression_Pensive}-=لا بد أن عددا جديدا من ((مجلة الناهبين الأدبية)) سيصل قريبا!=-
+
+@@ basilisk/conversations.basiliskconversation-treasuremap04acquiredreminder.loctext
+آه!
+ثمة طريق أكثر إثارة للعثور على تلك الغنيمة.
+كانت هناك سفينة تبحر كل أسبوع من ((أوكسبري)) إلى ((حديقة أمبرتاون)).
+وأنا واثق أنك إن رسمت مسارك بينهما، ستجدين شيئا طافيا غير بعيييد.
+{|Expression_Pensive}أشعر بذلك في ساقي!
+
+@@ basilisk/conversations.basiliskconversation-treasuremap04acquiredvalidation._independenttextbubbleloc
+يا قبطانتي!
+
+@@ basilisk/conversations.basiliskconversation-treasuremap04acquiredvalidation.loctext
+{|Expression_Headnod}لعلك كنت أصغر من أن تتذكري حروب التونة.
+كانت تلك أيام الترف والانحلال.
+فقبل زمن ليس ببعيد، كان تعقب التونة في هذه المياه إنجازا عظيما.
+{|Expression_Look_Up}كانت ماكرة زلقة، تلك الملاعين الصغيرة.
+وليس بسبب الماء فقط!
+{|Expression_Pensive}كانت داهية.
+تتفوق بدهائها على أمهر الصيادين.
+وكانت حرب السيطرة على تلك الأسماك المائية المهيبة حربا ضرووسا.
+وأصيب ببغاوات كثيرة في سبيل البحث عن التونة.
+لكن ذات يوم، اختفت التونة كلها من المنطقة.
+ولم تعد ترى واحدة منها!
+فانهار اقتصاد التونة بأكمله.
+وفي أيامنا هذه، يلزمك حظ عظيم كي تعثري على هذه الكائنات النادرة.
+فهي تعرف كيف تختبئ، وتعرف كيف تقاتل!
++=لا كذلك الكنز الذي عثرت عليه للتو!=+
+{Expression_Happy}عمل بديع يا قبطانتي.
+{|Expression_Pensive}-=أحب حقا أن أقول كلمة: تونة!.=-
+{|Expression_Pensive}-=سأظل أرددها حتى يصلنا عدد جديد من ((مجلة الناهبين الأدبية)).=-
+
+@@ basilisk/conversations.basiliskconversation-treasuremap05acquiredreminder.loctext
+{Expression_Angry|Expression_Surprise}+=أررر=+، ساقي لا تحب المطر.
+لا تحبه أبدا.
+{|Expression_Pensive}فهو يدغدغها.
+أما عن تلك الغنيمة، فاسمعي...
+لو كنت مكانك لأمعنت النظر في ما بين سمكة تونة وسارية مكسورة.
+هذا كفيل بأن يفي بالغرض.
+{|Expression_Headnod}لا تنسي أن ترتدي معطف المطر!
+
+@@ basilisk/conversations.basiliskconversation-treasuremap05acquiredvalidation._independenttextbubbleloc
+قبطانتي!
+
+@@ basilisk/conversations.basiliskconversation-treasuremap05acquiredvalidation.loctext
+{Expression_Angry|Expression_Unhappy}يا لها من غنيمة هزيلة!!!
+وهذا منطقي، بما أنها قريبة من ((شواطئ الحطام)).
+تلك المدينة القديمة المرتجلة المبنية من الحاويات تحت الماء.
+بنيت من الأنقاض والحطام الطافي.
+{Expression_Happy|Expression_Unhappy}تطفو الشائعات هنا وهناك.
+{Expression_Happy|Expression_Unhappy}-=هل لاحظت التلاعب بالكلمات؟=-
+شائعات تقول إن سكانها جاؤوا من الجزر المجاورة.
+سئموا دفع الإيجار لملاك منازلهم، فرحلوا.
+وأقاموا جنة من الحاويات.
+{|Expression_Pensive}مكانا يتسع للجميع، بلا إيجار.
+{|Expression_Pensive}...
+{|Expression_Look_Up}رائحته كريهة جدا، ورطوبته كرطوبة منشفة مبللة.
+وهذا الكلام صادر مني أنا، العجوز جوني ذو الساق الفضية.
+على أي حال، نحن جنود الحظ.
+نأخذ ما يتيسر لنا.
+{|Expression_Pensive}-=أسبوع آخر بانتظار عدد آخر من ((مجلة الناهبين الأدبية)).=-
+
+@@ basilisk/conversations.basiliskconversation-treasuremap06acquiredreminder.loctext
+الكنوز تميل إلى الانجراف قليلا بعيدا عن الحطام.
+{|Expression_Pensive}كانت ((منارة هيكاريشيما)) يوما ما مقرا لمكتب بريد!
+وضاعت رواتب كثير من العمال المتجهة إلى منجم قريب، فاندلعت ثورة.
+والكل يحب ثورة صاخبة مبهجة.
+
+@@ basilisk/conversations.basiliskconversation-treasuremap06acquiredvalidation._independenttextbubbleloc
+قبطانتي!
+
+@@ basilisk/conversations.basiliskconversation-treasuremap06acquiredvalidation.loctext
+{Expression_Angry|Expression_Surprise}يا لها من غنيمة رررائعة!
+لقد وضعت حقا +=أرر=+ في كلمة +=ماه-أرر-ة=+.
+لقد عثر على كل كنوز شركة كروز إند الضائعة.
+وأخيرا تستطيع إمبراطورية أن ترقد بسلام، بفضل جهودك.
+{|Expression_Surprise}[stop]و: +=انتهى المشهد=+.
+{Expression_Happy|Expression_Pensive}أما كان ذلك رائعا؟
+-=أوه، نسيت أن أخبرك.=-
+كتب لي كاسبر كرايفورد رسالة شخصية.
+{|Expression_Unhappy}يهنئني فيها على عثوري على كل كنوز شركة كروز إند.
+{|Expression_Unhappy}ومنحني اللقب الرسمي +=المغامر الأعظم=+.
+{|Expression_Unhappy}فبما أن الاشتراك في المجلة كان باسمي...
+{|Expression_Unhappy}ظن أنني من عثر على كل الكنوز.
+{|Expression_Unhappy}...
+{|Expression_Unhappy}أجل، أعرف أنك من قام بكل العمل.
+{|Expression_Unhappy}لكن...
+{|Expression_Unhappy}ليس الأمر وكأنني لم أكن أعرف مكان الكنوز كلها مسبقا.
+{|Expression_Unhappy}-=كانت تلك الأدلة سهلة جدا.=-
+{|Expression_Unhappy}صحيح أنك خرجت، وقفزت في الماء، وتبللت وكل ذلك.
+{|Expression_Unhappy}...
+{|Expression_Headnod}اسمعي، سأطلب بطاقة أخرى للمغامر الأعظم.
+سأقول إن بطاقتي ضاعت في البريد.
+{|Expression_Pensive}هذه الحيلة تنجح دائما!
+بل وسأطلب تغيير الاسم
+وهكذا تكون لكل منا بطاقته!
+{Expression_Angry|Expression_Surprise}+=العجوز جوني ذو الساق الفضية سيكون فخورا!=+
+دعيني أتولى الأمر!
+
+@@ basilisk/conversations.basiliskconversation-treasuremapsintroduction._independenttextbubbleloc
+لقد وصلت!
+
+@@ basilisk/conversations.basiliskconversation-treasuremapsintroduction.loctext
+عليك أن تري هذا.
+اشتركت في هذه المجلة قبل بضعة أسابيع.
+{|Expression_Pensive}إنها ((مجلة الناهبين الأدبية))!
+{|Expression_Pensive}...
+{Expression_Angry|Expression_Surprise}+=ماذا=+؟
+{Expression_Angry}أتمزحين؟
+{Expression_Angry}لا تعرفين ما هي؟
+{Expression_Happy}إنها ببساطة +=أسطورة مجلات البحث عن الكنوز=+ بلا منازع!
+في كل عدد لغز صعب جدا ورائع يقود إلى الكنوز الضائعة لإمبراطورية شركة كروز إند التجارية.
+كانوا ينقلون البضائع من جزيرة إلى جزيرة.
+فقبل أن تصبح شركة الراكون قوة تجارية عظمى، كانت كروز إند هي المتربعة على العرش.
+وبالطبع، بدأ ثيودور راكون ينصب الكمائن لسفن كروز إند بدافع الحقد التجاري البحت.
+فانهارت الشركة بعد بضعة أشهر من الهجمات المتواصلة.
+وما زال حطامها يسكن بحرنا حتى اليوم.
+شحنات كاملة من النفائس ضاعت في البحر ولم تسترجع قط.
+{Expression_Happy}حتى الآن!
+الأجوبة كلها هنا.
+خريطة كنز واحدة من كنوز شركة كروز إند في كل عدد.
+{Expression_Angry|Expression_Surprise}+=هذا هو الوعد!=+
+وبقية المجلة مقالات عن العيش مما تجود به الطبيعة، ومقاتلة أحلامك وأنت نائم...
+بل فيها إعلانات عن بلورات وبيض تنانين.
+إنها مجلة رائعة جدا!
+اسم كاتبها كاسبر كرايفورد.
+{|Expression_Pensive}-=اسم مستعار طبعا، لدواع أمنية.=-
+{|Expression_Pensive}-=ليحمي نفسه من المعجبين ومن شركة الراكون.=-
+على أي حال، وصلني للتو أول عدد لي.
+فيه مقال عن موجات هوائية سرية تطهو الطعام في ثوان.
+{Expression_Happy}سأقرؤه +=حالا=+
+عليك أن تجربي حظك مع لغز هذا العدد.
+أراهن أنه صعب!
+هيا.
+{|Expression_Headnod}افتحيها!
+
+@@ basilisk/conversations.basiliskconversation-viewtreasuremap01validation._independenttextbubbleloc
+واو!
+
+@@ basilisk/conversations.basiliskconversation-viewtreasuremap01validation.loctext
+{Expression_Happy}يا له من لغز رائع!
+{|Expression_Unhappy}أراهن أنك لن تحليه!
+أنا أعرف أين أبحث، لكنني أقسمت يمينا.
++=يمين الناهبين!=+
+ونصه: "لا تتحدث أبدا عن النهب مع ناهب آخر."
+عليك أن تتدبري هذا الأمر وحدك يا ستيلا.
+لكن...
+باك هو من أقسم ذلك اليمين.
+{|Expression_Pensive}-=دعيني أجد الصوت المناسب...=-
+{|Expression_Pensive}-=لحظة واحدة...=-
+{Expression_Angry|Expression_Surprise}[start]+=أررر!!!=+
+أهلا يا رفيقة البحر!
+العجوز جوني ذو الساق الفضية هنا، إلى جانب سيدتي.
+ارفعوا الشراع الرئيسي!
+وأنا القرصان المتواضع، ما كنت لأعصي قبطانتي أبدا.
+كنوز شركة كروز إند هذه حلم كل قرصان عتيق.
+وإن احتجت يوما، فأنا أضع بين يديك خبرتي في رسم الخرائط.
+تعالي إلي إن شعرت يوما بالضياع في هذه البحار.
+{Expression_Angry|Expression_Surprise}+=أررر.=+
+حظا موفقا يا قبطانتي!
+
+@@ basilisk/conversations.basiliskfoodaccept.loctext
+شكرا جزيلا أيتها القائدة!
+هذا الزاد جاء في وقته تماما!
+كان جوعي قد بلغ المستوى 1!
+
+@@ basilisk/conversations.basiliskfoodsame.loctext
+{|Expression_Idle_Neutral}أيتها القائدة، هل لي أن أتدخل؟
+{|Expression_Idle_Neutral}خادمك المتواضع ليس صعب الإرضاء في الطعام.
+{|Expression_Idle_Neutral}لكن بين الحين والآخر...
+{|Expression_Idle_Neutral}-=كيف أقولها؟=-
+{|Expression_Idle_Neutral}لا أرغب في أكل الشيء نفسه مرة بعد مرة.
+{|Expression_Idle_Neutral}آسف يا ستيلا.
+{|Expression_Idle_Neutral}ربما شيء آخر؟
+
+@@ basilisk/conversations.basilisk-givemushrooms._commenttext
+مكونات!
+
+@@ basilisk/conversations.basilisk-givemushrooms.loctext
+أيتها القائدة، لدي بعض المكونات السحرية لك.
+فطر سام من غابة الظلال.
+هل تقبلينه مني؟
+
+@@ basilisk/conversations.basilisk-givesnacks._commenttext
+زاد!
+
+@@ basilisk/conversations.basilisk-givesnacks.loctext
+أيتها القائدة، أنا...
+-=حسنا، لا عليك.=-
+لدي بعض الوجبات الخفيفة يا ستيلا.
+هل تريدين بعضها؟
+
+@@ basilisk/conversations.basilisk-givexppotion._commenttext
+أيتها القائدة!
+
+@@ basilisk/conversations.basilisk-givexppotion.loctext
+كان أداؤك في مواجهتك الأخيرة مذهلا!
+إليك بعض نقاط الخبرة مكافأة على تقمصك المثالي للدور!
+استمتعي!
+
+@@ basilisk/conversations.basilisk-mushroomharvester.loctext
+انظري إلى كل هذا الفطر!
+
+@@ basilisk/conversations.basilisk-verysadconversation.loctext
+أنا حزين جدا.
+
+@@ basilisk/conversations.basiliskwelcome.loctext
+<spirit>أهلا بك
+
+@@ basilisk/conversations.basiliskwelcomeend.loctext
+<spirit>نهاية الترحيب
+
+@@ basilisk/conversations.foodaccept.loctext
+{Eat}شكرا جزيلا أيتها القائدة!
+{Eat}هذا الزاد جاء في وقته تماما!
+{Eat}كان جوعي قد بلغ المستوى 1!
+
+@@ basilisk/conversations.foodaccept_dislike.loctext
+{Eat}هذا الطعام سيئ.
+
+@@ basilisk/conversations.foodaccept_like.loctext
+{Eat}يا له من طعام لذيذ!
+
+@@ basilisk/conversations.foodaccept_love.loctext
+{Eat}هذا طعامي المفضل! شكرا لك!
+
+@@ basilisk/conversations.foodrefuse.loctext
+{|Expression_Idle_Neutral}شكرا لك أيتها القائدة، لكن نقاط صحتي ممتلئة.
+{|Expression_Idle_Neutral}لا داعي لهذا
+
+@@ basilisk/conversations.foodrefuse_inedible.loctext
+أيتها القائدة، هذا ليس مخصصا للفانين.
+
+@@ basilisk/conversations.foodrefuse_same.loctext
+{|Expression_Idle_Neutral}أيتها القائدة، هل لي أن أتدخل؟
+{|Expression_Idle_Neutral}خادمك المتواضع ليس صعب الإرضاء في الطعام.
+{|Expression_Idle_Neutral}لكن بين الحين والآخر...
+{|Expression_Idle_Neutral}-=كيف أقولها=-
+{|Expression_Idle_Neutral}لا أرغب في أكل الشيء نفسه مرة بعد مرة.
+{|Expression_Idle_Neutral}آسف يا ستيلا.
+{|Expression_Idle_Neutral}ربما شيء آخر؟
+
+@@ basilisk/conversations.foodrefuse_same_fallback01.loctext
+{|Expression_Idle_Neutral}لا، شكرا يا ستيلا.
+{|Expression_Idle_Neutral}القائد القوي يعرف أيضا آداب الطعام الحقة.
+
+@@ basilisk/conversations.foodrefuse_same_fallback02.loctext
+{|Expression_Idle_Neutral}آسف يا ستيلا.
+{|Expression_Idle_Neutral}أنا لا أعيد المهام.
+
+@@ basilisk/conversations.foodsame.loctext
+{|Expression_Idle_Neutral}أيتها القائدة، هل لي أن أتدخل؟
+{|Expression_Idle_Neutral}خادمك المتواضع ليس صعب الإرضاء في الطعام.
+{|Expression_Idle_Neutral}لكن بين الحين والآخر...
+{|Expression_Idle_Neutral}-=كيف أقولها=-
+{|Expression_Idle_Neutral}لا أرغب في أكل الشيء نفسه مرة بعد مرة.
+{|Expression_Idle_Neutral}آسف يا ستيلا.
+{|Expression_Idle_Neutral}ربما شيء آخر؟

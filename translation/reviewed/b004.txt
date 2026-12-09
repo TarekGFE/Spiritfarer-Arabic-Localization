@@ -1,0 +1,388 @@
+## FILE boatstructuredecorations.txt
+
+@@ boatstructuredecorations.decoration_boat_figurehead1._descriptionloc
+تمثال مقدمة على شكل أفاع متشابكة. يجعل القارب ((أسرع بنسبة 20%)).
+
+@@ boatstructuredecorations.decoration_boat_figurehead1._nameloc
+ترنيمة هرمس
+
+@@ boatstructuredecorations.decoration_boat_figurehead2._descriptionloc
+تمثال مقدمة على شكل أزهار جميلة. يجعل القارب ((أسرع بنسبة 40%)).
+
+@@ boatstructuredecorations.decoration_boat_figurehead2._nameloc
+باقة الجوقة
+
+@@ boatstructuredecorations.decoration_boat_figurehead3._descriptionloc
+تمثال مقدمة يجسد الليل. يجعل القارب ((أسرع بنسبة 60%)).
+
+@@ boatstructuredecorations.decoration_boat_figurehead3._nameloc
+عزف القمر المنفرد
+
+@@ boatstructuredecorations.decoration_boat_figurehead4._descriptionloc
+تمثال مقدمة يمجد الشمس. يجعل القارب ((أسرع بنسبة 80%)).
+
+@@ boatstructuredecorations.decoration_boat_figurehead4._nameloc
+أنشودة الشمس
+
+@@ boatstructuredecorations.decoration_boat_temp_figurehead1._nameloc
+عزف القمر المنفرد
+
+@@ boatstructuredecorations.decoration_building_archiveroom_files._descriptionloc
+أرشيفات وملاحظات أكثر مما تتمنين.
+
+@@ boatstructuredecorations.decoration_building_archiveroom_files._nameloc
+خزانة الملفات
+
+@@ boatstructuredecorations.decoration_building_basilisk_figurines._descriptionloc
+من برامج وألعاب باك المفضلة.
+
+@@ boatstructuredecorations.decoration_building_basilisk_figurines._nameloc
+مجسمات متنوعة
+
+@@ boatstructuredecorations.decoration_building_basilisk_posters._descriptionloc
+أفلام وفن شخصي.
+
+@@ boatstructuredecorations.decoration_building_basilisk_posters._nameloc
+ملصقات
+
+@@ boatstructuredecorations.decoration_building_basilisk_weapons._descriptionloc
+تقطع أعداءك إربا.
+
+@@ boatstructuredecorations.decoration_building_basilisk_weapons._nameloc
+أسلحة فتاكة
+
+@@ boatstructuredecorations.decoration_building_bull_decoration1._descriptionloc
+شيء لافت.
+
+@@ boatstructuredecorations.decoration_building_bull_decoration1._hiddendescriptionloc
+يبدو لامعا.
+
+@@ boatstructuredecorations.decoration_building_bull_decoration1._hiddennameloc
+???
+
+@@ boatstructuredecorations.decoration_building_bull_decoration1._nameloc
+ثريا
+
+@@ boatstructuredecorations.decoration_building_bull_decoration2._descriptionloc
+شيء يضرب بقوة
+
+@@ boatstructuredecorations.decoration_building_bull_decoration2._hiddendescriptionloc
+يبدو باهظ الثمن بلا سبب.
+
+@@ boatstructuredecorations.decoration_building_bull_decoration2._hiddennameloc
+???
+
+@@ boatstructuredecorations.decoration_building_bull_decoration2._nameloc
+طاولة المشروبات
+
+@@ boatstructuredecorations.decoration_building_bull_decoration3._descriptionloc
+شيء ضخم.
+
+@@ boatstructuredecorations.decoration_building_bull_decoration3._hiddendescriptionloc
+الأكبر ليس دائما الأفضل.
+
+@@ boatstructuredecorations.decoration_building_bull_decoration3._hiddennameloc
+???
+
+@@ boatstructuredecorations.decoration_building_bull_decoration3._nameloc
+سينما منزلية
+
+@@ boatstructuredecorations.decoration_building_deer_bookcase._descriptionloc
+مجموعة من كتب غوين المفضلة.
+
+@@ boatstructuredecorations.decoration_building_deer_bookcase._nameloc
+مكتبة
+
+@@ boatstructuredecorations.decoration_building_deer_reading_corner._descriptionloc
+مكان للاسترخاء بعد يوم طويل.
+
+@@ boatstructuredecorations.decoration_building_deer_reading_corner._nameloc
+ركن القراءة
+
+@@ boatstructuredecorations.decoration_building_deer_wall_deco._descriptionloc
+إطارات تضفي جمالا على البيت.
+
+@@ boatstructuredecorations.decoration_building_deer_wall_deco._nameloc
+زينة الجدران
+
+@@ boatstructuredecorations.decoration_building_dog_frames._descriptionloc
+مشاهد من الطبيعة.
+
+@@ boatstructuredecorations.decoration_building_dog_frames._nameloc
+إطارات الصور
+
+@@ boatstructuredecorations.decoration_building_dog_lamp._descriptionloc
+لتخفيف حدة الضوء.
+
+@@ boatstructuredecorations.decoration_building_dog_lamp._nameloc
+أباجورة
+
+@@ boatstructuredecorations.decoration_building_dog_plant._descriptionloc
+بعض الخضرة.
+
+@@ boatstructuredecorations.decoration_building_dog_plant._nameloc
+نبتة
+
+@@ boatstructuredecorations.decoration_building_frog_desk._descriptionloc
+مكان يمارس فيه أتول أعمال النجارة.
+
+@@ boatstructuredecorations.decoration_building_frog_desk._nameloc
+مكتب
+
+@@ boatstructuredecorations.decoration_building_frog_picture_frame._descriptionloc
+صورة من أيام أتول القديمة في الكلية.
+
+@@ boatstructuredecorations.decoration_building_frog_picture_frame._nameloc
+إطار صورة
+
+@@ boatstructuredecorations.decoration_building_frog_shower._descriptionloc
+لغسل كل نشارة الخشب.
+
+@@ boatstructuredecorations.decoration_building_frog_shower._nameloc
+دش
+
+@@ boatstructuredecorations.decoration_building_hedgehog_frames._descriptionloc
+صور العائلة
+
+@@ boatstructuredecorations.decoration_building_hedgehog_frames._nameloc
+صور مؤطرة
+
+@@ boatstructuredecorations.decoration_building_hedgehog_shelf._descriptionloc
+مجموعة نفيسة من الأطباق توارثتها الأجيال جيلا بعد جيل.
+
+@@ boatstructuredecorations.decoration_building_hedgehog_shelf._nameloc
+مجموعة الأطباق التذكارية
+
+@@ boatstructuredecorations.decoration_building_hedgehog_wardrobe._descriptionloc
+بدلي ثيابك بأخرى نظيفة.
+
+@@ boatstructuredecorations.decoration_building_hedgehog_wardrobe._nameloc
+خزانة الملابس
+
+@@ boatstructuredecorations.decoration_building_hyena_decoration1._descriptionloc
+"كوني التغيير الذي تريدينه للحياة بداخلك، أو لا تكلفي نفسك عناء المحاولة! بلا تردد ولا تراجع."
+
+@@ boatstructuredecorations.decoration_building_hyena_decoration1._nameloc
+ملصقات تحفيزية
+
+@@ boatstructuredecorations.decoration_building_hyena_decoration2._descriptionloc
+حديقة زن مصغرة مصنوعة يدويا بدقة، مع صخور مصغرة ورمل مصغر ومشط مصغر.
+
+@@ boatstructuredecorations.decoration_building_hyena_decoration2._nameloc
+حديقة زن
+
+@@ boatstructuredecorations.decoration_building_hyena_decoration3._descriptionloc
+سلسلة من كتب تطوير الذات لمدربي حياة مشهورين، مثل بوبسون داغنات ودويغت رورتوغال.
+
+@@ boatstructuredecorations.decoration_building_hyena_decoration3._nameloc
+كتب تطوير الذات
+
+@@ boatstructuredecorations.decoration_building_lynx_fridge._descriptionloc
+يحفظ مشروباتك في الحرارة المناسبة.
+
+@@ boatstructuredecorations.decoration_building_lynx_fridge._nameloc
+ثلاجة صغيرة
+
+@@ boatstructuredecorations.decoration_building_lynx_table._descriptionloc
+لا شيء يقول "أهلا بك في البيت" أفضل من نبتة ذابلة.
+
+@@ boatstructuredecorations.decoration_building_lynx_table._nameloc
+نبتة قديمة
+
+@@ boatstructuredecorations.decoration_building_lynx_tv._descriptionloc
+لحظات تودين فيها مشاهدة مسلسلاتك.
+
+@@ boatstructuredecorations.decoration_building_lynx_tv._nameloc
+تلفاز
+
+@@ boatstructuredecorations.decoration_building_owl_clock._descriptionloc
+تجمع بين ميزتين، أنها غير مقروءة وأنها تحتل نصف الغرفة!
+
+@@ boatstructuredecorations.decoration_building_owl_clock._nameloc
+ساعة التقشف المفرط
+
+@@ boatstructuredecorations.decoration_building_owl_desk._descriptionloc
+شكل هذا المكتب ووظيفته يعملان بأناقة نحو هدف واحد، هو إظهار ذوق صاحبه الرفيع.
+
+@@ boatstructuredecorations.decoration_building_owl_desk._nameloc
+مكتب حداثي عتيق
+
+@@ boatstructuredecorations.decoration_building_owl_fireplace._descriptionloc
+صمم ليبقي الغرفة باردة قدر الإمكان.
+
+@@ boatstructuredecorations.decoration_building_owl_fireplace._nameloc
+مدفأة نوردية كلاسيكية جديدة
+
+@@ boatstructuredecorations.decoration_building_snake_crystal_table._descriptionloc
+أفضل طاولة لتجميع كل طاقتك.
+
+@@ boatstructuredecorations.decoration_building_snake_crystal_table._nameloc
+طاولة الكريستال
+
+@@ boatstructuredecorations.decoration_building_snake_heater._descriptionloc
+وحدة متكاملة بجودة احترافية للتدفئة والتهوية وتكييف الهواء.
+
+@@ boatstructuredecorations.decoration_building_snake_heater._nameloc
+نظام التدفئة والتهوية والتكييف
+
+@@ boatstructuredecorations.decoration_building_snake_monstera._descriptionloc
+تعرف أيضا بنبتة الجبن. ليست جبنا وليست لذيذة. صدقيني.
+
+@@ boatstructuredecorations.decoration_building_snake_monstera._nameloc
+مونستيرا ديليسيوزا
+
+@@ boatstructuredecorations.decoration_building_stella_upgradetemp_rockbreaker._descriptionloc
+لا بد أن نسرع
+
+@@ boatstructuredecorations.decoration_building_stella_upgradetemp_rockbreaker._nameloc
+سفر سريع
+
+@@ boatstructuredecorations.decoration_building_temphouse_hanging_lights._descriptionloc
+أضيفي أضواء لركابك.
+
+@@ boatstructuredecorations.decoration_building_temphouse_hanging_lights._nameloc
+أضواء معلقة
+
+@@ boatstructuredecorations.decoration_building_tinyowl_decoration1._descriptionloc
+خيوط صوف وإبر تكفي لأيام.
+
+@@ boatstructuredecorations.decoration_building_tinyowl_decoration1._nameloc
+خردوات صغيرة
+
+@@ boatstructuredecorations.decoration_building_tinyowl_decoration2._descriptionloc
+صور وتذكارات من الماضي.
+
+@@ boatstructuredecorations.decoration_building_tinyowl_decoration2._nameloc
+ألبومات
+
+@@ boatstructuredecorations.decoration_building_tinyowl_decoration3._descriptionloc
+مكان مريح لإراحة قدميك.
+
+@@ boatstructuredecorations.decoration_building_tinyowl_decoration3._nameloc
+أريكة
+
+@@ boatstructuredecorations.decoration_station_cereal_field_lantern._descriptionloc
+مزيد من الضوء في الخارج.
+
+@@ boatstructuredecorations.decoration_station_cereal_field_lantern._nameloc
+فانوس
+
+@@ boatstructuredecorations.decoration_station_coop_upgrade._descriptionloc
+ساعدي دجاجك ليساعد نفسه بمزيد من الطعام.
+
+@@ boatstructuredecorations.decoration_station_coop_upgrade._nameloc
+تطوير قن الدجاج
+
+@@ boatstructuredecorations.decoration_station_cow_upgrade._descriptionloc
+لن تشعر أبقارك بالجوع طوال الوقت بعد اليوم!
+
+@@ boatstructuredecorations.decoration_station_cow_upgrade._nameloc
+تطوير حظيرة الأبقار
+
+@@ boatstructuredecorations.decoration_station_crusher_upgrade._descriptionloc
+احصلي الآن على موارد أكثر بفضل كل قوة السحق هذه.
+
+@@ boatstructuredecorations.decoration_station_crusher_upgrade._nameloc
+تطوير الكسارة
+
+@@ boatstructuredecorations.decoration_station_field_beehive_upgrade._descriptionloc
+البيت الذي بناه العسل. تحذير: حجمه الكبير يمنع زراعة المحاصيل في القطعة تحته!
+
+@@ boatstructuredecorations.decoration_station_field_beehive_upgrade._nameloc
+خلية النحل
+
+@@ boatstructuredecorations.decoration_station_field_upgrade._descriptionloc
+شاهدي حبوبك تنمو أسرع.
+
+@@ boatstructuredecorations.decoration_station_field_upgrade._nameloc
+تطوير الحقل
+
+@@ boatstructuredecorations.decoration_station_field_water_upgrade._descriptionloc
+صنعت بالتقنية نفسها المستخدمة في الحفاضات الحديثة!
+
+@@ boatstructuredecorations.decoration_station_field_water_upgrade._nameloc
+تربة حافظة للماء
+
+@@ boatstructuredecorations.decoration_station_forge_upgrade._descriptionloc
+بهذه البساطة تصبحين حدادة بارعة.
+
+@@ boatstructuredecorations.decoration_station_forge_upgrade._nameloc
+تطوير الحدادة
+
+@@ boatstructuredecorations.decoration_station_garden_upgrade._descriptionloc
+دعي تلك الخضروات تتنفس وتتمايل!
+
+@@ boatstructuredecorations.decoration_station_garden_upgrade._nameloc
+تطوير الحديقة
+
+@@ boatstructuredecorations.decoration_station_garden_water_upgrade._descriptionloc
+صنعت بالتقنية نفسها المستخدمة في الحفاضات الحديثة!
+
+@@ boatstructuredecorations.decoration_station_garden_water_upgrade._nameloc
+تربة حافظة للماء
+
+@@ boatstructuredecorations.decoration_station_kitchen_small_timer._descriptionloc
+قولي وداعا للطعام المحترق!
+
+@@ boatstructuredecorations.decoration_station_kitchen_small_timer._nameloc
+مؤقت
+
+@@ boatstructuredecorations.decoration_station_kitchen_stove_upgrade._descriptionloc
+أطلقي العنان لكل إمكانات اللذة!
+
+@@ boatstructuredecorations.decoration_station_kitchen_stove_upgrade._nameloc
+تطوير المطبخ
+
+@@ boatstructuredecorations.decoration_station_loom_lamp._descriptionloc
+تجمع أرجاء الغرفة معا حقا.
+
+@@ boatstructuredecorations.decoration_station_loom_lamp._nameloc
+مصباح
+
+@@ boatstructuredecorations.decoration_station_loom_upgrade._descriptionloc
+انسجي بسرعة كما تفعل كل من تتخذينهن قدوة لك في الخياطة.
+
+@@ boatstructuredecorations.decoration_station_loom_upgrade._nameloc
+تطوير النول
+
+@@ boatstructuredecorations.decoration_station_mill_upgrade._descriptionloc
+علمي تلك الحبوب من هو سيدها حقا.
+
+@@ boatstructuredecorations.decoration_station_mill_upgrade._nameloc
+تطوير الطاحونة
+
+@@ boatstructuredecorations.decoration_station_orchard_upgrade._descriptionloc
+ستقطفين الفاكهة طوال اليوم من الآن!
+
+@@ boatstructuredecorations.decoration_station_orchard_upgrade._nameloc
+تطوير البستان
+
+@@ boatstructuredecorations.decoration_station_sawmill_upgrade._descriptionloc
+ستحصلين على كل الجذوع التي حلمت بها.
+
+@@ boatstructuredecorations.decoration_station_sawmill_upgrade._nameloc
+تطوير المنشرة
+
+@@ boatstructuredecorations.decoration_station_sheep_enclosure_upgrade._descriptionloc
+الخراف الجائعة صارت من الماضي!
+
+@@ boatstructuredecorations.decoration_station_sheep_enclosure_upgrade._nameloc
+تطوير حظيرة الأغنام
+
+@@ boatstructuredecorations.decoration_station_shelf_upgrade._descriptionloc
+قوة التخمير الإضافي بين يديك.
+
+@@ boatstructuredecorations.decoration_station_shelf_upgrade._nameloc
+تطوير القبو
+
+@@ boatstructuredecorations.decoration_station_smelter_upgrade._descriptionloc
+شاهدي أرباحك تتضاعف مع كل تلك السبائك.
+
+@@ boatstructuredecorations.decoration_station_smelter_upgrade._nameloc
+تطوير المسبك
+
+@@ boatstructuredecorations.decoration_station_veggie_garden_lantern._descriptionloc
+ضوء خارج حديقتك.
+
+@@ boatstructuredecorations.decoration_station_veggie_garden_lantern._nameloc
+فانوس

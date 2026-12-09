@@ -1,0 +1,24 @@
+key: quests/denizenc1_lemonade.courrier._descriptionloc -5198785342194862268 v1 Revised
+تحدثي إلى الساعي في ((شركة بوتوم لاين)).
+
+key: quests/denizenc1_lemonade.deliveryman._descriptionloc 1566715982804112173 v1 Revised
+تحدثي إلى عامل التوصيل في ((أرصفة ساوثبوينت)).
+
+key: quests/denizenc1_lemonade.lemonadestand._flavortextloc 1134679673055754991 v1 Revised
+هذه الشركة الناشئة الشابة لبيع عصير الليمون تحتاج إلى مساعدتي. علي أن أجد لها ليمونا لذيذا.
+
+key: quests/denizenc1_lemonade.lemonadestand._namekeyloc 9187885463540613725 v1 Revised
+امتطي تنين الليمون
+
+key: quests/denizenc1_lemonade.lemonperson._descriptionloc 2783711505174733093 v1 Revised
+تحدثي إلى بائع عصير الليمون في ((أوكسبري)).
+
+key: quests/denizenc1_lemonade.tomatoperson._descriptionloc 7126272476600364147 v1 Revised
+تحدثي إلى بائع عصير الطماطم في ((أوكسبري)).
+
+key: quests/denizenc1_lemonade.tomatostand._flavortextloc 9011431413261634014 v1 Revised
+يا له من تحول! صاروا يبيعون عصير الطماطم الآن. أقسم أن الأمور تتحرك أسرع في المدينة الكبيرة.
+
+key: quests/denizenc1_lemonade.tomatostand._namekeyloc -8971747084638224366 v1 Revised
+شركة عصر الطماطم
+

@@ -1,0 +1,108 @@
+key: mistguardian/conversations.mistguardian01-manualconversation.loctext -6381724827308757383 v1 Revised
+{|Expression_Surprise}أخيرا نلتقي،
+{|Expression_Surprise}وجها لوجه.
+{|Expression_Surprise}طويلا ظللت أراقبك يا ستيلا.
+{|Expression_Surprise}قريبا وبعيدا في آن.
+{|Expression_Surprise}أبقيت بينك وبيني مسافة،
+{|Expression_Surprise}لكنك كنت تعلمين أنني هناك،
+{|Expression_Surprise}مختبئا في كل ظل،
+{|Expression_Surprise}متربصا في كل سكون.
+{|Expression_Surprise}منذ البداية الأولى وأنا جزء منك.
+{|Expression_Surprise}حتى حين كان وجودي مجرد فكرة غريبة.
+{|Expression_Surprise}وبينما أحاط بك أحباؤك بالرعاية والحنان،
+{|Expression_Surprise}انتظرت أنا في صمت.
+{|Expression_Surprise}فرحك وفخرك وسعادتك.
+{|Expression_Surprise}لحظات الضحك والنعيم والصداقة.
+{|Expression_Surprise}ولت.
+{|Expression_Surprise}أعلم أن الأمر يبدو كأنه حدث بالأمس،
+{|Expression_Surprise}لكن الساعة الرملية انقلبت،
+{|Expression_Surprise}وأخيرا،
+{|Expression_Surprise}وجدتني.
+{|Expression_Surprise}اذهبي الآن، فأنا لم أستيقظ تماما بعد.
+{|Expression_Surprise}عودي إلى واجباتك.
+{|Expression_Surprise}وواصلي رقصتك الرشيقة.
+{|Expression_Surprise}سنلتقي مجددا.
+{|Expression_Surprise}قريبا،
+{|Expression_Surprise}يا ناقلة الأرواح.
+
+key: mistguardian/conversations.mistguardian02-manualconversation.loctext 5820210766828646063 v1 Revised
+{|Expression_Surprise}وها أنت تعودين يا ناقلة الأرواح.
+{|Expression_Surprise}وقد أخضعتك حيرتك،
+{|Expression_Surprise}وارتباكك،
+{|Expression_Surprise}وخوفك.
+{|Expression_Surprise}مرة بعد مرة، تنادينني باسمي.
+{|Expression_Surprise}وتهمسين بأصداء جوهري لمن يخافون سماعه.
+{|Expression_Surprise}وأنت واقفة أمامي،
+{|Expression_Surprise}يغمر التردد قلبك.
+{|Expression_Surprise}تسعين إلى ترويضي، لكنك لا تفعلين سوى خدمتي.
+{|Expression_Surprise}والآن ترينني حقا.
+{|Expression_Surprise}ترين ما أفعله بمن تحبين.
+{|Expression_Surprise}كل هذه الدروب التي عبرتها، وهذه الأرواح التي احتضنتها.
+{|Expression_Surprise}حياتهم متشابكة مع حياتك.
+{|Expression_Surprise}ووجوههم منقوشة في ذاكرتك.
+{|Expression_Surprise}فتحت قلبك لمعاناة الآخرين،
+{|Expression_Surprise}وفي المقابل، تدفئ شرارتهم قلبك وترسم قدرك.
+{|Expression_Surprise}كل روح تذكير.
+{|Expression_Surprise}وكل روح وداع.
+{|Expression_Surprise}فماذا تعلمك هذه الأرواح؟
+{|Expression_Surprise}صراعاتهم، ومآسيهم؟
+{|Expression_Surprise}ذكرياتهم، وذكرياتك؟
+{|Expression_Surprise}أهم من يودعون، أم أنت من تودعين؟
+{|Expression_Surprise}لكنك لست مستعدة بعد يا ستيلا،
+{|Expression_Surprise}وهذه الأرواح ما زالت تحتاج إليك.
+{|Expression_Surprise}واصلي مهمتك يا ناقلة الأرواح.
+{|Expression_Surprise}قريبا يحين وقتك،
+{|Expression_Surprise}ونلتقي من جديد.
+{|Expression_Surprise}للمرة الأخيرة.
+
+key: mistguardian/conversations.mistguardian02-manualconversation1.loctext -2767182300168376268 v0 Obsolete
+
+key: mistguardian/conversations.mistguardian03-manualconversation.loctext -8230950281862793004 v1 Revised
+{|Expression_Surprise}كما كان مقدرا، ها نحن نلتقي مجددا يا ناقلة الأرواح.
+{|Expression_Surprise}للمرة الأخيرة.
+{|Expression_Surprise}واهنة وعاجزة، همسة خافتة تطفو في الصمت.
+{|Expression_Surprise}كلمات هامسة، وسؤال بسيط:
+{|Expression_Surprise}لماذا اخترت هذه الحياة يا ستيلا؟
+{|Expression_Surprise}لماذا أمضيتها ترافقين الآخرين في لحظاتهم الأخيرة؟
+{|Expression_Surprise}أكانت رسالتك واجبا حنونا ولد من الرحمة؟
+{|Expression_Surprise}أم استعراضا للأنانية، ولشك لا ينتهي؟
+{|Expression_Surprise}أفعلت ذلك من أجلهم؟
+{|Expression_Surprise}أم من أجلك؟
+{|Expression_Surprise}لتعرفيني، وتألفي حضوري؟
+{|Expression_Surprise}لتقهريني؟
+{|Expression_Surprise}هل صرت أقل رهبة في عينيك الآن؟
+{|Expression_Surprise}أم ما زلت ظلا مرعبا، وغيابا يصم الآذان؟
+{|Expression_Surprise}تذكري:
+{|Expression_Surprise}حين خانك جسدك، عرفت.
+{|Expression_Surprise}كنت قد رأيت ذلك ألف مرة.
+{|Expression_Surprise}عرفت أنني سآتي.
+{|Expression_Surprise}قاتلت ببسالة، ومع ذلك عانيت كل المعاناة.
+{|Expression_Surprise}كنت في أعماق قلبك،
+{|Expression_Surprise}كما كنت دائما.
+{|Expression_Surprise}في لحظاتك الأخيرة،
+{|Expression_Surprise}تلبين ندائي.
+{|Expression_Surprise}وتلفظين أنفاسك الأخيرة ببطء.
+{|Expression_Surprise}وها نحن هنا.
+{|Expression_Surprise}تعلمين أن هذه هي النهاية.
+{|Expression_Surprise}لكنك لست وحدك.
+{|Expression_Surprise}يحتضنك حب أمك.
+{|Expression_Surprise}والآن، أختك.
+{|Expression_Surprise}إنها هنا، تمسك بيدك.
+{|Expression_Surprise}اذهبي الآن.
+{|Expression_Surprise}لست وحدك.
+
+key: mistguardian/conversations.mistowl-demo.loctext -5220371537448993061 v1 Obsolete
+لا يمكنك المغامرة إلى ما وراء الضباب.
+
+key: mistguardian/conversations.mistowl-requirementsmet.loctext -1590502686379309052 v1 Obsolete
+لقد أتممت مهمتك، والقدر يناديك.
+انهضي، أيتها المنيرة!
+انهضي ونالي جزاءك العادل!
+يا لك من فتاة مرحة!
+
+key: mistguardian/conversations.mistowl-requirementsnotmet.loctext 8615803575629459214 v1 Obsolete
+أيتها المسافرة.
+لا يمكنك المغامرة إلى ما وراء الضباب.
+الأرواح الضائعة تحتاج إلى عزاء نورك الهادي.
+ابتعدي.
+

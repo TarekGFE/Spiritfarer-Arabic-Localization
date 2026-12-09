@@ -1,0 +1,6 @@
+key: achievements/many_items_bought.description 3199366097053089664 v1 Revised
+اشتري 100 غرض على الأقل من شركة الراكون.
+
+key: achievements/many_items_bought.name 1766710804219423391 v1 Revised
+المنفقة الكبيرة
+

@@ -1,0 +1,1353 @@
+## FILE denizens/conversations.txt
+
+@@ denizens/conversations.denizensconversation-betteringredientsintroduction._commenttext
+أجل!
+
+@@ denizens/conversations.denizensconversation-betteringredientsintroduction.loctext
+لا بد أن تساعدينا!
+المطبخ مقرف!
+ليس لدي شيء أعمل به.
+{|Expression_Pensive}المقالي أقدم من جدتي.
+{|Expression_Pensive}تبدو وكأنها خاضت الحرب العظمى!
+أعرف أنني لست طاهيا حقيقيا، لكن لدي مبادئ.
+{|Expression_Surprise}+=لا بد أن تجدي طريقة لمساعدتنا.=+
+{|Expression_Surprise}أوه، يا إلهي!
+...
+آسف على انفعالي!
+{|Expression_Headnod}أعرف أن الذنب ليس ذنبك!
+يا للهول، إنها ليست حتى مشكلتك!
+اسمعي...
+هلا أسديت إلي معروفا؟
+{|Expression_Happy}نحتاج إلى طبخ حقيقي هنا!
+كنا نقدم حتى الآن ما يشبه طعام الكلاب.
+{|Expression_Pensive}لا النوع الفاخر الغالي، بل أقرب إلى بضاعة التخفيضات!
+ليس لدينا أي منتجات طازجة.
+كل شيء مجفف ومعلب.
+حتى شركة الراكون للتعدين لم تكن بهذه القسوة.
+كانوا يعرفون على الأقل أن إطعام الموظفين تجارة رابحة.
+{|Expression_Pensive}حصة في اليوم تبعد عنك الإسقربوط!
+أما هذا فغير مقبول إطلاقا.
+أعد هنا أسوأ طعام صنعته في حياتي كلها.
+{|Expression_Headnod}أحتاج إلى مساعدتك.
+أريدك أن تجدي بعض المكونات الطازجة.
+وأنواعا متنوعة أيضا.
+{|Expression_Unhappy}لا يمكنني صنع الخبز من الجرائد القديمة وماء المرحاض.
+{|Expression_Unhappy}هذا لا ينفع ببساطة!
+لا أريد أن أزيد هؤلاء الناس مرضا على مرضهم.
+إنهم بحاجة إلى وجبات حقيقية تساعدهم على التعافي!
+{|Expression_Pensive}وجبات تبث فيهم عصارة الحياة!
+إذن، إليك قائمة بما أحتاجه.
+ولا تبخلي بالأشياء الجيدة.
+{|Expression_Headnod}ستساعدينني كثيرا بذلك!
+أطبخ هذه العصيدة البائسة ولا طعم لها على الإطلاق!
+سآخذ قسطا من الراحة، وأعدك أن أكون أهدأ حين تعودين.
+شكرا.
+
+@@ denizens/conversations.denizensconversation-betteringredientsintroduction-conditionalchainconversations_withingredients_conversation.loctext
+لكن...
+البضاعة معك أصلا!
+...
+
+@@ denizens/conversations.denizensconversation-betteringredientsintroduction-conditionalchainconversations_withoutingredients_conversation.loctext
+إن أحضرت لي هذه، فقد أتمكن من ابتكار وصفات جديدة.
+ربما بعض ((الكراث))، وقليلا من ((توت العليق))، وشيئا من ((دقيق الأرز))، وبضع حبات من ((البطاطا)).
+أجل، قد ينجح هذا.
+
+@@ denizens/conversations.denizensconversation-betteringredientsvalidation._commenttext
+واو!
+
+@@ denizens/conversations.denizensconversation-betteringredientsvalidation.loctext
+{|Expression_Happy}والآن، هذه بضاعة ممتازة.
+يمكننا بالتأكيد أن نصنع شيئا بهذه.
+سأبدأ العمل على إضافة ((البطاطا المقلية)) إلى القائمة.
+وبعد بضعة أيام، سيكون لدينا ((موسلي)) و((فطيرة الصياد)).
+أوه، بل سأجرب حظي في طبق لذيذ من ((الخضار المقلية سريعا)).
+المرضى يشتكون من الطعام منذ مدة.
+حسنا، على الأقل ستجعلهم هذه الأطباق الجديدة يكفون عن الشكوى.
+أوه، لا أطيق صبرا حتى يتذوق غيرترود أو غاري هذه الوجبات.
+{|Expression_Unhappy}وداعا لعبارة "طعامك طعمه كالجوارب المبللة!"
+{|Expression_Unhappy}أو "حفيدتي تطبخ أطيب من هذا!"
+...
+حسنا، علي أن أبدأ العمل.
+شكرا مرة أخرى.
+
+@@ denizens/conversations.denizensconversation-br2-lumberjack01.loctext
+{|Expression_Idle_Neutral}مرحبا.
+{|Expression_Idle_Neutral}جئت إلى هنا لأقطع هذه الأشجار.
+{|Expression_Idle_Neutral}لكن...
+{|Expression_Empathy}نسيت فأسي.
+{|Expression_Empathy_to_Idle}لن أبدأ باستخدام فأس شخص آخر.
+{|Expression_Idle_Neutral}سيكون هذا... غريبا.
+{|Expression_Idle_Neutral}أحب ملمس فأسي.
+{|Expression_Idle_Neutral}إنها متينة جدا، وتبعث الطمأنينة في نفسي.
+{|Expression_Empathy}آه، كم أشتاق إلى تلك الفأس.
+{|Expression_Empathy_to_Idle}أقضي وقتي في كتابة الرسائل ورمي بعضها في الماء.
+{|Expression_Idle_Neutral}صرت أكتب الشعر.
+{|Expression_Idle_Neutral}ليس شعرا جيدا.
+{|Expression_Idle_Neutral}لكنني أتحسن.
+{|Expression_Idle_Neutral}أرجو ألا يعثر أحد على شعري الرديء.
+
+@@ denizens/conversations.denizensconversation-br2-lumberjack02.loctext
+{|Expression_Idle_Neutral}لماذا نسيت فأسي؟
+{|Expression_Idle_Neutral}أنا ضائع من دونها.
+
+@@ denizens/conversations.denizensconversation-brokenlegintroduction.loctext
+{Sit}أوه! أنت، يا هذه!
+{Sit}لا بد أن تساعديني.
+{Sit}ساقي ملتوية تماما.
+{Sit}انظري إليها!
+{Sit}+=انظري إليها!=+
+{Sit}أوه! إنها تؤلمني بشدة!
+{Sit}يجب أن تساعديني، وبسرعة.
+{Sit}لكنني لن أدخل إلى هناك.
+{Sit}لا أستطيع الدفع، وأكره المستشفيات.
+{Sit}إذن لماذا جئت إلى هنا؟
+{Sit}هذا ليس من شأنك!
+{Sit}كما كنت أقول، أنا أكره المستشفيات حقا.
+{Sit}رائحتها مثل الخل.
+{Sit}الخل مكانه على البطاطا المقلية، لا في المستشفيات.
+{Sit}آي! ساقي!
+{Sit}اسمعي، سأحتاج إلى بضعة أشياء.
+{Sit}أصغي جيدا!
+{Sit}أوه! الألم لا يطاق!
+
+@@ denizens/conversations.denizensconversation-brokenlegintroduction-conditionalchainconversations_withoutstuff_conversation.loctext
+{Sit}أولا، عليك أن تحضري بعض ((الغراء)).
+{Sit}و((نشارة الخشب))!
+{Sit}أوه، وبعض ((اللحم)).
+{Sit}أي نوع؟
+{Sit}لنقل... ((لحم خنزير)). وأحتاجه بسرعة.
+{Sit}هيا!
+{Sit}انطلقي.
+{Sit}من أجل ساقي العزيزة!
+
+@@ denizens/conversations.denizensconversation-brokenlegintroduction-conditionalchainconversations_withstuff_conversation.loctext
+أوه، مهلا!
+
+@@ denizens/conversations.denizensconversation-brokenlegvalidation.loctext
+{Sit}أحضرت كل شيء.
+{Sit}رائع!
+{Sit}لحظة واحدة... حسنا، حسنا!
+{Sit}هوب!
+{Sit}كلا!
+{Sit}هل ظننت أنني سأقف!
+{Sit}...
+{Sit}في الحقيقة، كنت مرتاحا جدا وأنا جالس.
+{Sit}تبا.
+{Sit}الآن لا أدري.
+{Sit}هل أقف فأتعب؟
+{Sit}أم أجلس فأتعب؟
+{Sit}في الحالتين سأتعب.
+{Sit}علي فقط أن أقرر أي نوع من التعب أريد.
+
+@@ denizens/conversations.denizensconversation-c1-crew01.loctext
+هذه مدينتنا!
+
+@@ denizens/conversations.denizensconversation-c1-crew02.loctext
+ابتعدي عن طريقنا، أنت!
+
+@@ denizens/conversations.denizensconversation-c1-crewcomments01.loctext
+أشداء!
+
+@@ denizens/conversations.denizensconversation-c1-crewcomments02.loctext
+ملتوون!
+
+@@ denizens/conversations.denizensconversation-c1-crewcomments03.loctext
+فتية النرد!
+
+@@ denizens/conversations.denizensconversation-c1-crewleader02._commenttext
+أنت، يا هذه!
+
+@@ denizens/conversations.denizensconversation-c1-crewleader02.loctext
+نحن فتية النرد.
+لا تنسي الاسم!
+
+@@ denizens/conversations.denizensconversation-c1-generic.loctext
+وقت مناسب لكأس، ألا تظنين؟
+
+@@ denizens/conversations.denizensconversation-c1-generic01.loctext
+أهلا.
+
+@@ denizens/conversations.denizensconversation-c1-generic02.loctext
+أراك لاحقا.
+
+@@ denizens/conversations.denizensconversation-c1-generic03.loctext
+في طريقي إلى يوم أسعد.
+
+@@ denizens/conversations.denizensconversation-c1-generic04.loctext
+مرحبا يا صديقتي!
+
+@@ denizens/conversations.denizensconversation-c1-inside01.loctext
+{|Expression_Idle_Neutral}الإيجار هنا باهظ جدا.
+{|Expression_Idle_Neutral}ليتني أقدر على شقة أكبر.
+{|Expression_Surprise}وفئران أقل.
+
+@@ denizens/conversations.denizensconversation-c1-inside02.loctext
+{|Expression_Idle_Neutral}مالك الشقة يكرر لي أنني لست مضطرا لدفع الإيجار.
+{|Expression_Idle_Neutral}ما الذي يدبره يا ترى؟
+
+@@ denizens/conversations.denizensconversation-c1-inside03.loctext
+{|Expression_Idle_Neutral}لا أستطيع الكلام الآن.
+{|Expression_Idle_Neutral}أوه، يا للعجب.
+{|Expression_Empathy}أنا أتكلم.
+{|Expression_Empathy}أنا شارد الذهن تماما.
+{|Expression_Empathy_to_Idle}دعيني وشأني، من فضلك.
+
+@@ denizens/conversations.denizensconversation-c1-inside04.loctext
+{|Expression_Idle_Neutral}أحب مراقبة الناس وهم يمشون في الخارج.
+{|Expression_Idle_Neutral}أعتبر نفسي متلصصا...
+{|Expression_Idle_Neutral}لا، مهلا!
+{|Expression_Idle_Neutral}هذا يبدو سيئا.
+{|Expression_Idle_Neutral}أقصد... أحب أن أتفرج على الناس وهم يتحركون.
+{|Expression_Idle_Neutral}هذا بدا أسوأ.
+{|Expression_Idle_Neutral}انسي الأمر.
+
+@@ denizens/conversations.denizensconversation-c1-inside05.loctext
+{|Expression_Idle_Neutral}شريكي في السكن غريب الأطوار كالبط.
+{|Expression_Idle_Neutral}أسمعه يبطبط في غرفته.
+{|Expression_Idle_Neutral}أرجو ألا يكون ينوي عضي.
+
+@@ denizens/conversations.denizensconversation-c1-inside06.loctext
+{|Expression_Surprise}ماذا تفعلين في بيتي؟
+{|Expression_Surprise}اخرجي، من فضلك.
+
+@@ denizens/conversations.denizensconversation-c1-inside07.loctext
+{|Expression_Surprise}ألا تخجلين من اقتحام بيوت الناس؟
+
+@@ denizens/conversations.denizensconversation-c1-inside08.loctext
+{|Expression_Idle_Neutral}مارجوري، السباك وصل.
+{|Expression_Idle_Neutral}لحظة...
+{|Expression_Idle_Neutral}ليس لديك شارب.
+{|Expression_Idle_Neutral}أنت لست السباك.
+{|Expression_Surprise}اخرجي!
+
+@@ denizens/conversations.denizensconversation-c1-inside09.loctext
+{|Expression_Empathy}عشت متعبا طوال حياتي.
+{|Expression_Empathy}لا أريد مغادرة هذا البيت أبدا.
+
+@@ denizens/conversations.denizensconversation-c1-inside10.loctext
+{|Expression_Idle_Neutral}أنا وحدي في البيت منذ ثلاث ساعات.
+{|Expression_Idle_Neutral}قد تعود أمي في أي لحظة.
+{|Expression_Idle_Neutral}أو لا.
+{|Expression_Idle_Neutral}أرجو ألا تعود قريبا جدا، فما زلت بحاجة إلى تأليف قصة تفسر احتراق السجادة.
+
+@@ denizens/conversations.denizensconversation-c1-lemonade.loctext
+{|Expression_Idle_Neutral}هل تريدين شراء بعض عصير الليمون؟
+{|Expression_Idle_Neutral}إنه معصور طازجا.
+{|Expression_Idle_Neutral}أنا متأكد أنك مشغولة جدا عن شرب هذا المشروب المنعش.
+{|Expression_Idle_Neutral}ربما في وقت آخر.
+
+@@ denizens/conversations.denizensconversation-c1-lovergeneric.loctext
+{|Expression_Surprise}دعيني وشأني.
+{|Expression_Surprise_to_Idle}أنا مشغول.
+{|Expression_Idle_Neutral}آه من سعير الحب.
+{|Expression_Idle_Neutral}آه...
+
+@@ denizens/conversations.denizensconversation-c1-lovergenericafterlion.loctext
+{|Expression_Unhappy}دعينا وشأننا.
+{|Expression_Unhappy}سننشغل ببعضنا قريبا.
+
+@@ denizens/conversations.denizensconversation-c1-secondbest01.loctext
+{|Expression_Idle_Neutral}كنت للتو في تلك الشقة هناك في الأعلى.
+{|Expression_Idle_Neutral}التقيت بهذه المرأة في حانة بعد ظهر اليوم.
+{|Expression_Idle_Neutral}تأنقت، ووضعت عطر ما بعد الحلاقة.
+{|Expression_Idle_Neutral}وركبنا سيارة أجرة إلى بيتها.
+{|Expression_Pensive}تبادلنا القبل هناك، في الخارج.
+{|Expression_Pensive_to_Idle}كانت صور زوجها وأطفالها على الجدران.
+{|Expression_Idle_Neutral}همم...
+{|Expression_Pensive}لا أدري إن كنا سنلتقي مجددا.
+{|Expression_Pensive_to_Idle}طلبت رقمي.
+{|Expression_Idle_Neutral}لست متأكدا حتى إن كنت أعرف اسمها.
+{|Expression_Idle_Neutral}ما العيب في أن تكون الرجل الآخر؟
+{|Expression_Idle_Neutral}ما العيب في المركز الثاني؟
+{|Expression_Idle_Neutral}أظنني بحاجة إلى دقيقة هنا.
+
+@@ denizens/conversations.denizensconversation-c1-secondbest02.loctext
+هذه أول مرة يحدث لي فيها شيء كهذا.
+
+@@ denizens/conversations.denizensconversation-c1-tomato.loctext
+{|Expression_Idle_Neutral}هل تريدين شراء بعض عصير الطماطم؟
+{|Expression_Idle_Neutral}إنه معصور طازجا.
+{|Expression_Idle_Neutral}أنا متأكد أنك مشغولة جدا عن شرب هذا المشروب المنعش.
+{|Expression_Idle_Neutral}لاحقا إذن.
+
+@@ denizens/conversations.denizensconversation-c1-walker01.loctext
+{|Expression_Idle_Neutral}اليوم، أظنني سأشتري ذرة للتحلية.
+{|Expression_Idle_Neutral}ولم لا؟
+{|Expression_Idle_Neutral}أشعر أنني خارج عن السيطرة.
+
+@@ denizens/conversations.denizensconversation-c1-walker02.loctext
+مرحبا.
+{|Expression_Idle_Neutral}هل يمكن لهذا اليوم أن يطول أكثر؟
+{|Expression_Idle_Neutral}لا، هذا مستحيل ببساطة.
+
+@@ denizens/conversations.denizensconversation-c1-walker03.loctext
+{|Expression_Empathy}أخي يهلوس داخل شقتنا.
+{|Expression_Empathy}علي أن أجد له حليبا أو ما شابه.
+{|Expression_Empathy_to_Idle}هذه أمور جنونية!
+
+@@ denizens/conversations.denizensconversation-c1-walker04.loctext
+{|Expression_Idle_Neutral}هل سمعت بالكلمة الطيبة جدا؟
+{|Expression_Idle_Neutral}...
+{|Expression_Happy}إنها +=مذهلة=+!
+{|Expression_Happy_to_Idle}هذه هي الكلمة.
+
+@@ denizens/conversations.denizensconversation-c1-walker05.loctext
+أراك في الجوار.
+
+@@ denizens/conversations.denizensconversation-c1-walker06.loctext
+{|Expression_Idle_Neutral}كان الجو حارا أمس، وكان حارا اليوم.
+{|Expression_Idle_Neutral}جلدي يقطر عرقا.
+{|Expression_Idle_Neutral}أعرف ما يجري هناك.
+{|Expression_Pensive}أنت تعرفين أنهم قادرون على التحكم في الطقس.
+{|Expression_Pensive}أتعرفين ما الذي لا يقدرون على التحكم فيه؟
+{|Expression_Surprise}أنا.
+{|Expression_Surprise_to_Idle}أظنني سأذهب لأستحم.
+
+@@ denizens/conversations.denizensconversation-c1-walker07.loctext
+{|Expression_Idle_Neutral}يوم جميل، أليس كذلك؟
+{|Expression_Idle_Neutral}ربما أبقى في الخارج ليل نهار.
+{|Expression_Idle_Neutral}ولا علاقة لهذا بخسارتي لشقتي.
+{|Expression_Idle_Neutral}أنا فقط أحب الحياة في الشوارع.
+{|Expression_Idle_Neutral}لا أقصد أنني أعيش +=في=+ الشوارع بالمعنى الحرفي.
+{|Expression_Idle_Neutral}بل أقصد أنني أحب قضاء الوقت في الشوارع.
+{|Expression_Idle_Neutral}هذه المدينة.
+{|Expression_Idle_Neutral}يا له من مكان!
+
+@@ denizens/conversations.denizensconversation-c1-walker08.loctext
+{|Expression_Surprise}لا تقتربي مني.
+{|Expression_Surprise_to_Idle}أعاني من مرض نادر يجعلني أكره أن يكلمني الناس.
+{|Expression_Idle_Neutral}أما أنا، فأعشق الكلام.
+{|Expression_Idle_Neutral}أحيانا أخترع كلمات.
+{|Expression_Pensive}مثل "بوركاني."
+{|Expression_Pensive}مثل "واتاسيتو."
+{|Expression_Pensive}مثل "ضفدعضفدع."
+{|Expression_Pensive_to_Idle}الأخيرة كانت مجرد كلمة ضفدع مكررة مرتين متتاليتين.
+{|Expression_Idle_Neutral}فهمت الفكرة.
+{|Expression_Idle_Neutral}لدي خيال جامح، ولن تستطيعي إيقافي.
+
+@@ denizens/conversations.denizensconversation-c1-walker09.loctext
+هل رأيت هذا الرجل؟
+{|Expression_Idle_Neutral}أوه، يا إلهي.
+{|Expression_Idle_Neutral}نسيت الصورة في البيت.
+{|Expression_Idle_Neutral}دعيني أصفه لك.
+{|Expression_Pensive}لديه شعر.
+{|Expression_Pensive}وجهه مستدير.
+{|Expression_Pensive}عيناه خضراوان.
+{|Expression_Pensive}لا، مهلا!
+{|Expression_Pensive}بنيتان، ربما.
+{|Expression_Pensive_to_Idle}لست متأكدا من لون عينيه.
+{|Expression_Idle_Neutral}كنت سأطلب منك أن تتصلي بي إن وجدته.
+{|Expression_Idle_Neutral}لكن من دون صورته، يكاد ذلك يكون مستحيلا.
+{|Expression_Idle_Neutral}لن أجد أخي قريبا بهذا الموقف المتشائم.
+{|Expression_Idle_Neutral}آسف على الإزعاج.
+
+@@ denizens/conversations.denizensconversation-c1-walker10.loctext
+{|Expression_Idle_Neutral}تبا!
+{|Expression_Idle_Neutral}في جيبي قرشان.
+{|Expression_Idle_Neutral}لا أستطيع الوصول إليهما.
+{|Expression_Idle_Neutral}إنهما عالقان في القاع.
+{|Expression_Idle_Neutral}أسمعهما يستمتعان بوقتهما.
+{|Expression_Idle_Neutral}يتصادمان معا.
+{|Expression_Idle_Neutral}أنا أسمعكما، أيها المنحرفان النحاسيان!
+{|Expression_Idle_Neutral}+=اسكتا!!!=+.
+{|Expression_Idle_Neutral}هل تسمعينهما؟
+{|Expression_Idle_Neutral}ماذا تظنينهما يقولان؟
+{|Expression_Idle_Neutral}ربما يضحكان على قميصي.
+{|Expression_Idle_Neutral}أنا أحب هذا القميص.
+{|Expression_Idle_Neutral}أحتاج إلى بعض الهدوء والسكينة.
+{|Expression_Idle_Neutral}لا أريد أن يتعالى علي مالي.
+
+@@ denizens/conversations.denizensconversation-c2-generic01.loctext
+مرحبا.
+
+@@ denizens/conversations.denizensconversation-c2-generic02.loctext
+لاحقا.
+
+@@ denizens/conversations.denizensconversation-c2-generic03.loctext
+كلام أقل، مشي أكثر.
+
+@@ denizens/conversations.denizensconversation-c2-generic04.loctext
+جيد.
+
+@@ denizens/conversations.denizensconversation-c2-inside01.loctext
+{|Expression_Idle_Neutral}هذا المكان قمة الترف.
+{|Expression_Idle_Neutral}يمكنك أن تطلبي أي شيء!
+{|Expression_Idle_Neutral}بل يمكنني حتى أن أطلب حليبا طازجا لحماماتي.
+{|Expression_Surprise}صرت أستحم مرتين في اليوم.
+{|Expression_Surprise_to_Idle}هذا كثير.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}بشرتي ناعمة جدا.
+
+@@ denizens/conversations.denizensconversation-c2-inside02.loctext
+{|Expression_Unhappy}حين تكون بهذا الثراء، يسهل عليك أن تأمر الناس وتنهى.
+{|Expression_Unhappy}ليس لدي عمل أصلا، ومع ذلك أتصرف كأنني المدير.
+{|Expression_Unhappy}لو رآني أبي الآن!
+{|Expression_Unhappy_to_Idle}لكان فخورا بي.
+
+@@ denizens/conversations.denizensconversation-c2-inside03.loctext
+{|Expression_Idle_Neutral}أحرس البيت في غياب مديرتي الحمقاء.
+{|Expression_Pensive}العمل كمساعدة صداع حقيقي.
+{|Expression_Pensive_to_Idle}أعرف، أعرف...
+{|Expression_Idle_Neutral}لا ينبغي أن أشتكي.
+{|Expression_Idle_Neutral}فأنا أقيم في هذا القصر.
+{|Expression_Surprise}وفوق ذلك، أقضي حاجتي في حمامها.
+{|Expression_Surprise_to_Idle}المقاعد دافئة جدا.
+{|Expression_Idle_Neutral}يمكنني أن أقضي اليوم كله هناك.
+
+@@ denizens/conversations.denizensconversation-c2-penthouse._commenttext
+أنت!
+
+@@ denizens/conversations.denizensconversation-c2-penthouse.loctext
+{|Expression_Surprise}ماذا تفعلين هناك؟
+لم أكن أعرف أن السيرك في المدينة.
+{|Expression_Unhappy}عليك أن تنزلي من هناك.
+{|Expression_Unhappy}هذا ممنوع.
+{|Expression_Unhappy}دفعت مالا وفيرا لأعيش هنا.
+{|Expression_Unhappy}وحدي مع أغراضي.
+{|Expression_Unhappy}لو أردت أن أرى بهلوانة، لدفعت ثمن تذكرة.
+كفي عن محاولة سرقتي، أيتها اللصة.
+
+@@ denizens/conversations.denizensconversation-c2-penthouse02.loctext
+سأتصل بالأمن.
+
+@@ denizens/conversations.denizensconversation-c2-penthouse-doctordefault._commenttext
+أنت!
+
+@@ denizens/conversations.denizensconversation-c2-penthouse-doctordefault.loctext
+هل ما زلت بحاجة إلى طبيب شهير ووسيم ليعمل في ((أوفربروك))؟
+
+@@ denizens/conversations.denizensconversation-c2-penthouse-doctormain._commenttext
+قفي مكانك!
+
+@@ denizens/conversations.denizensconversation-c2-penthouse-doctormain.loctext
+مهلا!
+ماذا؟
+{|Expression_Headnod}تبحثين عن طبيب؟
+حسنا، لا داعي للبحث بعد الآن.
+لقد وجدته.
+لقد وجدتني!
+أنا جراح يد ذائع الصيت عالميا.
+{|Expression_Pensive}ظهرت في البرامج الحوارية.
+{|Expression_Pensive}وعرفني الناس في مراكز التسوق.
+{|Expression_Pensive}أملك حوض استحمام ساخنا سعته 600 غالون.
+{|Expression_Pensive}دافئ كالمناطق الاستوائية دائما، وجاهز لعودة هذا الطبيب إلى البيت.
+{|Expression_Pensive}بعد يوم شاق من فعل ما يفعله الجراحون، أحتاج إلى إراحة يدي في ماء دافئ يفور بالفقاعات.
+{|Expression_Pensive}هكذا هي حياة هذا الطبيب المرموق!
+أنا معروف بمهاراتي الجراحية التي لا تشوبها شائبة، وبدقة مواعيدي.
+أصل دائما في الوقت المحدد... بفضل هذه الساعة!
+{|Expression_Unhappy}كلفتني مالا طائلا، لا أريد أن أقول كم!
+{|Expression_Unhappy}إنها مرصعة بالألماس النادر... إنها توربيون ثلاثية الحركة الارتدادية!
+{|Expression_Unhappy}حسنا، أرى أنك لم تعودي تتابعينني...
+{|Expression_Unhappy}اشتريتها هدية لنفسي بعد زواجي الرابع!
+{|Expression_Unhappy}والآن، لنعد إليك...
+{|Expression_Headnod}تحتاجين إلى طبيب؟
+من أجل ((أوفربروك))؟
+{|Expression_Unhappy}ظننت أن ذلك المكان أغلق أبوابه.
+{|Expression_Unhappy}وهو بعيد جدا!
+{|Expression_Unhappy}لماذا قد أعمل في مكان كهذا؟
+{|Expression_Surprise}+=من أجل المال!=+
+سأفعلها مقابل مال أكثر!
+لا أحد يقول "لا" لمزيد من المال.
+أعشق شراء أشياء جديدة لنفسي.
+حين لا أكون في العمل، أغدق على نفسي الهدايا الثمينة.
+هذه طبيعتي.
+قد أفكر في الأمر... مقابل... هممم...
+10 000 ((لمعة))!
+مقدما!
+لا دفعات كل أسبوعين!
+((اللمعات)) فقط!
+عرض لمرة واحدة!
+اتفقنا؟
+
+@@ denizens/conversations.denizensconversation-c2-penthouse-doctormain-chainconversation-chainconfirmconversation.loctext
+موافقة؟
+
+@@ denizens/conversations.denizensconversation-c2-penthouse-doctormain-chainwithmoneyconversation.loctext
+حسنا، حسنا...
+{|Expression_Unhappy}أكاد أسمع المال يخشخش في جيوبك!
+{|Expression_Unhappy}ادفعي إن كنت ما زلت تريدينني أن أعمل في ((أوفربروك)) الكئيبة تلك!
+
+@@ denizens/conversations.denizensconversation-c2-penthouse-doctormain-chainwithoutmoneyconversation.loctext
+لكن...
+عودي حين يكون لديك ما يكفي من ((اللمعات)).
+{|Expression_Pensive}أنا مستعد لفعل أي شيء مقابل السعر المناسب.
+حتى العمل في ((أوفربروك))!
+
+@@ denizens/conversations.denizensconversation-c2-penthouse-doctormain-chainwithoutmoneyconversation-chainconfirmconversation-noanswer_conversation.loctext
+أنت الخاسرة!
+{|Expression_Unhappy}يمكنني الحصول على عمل في أي مكان!
+{|Expression_Unhappy}لست بحاجة إليك.
+
+@@ denizens/conversations.denizensconversation-c2-penthouse-doctormain-chainwithoutmoneyconversation-chainconfirmconversation-yesanswer_conversation.loctext
+حسنا، بهذه البساطة.
+{|Expression_Headnod}اتفقنا!
+سأبدأ التحضير للانتقال.
+{|Expression_Pensive}سأخبرهم في العمل أنني سأرتقي إلى وظيفة أفضل.
+هممم...
+((أوفربروك)) لا يبدو اسما مثيرا جدا...
+{|Expression_Pensive}ربما أكذب وأقول إنني ذاهب إلى مستشفى أرفع سمعة.
+حسنا... أراك لاحقا.
+شكرا على المال.
+
+@@ denizens/conversations.denizensconversation-c2-penthousegeneric.loctext
+ابتعدي، أيتها السارقة.
+
+@@ denizens/conversations.denizensconversation-c2-penthousegeneric-afterdoctor.loctext
+سأبدأ حزم أمتعتي!
+
+@@ denizens/conversations.denizensconversation-c2-top01.loctext
+{|Expression_Idle_Neutral}هذا مثير جدا.
+{|Expression_Idle_Neutral}انظري إلى الجميع هناك في الأسفل.
+{|Expression_Idle_Neutral}نمل.
+{|Expression_Idle_Neutral}نحن عمالقة.
+{|Expression_Idle_Neutral}أظن أننا أفضل منهم.
+
+@@ denizens/conversations.denizensconversation-c2-top02.loctext
+{|Expression_Empathy}لا أشعر بوجهي.
+{|Expression_Empathy}لم أرمش منذ دهر.
+{|Expression_Empathy_to_Idle}بسبب هذه الريح اللطيفة.
+{|Expression_Idle_Neutral}ليتني أعرف كيف أنزل من هنا.
+
+@@ denizens/conversations.denizensconversation-c2-walker01.loctext
+{|Expression_Idle_Neutral}أسكن في ذلك المبنى هناك.
+{|Expression_Idle_Neutral}إنه فاخر جدا.
+{|Expression_Idle_Neutral}لعلك خمنت ذلك من قصة شعري.
+{|Expression_Idle_Neutral}هذه ليست تسريحة بقرشين.
+{|Expression_Idle_Neutral}حصلت عليها في صالون ذائع الصيت عالميا.
+{|Expression_Idle_Neutral}كانت باهظة الثمن.
+{|Expression_Idle_Neutral}سافرت حول العالم كله لأحصل على قصات شعر مذهلة.
+{|Expression_Idle_Neutral}وكلها كانت تستحق العناء.
+{|Expression_Idle_Neutral}إلى هذا الحد أحب شعري الغالي.
+
+@@ denizens/conversations.denizensconversation-c2-walker02.loctext
+{|Expression_Idle_Neutral}أنظر دائما في عيون الناس مباشرة.
+{|Expression_Idle_Neutral}هكذا أعرف إن كانوا صادقين.
+{|Expression_Idle_Neutral}هذا هو سر نجاحي.
+{|Expression_Idle_Neutral}انظري في عيون الناس.
+{|Expression_Idle_Neutral}إنها طريقك إلى روح المرء.
+{|Expression_Idle_Neutral}هذا إن أردت ذلك.
+
+@@ denizens/conversations.denizensconversation-c2-walker03.loctext
+{|Expression_Idle_Neutral}هناك مقهى قريب من هنا.
+{|Expression_Idle_Neutral}لم يعد بإمكاني دخوله.
+{|Expression_Idle_Neutral}أخجل كثيرا من العودة إليه.
+{|Expression_Surprise}سرقت مفتاح الحمام.
+{|Expression_Surprise}وحين أقول سرقت... فأنا أعني سرقت.
+{|Expression_Surprise_to_Idle}أخذته عن قصد.
+{|Expression_Idle_Neutral}لم أرد أن يستخدم الرجل الجالس بجانبي الحمام.
+{|Expression_Idle_Neutral}كان يمضغ طعامه ويرشف قهوته بصوت عال جدا.
+{|Expression_Idle_Neutral}أظن أن علي إيجاد مقهى آخر.
+
+@@ denizens/conversations.denizensconversation-c2-walker04.loctext
+{|Expression_Surprise}لا تكلميني، من فضلك.
+{|Expression_Surprise_to_Idle}لا أحب أن يقطع الناس حبل أفكاري.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}أوه، لا.
+{|Expression_Idle_Neutral}أضعته.
+{|Expression_Idle_Neutral}أرأيت!؟
+{|Expression_Idle_Neutral}لم أعد أعرف فيم كنت أفكر.
+{|Expression_Unhappy}يوم كامل ضاع.
+{|Expression_Unhappy}دعيني وشأني، يا مفسدة الأيام!
+
+@@ denizens/conversations.denizensconversation-c2-walker04generic.loctext
+{|Expression_Idle_Neutral}آه!
+{|Expression_Idle_Neutral}فعلتها ثانية.
+{|Expression_Idle_Neutral}دعيني وشأني.
+
+@@ denizens/conversations.denizensconversation-c3-generic01.loctext
+{|Expression_Idle_Neutral}ابتعدي عن الطريق!
+
+@@ denizens/conversations.denizensconversation-c3-generic02.loctext
+{|Expression_Idle_Neutral}لا تكلميني.
+
+@@ denizens/conversations.denizensconversation-c3-generic03.loctext
+{|Expression_Idle_Neutral}معك شيء؟
+
+@@ denizens/conversations.denizensconversation-c3-generic04.loctext
+{|Expression_Unhappy}انصرفي.
+
+@@ denizens/conversations.denizensconversation-c3-lizardking02.loctext
+كيف كان أدائي؟
+جيد؟
+شكرا لك.
+لا أحب أداء دور الشرير.
+لكن يا لها من شخصية، ملك السحالي هذا!
+أعطاني باك 27 صفحة من القصة الخلفية عنه!
+
+@@ denizens/conversations.denizensconversation-c3-lizardking03.loctext
+أنا ملك السحالي!
+
+@@ denizens/conversations.denizensconversation-c3-lizardking-afterparrot.loctext
+إنني أستمتع حقا بالطيور بكميات كبيرة!
+
+@@ denizens/conversations.denizensconversation-c3-lizardking-main._commenttext
+حسنا، حسنا...
+
+@@ denizens/conversations.denizensconversation-c3-lizardking-main-chainconversation.loctext
+انظروا ماذا لدينا هنا.
+{|Expression_Pensive}قربان لملك السحالي!
+حسن.
+هيا، أخبريني بما جلبت!
+[HideBubble]{|Expression_Headnod}...
+[ShowBubble]يداك فارغتان، لكن وعدك مغر!
+{|Expression_Surprise}+=طيور!=+
+{|Expression_Surprise}+=طيور كثيرة!=+
+في محمية وسط المدينة!
+يا له من...
+{|Expression_Surprise}+=أمر رائع!=+
+يا لها من هدية نفيسة حقا.
+{|Expression_Pensive}أنت تعرفين حقا كيف تغدقين الهدايا على مليكك.
+{|Expression_Pensive}سيدون هذا في القانون... بمرسوم ملكي.
+{|Expression_Pensive}ستصبح هذه الطيور من الأسرة المالكة.
+{|Expression_Pensive}ستدلل وتنعم بكل رغد.
+{|Expression_Pensive}ستكون ملوك المملكة الحيوانية وملكاتها.
+إنه ليوم عظيم حقا!
+مرحى!
+
+@@ denizens/conversations.denizensconversation-c3-lizardking-main-metlizardking-chainconversation.loctext
+كنت أعرف أنك ستعودين.
+{|Expression_Unhappy}كنت فلاحة سيئة!
+{|Expression_Unhappy}لم تستطيعي الوفاء بوعدك.
+{|Expression_Unhappy}ملك السحالي العظيم مستاء منك كثيرا.
+
+@@ denizens/conversations.denizensconversation-c3-walker01.loctext
+{|Expression_Surprise}عليك أن تراجعي نفسك.
+{|Expression_Surprise}لا تقتحمي وجهي وتبدئي بطرح الأسئلة.
+{|Expression_Surprise}لست الحكومة.
+{|Expression_Surprise}ثم إنني لا أجيب على أسئلتها أيضا.
+{|Expression_Surprise_to_Idle}تراجعي.
+
+@@ denizens/conversations.denizensconversation-c3-walker02.loctext
+هل تحتاجين شيئا، يا حلوة؟
+{|Expression_Surprise}وقتا ممتعا، ربما.
+{|Expression_Surprise_to_Idle}لا؟
+{|Expression_Idle_Neutral}حسنا...
+{|Expression_Idle_Neutral}لا تخجلي.
+{|Expression_Idle_Neutral}أنا هنا في الأسفل طوال الوقت.
+
+@@ denizens/conversations.denizensconversation-c3-walker02-default.loctext
+ما زلنا نبحث، أليس كذلك؟
+
+@@ denizens/conversations.denizensconversation-c3-walker03.loctext
+{|Expression_Idle_Neutral}رائحة هذا المكان كالقمامة الساخنة في يوم مشمس.
+{|Expression_Idle_Neutral}حين تضرب الشمس حاوية القمامة تلك بالزاوية المناسبة، تشم رائحة السمك الميت بوضوح.
+{|Expression_Idle_Neutral}ها هي لمعات ضرائبنا تعمل بجد!
+
+@@ denizens/conversations.denizensconversation-c3-walker04.loctext
+{|Expression_Idle_Neutral}أوه، يا للعجب!
+{|Expression_Idle_Neutral}زائرة.
+{|Expression_Idle_Neutral}لا أحد يأتي إلى هنا أبدا.
+{|Expression_Idle_Neutral}لا بد أنك تائهة.
+{|Expression_Pensive}أو أسوأ، تفعلين شيئا غير قانوني.
+{|Expression_Pensive_to_Idle}وهو ما لا أفعله أنا بأي حال من الأحوال.
+طاب يومك إذن.
+
+@@ denizens/conversations.denizensconversation-c3-walker05.loctext
+{|Expression_Unhappy}لا، شكرا.
+{|Expression_Unhappy}واصلي سيرك، أيتها المنحرفة.
+
+@@ denizens/conversations.denizensconversation-c3-walker06.loctext
+{|Expression_Idle_Neutral}من الأفضل أن تواصلي سيرك.
+{|Expression_Idle_Neutral}لدي موعد مع أحدهم، ومن الواضح أنه ليس أنت.
+{|Expression_Idle_Neutral}قال إنه يريد التكتم.
+{|Expression_Unhappy}وتلك القبعة العملاقة لا توحي بالتكتم إطلاقا.
+
+@@ denizens/conversations.denizensconversation-c5-dweller01.loctext
+{|Expression_Idle_Neutral}أنا من بنى هذا المكان كله.
+{|Expression_Idle_Neutral}بدأ الأمر بحلم.
+{|Expression_Idle_Neutral}مدينة من الحاويات في الهواء.
+{|Expression_Idle_Neutral}تطفو بين السحاب.
+{|Expression_Idle_Neutral}ثم استيقظت وقلت في نفسي...
+{|Expression_Idle_Neutral}"هذا أسخف شيء على الإطلاق يا مارتي!"
+{|Expression_Idle_Neutral}أما مدينة من الحاويات في البحر، فهذا أكثر منطقية.
+{|Expression_Idle_Neutral}فبنيتها.
+{|Expression_Idle_Neutral}استغرق الأمر بضع سنوات.
+وها نحن ذا.
+
+@@ denizens/conversations.denizensconversation-c5-dweller02.loctext
+هذا المكان يثير قشعريرتي.
+{|Expression_Idle_Neutral}رائحته كالخرق المبللة والمناشف الرطبة.
+{|Expression_Idle_Neutral}والسمك.
+{|Expression_Idle_Neutral}السمك غالبا.
+{|Expression_Idle_Neutral}لا أحبه، لكن ليس لدي مكان آخر أذهب إليه.
+{|Expression_Idle_Neutral}لذا أكتفي بالتذمر كثيرا.
+
+@@ denizens/conversations.denizensconversation-c5-dweller03.loctext
+{|Expression_Idle_Neutral}طاب يومك.
+{|Expression_Idle_Neutral}أنا مشغول.
+{|Expression_Idle_Neutral}أحاول إيجاد هدية لأخي.
+{|Expression_Idle_Neutral}شيء رخيص.
+{|Expression_Idle_Neutral}إنه لا يستحق هدية بسعرها الكامل.
+{|Expression_Idle_Neutral}فهو لا يهديني شيئا أبدا على أي حال.
+{|Expression_Idle_Neutral}سأجد حلا.
+{|Expression_Idle_Neutral}أحتاج فقط إلى التفكير في الأمر.
+
+@@ denizens/conversations.denizensconversation-c5-generic01.loctext
+مرحبا أيتها الغريبة.
+
+@@ denizens/conversations.denizensconversation-c5-generic02.loctext
+أهلا بك هنا دائما.
+
+@@ denizens/conversations.denizensconversation-c5-generic03.loctext
+طاب يومك.
+
+@@ denizens/conversations.denizensconversation-c5-generic04.loctext
+اعتني بنفسك.
+
+@@ denizens/conversations.denizensconversation-c5-walker01.loctext
+{|Expression_Headnod}طاب يومك أنت أيضا.
+{|Expression_Idle_Neutral}سعيد لأنك قلت شيئا.
+{|Expression_Idle_Neutral}كان سيبدو غريبا لو مررت بي هكذا فحسب.
+{|Expression_Idle_Neutral}حسنا، هذا كل شيء.
+طاب يومك.
+
+@@ denizens/conversations.denizensconversation-c6-courrier01._commenttext
+تعالي إلى هنا...
+
+@@ denizens/conversations.denizensconversation-c6-courrier01.loctext
+اسمعي.
+لن أقول هذا إلا مرة واحدة.
+{|Expression_Surprise}السيد ديفيس ليس شخصا يستهان به.
+{|Expression_Surprise}لا أحد يعبث مع السيد ديفيس.
+{|Expression_Surprise}رأيت السيد ديفيس يغضب لأسباب أتفه بكثير.
+{|Expression_Surprise_to_Idle}هل تسمعينني؟
+{|Expression_Pensive}هل فهمت؟
+{|Expression_Pensive}حسنا، مع كل هذه البضاعة، الخطر كبير.
+{|Expression_Pensive_to_Idle}ها هي.
+{|Expression_Unhappy}والآن اغربي عن وجهي، أيتها المنحطة.
+
+@@ denizens/conversations.denizensconversation-c6-courrier02.loctext
+انصرفي!
+
+@@ denizens/conversations.denizensconversation-c6-deliveryman01._commenttext
+بسست... بسست...
+
+@@ denizens/conversations.denizensconversation-c6-deliveryman01.loctext
+أنت هناك.
+{|Expression_Idle_Neutral}جئت من أجل الليمون؟
+{|Expression_Headnod}...
+{|Expression_Idle_Neutral}أوه، جيد.
+{|Expression_Idle_Neutral}اسمعي.
+{|Expression_Pensive}كوني هادئة ولا تشغلي بالك.
+{|Expression_Pensive}خذي هذا الليمون فحسب واخرجي من هنا.
+{|Expression_Pensive}لا أريده في حياتي.
+{|Expression_Pensive_to_Idle}لست بحاجة إلى المتاعب.
+
+@@ denizens/conversations.denizensconversation-c6-deliveryman02.loctext
+هيا، انصرفي.
+
+@@ denizens/conversations.denizensconversation-c6-foreman-defaultafter.loctext
+أرجو ألا تقطع أيدي أي من الشباب الآخرين.
+لا أريد أن أضع رقم ذلك الطبيب الثري في ((الحي المركزي القديم)) ضمن أرقام الاتصال السريع!
+
+@@ denizens/conversations.denizensconversation-c6-foreman-defaultbefore.loctext
+هناك استمارة لكل مناسبة.
+لهذا يلقبونني "رئيس الاستمارات."
+-=في الحقيقة اللقب هو "رئيس العمال"، لكن طريقتي أظرف.=-
+
+@@ denizens/conversations.denizensconversation-c6-foreman-main.loctext
+أنا مشغول بعض الشيء الآن يا آنسة.
+{|Expression_Surprise}أحد رجالي قطعت يداه أمس.
+أجل، أعرف!
+هناك أوراق كثيرة يجب إنجازها.
+{|Expression_Pensive}إن أراد مايك أن تدفع فواتير المستشفى عنه، فعليه أن يوقع هذه الورقة من المكتب الرئيسي.
+{|Expression_Pensive}إنها صيغة قانونية نمطية جدا.
+{|Expression_Pensive}تقول إن مايك لن يرفع دعوى إن دفعوا فواتيره الطبية.
+{|Expression_Surprise}على أي حال، الأطباء يعيدون وصل يديه الآن، لذا سيتمكن من التوقيع قريبا.
+أعرف!
+يبدو أن الأطباء يستطيعون فعل ذلك.
+ما كان اسم طبيبه مجددا؟
+لا أتذكر اسمه، لكنني أعرف أين يسكن!
+لماذا؟
+{|Expression_Pensive}لأنه ظل يردد ذلك مرارا وتكرارا!
+{|Expression_Pensive}كان فخورا جدا بشقته الفاخرة في ((الحي المركزي القديم)).
+كان الأمر غريبا.
+كنت في غرفة العمليات... بصفتي ممثلا عن الشركة.
+{|Expression_Pensive}ظل الطبيب يتحدث عن حوضه الساخن وساعته التي تساوي مليون دولار.
+{|Expression_Pensive}ويذكرنا بأنه أفضل طبيب في العالم بأسره.
+{|Expression_Pensive}كل ذلك وهو يعيد وصل يدي مايك الاثنتين!
+كان أمرا جنونيا.
+كنت أفكر فقط: "هلا كففت عن الكلام وركزت على وصل يدي صديقي؟"
+{|Expression_Headnod}على أي حال، مايك سيكون بخير.
+{|Expression_Pensive}سيعود إلى العمل قريبا.
+{|Expression_Pensive}الشركة لا تمنح سوى خمسة أيام إجازة مرضية في السنة، وقد استهلك منها يومين ليعتني بابنته.
+{|Expression_Pensive}بيدين أو بلا يدين، مايك سيحضر غدا!
+...
+وأظن أن طبيبه سيكون في شقة فاخرة في ((الحي المركزي القديم)).
+يا له من عالم غريب!
+
+@@ denizens/conversations.denizensconversation-c6-generic01.loctext
+ابتعدي عن الطريق.
+أنا أعمل هنا.
+
+@@ denizens/conversations.denizensconversation-c6-generic02.loctext
+تحركي!
+
+@@ denizens/conversations.denizensconversation-c6-workers01.loctext
+طلب مني مديري أن آتي مبكرا اليوم.
+{|Expression_Idle_Neutral}وذلك الوغد ليس هنا أصلا.
+{|Expression_Idle_Neutral}عالق في زحمة السير على الأرجح.
+{|Expression_Idle_Neutral}سأذهب لأشرب قهوة أو ما شابه.
+
+@@ denizens/conversations.denizensconversation-c6-workers02.loctext
+أجر ساعاتي الإضافية لم يصل بعد.
+{|Expression_Idle_Neutral}أعمل نوبات مضاعفة منذ شهرين.
+{|Expression_Idle_Neutral}هذا مجرد سوء تخطيط.
+{|Expression_Idle_Neutral}أعرف أن إيجاد عمال جيدين صعب.
+{|Expression_Idle_Neutral}ومع ذلك.
+{|Expression_Idle_Neutral}أنا أحترق من الإرهاق هنا.
+
+@@ denizens/conversations.denizensconversation-c6-workers03.loctext
+{|Expression_Idle_Neutral}آكل الشطيرة نفسها كل يوم.
+{|Expression_Idle_Neutral}تونة.
+{|Expression_Idle_Neutral}مع الكثير من المايونيز.
+{|Expression_Idle_Neutral}وقليل من الخس.
+{|Expression_Idle_Neutral}على خبز القمح الكامل.
+{|Expression_Idle_Neutral}أحبها كثيرا.
+{|Expression_Idle_Neutral}أضيف الخس في اللحظة الأخيرة.
+{|Expression_Idle_Neutral}أريد تلك القرمشة المذهلة حين أقضمها.
+{|Expression_Idle_Neutral}أتعرفين أين ستجدينني وقت الغداء؟
+{|Expression_Idle_Neutral}تماما!
+{|Expression_Idle_Neutral}آكل شطيرة التونة تلك.
+
+@@ denizens/conversations.denizensconversation-c6-workers04.loctext
+{|Expression_Surprise}مايك قطعت يداه أمس.
+{|Expression_Surprise}كان المنظر مقززا.
+{|Expression_Surprise}كان ذلك السائل الأحمر في كل مكان.
+{|Expression_Surprise}آه، كان الأمر عنيفا جدا.
+{|Expression_Surprise_to_Idle}يبدو أن الأطباء تمكنوا من إعادة وصلهما.
+{|Expression_Headnod}أليس هذا مذهلا؟
+{|Expression_Idle_Neutral}العلم رائع جدا.
+{|Expression_Idle_Neutral}يمكنك فعل أي شيء هذه الأيام.
+
+@@ denizens/conversations.denizensconversation-c6-workers05.loctext
+{|Expression_Empathy}سمعت أننا قد نخسر وظائفنا الأسبوع المقبل.
+{|Expression_Empathy}لا تخبري أحدا.
+{|Expression_Empathy}إنه سر كبير.
+{|Expression_Surprise}في إحدى هذه الحاويات، هناك مجموعة من الروبوتات.
+{|Expression_Surprise_to_Idle}روبوتات قد تحل محلنا.
+{|Expression_Empathy}نحن حرفيا نشحن الروبوتات التي ستأخذ وظائفنا.
+{|Expression_Empathy}هذا محبط جدا.
+
+@@ denizens/conversations.denizensconversation-c6-workers06.loctext
+{|Expression_Idle_Neutral}حصلت على هذا العمل حين تخرجت من الجامعة.
+{|Expression_Idle_Neutral}كنت أريد أن أصبح رساما.
+{|Expression_Idle_Neutral}درست في كلية الفنون.
+{|Expression_Empathy}كنت فاشلا.
+{|Expression_Empathy}لم أستطع إبداع أي شيء.
+{|Expression_Empathy_to_Idle}لم أكن قد رأيت العالم.
+{|Expression_Idle_Neutral}ولا قابلت الناس.
+{|Expression_Idle_Neutral}ولا تشاجرت معهم.
+{|Expression_Idle_Neutral}ولا عشت، أتفهمين؟
+{|Expression_Idle_Neutral}الآن، أنهي عملي في الخامسة وأستطيع الرسم طوال الليل.
+{|Expression_Idle_Neutral}إنه أمر مثالي.
+{|Expression_Idle_Neutral}ما زلت لست بارعا جدا.
+لكنني أفضل.
+سأصل يوما ما.
+
+@@ denizens/conversations.denizensconversation-c6-workers07.loctext
+يجب أن نرتدي خوذات واقية في هذا العمل.
+هذا خطير فعلا.
+
+@@ denizens/conversations.denizensconversation-cr1-forestdept01._commenttext
+زائرة!
+
+@@ denizens/conversations.denizensconversation-cr1-forestdept01.loctext
+نتمنى لك يوما رائعا في حدائقنا الرائعة!
+
+@@ denizens/conversations.denizensconversation-cr1-forestdept02._commenttext
+زائرة!
+
+@@ denizens/conversations.denizensconversation-cr1-forestdept02.loctext
+مرحبا بك في الحديقة.
+{|Expression_Idle_Neutral}اسمي ديفيد، وأنا واحد من الحراس الكثيرين المسؤولين عن حدائق منطقتنا.
+{|Expression_Empathy}أردت فقط أن تعرفي أن هذه الأشجار مريضة.
+{|Expression_Empathy}مصابة بمرض نادر.
+{|Expression_Empathy_to_Idle}علينا أن نقطعها.
+{|Expression_Idle_Neutral}سيأتي فريق عمل لاحقا.
+{|Expression_Idle_Neutral}أردت فقط أن أنبهك إلى الحفاظ على سلامتك في الحديقة.
+{|Expression_Idle_Neutral}وإلى احترام الحديقة.
+{|Expression_Idle_Neutral}وإلى خدمة مجتمعك.
+{|Expression_Idle_Neutral}نتمنى لك يوما حافلا بالحدائق!
+
+@@ denizens/conversations.denizensconversation-cr1-generic01.loctext
+أهلا.
+
+@@ denizens/conversations.denizensconversation-cr1-generic02.loctext
+مرحبا يا صديقتي.
+
+@@ denizens/conversations.denizensconversation-cr1-generic03.loctext
+جيد، جيد.
+
+@@ denizens/conversations.denizensconversation-cr1-generic04.loctext
+حسنا إذن.
+
+@@ denizens/conversations.denizensconversation-cr1-inside01.loctext
+{|Expression_Empathy}طلبت من حبيبي أن يرحل من البيت.
+{|Expression_Empathy_to_Idle}كان ذلك قبل أسبوعين.
+{|Expression_Idle_Neutral}وما زال هنا.
+{|Expression_Headnod}علي أن أحسم الأمر!
+
+@@ denizens/conversations.denizensconversation-cr1-inside02.loctext
+{|Expression_Idle_Neutral}هناك فتى وسيم جدا يمر من هنا كل صباح.
+{|Expression_Idle_Neutral}أحب أن أجلس هنا وأنتظره.
+{|Expression_Idle_Neutral}ليس لدي ما هو أفضل لأفعله.
+{|Expression_Idle_Neutral}هذا يمنحني شيئا أفعله.
+
+@@ denizens/conversations.denizensconversation-cr1-walker01.loctext
+{|Expression_Idle_Neutral}أرى دائما فتاة في النافذة تنظر إلي.
+{|Expression_Idle_Neutral}ربما أعرفها أو ما شابه.
+{|Expression_Idle_Neutral}الأمر غريب بعض الشيء.
+
+@@ denizens/conversations.denizensconversation-cr1-walker02.loctext
+{|Expression_Idle_Neutral}يا صديقتي.
+{|Expression_Idle_Neutral}هل تعرفين عنوان صديقتي ماريان؟
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}حسنا، شكرا على أي حال.
+
+@@ denizens/conversations.denizensconversation-cr1-walker03.loctext
+{|Expression_Idle_Neutral}لا، شكرا.
+{|Expression_Idle_Neutral}لا أؤمن بما تبيعينه.
+
+@@ denizens/conversations.denizensconversation-cr1-walker04.loctext
+{|Expression_Idle_Neutral}+=كنت هنا في الشارع!=+
+{|Expression_Idle_Neutral}+=أكدح وأشقى من أجل...=+
+{|Expression_Idle_Neutral}+=من أجل لعبة النرد!=+
+{|Expression_Idle_Neutral}+=احترموا فتية النرد!=+
+{|Expression_Idle_Neutral}أوه، آسف.
+{|Expression_Idle_Neutral}كنت أغني مع هذه الأغنية.
+{|Expression_Idle_Neutral}إنها جميلة جدا.
+
+@@ denizens/conversations.denizensconversation-cr2-generic01.loctext
+أهلا.
+
+@@ denizens/conversations.denizensconversation-cr2-generic02.loctext
+مرحبا أيتها الغريبة.
+
+@@ denizens/conversations.denizensconversation-cr2-treelovercomments01.loctext
+قاتلة!
+
+@@ denizens/conversations.denizensconversation-cr2-treelovercomments02.loctext
+لااااا!
+
+@@ denizens/conversations.denizensconversation-cr2-treelovercomments03.loctext
+يا غايا!
+
+@@ denizens/conversations.denizensconversation-cr2-treeloverdefault.loctext
+{|Expression_Idle_Neutral}أحب هذه الحديقة حقا.
+{|Expression_Idle_Neutral}آتي إليها كل يوم.
+{|Expression_Idle_Neutral}لا أريد أن أكون في أي مكان في العالم سواها.
+
+@@ denizens/conversations.denizensconversation-cr2-treeloverifwoodcut.loctext
+{|Expression_Idle_Neutral}لماذا تفعلين هذا؟
+{|Expression_Idle_Neutral}ألا تحترمين كل الكائنات الحية؟
+
+@@ denizens/conversations.denizensconversation-cr2-walker01._commenttext
+لو طلبت بلطف...
+
+@@ denizens/conversations.denizensconversation-cr2-walker01.loctext
+{|Expression_Idle_Neutral}أحب المشي في هذه الحديقة.
+{|Expression_Idle_Neutral}يمكنني فعل ذلك ليلا أو نهارا.
+{|Expression_Idle_Neutral}...
+{|Expression_Surprise}أليس معك بعض الروم؟
+{|Expression_Surprise}لا.
+{|Expression_Surprise}ويسكي إذن؟
+{|Expression_Surprise}ماذا؟
+{|Expression_Surprise_to_Idle}هذا مستحيل.
+{|Expression_Idle_Neutral}رأيتك تأتين من ذلك القارب.
+{|Expression_Pensive}كان ذلك القارب يجلب لنا بعض الأرواح المعتقة كل بضعة أسابيع.
+{|Expression_Pensive_to_Idle}كانوا بحارة مجتهدين.
+{|Expression_Idle_Neutral}أحتاج فقط إلى شيء يعينني حتى ذلك الحين.
+
+@@ denizens/conversations.denizensconversation-cr2-walker01default.loctext
+{|Expression_Idle_Neutral}أحتاج فقط إلى شيء يبل ريقي.
+
+@@ denizens/conversations.denizensconversation-cr2-walker02.loctext
+احتفلت ابنتي بعيد ميلادها هنا العام الماضي.
+{|Expression_Empathy}لم أكن مدعوا.
+{|Expression_Empathy}لسنا على وفاق.
+{|Expression_Empathy}منذ سنوات.
+{|Expression_Empathy}أخبرتني أمها بالحفلة.
+{|Expression_Empathy}بقيت في سيارتي.
+{|Expression_Empathy}أتفرج.
+{|Expression_Empathy}وأصغي إلى ضحكاتهم.
+{|Expression_Empathy_to_Idle}كانت حفلة جميلة.
+
+@@ denizens/conversations.denizensconversation-cr2-walker03.loctext
+{|Expression_Idle_Neutral}جئت إلى هنا لأصفي ذهني.
+{|Expression_Idle_Neutral}وحلقي.
+{|Expression_Idle_Neutral}أعاني من زكام شديد منذ بضعة أسابيع.
+{|Expression_Idle_Neutral}ولا يبدو أنه يتحسن.
+{|Expression_Idle_Neutral}أشعر وكأن في حلقي حجرا.
+{|Expression_Idle_Neutral}انظري!
+{|Expression_Idle_Neutral}الهواء النقي والسكوت يساعدان فعلا.
+{|Expression_Idle_Neutral}لحظة.
+{|Expression_Idle_Neutral}لا ينبغي لي أن أتكلم، الآن وقد فكرت في الأمر.
+{|Expression_Idle_Neutral}لنكف عن الكلام.
+
+@@ denizens/conversations.denizensconversation-cr2-walker03default.loctext
+-=كح=-، -=كح=-!
+
+@@ denizens/conversations.denizensconversation-cr2-walker04-datingadvice01.loctext
+{|Expression_Happy}لدي موعد غرامي اليوم.
+{|Expression_Happy}هذه أول مرة نلتقي فيها على أرض الواقع.
+{|Expression_Happy_to_Idle}أنا متوترة بشأنه منذ أيام.
+{|Expression_Idle_Neutral}لم أعد أحتمل الانتظار في شقتي.
+{|Expression_Pensive}لذا جئت إلى هنا قبل موعدنا بعدة ساعات.
+{|Expression_Idle_Neutral}أتمنى أن تتوافق أذواقه مع أذواقي.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}حسنا.
+{|Expression_Idle_Neutral}إليك الخطة.
+{|Expression_Surprise}دعيني أتدرب عليك!
+{|Expression_Surprise_to_Idle}سأبدأ ببعض الدردشة الخفيفة.
+{|Expression_Idle_Neutral}شيء عفوي.
+{|Expression_Idle_Neutral}شيء مضحك.
+{|Expression_Idle_Neutral}شيء خارج عن المألوف.
+{|Expression_Idle_Neutral}مثل...
+{|Expression_Pensive}هل تحب البطاطا المقلية؟
+{|Expression_Pensive_to_Idle}لا، هذا ممل.
+{|Expression_Idle_Neutral}طبعا سيقول نعم.
+{|Expression_Idle_Neutral}دعيني أفكر.
+
+@@ denizens/conversations.denizensconversation-cr2-walker04-datingadvice02.loctext
+{|Expression_Idle_Neutral}ما رأيك بهذا؟
+{|Expression_Pensive}كم أخا وأختا لديك؟
+{|Expression_Pensive_to_Idle}هذا لا ينفع أيضا.
+{|Expression_Idle_Neutral}ماذا لو لم يكن لديه أي إخوة؟
+{|Expression_Idle_Neutral}ماذا لو كان لديه أخوات فقط؟
+{|Expression_Idle_Neutral}ماذا لو كان لديه إخوة ذكور فقط؟
+{|Expression_Idle_Neutral}موضوع العائلة لا ينجح أبدا.
+{|Expression_Idle_Neutral}صديقتي بيكا تقول إن الحديث عن العائلة فخ قاتل.
+{|Expression_Idle_Neutral}لا أحد لديه عائلة مثالية.
+{|Expression_Pensive}حسنا، ما عداي أنا!
+{|Expression_Pensive_to_Idle}دعيني أفكر في شيء آخر!
+
+@@ denizens/conversations.denizensconversation-cr2-walker04-datingadvice03.loctext
+ما رأيك بهذا؟
+{|Expression_Pensive}هل تحب الدببة؟
+{|Expression_Pensive_to_Idle}لا أقصد الدببة القطبية، يا سخيف.
+{|Expression_Idle_Neutral}دببة الجبال.
+{|Expression_Idle_Neutral}وخصوصا الدببة البنية.
+{|Expression_Idle_Neutral}لم أكن يوما من محبي القطط.
+{|Expression_Idle_Neutral}أما الدببة فأعشقها.
+{|Expression_Idle_Neutral}حملت واحدا مرة في إحدى الرحلات.
+{|Expression_Idle_Neutral}دبا صغيرا.
+{|Expression_Happy}كان ألطف وأشد شيء قابل للاحتضان حملته بين ذراعي في حياتي.
+{|Expression_Happy_to_Idle}أتمنى حقا أن يحب الدببة.
+{|Expression_Idle_Neutral}دعيني أفكر قليلا بعد!
+
+@@ denizens/conversations.denizensconversation-cr2-walker04-datingadvice04.loctext
+وما رأيك بهذا الآن؟
+{|Expression_Pensive}هل تحب الوقوف على حافة المباني الشاهقة؟
+{|Expression_Pensive_to_Idle}دائما أشعر برغبة في القفز.
+{|Expression_Idle_Neutral}لكن...
+{|Expression_Idle_Neutral}يصيبني الدوار.
+{|Expression_Idle_Neutral}فأغمض عيني دائما لبضع ثوان.
+{|Expression_Idle_Neutral}ثم أفكر أن القفز لن يكون ممتعا إلى هذا الحد.
+{|Expression_Idle_Neutral}لكن لا تقلقي، فأنا لا أصعد إلى أسطح المباني كثيرا.
+{|Expression_Idle_Neutral}ما رأيك بهذا؟
+{|Expression_Idle_Neutral}يجب أن أبدأ به.
+{|Expression_Pensive}ما رأيك أنت؟
+
+@@ denizens/conversations.denizensconversation-cr2-walker04-datingadvice04-noanswer_conversation.loctext
+سألتزم الحذر وأكتفي بسؤاله عن لونه المفضل أو شيء من هذا القبيل.
+شكرا.
+
+@@ denizens/conversations.denizensconversation-cr2-walker04-datingadvice04-yesanswer_conversation.loctext
+كنت أعرف أنه الخيار الصائب!
+شكرا جزيلا لك.
+
+@@ denizens/conversations.denizensconversation-cr2-walker04-datingadvice-baddate.loctext
+{|Expression_Surprise}لماذا نصحتني بقول ذلك؟
+{|Expression_Surprise_to_Idle}ارتعب ورحل.
+{|Expression_Idle_Neutral}سأبقى وحيدة إلى الأبد!
+
+@@ denizens/conversations.denizensconversation-cr2-walker04-datingadvicebeforedate.loctext
+لا أطيق صبرا حتى يحين هذا الموعد!
+
+@@ denizens/conversations.denizensconversation-cr2-walker04-datingadvice-defaultbad.loctext
+دعيني وشأني.
+
+@@ denizens/conversations.denizensconversation-cr2-walker04-datingadvice-defaultgood.loctext
+أنا سعيدة جدا جدا.
+
+@@ denizens/conversations.denizensconversation-cr2-walker04-datingadvice-gooddate.loctext
+{|Expression_Happy}سألته عن لونه المفضل فصار طوع بناني!
+{|Expression_Happy_to_Idle}أنا الأفضل في لعبة المواعدة هذه.
+
+@@ denizens/conversations.denizensconversation-cr2-woodworker01.loctext
+{|Expression_Idle_Neutral}أحب أن أجد الأغصان المتساقطة وأصنع منها الأثاث.
+{|Expression_Idle_Neutral}أجد في ذلك سكينة.
+{|Expression_Idle_Neutral}ويسدد الفواتير أيضا.
+
+@@ denizens/conversations.denizensconversation-escapeintroduction._commenttext
+بسست!
+
+@@ denizens/conversations.denizensconversation-escapeintroduction.loctext
+أجل، أنت.
+اسمعي، أنت!
+أنا في ورطة كبيرة.
+ليس من المفترض أن أكون هنا أصلا.
+لقد أمسكوا بي.
+أمسكوا بي تماما.
+{|Expression_Pensive}-=وسأمسك بهم تماما.=-
+كنت نائما في حديقة.
+في حالي، لا أتدخل في شؤون أحد.
+{|Expression_Pensive}أفعل ما يفعله مارك.
+وما هو؟
+النوم في الحدائق.
+قلت ذلك من قبل.
+{|Expression_Unhappy}انتبهي!
+إذن، كنت غارقا في النوم كجوال من اليوسفي.
+ثم فجأة، ومن دون سابق إنذار، وجدت نفسي هنا.
+لست متأكدا حتى أين هذا المكان.
+كل ما أعرفه أن مارك، أي أنا، ليس من المفترض أن يكون هنا.
+مارك يحتاج إلى أن يكون حرا.
+حرا لينام في الحدائق.
+{|Expression_Pensive}-=حرا كالسناجب!=-
+إذن... إليك الخطة.
+علي أن أصنع حبلا.
+حبلا يساعدني على النزول إلى هناك.
+لدي رجل... أجل، أعرف رجلا...
+{|Expression_Pensive}-=أعرف بعض الرجال.=-
+إذن، هذا الرجل ينتظر على أهبة الاستعداد.
+ينتظر مارك ليهرب.
+إن أحضرت لي بعض ((الكتان))، سأصنع حبلا متينا، وأنجو بجلدي.
+وستحصلين أنت على... رضا مساعدتي أنا، مارك!
+أسرعي بالعودة مع ((الكتان))، لا أستطيع أكل وعاء آخر من العصيدة!
+{|Expression_Pensive}-=العصيييييدة.=-
+
+@@ denizens/conversations.denizensconversation-escapeintroduction-conditionalchainconversations_withlinen_conversation.loctext
+لكن، مهلا لحظة!
+معك بعض منه أصلا!
+
+@@ denizens/conversations.denizensconversation-escapevalidation._commenttext
+رائع!
+
+@@ denizens/conversations.denizensconversation-escapevalidation.loctext
+أحضرته!
+رائع...
+مارك، أي أنا، سعيد جدا.
+أنا جاهز لهروب مارك.
+هيا بنا.
+هل تسلمينه لي؟
+
+@@ denizens/conversations.denizensconversation-escapevalidation-noanswer_conversation.loctext
+أوه، ما الخطب؟
+مارك يحتاج إلى ذلك ((الكتان)).
+تعالي إلي حين تغيرين رأيك.
+
+@@ denizens/conversations.denizensconversation-escapevalidation-yesanswer_conversation.loctext
+رائع. رائع! رائع...
+{|Expression_Headnod}شكرا جزيلا لك.
+سأهرب وألتقي برجلي، وسيكون الأمر مذهلا.
+لا أعرف كيف أشكرك.
+مارك سيقول "إلى اللقاء"!
+{|Expression_Pensive}لكنك لن تري مارك مجددا أبدا.
+{|Expression_Pensive}هل كان مارك شبحا؟
+{|Expression_Pensive}هل وجد مارك يوما؟
+{|Expression_Pensive}حسنا، إنه موجود. لأنني أنا مارك.
+{|Expression_Pensive}-=يا للبراعة.=-
+إلى اللقاء!
+
+@@ denizens/conversations.denizensconversation-healthbarreminder.loctext
+لم أكن أعرف أن لدى الأطباء كل هذا الوقت الفارغ للتفكير في شتائم ذكية!
+
+@@ denizens/conversations.denizensconversation-hospital-docot-talktodoctor.loctext
+مرحبا.
+{|Expression_Headnod}...
+{|Expression_Surprise}+=ماذا!=+
+{|Expression_Unhappy}العجوز زبالو لا يحب أن ينادى بالألقاب؟
+{|Expression_Unhappy}حسنا، هذا جديد علي.
+{|Expression_Unhappy}ظننت حقا أن بيننا تفاهما!
+{|Expression_Unhappy}أنا أنتج القمامة، وهو يلتقطها، وأنا أناديه بلقب له علاقة بالقمامة.
+{|Expression_Unhappy}كان بيننا عرض كوميدي كامل!
+أنا مصدوم بعض الشيء حقا.
+سأحاول أن أحسن قراءة الإشارات الاجتماعية في المرة القادمة.
+هممم...
+أشعر بالسوء الآن.
+ماذا علي أن أفعل؟
+{|Expression_Unhappy}حسنا، لطالما كان المال هو الحل بالنسبة إلي.
+{|Expression_Unhappy}ما الذي يحبه زبالو... أقصد... حسنا، في الحقيقة لا أعرف اسمه.
+سأعرفه أول شيء في الصباح!
+في هذه الأثناء، يجب أن أفعل شيئا لطيفا من أجله.
+هممم... وجدتها!
+اذهبي وأعطيه شيئا صحيا!
+{|Expression_Pensive}هذا يرفع معنوياتي دائما.
+{|Expression_Pensive}((تفاحة))، ربما؟
+{|Expression_Pensive}أعرف أن ذلك يبدو باهظا، لكنها عضوية ومفيدة جدا للصحة.
+{|Expression_Pensive}آكل نحو اثنتي عشرة منها في اليوم!
+{|Expression_Pensive}لهذا أنا مفعم بالحيوية ورشيق.
+أنا متأكد أنه سيحبها.
+فهو لا يكف عن الثرثرة عن الأكل الصحي وزراعة طعامه بنفسه.
+من لديه وقت لذلك؟
+{|Expression_Pensive}أنا لا، لكن كما تعلمين، لكل امرئ "هوسه"!
+إذن، إليك بعض المال، احتياطا.
+اذهبي إليه فحسب ومعك ((تفاحة)).
+أنا متأكد أن الأمور ستكون على ما يرام بعدها!
+شكرا!
+
+@@ denizens/conversations.denizensconversation-hospital-doctor-ratpatientout.loctext
+مرحبا.
+هل من شيء تريدين الإبلاغ عنه؟
+أي شيء ينبغي أن يعرفه أخصائي طبي؟
+
+@@ denizens/conversations.denizensconversation-hospital-doctor-ratpatientout-noanswer_conversation.loctext
+حسنا إذن.
+جيد أن أعرف ذلك، أيا كنت!
+
+@@ denizens/conversations.denizensconversation-hospital-doctor-ratpatientout-yesanswer_conversation.loctext
+ماذا؟
+مارك يحاول الهروب من هذه المنشأة؟
+{|Expression_Pensive}آه، يا مارك!
+{|Expression_Pensive}ظننت أننا كنا نحرز بعض التقدم معه.
+كان يعمل ممثلا إيمائيا في حديقة.
+كان منغلقا جدا على العالم.
+لم ننتزع كلمة واحدة من مارك الإيمائي.
+...
+حسنا، أنا سعيد لأنك تقدمت بالإبلاغ.
+{|Expression_Pensive}سنضاعف حصته اليومية من العصيدة.
+شكرا لك على مساعدتك.
+
+@@ denizens/conversations.denizensconversation-hospital-inline01.loctext
+أحضرت كلبي لفحص طبي قبل بضعة أيام.
+أرجو أن يكون بخير.
+
+@@ denizens/conversations.denizensconversation-hospital-inline02.loctext
+لا أشعر بعظامي.
+هل هذا طبيعي؟
+
+@@ denizens/conversations.denizensconversation-hospital-inline03.loctext
+تعرضت لحادث بسيط.
+{|Expression_Pensive}عطست بقوة شديدة حتى خرج عشائي من أنفي.
+{|Expression_Pensive}أرجو أن يتمكنوا من إعادته إلى مكانه.
+{|Expression_Pensive}لا أحب التبذير!
+
+@@ denizens/conversations.denizensconversation-hospital-inline04.loctext
+الطابور طويل دائما في المستشفى.
+{|Expression_Pensive}هذا مجرد جزء من الرحلة.
+{|Expression_Pensive}وحين تدخلين، تلك رحلة أخرى.
+{|Expression_Pensive}ثم حين يدخلون هم في جسدك، تلك رحلة أخرى!
+{|Expression_Pensive}أنا فقط أقول... الحياة ما هي إلا سلسلة من الرحلات.
+
+@@ denizens/conversations.denizensconversation-hospital-inline05.loctext
++=أوه، لا، نسيت أن أحضر كتابا!=+
+ليس لدي ما أسلي به نفسي.
+حان وقت استخدام الدماغ العجوز!
+ماذا لديك لي يا صديقي القديم؟
+...
+{|Expression_Pensive}بالتأكيد يا دماغي، سأفكر في الحمص لبضع دقائق!
+شكرا يا دماغي!
+
+@@ denizens/conversations.denizensconversation-hospital-inline06.loctext
+هل أنا الوحيد، أم أن للمستشفيات رائحة مختلفة؟
+أعرف، من الغريب أن تفكري في أنفك وفي شم الأشياء!
+متى تستخدمينه حقا؟
+معظم الوقت، هو موجود هناك فحسب.
+لا يفعل شيئا.
+{|Expression_Pensive}أظن أن الأشياء رائحتها دائما "متوسطة النتانة"، أتفهمين؟
+{|Expression_Pensive}وحين تكون الرائحة "طيبة جدا" أو "فظيعة لدرجة الغباء"، ينبهك أنفك فورا.
+هكذا تعمل الأنوف تقريبا.
+
+@@ denizens/conversations.denizensconversation-hospital-inline07.loctext
+{|Expression_Empathy}أوه أجل... أنا في ورطة الآن!
+{|Expression_Empathy}أكلت فطيرة دنماركية في طريقي إلى هنا.
+{|Expression_Empathy}أشعر بها تنزل في بطني.
+{|Expression_Empathy}كانت محشوة بالجبن مع دوامة من توت العليق.
+{|Expression_Empathy}وكانت ضخمة أيضا!
+{|Expression_Empathy}من الأفضل ألا يكون هذا الطابور طويلا جدا.
+
+@@ denizens/conversations.denizensconversation-hospital-inline08.loctext
+لماذا يطلبون منك أحيانا ألا تأكلي أو تشربي شيئا قبل الموعد الطبي؟
+{|Expression_Pensive}هل لأن الأطباء لا يريدونك أن تأكلي غداءهم؟
+{|Expression_Pensive}أو... هل يخافون أن ينفد الطعام في البقالة؟
+{|Expression_Pensive}فإن طلبوا من الجميع ألا يأكلوا قبل 24 ساعة...
+{|Expression_Pensive}يستطيعون التسوق من دون كل تلك الزحمة.
+{|Expression_Pensive}ويختارون أفضل الأطعمة في العالم على راحتهم.
+{|Expression_Pensive}هذا منطقي جدا الآن وقد قلته بصوت عال.
+{|Expression_Pensive}لقد خدعوني هذه المرة.
+{|Expression_Pensive}لكن في المرة القادمة، سآكل حتى أشبع قبل موعدي!
+
+@@ denizens/conversations.denizensconversation-hospital-inline09.loctext
+{|Expression_Surprise}سمعت أن الأطباء ينسون أحيانا أشياء داخل جسدك حين يجرون العمليات.
+{|Expression_Surprise}وجدوا مرة ساعة داخل ركبة أحدهم!
+{|Expression_Pensive}ماذا، ألا تصدقينني؟
+أقول لك، هذا صحيح.
+{|Expression_Pensive}ابن عم صديقي المقرب من الدرجة الثانية أخبره، ثم هو أخبرني!
+{|Expression_Pensive}هؤلاء ثلاثة أشخاص تقريبا!
+{|Expression_Pensive}لا بد أنه صحيح!
+
+@@ denizens/conversations.denizensconversation-hospital-inline10.loctext
+طردوني من عصابة الطوابق العليا... وكانت السقطة قاسية.
+كسرت خنصري، على ما أظن.
+{|Expression_Surprise}+=تبا لعصابة الطوابق العليا!=+
+يظنون أنفسهم رائعين!
+{|Expression_Pensive}بسلالمهم وأحذيتهم العالية.
+{|Expression_Pensive}أن تكون أعلى لا يجعلك أفضل، أتعرفين؟
+
+@@ denizens/conversations.denizensconversation-hospital-inline11.loctext
+{|Expression_Surprise}أنا هنا بسببك +=أنت=+!
+{|Expression_Surprise}رأيتك +=أنت=+ تقفزين على مظلة.
+{|Expression_Pensive}ثم صار أصدقائي يقولون: "سايمون، افعل مثل تلك السيدة! اقفز على تلك المظلة!"
+{|Expression_Pensive}انظري إلى أين أوصلني ذلك!
+إلى أين؟
+حسنا...
+{|Expression_Surprise}+=إلى هنا!=+
+إلى المستشفى.
+{|Expression_Surprise}فقط لأنهم أجبروني على فعل شيء رآك أصدقائي +=أنت=+ تفعلينه!
+هذا ليس عدلا!
+{|Expression_Pensive}الآن، صرت أخاف من المظلات.
+{|Expression_Pensive}-=ومن حاويات القمامة، والخيام الصغيرة الغريبة...=-
+{|Expression_Pensive}-=سأعيش في خوف لبقية حياتي.=-
+لا أريد أن أرى أيا منها مجددا أبدا.
+و...
+{|Expression_Surprise}لا أريد أن أراك +=أنت=+ مجددا.
+
+@@ denizens/conversations.denizensconversation-hospital-inline12.loctext
+{|Expression_Pensive}أيتها الممرضة! أيتها الممرضة! معطفي الصوفي مريض.
+{|Expression_Pensive}نعم، معطفي الصوفي!
+{|Expression_Pensive}وضعته في المجفف والآن تغير.
+{|Expression_Pensive}صار أصغر، وهو مريض.
+{|Expression_Pensive}هل يمكنك أن تخبريني بالخطوات التالية؟
+{|Expression_Pensive}مضادات حيوية؟
+{|Expression_Pensive}هل الجراحة مستبعدة؟
+{|Expression_Pensive}معطف صوفي جديد تماما؟
+{|Expression_Pensive}أحتاج إلى خبرتك!
+
+@@ denizens/conversations.denizensconversation-hospital-patient-escapist-defaultwithlinen.loctext
+إذن، سلميني ((الكتان))، هلا فعلت؟
+
+@@ denizens/conversations.denizensconversation-hospital-patient-escapist-defaultwithoutlinen.loctext
+ليس معك ((الكتان))، أليس كذلك؟
+هذا... ليس على ما يرام إطلاقا.
+
+@@ denizens/conversations.denizensconversation-talktomaintenancevalidation._commenttext
+أوه، واو!
+
+@@ denizens/conversations.denizensconversation-talktomaintenancevalidation.loctext
+{|Expression_Surprise}ماذا؟
+أجل، لا أريد ((تفاحة)) الأثرياء السخيفة التي جلبتها!
+إن كان يظن أن فاكهة اشتريت بمال قذر ستصلح الأمور...
+فهو واهم تماما.
+لكن... انظري إلى هذا المنظر!
+هناك حديقة هنا الآن.
+لقد اكتسحت الطبيعة هذه الأطلال تماما.
+هذا يبدو مذهلا.
+إنه جميل جدا و... أوه، شمي الهواء فحسب!
+منعش جدا!
+{|Expression_Pensive}هذا أفضل بكثير من فاكهة سخيفة أو ما شابه.
+{|Expression_Pensive}سمعت أن تفاح الأثرياء مصنوع في الحقيقة من تفاح معاد تدويره!
+{|Expression_Pensive}ممزوج بأشياء مثل... مجلات قذرة، وحصى صغيرة، وماء مستعمل، وما إلى ذلك.
+{|Expression_Pensive}تعرفين... +=الأشياء المقرفة.=+
+{|Expression_Pensive}أكثر ما يمتعني في الأثرياء هو طريقة إنفاقهم لأموالهم!
+{|Expression_Pensive}على أشياء سخيفة.
+حسنا، حسنا..
+لا أعرف كيف ظهرت هذه الحديقة الكثيفة فجأة.
+لكنها بالتأكيد تجعل خلافي الصغير مع الطبيب تافها جدا.
+فليلقبني بما يشاء.
+{|Expression_Headnod}لا يهمني.
+لدي حديقة الآن!
+من الواضح أنني أفضل منه.
+{|Expression_Headnod}واو، انظري إلى هذا البهاء.
+الطبيعة تجعل الأشياء أفضل حقا، أليس كذلك؟

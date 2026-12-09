@@ -1,0 +1,6 @@
+key: quests/questtest.buildingquest.name 8543865628326462208 v1 Obsolete
+مهمة بناء
+
+key: quests/questtest.flagquest.name -7222260137280076891 v1 Obsolete
+مهمة الراية
+

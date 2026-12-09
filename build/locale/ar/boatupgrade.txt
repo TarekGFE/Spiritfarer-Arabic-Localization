@@ -1,0 +1,9 @@
+key: boatupgrade.blockerupgradeice.description -716054519992410295 v1 Revised
+يفتح ممرا في الجليد الطافي.
+
+key: boatupgrade.blockerupgrademist.description -4032654179423801248 v1 Revised
+يزيل أي بقعة.
+
+key: boatupgrade.blockerupgraderock.description 5865242319454410727 v1 Revised
+حان وقت سحق بعض الصخور.
+

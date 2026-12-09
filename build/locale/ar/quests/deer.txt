@@ -1,0 +1,261 @@
+key: quests/deer.3spiritswelcomed._descriptionloc -2582917660552668934 v1 Revised
+جدي راكبا في ((جدول باركنزهايم)).
+
+key: quests/deer.addloomupgrade._descriptionloc 224225114665208200 v1 Revised
+((حسني)) ((النول)).
+
+key: quests/deer.anotherspirit._descriptionloc -378935993487568743 v1 Revised
+جدي راكبا في ((هامينغبرغ)) .
+
+key: quests/deer.attheterrace.description -2449016347232686688 v1 Revised
+تحدثي إلى غوين في ((فيلا ماجوري)).
+
+key: quests/deer.basequest._descriptionloc -6967171146084764508 v1 Revised
+تحدثي إلى غوين على قاربك.
+
+key: quests/deer.boughtblueprints.description -7795287219548404720 v1 Revised
+تحدثي إلى غوين.
+
+key: quests/deer.buildfield._descriptionloc 8462181991282204395 v1 Revised
+((ابني)) ((حقلا)).
+
+key: quests/deer.buildguesthouse._descriptionloc -8901495728084428152 v1 Revised
+((ابني)) ((بيت الضيافة)) بواسطة طاولة المخططات.
+
+key: quests/deer.buildkitchen._descriptionloc -4402850786095191705 v1 Revised
+((ابني)) ((المطبخ)).
+
+key: quests/deer.buyadecoration.description -8967012251415703037 v1 Revised
+((حسني)) ((كوخ غوين)) بتزيينه بالكامل.
+
+key: quests/deer.buyadecoration.flavortext -1521911661671597305 v1 Revised
+((كوخ غوين)) يبدو خاليا من كل شيء. ربما نستطيع أن نضفي عليه بعض الحيوية.
+
+key: quests/deer.buyadecoration.name 8793068963879282830 v1 Revised
+جميل من الداخل
+
+key: quests/deer.buydeerblueprint.description -8863857024238504024 v1 Revised
+اشتري بعض البذور ل((حقلك)) من التاجر.
+
+key: quests/deer.buyloom.description 1224778956608706065 v1 Revised
+أضيفي ((كوخ غوين)) إلى قاربك.
+
+key: quests/deer.buyloom.flavortext -2070053947187092246 v1 Revised
+أتذكر شقة غوين القديمة. كل شيء فيها كان يبدو إسكندنافيا. سيكون رؤيتها على القارب رجعة جميلة إلى الماضي.
+
+key: quests/deer.buyloom.name 5281512076156537379 v1 Revised
+يوسونيا 1
+
+key: quests/deer.checkifloomisbuilt._descriptionloc 9101893911418606869 v1 Revised
+((ابني)) ((النول)).
+
+key: quests/deer.checkifloomisbuilt._flavortextloc 562394079091053719 v1 Revised
+أحبت غوين الحياكة والنسيج دائما. لنحرص على أن تستمتع بهذا النول.
+
+key: quests/deer.checkifloomisbuilt._namekeyloc 1033406690688671257 v1 Revised
+من القماش نفسه
+
+key: quests/deer.cleartrash._descriptionloc 8122781346532846912 v1 Revised
+أزيلي القمامة عن قاربك من خلال وضع ((التعديل)).
+
+key: quests/deer.collectmaterials.description 6017524151876564550 v1 Revised
+غوين تحتاج إلى مواد لبناء بيتها على القارب.
+
+key: quests/deer.collectmaterials.name -2545416299046483681 v1 Revised
+مواد متينة
+
+key: quests/deer.compositequest._flavortextloc 8803606100611853965 v1 Revised
+صار بإمكاني الآن السفر حول العالم. يا لروعة ذلك!
+
+key: quests/deer.compositequest._namekeyloc -8679321402312163625 v1 Revised
+ارفعي الأشرعة أيتها القبطانة!
+
+key: quests/deer.cooksomething.description 64543114884428851 v1 Revised
+((اطهي)) شيئا في ((المطبخ)).
+
+key: quests/deer.craftthread._descriptionloc 2297129631820160922 v1 Revised
+جربي ((النول)).
+
+key: quests/deer.craftthread._flavortextloc 6217434772314153580 v1 Revised
+على ما يبدو أن لهذا الجنون في النسيج أصولا. أنا واثقة أن غوين ستعلمني.
+
+key: quests/deer.craftthread._namekeyloc 3868918594423297363 v1 Revised
+الحركات الأساسية
+
+key: quests/deer.decorations.flavortext -827746193720475288 v1 Revised
+((النول)) يحتاج إلى تجديد بسيط. لنر ما نستطيع فعله!
+
+key: quests/deer.decorations.name -7083413575709943188 v1 Revised
+أكثر مما تراه العين
+
+key: quests/deer.deer._talktodescription 8221461176875549165 v1 Revised
+تحدثي إلى غوين.
+
+key: quests/deer.deerhug._descriptionloc 2457159337550443817 v1 Revised
+((عانقي)) غوين.
+
+key: quests/deer.deerhug._flavortextloc 4357943236497480988 v1 Revised
+غوين بحاجة إلى لمسة حانية.
+
+key: quests/deer.deerhug._namekeyloc 7699692565814694187 v1 Revised
+صلة شخصية
+
+key: quests/deer.deerlocked._descriptionloc 165246333000709792 v1 Revised
+انتظري حتى تشعر غوين بتحسن.
+
+key: quests/deer.exploreblingmansion.description -3286471686775952969 v1 Revised
+توجهي إلى ((فيلا ماجوري)).
+
+key: quests/deer.exploreblingmansionagain.description -795807237117703950 v1 Revised
+اعرفي أين ذهبت غوين.
+
+key: quests/deer.explorecanalisland.description 1513861439625906452 v1 Revised
+توجهي إلى ((هامينغبرغ)).
+
+key: quests/deer.exploreshipyard._descriptionloc 4010830692891845426 v1 Revised
+توجهي إلى ((حوض ألبرت لبناء السفن)).
+
+key: quests/deer.fedgwen.description 1425620082429609699 v1 Revised
+((أطعمي)) غوين أي شيء.
+
+key: quests/deer.findbr3._descriptionloc 7547624270545134162 v1 Revised
+توجهي إلى ((خليج موستاين الصغير)).
+
+key: quests/deer.findhouseblueprint._descriptionloc 7379494962265761044 v1 Revised
+جدي تطوير ((النول)) في ((فيلا ماجوري)).
+
+key: quests/deer.getblueprintstation._descriptionloc -190272945134234155 v1 Revised
+طوري ((طاولة المخططات)).
+
+key: quests/deer.getsomewoodbr3._descriptionloc -9031403401750365448 v1 Revised
+اقطعي ((شجرة قيقب)) في ((خليج موستاين الصغير)).
+
+key: quests/deer.givemusicbox._descriptionloc -2377215687686464173 v1 Revised
+((أعطي)) ((صندوق موسيقى)).
+
+key: quests/deer.gobacktoboat._descriptionloc -7952090127961808589 v1 Revised
+عودي إلى القارب.
+
+key: quests/deer.gotoportal._descriptionloc 3241535015039923098 v1 Revised
+أوصلي غوين إلى ((الباب الأبدي)).
+
+key: quests/deer.gotoportal._flavortextloc -329108482711054859 v1 Revised
+تريد غوين أن نذهب إلى ((الباب الأبدي)). ربما تكون هذه آخر لحظاتنا معا.
+
+key: quests/deer.gotoportal._namekeyloc -6423602126725149839 v1 Revised
+مرة أخيرة
+
+key: quests/deer.gotoshipyard.description -6315739498466595947 v1 Revised
+توجهي إلى ((حوض ألبرت لبناء السفن)).
+
+key: quests/deer.gwenishungry.description -7555105391607714412 v1 Revised
+غوين جائعة.
+
+key: quests/deer.gwenishungry.flavortext -4734262141404689540 v1 Revised
+غوين تتضور جوعا. الأفضل أن أعد لها شيئا وأطعمها إياه.
+
+key: quests/deer.gwenishungry.name -5138975935335049604 v1 Revised
+أغضب حين أجوع
+
+key: quests/deer.gwenismissing.description 1111799520330890695 v1 Revised
+غوين مفقودة!
+
+key: quests/deer.gwenismissing.flavortext 619270202599695453 v1 Revised
+أين غوين؟ لا أجدها على القارب.
+
+key: quests/deer.gwenismissing.name -7550948229486616819 v1 Revised
+يجب أن أمضي
+
+key: quests/deer.housematerials._descriptionloc -6817083110562510491 v1 Revised
+جدي المواد المناسبة ل((بناء)) ((كوخ غوين)).
+
+key: quests/deer.hugatmansion._descriptionloc 1576284056937445124 v1 Revised
+((عانقي)) غوين.
+
+key: quests/deer.jellyfishevent._descriptionloc 3281693772097434294 v1 Revised
+اذهبي لتصطادي بعض قناديل البحر.
+
+key: quests/deer.morespirits._descriptionloc -7803242395709392340 v1 Revised
+أضيفي ركابا جددا إلى سفينتك.
+
+key: quests/deer.morespirits._flavortextloc 5376982960058249656 v1 Revised
+غوين مقتنعة بأن هناك أرواحا تائهة أخرى في الخارج. لنذهب لنرى.
+
+key: quests/deer.morespirits._namekeyloc 167616796471763018 v1 Revised
+كلما زاد العدد زادت البهجة
+
+key: quests/deer.plantinfield._descriptionloc 888342990317219739 v1 Revised
+ازرعي أي بذرة في ((الحقل)).
+
+key: quests/deer.purchaseloom.description 741579431165509043 v1 Revised
+((ابني)) ((كوخ غوين)).
+
+key: quests/deer.raccoonlook.description 23635699261460258 v1 Revised
+تصفحي ما في المتجر.
+
+key: quests/deer.raccoonshop.description 7438744135785465787 v1 Revised
+تحدثي إلى غوين.
+
+key: quests/deer.saddeer._flavortextloc -4167073217971509530 v1 Revised
+غوين لا تشعر أنها بخير الآن. علي أن أتركها تلتقط أنفاسها قليلا.
+
+key: quests/deer.saddeer._namekeyloc -7846117956305360013 v1 Revised
+أخذ استراحة
+
+key: quests/deer.shrine.description -8636584074411518468 v1 Revised
+انظري إلى المزار في ساحة البلدة.
+
+key: quests/deer.startboat._descriptionloc 2931008188035794483 v1 Revised
+شغلي قاربك من مقصورة ستيلا.
+
+key: quests/deer.terraceconfession.description -3747688383702030092 v1 Revised
+تحدثي إلى غوين في ((فيلا ماجوري)).
+
+key: quests/deer.transitionbetweenscene.description -5249837849290750872 v1 Revised
+انتظري حتى تشعر غوين بتحسن.
+
+key: quests/deer.tryupgradedloom.description -1100919615979778692 v1 Revised
+جربي ((النول)) المطور.
+
+key: quests/deer.upgradetheboat._descriptionloc -7655906133460002112 v1 Revised
+غوين تريدك أن تكبري حجم سفينتك.
+
+key: quests/deer.upgradetheboat._flavortextloc -7314564851686249917 v1 Revised
+غوين تريد منك أن توفري مساحة على قاربك. على ما يبدو أن ألبرت صانع السفن يستطيع المساعدة في ذلك.
+
+key: quests/deer.upgradetheboat._namekeyloc 1870918235354335623 v1 Revised
+مساحة شخصية
+
+key: quests/deer.upgradeyoureverlight._descriptionloc 3884823449137018548 v1 Revised
+اذهبي لتفعيل المزار في ((هامينغبرغ)).
+
+key: quests/deer.upgradeyoureverlight._flavortextloc 3298979474714219086 v1 Revised
+لدي ((أوبولان)). لنر ما سيحدث عندما أفعل ذلك المزار في ((هامينغبرغ)).
+
+key: quests/deer.upgradeyoureverlight._namekeyloc 3136825693206266071 v1 Revised
+أقدام نابضة
+
+key: quests/deer.usingblueprintstation.description -6917362860483476756 v1 Revised
+انظري إلى ((طاولة المخططات)) فوق مقصورتك.
+
+key: quests/deer.visitparentshouse.description -4953250244423196836 v1 Revised
+تريد غوين زيارة قصر والديها.
+
+key: quests/deer.visitparentshouse.flavortext 6135861181063806063 v1 Revised
+تريد غوين أن تسير في دروب الذكريات بزيارة بيت والديها.
+
+key: quests/deer.visitparentshouse.name -7651400956636628269 v1 Revised
+العودة إلى الماضي
+
+key: quests/deer.visitraccoonshop.description 5701879925618078904 v1 Revised
+اتبعي غوين.
+
+key: quests/deer.visitraccoonshop.flavortext -3029914466483560723 v1 Revised
+تريد غوين أن أشتري بعض البذور من متجر في ((هامينغبرغ)).
+
+key: quests/deer.visitraccoonshop.name 7055824005574014149 v1 Revised
+بذور للمستقبل
+
+key: quests/deer.visitshipyard._descriptionloc 1419575831941743190 v1 Revised
+اذهبي إلى ((حوض ألبرت لبناء السفن)).
+

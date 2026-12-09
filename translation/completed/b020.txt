@@ -1,0 +1,397 @@
+## FILE items/construction.txt
+
+@@ items/construction.alloy_brass.description
+صفيحة من النحاس الأصفر. سبيكة رائعة فعلا!
+
+@@ items/construction.alloy_brass.displayname
+صفيحة نحاس أصفر
+
+@@ items/construction.alloy_bronze.description
+صفيحة وصلت في المركز الثالث.
+
+@@ items/construction.alloy_bronze.displayname
+صفيحة برونز
+
+@@ items/construction.alloy_celestial.description
+الكون بأكمله، وقد سطحوه.
+
+@@ items/construction.alloy_celestial.displayname
+صفيحة سماوية
+
+@@ items/construction.alloy_copper.description
+قطعة نحاس مسطحة ومعقدة.
+
+@@ items/construction.alloy_copper.displayname
+صفيحة نحاس
+
+@@ items/construction.alloy_crystalglass.description
+لنكن حذرين. إنه ليس مجرد زجاج، بل زجاج كريستال.
+
+@@ items/construction.alloy_crystalglass.displayname
+صفيحة زجاج كريستال
+
+@@ items/construction.alloy_electrum.description
+الإلكتروم هو خليط الحفلات بين السبائك.
+
+@@ items/construction.alloy_electrum.displayname
+صفيحة إلكتروم
+
+@@ items/construction.alloy_rosegold.description
+لم تصنع لسريرك، لكنها تبدو جميلة مع ذلك.
+
+@@ items/construction.alloy_rosegold.displayname
+صفيحة ذهب وردي
+
+@@ items/construction.alloy_sheetglass.description
+سبيكة تصلح لأشهر مقالب الكوميديا الهزلية.
+
+@@ items/construction.alloy_sheetglass.displayname
+صفيحة زجاج شفاف
+
+@@ items/construction.alloy_steel.description
+الفولاذ في وضع الاستلقاء!
+
+@@ items/construction.alloy_steel.displayname
+صفيحة فولاذ
+
+@@ items/construction.crystal_amethyst.description
+حجر بنفسجي يخز يدك مهما أمسكته.
+
+@@ items/construction.crystal_amethyst.displayname
+جمشت
+
+@@ items/construction.crystal_diamond.description
+شديد الصفاء واللمعان، والعجيب أن له قيمة!
+
+@@ items/construction.crystal_diamond.displayname
+ألماس
+
+@@ items/construction.crystal_hematite.description
+الهيماتيت المصقول مرآة رائعة تشوه الصور.
+
+@@ items/construction.crystal_hematite.displayname
+هيماتيت
+
+@@ items/construction.crystal_opal.description
+تكون في مرحلة كان فيها باطن الأرض يتزين بالألوان المتداخلة.
+
+@@ items/construction.crystal_opal.displayname
+عقيق أبيض
+
+@@ items/construction.crystal_quartz.description
+دليل على أن الجمال لا يعني الغلاء.
+
+@@ items/construction.crystal_quartz.displayname
+سترين
+
+@@ items/construction.fabric_cotton.description
+خامة متينة، لكنها تسمح بمرور الهواء.
+
+@@ items/construction.fabric_cotton.displayname
+قماش قطن
+
+@@ items/construction.fabric_linen.description
+قماش قوي وثقيل.
+
+@@ items/construction.fabric_linen.displayname
+قماش كتان
+
+@@ items/construction.fabric_nebula.description
+وسائد درب التبانة مصنوعة من هذه المادة.
+
+@@ items/construction.fabric_nebula.displayname
+قماش السديم
+
+@@ items/construction.fabric_silk.description
+نسج بعناء شديد. قمة الترف.
+
+@@ items/construction.fabric_silk.displayname
+قماش حرير
+
+@@ items/construction.fabric_wool.description
+أدفأ الأقمشة وأكثرها زغبا وخشونة.
+
+@@ items/construction.fabric_wool.displayname
+قماش صوف
+
+@@ items/construction.fiber_cotton.description
+كتل صغيرة من غزل البنات الطبيعي تبدو شهية. لا تأكليها. اغزليها فقط.
+
+@@ items/construction.fiber_cotton.displayname
+ألياف قطن
+
+@@ items/construction.fiber_linen.description
+حزمة من سيقان خشنة من نبات الكتان. تنسج لتصير ((خيط كتان)) في ((النول)).
+
+@@ items/construction.fiber_linen.displayname
+ألياف كتان
+
+@@ items/construction.fiber_nebula.description
+خصلة من مادة كونية خام تصنع أرق ((قماش)).
+
+@@ items/construction.fiber_nebula.displayname
+ألياف السديم
+
+@@ items/construction.fiber_silk.description
+شرنقة تخلت عنها دودة حرير. حظا سعيدا أيها الصغير! سأنسج لك شيئا ناعما.
+
+@@ items/construction.fiber_silk.displayname
+ألياف حرير
+
+@@ items/construction.fiber_wool.description
+نسيت بعض الخراف هذا في غرفة المعاطف. يجب أن أنسجه في ((النول)).
+
+@@ items/construction.fiber_wool.displayname
+ألياف صوف
+
+@@ items/construction.glue_household.description
+لزج!
+
+@@ items/construction.glue_household.displayname
+غراء منزلي
+
+@@ items/construction.log_ash.description
+الرماد خشب صعب التعامل، لكنه متعدد الاستعمالات. لنجرب حظنا في ((المنشرة)).
+
+@@ items/construction.log_ash.displayname
+جذع رماد
+
+@@ items/construction.log_ebony.displayname
+جذع آبنوس
+
+@@ items/construction.log_maple.description
+جذوع ثقيلة من شجرة القيقب. مادة بناء مفيدة جدا. لنر إن كانت ((المنشرة)) ستفي بالغرض.
+
+@@ items/construction.log_maple.displayname
+جذع قيقب
+
+@@ items/construction.log_oak.description
+السنديان شجرة ضخمة، وخشبه قوي ومتين جدا. لنر إن كانت ((المنشرة)) ستفي بالغرض.
+
+@@ items/construction.log_oak.displayname
+جذع سنديان
+
+@@ items/construction.log_pine.description
+لأن الصنوبر لين، فهو خشب ممتاز للتشطيب. تبدو ((المنشرة)) المكان المثالي لهذه المهمة.
+
+@@ items/construction.log_pine.displayname
+جذع صنوبر
+
+@@ items/construction.metal_copperrope.description
+يمكن تعليقه بين عمودين.
+
+@@ items/construction.metal_copperrope.displayname
+حبل معدني
+
+@@ items/construction.metal_rope.displayname
+حبل معدني
+
+@@ items/construction.metalingot_aluminium.description
+أرى وجهي في هذه السبيكة!
+
+@@ items/construction.metalingot_aluminium.displayname
+سبيكة ألمنيوم
+
+@@ items/construction.metalingot_copper.description
+قد يعلوه الصدأ، لكنني أحب لونه!
+
+@@ items/construction.metalingot_copper.displayname
+سبيكة نحاس
+
+@@ items/construction.metalingot_glass.description
+أتعرفين ما يقولون؟ سبع سنوات من النحس إن كسرته.
+
+@@ items/construction.metalingot_glass.displayname
+زجاج
+
+@@ items/construction.metalingot_gold.description
+من بين المعادن النقية، الذهب هو الأضعف حقا.
+
+@@ items/construction.metalingot_gold.displayname
+سبيكة ذهب
+
+@@ items/construction.metalingot_iron.description
+سبيكة حديد نقي. لا عيب فيها.
+
+@@ items/construction.metalingot_iron.displayname
+سبيكة حديد
+
+@@ items/construction.metalingot_pulsar.description
+صهر الخام جعله يلمع أكثر بكثير!
+
+@@ items/construction.metalingot_pulsar.displayname
+سبيكة النجم النابض
+
+@@ items/construction.metalingot_silver.description
+قد تعني الفضة المركز الثاني، لكنها الأولى في قلبي.
+
+@@ items/construction.metalingot_silver.displayname
+سبيكة فضة
+
+@@ items/construction.metalingot_zinc.description
+عالم كله زنك!
+
+@@ items/construction.metalingot_zinc.displayname
+سبيكة زنك
+
+@@ items/construction.ore_aluminium.description
+قطعة بوكسيت غير مكررة. لنلقها في ((المسبك)) لنحصل على ((سبيكة ألمنيوم)) لامعة.
+
+@@ items/construction.ore_aluminium.displayname
+خام ألمنيوم
+
+@@ items/construction.ore_copper.description
+قطعة ملاكيت غير مكررة. يستطيع ((المسبك)) تحويلها إلى ((سبيكة نحاس)) صالحة للاستعمال.
+
+@@ items/construction.ore_copper.displayname
+خام نحاس
+
+@@ items/construction.ore_gold.description
+ذهب خام. يستطيع ((المسبك)) تحويله إلى ((سبيكة ذهب)) ثمينة.
+
+@@ items/construction.ore_gold.displayname
+خام ذهب
+
+@@ items/construction.ore_iron.description
+كتلة ضخمة قديمة من المغنتيت. يستطيع ((المسبك)) تحويلها إلى ((سبيكة حديد)) صالحة للاستعمال.
+
+@@ items/construction.ore_iron.displayname
+خام حديد
+
+@@ items/construction.ore_pulsar.description
+قطعة معدن أبدية من الكون. هل يقدر ((المسبك)) على صنع ((سبائك النجم النابض)) منها؟
+
+@@ items/construction.ore_pulsar.displayname
+خام النجم النابض
+
+@@ items/construction.ore_silver.description
+خام فضة. يستطيع ((المسبك)) سبكه في ((سبيكة فضة)).
+
+@@ items/construction.ore_silver.displayname
+خام فضة
+
+@@ items/construction.ore_zinc.description
+كتلة ضخمة قديمة من السفاليريت. يستطيع ((المسبك)) تحويلها إلى ((سبيكة زنك)).
+
+@@ items/construction.ore_zinc.displayname
+خام زنك
+
+@@ items/construction.plank_ash.description
+لوح رماد متين جدا. ممتاز للأغراض الإنشائية.
+
+@@ items/construction.plank_ash.displayname
+لوح رماد
+
+@@ items/construction.plank_maple.description
+لوح كبير من القيقب. سليم جدا من الناحية الإنشائية.
+
+@@ items/construction.plank_maple.displayname
+لوح قيقب
+
+@@ items/construction.plank_oak.description
+لوح من السنديان. قوي ومتين دائما.
+
+@@ items/construction.plank_oak.displayname
+لوح سنديان
+
+@@ items/construction.plank_pine.description
+لوح من الصنوبر العطر لتشطيب أنيق.
+
+@@ items/construction.plank_pine.displayname
+لوح صنوبر
+
+@@ items/construction.plank_sawdust.description
+خشن وفظ ومزعج، وينتشر في كل مكان.
+
+@@ items/construction.plank_sawdust.displayname
+نشارة الخشب
+
+@@ items/construction.rock_coal.description
+يبدو أنك كنت شقية. معدن مفيد جدا يمد ((المسبك)) بالوقود، ويصبح ((مسحوق الكربون)) في ((الكسارة)).
+
+@@ items/construction.rock_coal.displayname
+فحم
+
+@@ items/construction.rock_comet.description
+هدية من النجوم! لكن كان يمكن أن يكون التوصيل ألطف. لنحطمها في ((الكسارة)).
+
+@@ items/construction.rock_comet.displayname
+صخرة مذنب
+
+@@ items/construction.rock_limestone.description
+قد توحي نعومة الحجر الجيري بأنه هش، لكنه في الواقع متين جدا. يمكن تفتيته إلى ((مسحوق الجير)) بأداة قوية خاصة هي ((الكسارة)).
+
+@@ items/construction.rock_limestone.displayname
+حجر جيري
+
+@@ items/construction.rock_marble.description
+معدن رائع. جنون خالص.
+
+@@ items/construction.rock_marble.displayname
+رخام
+
+@@ items/construction.rock_quartz.description
+متين ولامع. يمكن تفتيته إلى ((مسحوق السيليكا)) في ((الكسارة)).
+
+@@ items/construction.rock_quartz.displayname
+كوارتز
+
+@@ items/construction.rock_slate.description
+جميل وعملي. أبعديه عن الطباشير.
+
+@@ items/construction.rock_slate.displayname
+أردواز
+
+@@ items/construction.sand_carbon.description
+الكربون يخجل. فهو ليس فولاذا بلا حياء.
+
+@@ items/construction.sand_carbon.displayname
+مسحوق الكربون
+
+@@ items/construction.sand_comet.description
+تحويل هذه الأحجار التي لا تقدر بثمن إلى غبار يجعلها تتلألأ أكثر.
+
+@@ items/construction.sand_comet.displayname
+مسحوق المذنب
+
+@@ items/construction.sand_limesand.description
+الجير أشهى المساحيق وأحمضها!
+
+@@ items/construction.sand_limesand.displayname
+مسحوق الجير
+
+@@ items/construction.sand_silicia.description
+رابطة أيونية أخرى انكسرت.
+
+@@ items/construction.sand_silicia.displayname
+مسحوق السيليكا
+
+@@ items/construction.thread_cotton.description
+ألياف القطن الممشطة تصنع خيطا متعدد الاستعمالات.
+
+@@ items/construction.thread_cotton.displayname
+خيط قطن
+
+@@ items/construction.thread_linen.description
+قوة الكتان تجعله ممتازا للاستعمالات الشاقة.
+
+@@ items/construction.thread_linen.displayname
+خيط كتان
+
+@@ items/construction.thread_nebula.description
+هل هذا ما يربطنا بالكون؟
+
+@@ items/construction.thread_nebula.displayname
+خيط السديم
+
+@@ items/construction.thread_silk.description
+إن أردت حياة الترف، فالحرير هو الخيط المناسب لك.
+
+@@ items/construction.thread_silk.displayname
+خيط حرير
+
+@@ items/construction.thread_wool.description
+دافوديل لا يكف عن فك هذا الخيط.
+
+@@ items/construction.thread_wool.displayname
+خيط صوف

@@ -1,0 +1,6 @@
+key: achievements/stella_kept_cheating_lion.description -7189685379472393896 v1 Revised
+لا تخبري أستريد عن خرجات جيوفاني الليلية.
+
+key: achievements/stella_kept_cheating_lion.name -4405215260475269670 v1 Revised
+شفاه مختومة
+

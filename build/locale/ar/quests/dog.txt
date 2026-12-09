@@ -1,0 +1,96 @@
+key: quests/dog.builddogsbuilding._descriptionloc -8526787399453509913 v1 Revised
+((ابني)) ((حجرة إيلينا)).
+
+key: quests/dog.builddogsbuilding._flavortextloc 7126336335324611205 v1 Revised
+وصفها لبيتها يبدو... محبطا.
+
+key: quests/dog.builddogsbuilding.name -32653622429690189 v1 Revised
+أربعة جدران وسقف
+
+key: quests/dog.checkmailbox._descriptionloc -5251634307245629764 v1 Revised
+تفقدي صندوق البريد.
+
+key: quests/dog.dailyquests._descriptionloc -8030314574216175637 v1 Revised
+أنجزي مشاوير إيلينا مع فرانسيس.
+
+key: quests/dog.dog._talktodescription -9220725002946549926 v1 Revised
+تحدثي إلى إيلينا.
+
+key: quests/dog.dogdharma._descriptionloc -7379489194549717736 v1 Revised
+لدى إيلينا بعض المهام لك.
+
+key: quests/dog.dogdharma._flavortextloc -3293809096081366199 v1 Revised
+لدى إيلينا قائمة طويلة من الأمور عليك فعلها: قتال ((التنين الذهبي))، والتغلب على ((أشعة النجم النابض القاتلة))، والنجاة من ((عاصفة رعدية شديدة)). يا له من تحد!
+
+key: quests/dog.dogdharma._namekeyloc 920133866259213150 v1 Revised
+دارما إيلينا
+
+key: quests/dog.gotoportal._descriptionloc 3224618362439707877 v1 Revised
+أوصلي إيلينا إلى ((الباب الأبدي)).
+
+key: quests/dog.gotoportal._flavortextloc 3999526516848353482 v1 Revised
+يبدو هذا الدرس سهلا. لا كلام، فقط إبحار نحو ((الباب الأبدي))... لكن كلمة سهل قد لا تكون في محلها هنا.
+
+key: quests/dog.gotoportal._namekeyloc 812047580848512050 v1 Revised
+على بحر السكون
+
+key: quests/dog.hard-dragon._descriptionloc -4877303976355166994 v1 Revised
+أنهي مواجهة التنين الذهبي في أقل من 6 دقائق.
+
+key: quests/dog.hard-fallingstars._descriptionloc -6338209790619279964 v1 Revised
+التقطي أكثر من ثلث جميع أشعة النجم النابض القاتلة.
+
+key: quests/dog.hard-thunderstorm._descriptionloc -5413526288948947333 v1 Revised
+التقطي أكثر من ثلث جميع ضربات البرق الشديدة.
+
+key: quests/dog.havedash._descriptionloc 1832372570771507932 v1 Revised
+((احصلي على)) قدرة ((الاندفاع)).
+
+key: quests/dog.havedash._flavortextloc -526122118295836897 v1 Revised
+تقول إيلينا إن مهاراتي ليست بمستوى المهمة. وتريدني أن أضيف مهارة أخرى إلى ترسانتي.
+
+key: quests/dog.havedash._namekeyloc 6899813992922596126 v1 Revised
+أوراق اعتماد ناقصة
+
+key: quests/dog.post._descriptionloc -6632102225807923374 v1 Revised
+لدى إيلينا بضع كلمات أخيرة لك.
+
+key: quests/dog.post._namekeyloc 1831711118132135714 v1 Revised
+ملاحظة ختامية
+
+key: quests/dog.readletters._descriptionloc -2763705542076618215 v1 Revised
+اقرئي إحدى رسائل إيلينا.
+
+key: quests/dog.realchoice._descriptionloc -4414935539123670281 v1 Revised
+((أعطي)) إيلينا أحد كنوزك المكتشفة حديثا.
+
+key: quests/dog.recruitdog._descriptionloc -4343640910828230905 v1 Revised
+تحدثي إلى الغريب.
+
+key: quests/dog.recruitdog._flavortextloc -3920176690644586807 v1 Revised
+أحدهم يطلب مساعدتي.
+
+key: quests/dog.recruitdog._namekeyloc -1750304251843292728 v1 Revised
+هامس الكلاب
+
+key: quests/dog.releasedog.description -9087860318658495454 v1 Revised
+تحدثي إلى إيلينا.
+
+key: quests/dog.treasuremap-oldcoincollection._descriptionloc -4839186561303049428 v1 Revised
+جدي كنزا ضائعا في البحر عند ((40, -50)).
+
+key: quests/dog.treasuremap-ring._descriptionloc -4460659175012678313 v1 Revised
+جدي كنزا غارقا في البحر عند ((34, 69)).
+
+key: quests/dog.upgrade._descriptionloc -1285967023741784088 v1 Revised
+((حسني)) محطاتك إلى أقصى إمكاناتها.
+
+key: quests/dog.welcomedog.description -6950423459904176955 v1 Revised
+رحبي براكبك الجديد.
+
+key: quests/dog.welcomedog.flavortext -3736172937537104352 v1 Revised
+هذه تبدو شديدة الصرامة.
+
+key: quests/dog.welcomedog.name -8612110835073187944 v1 Revised
+أهلا بك على المتن
+

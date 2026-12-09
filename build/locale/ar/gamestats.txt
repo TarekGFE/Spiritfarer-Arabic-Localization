@@ -1,0 +1,12 @@
+key: gamestats.distance_traveled -1060010143321761050 v1 Revised
+المسافة المقطوعة
+
+key: gamestats.glims_earned 3770460961121916247 v1 Revised
+اللمعات المكتسبة
+
+key: gamestats.glims_spent 927361434218131395 v1 Revised
+اللمعات المنفقة
+
+key: gamestats.time_played -8099406510287110264 v1 Revised
+وقت اللعب
+

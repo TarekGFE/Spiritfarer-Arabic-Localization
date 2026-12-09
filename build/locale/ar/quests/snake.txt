@@ -1,0 +1,135 @@
+key: quests/snake.basequest._descriptionloc 486668440767817265 v1 Revised
+تحدثي مع سمر على الرصيف.
+
+key: quests/snake.buildfield.description -4839248210184507518 v1 Revised
+((ابني)) ((حقلا)).
+
+key: quests/snake.buildgarden.description 5065369490493871662 v1 Revised
+((ابني)) ((حديقة)).
+
+key: quests/snake.buildgarden.flavortext 1879141340668031274 v1 Revised
+سألتني سمر إن كان بإمكاني إضافة حديقة إلى القارب. تريد استخدامها صفا دراسيا لتعلمني البستنة.
+
+key: quests/snake.buildgarden.name 3045532031559563026 v1 Revised
+درس الطبيعة
+
+key: quests/snake.buildheater.description -8093401092256427478 v1 Revised
+((حسني)) ((ملاذ سمر)) بنظام التدفئة والتكييف.
+
+key: quests/snake.buildheatercompositequest._flavortextloc -23533383825306326 v1 Revised
+غفت سمر منذ عدة أيام، ولا تبدو عليها أي علامة على أنها ستستيقظ قريبا. علي أن أجد طريقة لإعادتها إلينا.
+
+key: quests/snake.buildheatercompositequest._namekeyloc 8247296574179435482 v1 Revised
+سبات بارد بلا أحلام
+
+key: quests/snake.buildhousecomposite._flavortextloc 7970495335970190679 v1 Revised
+كلفتني سمر ببناء بيت لها. ينبغي أن أسأل هنا وهناك عن شخص يستطيع تصميمه.
+
+key: quests/snake.buildhousecomposite._namekeyloc -4284107908988314435 v1 Revised
+الاستقرار عند خط الطاقة
+
+key: quests/snake.buildsummershouse.description -1273612636954999091 v1 Revised
+((ابني)) ((ملاذ سمر)).
+
+key: quests/snake.completegreendragon._descriptionloc -4792957734314246172 v1 Revised
+قابلي ((تنين الألمنيوم)).
+
+key: quests/snake.dragoncompositequest._flavortextloc 6595258552423343855 v1 Revised
+رأت سمر رؤيا لأفعى عظيمة في وسط البحر. جعلها ذلك قلقة جدا. ينبغي أن أزور المكان الذي حددته على خريطتي في أقرب وقت ممكن.
+
+key: quests/snake.dragoncompositequest._namekeyloc -3097581308591970255 v1 Revised
+معرفة قديمة
+
+key: quests/snake.giftcrystals.flavortext 2646444820043462998 v1 Revised
+طلبت مني سمر أن أجمع تشكيلة من الأحجار الكريمة والبلورات تستعين بها لاستعادة صحتها. ليست انتقائية، وتحتاج فقط إلى ثلاثة أنواع مختلفة.
+
+key: quests/snake.giftcrystals.name -3946887008534536032 v1 Revised
+خزانة الضوء المنكسر
+
+key: quests/snake.giftcrystals_amethyst.description 3664527655561985885 v1 Revised
+((جمشت))
+
+key: quests/snake.giftcrystals_amethyst_done._descriptionloc -6108246461910563717 v1 Revised
+<s>((جمشت))</s>
+
+key: quests/snake.giftcrystals_diamond.description 5362578080378034348 v1 Revised
+((ألماس))
+
+key: quests/snake.giftcrystals_diamond_done._descriptionloc 2764621499316767129 v1 Revised
+<s>((ألماس))</s>
+
+key: quests/snake.giftcrystals_hematite.description 3090864903445747188 v1 Revised
+((هيماتيت))
+
+key: quests/snake.giftcrystals_hematite_done._descriptionloc -1787845492679339748 v1 Revised
+<s>((هيماتيت))</s>
+
+key: quests/snake.giftcrystals_master._descriptionloc 1100389141342296352 v1 Revised
+((أعطي)) سمر ثلاثة أحجار كريمة.
+
+key: quests/snake.giftcrystals_opal.description 4700739687730817586 v1 Revised
+((عقيق أبيض))
+
+key: quests/snake.giftcrystals_opal_done._descriptionloc -2237748999111826795 v1 Revised
+<s>((عقيق أبيض))</s>
+
+key: quests/snake.giftcrystals_quartz.description -1923672793192438072 v1 Revised
+((سترين))
+
+key: quests/snake.giftcrystals_quartz_done._descriptionloc 1137575461817641680 v1 Revised
+<s>((سترين))</s>
+
+key: quests/snake.growgardenproduce.description 698987228655073037 v1 Revised
+اعزفي موسيقى لأي نبتة تنبت في ((الحديقة)).
+
+key: quests/snake.growgardenproduce.flavortext 1996378846988224199 v1 Revised
+اكتشفت سمر لحنا يسرع نمو النباتات إلى حد كبير. ينبغي أن أجرب عزفه في حديقة.
+
+key: quests/snake.growgardenproduce.name 8237029945268103419 v1 Revised
+الكراث الراقص
+
+key: quests/snake.hoursaboardquest_3._descriptionloc 4780253979035610809 v1 Revised
+انتظري حتى تلملم سمر أفكارها.
+
+key: quests/snake.learntomeditate.description -5284750304175405255 v1 Revised
+اذهبي إلى ((جبل تورواياما)).
+
+key: quests/snake.learntomeditatecompositequest._flavortextloc 1373548391988470290 v1 Revised
+لدى سمر درس خاص تريد أن تعلمني إياه. تريدني أن ألتقي بها على الجرف في ((جبل تورواياما)).
+
+key: quests/snake.learntomeditatecompositequest._namekeyloc 2249434837014128688 v1 Revised
+الوحدة والكمال
+
+key: quests/snake.meditatewithsummer._descriptionloc -4568354459562186911 v1 Revised
+اجلسي بجانب الصخرة الكبيرة قرب سمر.
+
+key: quests/snake.snake._talktodescription 2217923882246007044 v1 Revised
+تحدثي إلى سمر.
+
+key: quests/snake.spiritprogressquest._descriptionloc -7048743304661299345 v1 Revised
+اصحبي سمر إلى ((الباب الأبدي)).
+
+key: quests/snake.startgreendragon._descriptionloc -3915705904474105485 v1 Revised
+قابلي ((تنين الألمنيوم)).
+
+key: quests/snake.summerisasleep_1._descriptionloc 3704053601988129518 v1 Revised
+اكتشفي ما الذي أصاب سمر. قد يستطيع ((ألبرت صانع السفن)) المساعدة.
+
+key: quests/snake.talkonpier._descriptionloc 8988803747459632261 v1 Revised
+تحدثي إلى سمر على الرصيف.
+
+key: quests/snake.talkonthecliffside._descriptionloc -5631767221129925231 v1 Revised
+تحدثي مع سمر على حافة الجرف.
+
+key: quests/snake.talktosummer._descriptionloc 3375732642458504292 v1 Revised
+((تحدثي)) إلى سمر حين تستيقظ.
+
+key: quests/snake.visitdragon._descriptionloc 6353607975351689060 v1 Revised
+زوري المكان الذي حددته سمر على الخريطة.
+
+key: quests/snake.visitgreendragon._flavortextloc -6803849666657212417 v1 Revised
+رأت سمر رؤيا جديدة لتنين آخر أكثر تهديدا. ينبغي أن أزوره في أقرب وقت ممكن.
+
+key: quests/snake.visitgreendragon._namekeyloc -5606998851540534356 v1 Revised
+الحلقة المتفشية
+

@@ -1,0 +1,994 @@
+## FILE hedgehog/conversations.txt  — speaker: Alice (hedgehog spirit)
+
+@@ hedgehog/conversations._2secondstopvalidation._independenttextbubbleloc
+يا له من هواء منعش!
+
+@@ hedgehog/conversations._2secondstopvalidation.loctext
+{Expression_Happy}أوه، شكرا جزيلا لك يا ستيلا لأنك أحضرتني إلى هنا!
+{Expression_Happy}أوه، تنشقي هواء الشتاء البارد المنعش!
+{Expression_Happy}وهذه الألوان!
+{Expression_Laugh}يا إلهي، أشعر كأنني فتاة صغيرة من جديد!
+هيا بنا، لننطلق!
+لا أطيق الانتظار لأرى كل المعالم!
+
+@@ hedgehog/conversations._3thirdstopvalidation._independenttextbubbleloc
+انظري إلى ذلك!
+
+@@ hedgehog/conversations._3thirdstopvalidation.loctext
+{Expression_Interested|Expression_Idle_Neutral}أهذا قفص مصعد خشبي عتيق؟
+{Expression_Interested|Expression_Idle_Neutral}يا له من بناء رائع!
+{Expression_Interested|Expression_Idle_Neutral}ما ظننت يوما أنني سأرى واحدا بعيني.
+[lookStella]{|Expression_Pensive}أتذكرين؟
+{|Expression_Pensive}بتسلق واحد من هذه تمكن أنسغار من الإفلات من عصابة هارالد!
+{|Expression_Happy}"قفص غادر يكسوه الجليد، حصد أرواح كثير من الشبان المتهورين."
+لكن أنسغار بالطبع أفلت بياقوت الكونتيسة الأزرق بكل سهولة ورشاقة!
+{|Expression_Headnod}نعم، كان لصا بارعا حقا!
+{Expression_Laugh}أوه، انظري إلي، أكاد أذوب بمجرد التفكير في الأمر!
+أما نحن، فأظن أن علينا أن نتسلق السلم فحسب!
+{|Expression_Headnod}احذري بقع الجليد!
+
+@@ hedgehog/conversations._4fourthstopvalidation._independenttextbubbleloc
+أوراق بيضاء!
+
+@@ hedgehog/conversations._4fourthstopvalidation.loctext
+{Expression_Interested|Expression_Pensive}أوه، وهذا التمثال هنا، مع "الشجيرات البيضاء أبدا"!
+{Expression_Interested|Expression_Pensive}تماما كما تخيلته! يا للغرابة!
+[lookStella]{Expression_Interested|Expression_Headnod}ألا يذكرك بالمزار الذي قدم فيه أنسغار الياقوت الأزرق إلى أغنيتا؟
+{|Expression_Happy}"كنت لأسرق مئة جوهرة، وأقاتل ألف وغد،
+{|Expression_Happy}لأحظى بفرصة التأمل في جمالك، ولو للحظة واحدة."
+{Expression_Happy}أوه، يا للرومانسية!
+{Expression_Happy}ثم اعترفت له بحبها،
+{|Expression_Pensive}ثم...
+{|Expression_Pensive}...
+{Expression_Interested|Expression_Happy}حسنا، أنت تعرفين ما حدث بعد ذلك!
+مع أن الجو في مخيلتي لم يكن باردا إلى هذا الحد.
+{Expression_Laugh}فقد كان أنسغار حار الدماء حقا!
+{Expression_Laugh}هكذا يجعلني أشعر على الأقل!
+
+@@ hedgehog/conversations._5getshurtvalidation._independenttextbubbleloc
+هذا المكان...
+
+@@ hedgehog/conversations._5getshurtvalidation.loctext
+{Expression_Interested|Expression_Pensive}أوه، وهذه البقعة المظلمة العاصفة...
+{Expression_Happy|Expression_Happy}تماما مثل السقالات التي تبارز عليها أنسغار وهارالد.
+{|Expression_Headnod}أوه، أرى المشهد بوضوح شديد،
+{|Expression_Surprise}صليل السيوف،
+{|Expression_Idle_Neutral}ونباح الكلاب البعيد، وصفارات رجال الشرطة.
+{|Expression_Idle_Neutral}حتى الدخان يذكرني بمحطة القطار في الأسفل!
+{|Expression_Idle_Neutral}ثم، يلمع في الظلال خنجر صغير كالإبرة،
+{|Expression_Idle_Neutral}وما إن ينزع أنسغار سلاح خصمه ببراعة...
+{|Expression_Surprise}حتى تخرج أغنيتا الغادرة، وتطعن أنسغار في ظهره!
+{Expression_Sad|Expression_Surprise}بالطبع، فكيف لأنسغار أن يعرف أنها ابنة أخ غير شقيق لهارالد القاسي!
+{|Expression_Pensive}يتقدم أنسغار النازف مترنحا نحو حافة السقالة...
+
+@@ hedgehog/conversations._5getshurtvalidationpart2.loctext
+{Expression_Interested|Expression_Pensive}وحين يبلغ الحافة، يلتفت إلى الوراء،
+{Expression_Interested|Expression_Pensive}فيجد أن خصومه قد حاصروه.
+{Expression_Interested|Expression_Idle_Neutral}لا مفر له، وهم يعلمون أنها مسألة وقت فقط
+{Expression_Interested|Expression_Idle_Neutral}قبل أن يسلموه إلى الدوق فريدريك،
+{|Expression_Idle_Neutral}شقيق أنسغار التوأم الذي قاطعه منذ زمن بعيد،
+{|Expression_Idle_Neutral}ومغتصب لقب العائلة!
+{|Expression_Idle_Neutral}لكن أنسغار، الأنيق حتى آخر أنفاسه،
+{|Expression_Pensive}يرفع يده مودعا، ويبتسم برقة،
+{|Expression_Pensive}وفي اللحظة التي يبتلعه فيها دخان القاطرة في الأسفل...
+
+@@ hedgehog/conversations._5getshurtvalidationpart3.loctext
+{Expression_Sad|Expression_Surprise}آخ!
+{Expression_Sad|Expression_Idle_Neutral}أوه...
+{Expression_Sad|Expression_Idle_Neutral}ماذا؟
+{Expression_Sad|Expression_Idle_Neutral}أوه، لا يا ستيلا، أنا بخير، شكرا لك.
+{Expression_Laugh|Expression_Idle_Neutral}أنا بخير، بخير.
+{Expression_Sad|Expression_Idle_Neutral}فقط...
+{Expression_Sad|Expression_Idle_Neutral}أنا متعبة قليلا.
+{Expression_Sad|Expression_Idle_Neutral}لنعد إلى البيت، اتفقنا؟
+{Expression_Sad|Expression_Idle_Neutral}فقط...
+{Expression_Sad|Expression_Idle_Neutral}لنذهب.
+
+@@ hedgehog/conversations._6askstobecarried._independenttextbubbleloc
+المسافة طويلة جدا...
+
+@@ hedgehog/conversations._6askstobecarried.loctext
+{Expression_Sad|Expression_Empathy}أوف... انتظريني، أنا...
+{Expression_Sad|Expression_Empathy}أمم...
+{Expression_Sad|Expression_Empathy}أنا متعبة.
+{Expression_Sad|Expression_Idle_Neutral}هل يمكنك...
+{Expression_Sad|Expression_Headnod}هل تمانعين مساعدة سيدة عجوز على المشي عائدة إلى الزورق؟
+
+@@ hedgehog/conversations._alonetimeintro._independenttextbubbleloc
+لحظة يا ستيلا.
+
+@@ hedgehog/conversations._alonetimeintro.loctext
+أردت أن أتحدث إليك قليلا.
+لقد استمتعنا معا، بالرحلة وما إلى ذلك.
+{|Expression_Idle_Neutral}لكنني لا أستطيع أن أظل ألحق بك هكذا في كل مكان.
+{|Expression_Idle_Neutral}إنه أمر متعب جدا.
+{|Expression_Idle_Neutral}ثم إنه لا يليق بسيدة عجوز مثلي.
+{|Expression_Idle_Neutral}فقط...
+{|Expression_Idle_Neutral}ألم يخبرك أحد من قبل كم يمكن أن تكوني خانقة؟
+{|Expression_Idle_Neutral}أرجوك، اتركي لي بعض المساحة الآن، هلا فعلت؟
+
+@@ hedgehog/conversations._buildorchardvalidation_chain.loctext
+{Expression_Happy|Expression_Headnod}هل رأيت كل هذه التفاصيل الدقيقة؟
+{Expression_Laugh}نعم، كان نجارا ماهرا حقا.
+{|Expression_Idle_Neutral}على الأقل إلى أن خذلته يداه...
+{|Expression_Idle_Neutral}زرعنا أول شجرة تفاح لنا يوم ولدت ابنتنا الأولى.
+{|Expression_Idle_Neutral}عليك أن تزرعي شجرة لنفسك!
+{|Expression_Idle_Neutral}بالطبع، سيستغرق الأمر بعض الوقت قبل أن تؤتي ثمارها.
+لكن حين تكبر، تشعرك بفخر كبير، وترافقك طوال حياتك!
+أوه، اسمعيني، ها أنا أثرثر من جديد.
+سأتركك لشؤونك الآن.
+
+@@ hedgehog/conversations._buildwardrobeintro._commenttext
+أوه، ستيلا!
+
+@@ hedgehog/conversations._buildwardrobeintro._independenttextbubbleloc
+ستيلا
+
+@@ hedgehog/conversations._buildwardrobeintro.loctext
+لعلك لاحظت أن في بيتي زاوية كبيرة فارغة.
+أتعرفين ماذا؟
+{Expression_Happy|Expression_Happy}علينا أن نضع فيها خزانة ملابس!
+{Expression_Happy|Expression_Happy}نعم!
+{Expression_Happy|Expression_Happy}خزانة أنيقة فاخرة!
+{Expression_Happy|Expression_Happy}لملابسك!
+يبدو أنه لا مكان لديك لتحفظي فيه أزياءك.
+{Expression_Happy}ستكون هذه فرصة مثالية!
+{|Expression_Headnod}ما رأيك؟
+
+@@ hedgehog/conversations._buildwardrobevalidation._independenttextbubbleloc
+مدهش!
+
+@@ hedgehog/conversations._buildwardrobevalidation.loctext
+{Expression_Laugh}أنت تدللينني يا ستيلا!
+{Expression_Happy}يا لها من قطعة أثاث رائعة!
+{Expression_Happy}إنها تبعث الحياة في الغرفة كثيرا!
+نعم، صارت أكثر دفئا الآن.
+وممتلئة حتى آخرها بالملابس والإكسسوارات أيضا!
+لا تعلمين كم يسعدني هذا!
+حسنا، ماذا تنتظرين؟
+{Expression_Happy}اخلعي هذه الملابس القديمة المتسخة!
+{Expression_Happy}اختاري شيئا فيه بعض البهجة والأناقة!
+
+@@ hedgehog/conversations._complaintrequestintro._independenttextbubbleloc
+ستيلا!
+
+@@ hedgehog/conversations._complaintrequestintro.loctext
+أوه، أنت هنا.
+{Expression_Sad|Expression_Idle_Neutral}ستيلا، لم يعد أحد يزورني.
+{Expression_Sad|Expression_Idle_Neutral}وأنت منهم.
+{Expression_Sad|Expression_Idle_Neutral}يبدو أن لا أحد يريد أن يقضي وقته مع عجوز شمطاء مثلي.
+{Expression_Sad|Expression_Idle_Neutral}في بيتي، كان عندي دائما وعاء من الحلوى للضيوف.
+{Expression_Sad|Expression_Idle_Neutral}كان الأطفال يحبونها كثيرا.
+{Expression_Sad|Expression_Idle_Neutral}لكن لا يمكن الحصول على شيء جيد هنا.
+{|Expression_Headnod}هلا أحضرت لي بعض الحلوى، من فضلك؟
+أي شيء سيفي بالغرض.
+
+@@ hedgehog/conversations._complaintrequestvalidation._independenttextbubbleloc
+ستيلا
+
+@@ hedgehog/conversations._complaintrequestvalidation.loctext
+{|Expression_Idle_Neutral}حسنا، استغرق ذلك منك وقتا طويلا.
+{|Expression_Idle_Neutral}أظن أن هذه ستفي بالغرض.
+{|Expression_Idle_Neutral}لعل الناس يمرون بي أكثر قليلا الآن.
+{|Expression_Idle_Neutral}شكرا لك.
+
+@@ hedgehog/conversations._confusedrequestintro._independenttextbubbleloc
+يوجين! أين أنت؟
+
+@@ hedgehog/conversations._confusedrequestintro.loctext
+أوه، مرحبا. إنها أنت.
+{|Expression_Idle_Neutral}هل رأيت يوجين؟
+{|Expression_Idle_Neutral}لا بد أنه في المرآب مجددا.
+{|Expression_Idle_Neutral}حين ترينه، هلا طلبت منه أن يحضر لي كنزتي الصوفية القديمة؟
+{|Expression_Idle_Neutral}الجو يبرد قليلا هنا.
+
+@@ hedgehog/conversations._fashionshowvalidation._independenttextbubbleloc
+اختيار مثير للاهتمام!
+
+@@ hedgehog/conversations._fashionshowvalidation.loctext
+حسنا، هذا بلا شك اختيار... عصري.
+شبابي جدا!
+{|Expression_Idle_Neutral}لكن ماذا عن شيء أكثر، أمم، كلاسيكية؟
+{|Expression_Idle_Neutral}أظن أن هناك ((زي الونكا)) جميلا في الدرج السفلي.
+{|Expression_Idle_Neutral}جربيه!
+
+@@ hedgehog/conversations._getsomepeopleaboardintro._independenttextbubbleloc
+يا له من صمت...
+
+@@ hedgehog/conversations._getsomepeopleaboardintro.loctext
+ستيلا، أرجو ألا أكون مصدر إزعاج لك.
+تبدين مشغولة دائما. لا أريد أن أثقل عليك.
+{|Expression_Idle_Neutral}الأمر فقط...
+{|Expression_Idle_Neutral}أنني كنت أفكر...
+{|Expression_Idle_Neutral}هذا القارب كبير، أليس كذلك؟
+{|Expression_Idle_Neutral}فيه متسع كبير لأصدقاء آخرين.
+{|Expression_Idle_Neutral}أذكر، منذ زمن بعيد، حين كان بيتي يعج بالفرح والضحك...
+{|Expression_Idle_Neutral}انظري إلي، ها أنا أثرثر من جديد.
+{Expression_Laugh|Expression_Idle_Neutral}انسي ما قلته، لا بد أنك مشغولة جدا.
+
+@@ hedgehog/conversations._getsomepeopleaboardskipvalidation._independenttextbubbleloc
+يا للحماسة!
+
+@@ hedgehog/conversations._getsomepeopleaboardskipvalidation.loctext
+{Expression_Happy}ستيلا، هذا القارب!
+{Expression_Happy}إنه صاخب وفوضوي ومفعم بالحياة!
+{Expression_Laugh}ما أمتعه!
+إنه يذكرني ببيتي.
+{Expression_Sad|Expression_Idle_Neutral}حسنا، قبل أن يخيم عليه الصمت، بالطبع.
+{|Expression_Idle_Neutral}لكن دعينا لا نطيل الوقوف عند الأوقات الحزينة.
+بداية جديدة، كما يقولون!
+
+@@ hedgehog/conversations._upgradekitchenintro._independenttextbubbleloc
+يا إلهي، هذا لا يصلح...
+
+@@ hedgehog/conversations._upgradekitchenintro.loctext
+أوه، ستيلا، لم أرك!
+{|Expression_Idle_Neutral}كنت أفكر أن ضيوفك ربما بدأوا يجوعون.
+{|Expression_Idle_Neutral}أقل ما يمكنني فعله هو أن أساعدك في إطعام كل هذه الأفواه.
+{|Expression_Idle_Neutral}لكن مطبخك، حسنا، يبدو خاويا بعض الشيء.
+{|Expression_Idle_Neutral}صدقيني، بعض المعدات الأساسية ستجعل حياتنا أسهل بكثير!
+{|Expression_Idle_Neutral}ثم إن الوجبة المحترمة تسعد الجميع.
+{|Expression_Idle_Neutral}أو على الأقل، تسعدهم أكثر من رمي أي مكون قديم في الفرن.
+تفضلي، سأدون لك قائمة ببعض الأساسيات التي يحتاجها كل طباخ.
+وبعض الإضافات أيضا.
+حين يتسع وقتك، فكري من فضلك في ((تحسين)) المطبخ قليلا.
+وسأجعل الأمر يستحق عناءك!
+
+@@ hedgehog/conversations._upgradekitchenvalidation._independenttextbubbleloc
+يا لها من متعة!
+
+@@ hedgehog/conversations._upgradekitchenvalidation.loctext
+{Expression_Happy}ستيلا، لقد أحضرت كل ما في القائمة، وأكثر!
+لم تفعلي كل هذا من أجل هذه العجوز الصغيرة فقط، أليس كذلك؟
+{Expression_Laugh}...
+سترين، سيكون مفيدا جدا.
+وسأبذل قصارى جهدي لأساعد قدر ما أستطيع.
+لن تندمي.
+ولو أبقيت المطبخ قريبا من بيتي، لاستطعت المساعدة بكفاءة أكبر بكثير.
+{Expression_Happy|Expression_Headnod}نعم، سيسعدني ذلك كثيرا...
+{Expression_Happy}شكرا لك يا ستيلا!
+
+@@ hedgehog/conversations.butterfliesfoodsame.loctext
+أنا في طريقي إلى وجبة خفيفة.
+
+@@ hedgehog/conversations.conversationhungry01.loctext
+{|Expression_Idle_Neutral}كيف تسير الوجبة القادمة؟
+{|Expression_Idle_Neutral}هل تحتاجين إلى أي مساعدة؟
+
+@@ hedgehog/conversations.conversationhungry02.loctext
+{|Expression_Idle_Neutral}بعضهم بدأ يشعر بالجوع قليلا...
+{|Expression_Idle_Neutral}هل فكرت في الوجبة القادمة؟
+
+@@ hedgehog/conversations.conversationhungry03._independenttextbubbleloc
+أنا جائعة جدا يا عزيزتي...
+
+@@ hedgehog/conversations.conversationhungry03.loctext
+{|Expression_Idle_Neutral}ربما علينا أن نأكل قريبا.
+{|Expression_Idle_Neutral}سيفقد الجميع صبرهم.
+
+@@ hedgehog/conversations.conversationhungrymaster._commenttext
+يا صغيرتي!
+
+@@ hedgehog/conversations.foodaccept.loctext
+{Eat}أوه، شكرا لك! كنت قد بدأت أجوع حقا.
+
+@@ hedgehog/conversations.foodaccept_dislike.loctext
+{Eat}حسنا، أنا... أظن أن هذا سيفي بالغرض.
+
+@@ hedgehog/conversations.foodaccept_like.loctext
+{Eat}أوه، شكرا لك، يعجبني هذا كثيرا!
+
+@@ hedgehog/conversations.foodaccept_love.loctext
+{Eat}طبقي ((المفضل))! يا لها من متعة!
+
+@@ hedgehog/conversations.foodrefuse.loctext
+أوه، شكرا لك، لكنني لست جائعة الآن.
+
+@@ hedgehog/conversations.foodrefuse_inedible.loctext
+{|Expression_Idle_Neutral}أوه، لا أظن أن علي أكل هذا!
+{|Expression_Idle_Neutral}لا أظن أن على أي أحد أكل هذا!
+
+@@ hedgehog/conversations.foodrefuse_same.loctext
+{|Expression_Idle_Neutral}لقد أكلت هذا مؤخرا.
+{|Expression_Idle_Neutral}ألديك شيء آخر؟
+
+@@ hedgehog/conversations.giveallfruits.loctext
+لاحظت أن بعض الثمار في ((البستان)) قد نضجت.
+{|Expression_Surprise}فقطفتها لك!
+تفضلي.
+
+@@ hedgehog/conversations.givecookedfood._commenttext
+عندي شيء لك!
+
+@@ hedgehog/conversations.givecookedfood.loctext
+{|Expression_Happy}تفضلي يا ستيلا، خبزت شيئا للطاقم.
+{|Expression_Happy_to_Idle}سأترك لك مهمة توزيعه!
+
+@@ hedgehog/conversations.givecookedfood_hurt._commenttext
+إليك بعض الطعام يا حبيبتي!
+
+@@ hedgehog/conversations.givecookedfood_hurt.loctext
+{|Expression_Idle_Neutral}ألم تلاحظي أن الآخرين كانوا جائعين؟
+{|Expression_Idle_Neutral}لا بأس يا حبيبتي.
+{|Expression_Idle_Neutral}لكن ربما عليك أن تنتبهي أكثر في المرة القادمة؟
+{|Expression_Idle_Neutral}تفضلي، خذي هذا.
+
+@@ hedgehog/conversations.givecookedfood_wasting._commenttext
+خبزت شيئا...
+
+@@ hedgehog/conversations.givecookedfood_wasting.loctext
+خبزت طعاما للجميع، لكنه ربما نضج أكثر من اللازم.
+آسفة...
+
+@@ hedgehog/conversations.givefoodfromoven._commenttext
+كدت تحرقين هذا!
+
+@@ hedgehog/conversations.givefoodfromoven.loctext
+{|Expression_Idle_Neutral}ظننت أنني شممت رائحة شيء يحترق.
+{|Expression_Surprise}هل نسيت طعاما في الفرن؟
+أخرجته لك، تفضلي.
+
+@@ hedgehog/conversations.gossipmean1._commenttext
+ماذا ترتدين؟
+
+@@ hedgehog/conversations.gossipmean1.loctext
+هل ترتدين ملابس متسخة؟ لا؟
+حسنا، ربما هذا مظهرك فحسب.
+
+@@ hedgehog/conversations.gossiprecipe1._commenttext
+دعيني أخبرك بسر.
+
+@@ hedgehog/conversations.gossiprecipe1.loctext
+هل تعلمين أن أتول يحب ((قطع لحم الخنزير))؟
+
+@@ hedgehog/conversations.hedgehog_denizen_benchconversation.loctext
+أوه، يا حبيبتي، ما الذي تفعلينه هنا؟
+{|Expression_Idle_Neutral}هل أتيت لرؤيتي فقط؟
+{|Expression_Idle_Neutral}لا تتخيلين كم يسعدني هذا.
+{|Expression_Idle_Neutral}أرجو ألا تكوني قد ابتعدت كثيرا عن طريقك من أجلي.
+{|Expression_Pensive}أكره أن أكون عبئا عليك.
+{|Expression_Pensive}تبدين مشغولة جدا!
+{|Expression_Pensive_to_Idle}بالنظر إلى قاربك، أظن أنك تجوبين العالم مع أصدقائك!
+ما أجمل ذلك!
+مغامرات الشباب!
+ما أجمل ذلك...
+
+@@ hedgehog/conversations.hedgehog_denizen_benchconversation2.loctext
+{|Expression_Headnod}ماذا؟ تريدينني أن أرافقك في أسفارك؟
+{|Expression_Idle_Neutral}أوه، لا.
+{|Expression_Idle_Neutral}لا، لا، لا.
+{|Expression_Idle_Neutral}لا يمكنني أبدا أن أفرض نفسي عليكم جميعا.
+{|Expression_Idle_Neutral}ثم إنني واثقة أنه لا مكان لي.
+{|Expression_Pensive}...
+{|Expression_Pensive}صحيح أن هذه الجزيرة خاوية بعض الشيء، لكن...
+{|Expression_Pensive}أنا واثقة أن بيتا صغيرا سيلائم المكان تماما!
+{|Expression_Blueprint}كوخ صغير، تتسلقه كروم جميلة وتزينه أصص الزهور، ربما...
+{|Expression_Blueprint}بألوان باهتة وواجهة ريفية دافئة...
+{|Expression_Blueprint}أوه، ومصاريع نوافذ خضراء!
+{|Expression_Headnod}يا إلهي، كم سيكون ذلك رائعا...
+أوه!
+آسفة، سرحت في أفكاري.
+لا، امضي أنت. سأكون بخير هنا.
+
+@@ hedgehog/conversations.hedgehog_denizen_benchconversationreminder1.loctext
+أوه، عدت بهذه السرعة؟
+يسعدني دائما أن أراك يا حبيبتي.
+لكن لا تدعيني أؤخرك عن مغامراتك!
+
+@@ hedgehog/conversations.hedgehog_denizen_buildhousevalidation.loctext
+ماذا؟
+{|Expression_Headnod}بنيت بيتا؟
+{|Expression_Headnod}من +=أجلي أنا=+؟
+...
+ما كان عليك فعل ذلك، حقا!!
+لكن ما دام قد بني...
+حسنا، أظن أنه سيكون من قلة الذوق ألا أنتقل إليه.
+شكرا جزيلا جزيلا لك يا حبيبتي!
+
+@@ hedgehog/conversations.hedgehog_denizengreeting.loctext
+طاب يومك يا سيدي!
+
+@@ hedgehog/conversations.hedgehog_goingbackcomment.loctext
+لا بأس، حقا. امضي.
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_askforcarry._independenttextbubbleloc
+هلا ذهبنا؟
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_askforcarry.loctext
+هل تمانعين أن تساعديني قليلا؟
+ساقاي العجوزان متعبتان.
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_fallback1.loctext
+قليلا بعد فقط.
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_fallback2.loctext
+على مهل الآن.
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_intender._independenttextbubbleloc
+{|Expression_Idle_Neutral}فكرة جيدة!
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_intender.loctext
+{|Expression_Idle_Neutral}أوه، نعم، قارب!
+{|Expression_Idle_Neutral}هلا قمنا بجولة؟
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_intender_no.loctext
+{|Expression_Idle_Neutral}ليس بعد؟ أوه، يمكنني الانتظار قليلا.
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_intender_yes.loctext
+حسنا إذن، سأترك لك التجديف.
+أشعر ببعض الألم في جسدي.
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_tendersequence_a.loctext
+يا له من منظر بديع!
+هل وجدت هذا المكان وحدك يا آني؟
+كنت قد خرجت تستكشفين في وقت سابق، أليس كذلك؟
+مغامرة دائما، هكذا أنت. أنا فخورة بك جدا.
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_tendersequence_b.loctext
+هذه الأشجار مذهلة حقا...
+سيغضب يوجين كثيرا لأنه فاته هذا!
+لعله يستطيع أن يأخذ إجازة الصيف القادم...
+نعم، لنعد إلى هنا.
+أشعر أنني أستطيع البقاء هنا إلى الأبد...
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_tendersequence_c.loctext
+لم تحدثيني عن المدرسة مؤخرا.
+هل ما زال كل شيء على ما يرام؟
+ودرجاتك، هل هي...
+...
+أوه، بالطبع، لقد تخرجت منذ زمن طويل.
+آسفة، لا أدري كيف اختلط علي الأمر هكذا.
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_tendersequence_d.loctext
+...
+أنت...
+أنت لست آني، أليس كذلك؟
+نعم، بالطبع...
+يبدو أنني صرت كثيرة النسيان مؤخرا...
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_tendersequence_e.loctext
+لعل يوجين سوف...
+...
+
+@@ hedgehog/conversations.hedgehog_lastvoyage_tendersequence_f.loctext
+حين ترين والدك، حدثيه عن الأشجار، هلا فعلت؟
+أنا واثقة أنه سيتحمس للمجيء معنا العام القادم.
+
+@@ hedgehog/conversations.hedgehog_like_dessert.loctext
+{Expression_Happy}أوه، يا إلهي!
+{Expression_Laugh}هي، هي!
+{Eat}لا بد أنك تعرفين أنني أعشق ((الحلوى)) بكل أنواعها!
+{Expression_Happy}شكرا جزيلا يا ستيلا!
+
+@@ hedgehog/conversations.hedgehog_like_dessert_fallback01.loctext
+{Expression_Laugh}هي هي!
+{Eat}لا يمكنني أبدا أن أرفض ((الحلوى))!
+
+@@ hedgehog/conversations.hedgehog_like_dessert_fallback02.loctext
+{Expression_Happy}مزيد من ((الحلوى))؟
+{Eat}أنت تحسنين معاملتي يا حبيبتي.
+
+@@ hedgehog/conversations.hedgehog_like_oldfashioned.loctext
+{Expression_Happy}أوه، هذا لذيذ للغاية!
+{Expression_Happy}لا شيء يبعث الطمأنينة مثل طبق جيد على ((الطراز القديم)) كهذا.
+{Eat}أحببته!
+شكرا جزيلا لك!
+
+@@ hedgehog/conversations.hedgehog_like_oldfashioned_fallback01.loctext
+{Expression_Happy}الوجبة على ((الطراز القديم)) أشبه ببطانية دافئة.
+{Eat}شيء يتمناه المرء في ليلة باردة.
+
+@@ hedgehog/conversations.hedgehog_like_oldfashioned_fallback02.loctext
+{Expression_Happy}طبق رائع آخر على ((الطراز القديم)).
+{Eat}شكرا لك على لطفك يا ستيلا.
+
+@@ hedgehog/conversations.hedgehog_love_cremebrulee.loctext
+{Expression_Happy}أنت تعرفين أنني أحب طعام ((الطراز القديم)) أصلا يا حبيبتي.
+{Expression_Happy}لكن ((فطيرة قدر الخضار)) هي الألذ بينها جميعا.
+{Expression_Happy}إنها طبقي ((المفضل)) بلا منازع!
+{Expression_Laugh}سأظل أتذكر هذه اللحظة لأيام!
+{Eat}شكرا جزيلا جزيلا لك يا ستيلا!
+
+@@ hedgehog/conversations.hedgehog_love_veggiepotpie_fallback02.loctext
+{Expression_Happy}لم يكن بوسعي أن أطلب أفضل من هذا!
+{Eat}ستبقى ((فطيرة قدر الخضار)) طبقي ((المفضل)) إلى الأبد.
+
+@@ hedgehog/conversations.hedgehog_love_vegiepotpie_fallback01.loctext
+{Expression_Happy}((فطيرة قدر الخضار)) تصيب الهدف دائما!
+{Expression_Happy}طبقي ((المفضل)) حتى يومنا هذا.
+{Eat}أحسنت صنعا مرة أخرى يا ستيلا.
+
+@@ hedgehog/conversations.hedgehog_readytoleave_accept.loctext
+[Start]حسنا إذن.
+[end]لنذهب.
+
+@@ hedgehog/conversations.hedgehog_readytoleave_confusedhint._commenttext
+المعذرة...
+
+@@ hedgehog/conversations.hedgehog_readytoleave_confusedhint._independenttextbubbleloc
+ستيلا...
+
+@@ hedgehog/conversations.hedgehog_readytoleave_confusedhint.loctext
+{Expression_Sad}المعذرة...
+{Expression_Sad|Expression_Idle_Neutral}هل رأيت آني؟ إنها ابنتي.
+{Expression_Sad|Expression_Idle_Neutral}أظن أننا افترقنا ونحن في طريقنا إلى هنا.
+{Expression_Sad|Expression_Idle_Neutral}سيسهل العثور عليها، فقد ارتدت ((قبعة حمراء)) اليوم...
+{Expression_Sad|Expression_Idle_Neutral}مع ((زي الشاطئ)) الأزرق الجميل...
+{Expression_Sad|Expression_Idle_Neutral}كان هدية عيد ميلادها من والدها، كما تعلمين.
+{Expression_Sad|Expression_Idle_Neutral}إنه...
+{Expression_Sad|Expression_Idle_Neutral}...
+{Expression_Sad|Expression_Idle_Neutral}أوه، آني... أين أنت؟
+
+@@ hedgehog/conversations.hedgehog_readytoleave_confusedhint_annie._commenttext
+المعذرة...
+
+@@ hedgehog/conversations.hedgehog_readytoleave_confusedhint_annie.loctext
+{Expression_Sad|Expression_Idle_Neutral}أوه، آني! لقد...
+{Expression_Sad|Expression_Idle_Neutral}أوه...
+{Expression_Sad|Expression_Idle_Neutral}آسفة، ظننتك ابنتي.
+{Expression_Interested|Expression_Pensive}ترتدين مثلها تماما!
+{Expression_Interested|Expression_Pensive}لكن الريح بالطبع طيرت قبعتها...
+{Expression_Interested|Expression_Pensive}حين أجدها، عليك أن تخبريها أين وجدت قبعتك!
+{Expression_Interested|Expression_Pensive}أنا واثقة أنها سترغب في العثور على واحدة أخرى...
+{Expression_Laugh|Expression_Pensive}ستبدو بالتأكيد أجمل من ((قبعتها الحمراء)) تلك التي لا تتناسق مع ملابسها.
+
+@@ hedgehog/conversations.hedgehog_readytoleave_question._independenttextbubbleloc
+أوه، آني!
+
+@@ hedgehog/conversations.hedgehog_readytoleave_question.loctext
+[Particles]آني، ها أنت ذي!
+{Expression_Sad|Expression_Empathy}كنت خائفة. ظننت أنك رحلت...
+{Expression_Sad|Expression_Empathy}أشعر بالتعب.
+{Expression_Sad|Expression_Empathy}نحن في طريقنا إلى البيت، أليس كذلك؟
+{Expression_Sad|Expression_Empathy}أخبريني حين نصل...
+
+@@ hedgehog/conversations.hedgehog_readytoleave_refuse.loctext
+أوه، هل لديك مشاوير أخرى تقضينها؟
+سأنتظر قليلا بعد إذن.
+
+@@ hedgehog/conversations.hedgehog_refuse_acquiredtaste.loctext
+{Expression_Sad|Expression_Idle_Neutral}أوه، رائحة هذا نفاذة جدا...
+{Expression_Sad|Expression_Idle_Neutral}هل أنت واثقة أصلا أنه صالح للأكل؟
+{Expression_Sad|Expression_Idle_Neutral}لا أظن أنني أستطيع أكل هذا.
+{Expression_Sad|Expression_Idle_Neutral}هذا الطعام من ((الذوق المكتسب)) بلا شك.
+{Expression_Sad|Expression_Idle_Neutral}أخشى أنه لا يناسب هذه العجوز الصغيرة...
+
+@@ hedgehog/conversations.hedgehog_refuse_acquiredtaste_fallback01.loctext
+{Expression_Sad|Expression_Idle_Neutral}يبدو هذا... لافتا للنظر.
+{Expression_Sad|Expression_Idle_Neutral}لعل أحدا غيري يهتم به؟
+{Expression_Sad|Expression_Idle_Neutral}ما كان من ((الذوق المكتسب)) قد لا يناسبني.
+
+@@ hedgehog/conversations.hedgehog_refuse_acquiredtaste_fallback02.loctext
+{Expression_Sad|Expression_Idle_Neutral}حسنا، يكفي هذا.
+{Expression_Sad|Expression_Idle_Neutral}يقولون ((ذوق مكتسب))، وأقول لا، شكرا.
+
+@@ hedgehog/conversations.hedgehog_refuse_exotic.loctext
+{Expression_Sad}أوه...
+{Expression_Sad}أنا...
+{Expression_Sad}لا، لا أدري...
+{Expression_Sad|Expression_Idle_Neutral}يبدو... ((غريبا)) جدا...
+{Expression_Sad|Expression_Idle_Neutral}مختلفا جدا عما أعرفه...
+{Expression_Sad|Expression_Empathy}لا أظن أنني أستطيع أكل هذا...
+{Expression_Sad|Expression_Empathy_to_Idle}آسفة يا ستيلا...
+
+@@ hedgehog/conversations.hedgehog_refuse_exotic_fallback01.loctext
+{Expression_Sad}أقدر مجهودك يا حبيبتي.
+{Expression_Sad|Expression_Idle_Neutral}لكنني لا أميل إلى أي شيء ((غريب)) أكثر من اللازم.
+{Expression_Sad|Expression_Idle_Neutral}يبدو هذا خارج ما اعتدت عليه بعض الشيء.
+
+@@ hedgehog/conversations.hedgehog_refuse_exotic_fallback02.loctext
+{Expression_Sad}لست متأكدة من هذا يا عزيزتي.
+{Expression_Sad|Expression_Idle_Neutral}ربما شيء أقل ((غرابة)) في المرة القادمة؟
+
+@@ hedgehog/conversations.hedgehog_refuse_stimulant.loctext
+{Expression_Sad|Expression_Idle_Neutral}أوه، آسفة يا عزيزتي، لا أستطيع تناول ((منبه)) قوي كهذا.
+{Expression_Sad|Expression_Idle_Neutral}هذه الأشياء تشوش ذهني كثيرا!
+{Expression_Sad|Expression_Idle_Neutral}لن أستطيع النوم لأيام إن تناولت هذا.
+{Expression_Sad|Expression_Idle_Neutral}آسفة يا ستيلا، لن أقبله.
+
+@@ hedgehog/conversations.hedgehog_refuse_stimulant_fallback01.loctext
+{Expression_Sad|Expression_Idle_Neutral}((المنبهات)) وأنا لا نتفق يا حبيبتي.
+{Expression_Sad|Expression_Idle_Neutral}لم أعد ألمس هذه الأشياء.
+{Expression_Sad|Expression_Idle_Neutral}لن أشعر أنني على طبيعتي.
+
+@@ hedgehog/conversations.hedgehog_refuse_stimulant_fallback02.loctext
+{Expression_Sad|Expression_Idle_Neutral}أوه يا عزيزتي، لا يمكنني تناول أي ((منبهات)).
+{Expression_Sad|Expression_Idle_Neutral}إنها لا تناسبني.
+
+@@ hedgehog/conversations.hedgehog_startsnailsevent._independenttextbubbleloc
+أوه، مرحبا!
+
+@@ hedgehog/conversations.hedgehog_startsnailsevent.loctext
+[CancelTimer]أوه، أنت متعبة، أليس كذلك؟
+بالطبع، كل هؤلاء الأطفال لا بد أن يرهقوك.
+ربما نلعب معهم قليلا؟ لتستريحي؟
+ما رأيك يا ستيلا؟
+
+@@ hedgehog/conversations.hedgehog_startsnailsevent_no.loctext
+أوه، نعم، حسنا، أفهم ذلك.
+لا بد أنك مشغولة جدا.
+ربما في المرة القادمة؟
+
+@@ hedgehog/conversations.hedgehog_startsnailsevent_yes.loctext
+رائع! أوه، سنستمتع كثيرا!
+كنت ألعب هذه اللعبة مع أحفادي طوال الوقت.
+ما عليك إلا أن تمسكيهم وتعيديهم إلى ماما!
+
+@@ hedgehog/conversations.hedgehog-askstoppickfruit.loctext
+{|Expression_Idle_Neutral}أنا أقطف لك بعض الثمار.
+{|Expression_Idle_Neutral}هل تريدينني أن أتوقف؟
+
+@@ hedgehog/conversations.hedgehog-askstoppickfruit-noanswer_conversation.loctext
+رائع، سأواصل القطف.
+
+@@ hedgehog/conversations.hedgehog-askstoppickfruit-yesanswer_conversation.loctext
+حسنا، سأفعل شيئا آخر.
+
+@@ hedgehog/conversations.hedgehogconversation-askaboutplayvalidation.loctext
+{|Expression_Pensive}كان ذلك... مثيرا للاهتمام.
+{|Expression_Pensive_to_Idle}حظا موفقا يا عزيزي ستانلي الصغير.
+
+@@ hedgehog/conversations.hedgehogconversation-bringasecondsheepreminder.loctext
+هل وجدت خروفا آخر؟
+يسعدني أن أؤنسك، لكن...
+{|Expression_Idle_Neutral}خروف آخر سيكون على الأرجح رفيقا أفضل من عجوز سخيفة،
+ألا تظنين ذلك؟
+
+@@ hedgehog/conversations.hedgehogconversation-bringasecondsheepvalidation._independenttextbubbleloc
+أحسنت!
+
+@@ hedgehog/conversations.hedgehogconversation-bringasecondsheepvalidation.loctext
+أحضرت خروفا ثانيا!
+{|Expression_Idle_Neutral}أوه، انظري إليهما، سيكونان سعيدين جدا معا!
+...
+أوه، يبدو أنهما يتعاملان ببرود.
+هذا مفاجئ.
+حسنا، عليهما فقط أن يتعارفا!
+{|Expression_Idle_Neutral}أنا واثقة أنهما سيصبحان أعز صديقين في وقت قصير!
+أما أنا، فحسنا...
+كان شعورا جميلا، أن يحتاجني أحد.
+...
+
+@@ hedgehog/conversations.hedgehogconversation-bringsheeptoenclosurereminder.loctext
+رائع، إنه يتبعك!
+{|Expression_Idle_Neutral}والآن، قوديه فقط إلى الحظيرة المجاورة للرصيف.
+{|Expression_Idle_Neutral}أو اتبعيني! أنا ذاهبة إلى هناك.
+
+@@ hedgehog/conversations.hedgehogconversation-buildorchardskipconversation._independenttextbubbleloc
+تماما كما أتذكره...
+
+@@ hedgehog/conversations.hedgehogconversation-buildorchardskipconversation.loctext
+لم أفكر في الأمر كثيرا قبل الآن، لكن...
+{Expression_Happy|Expression_Surprise}ستيلا، هذا ((البستان))، يكاد يكون مطابقا تماما للبستان الذي بناه زوجي!
+
+@@ hedgehog/conversations.hedgehogconversation-buildorchardvalidation._independenttextbubbleloc
+تماما كما أتذكره...
+
+@@ hedgehog/conversations.hedgehogconversation-buildorchardvalidation.loctext
+أوه، ستيلا! لقد بنيت ((بستانا))!
+{Expression_Happy|Expression_Surprise}ويكاد يكون مطابقا تماما للبستان الذي بناه زوجي.
+
+@@ hedgehog/conversations.hedgehogconversation-call.loctext
+يا صغيرتي...
+
+@@ hedgehog/conversations.hedgehogconversation-commentaboutplay01.loctext
+هذا يفطر القلب.
+
+@@ hedgehog/conversations.hedgehogconversation-confusedrequestmanualconversation.loctext
+أوه، مرحبا. كيف حالك؟
+ما هذا؟ بطانية؟ لي أنا؟
+كانت لدي بطانية صوفية أحبها كثيرا.
+لا بد أنني أضعتها!
+حسنا، شكرا لك. هذا لطف كبير منك!
+
+@@ hedgehog/conversations.hedgehogconversation-fashionshow2validation._independenttextbubbleloc
+رائع!
+
+@@ hedgehog/conversations.hedgehogconversation-fashionshow2validation.loctext
+{Expression_Happy|Expression_Unhappy}أوه، يا حلوتي، أليس هذا أفضل بكثير؟
+{Expression_Happy|Expression_Unhappy}يا إلهي، تبدين فاتنة جدا، أكاد ألتهمك!
+{|Expression_Unhappy_to_Idle}وهناك الكثير غيره لتجربيه!
+لا تخجلي، تعالي في أي وقت.
+لطالما أحببت إقامة عروض الأزياء الصغيرة هذه مع حفيدتي!
+أوه، ما الأمر؟ وجدت ظرفا في قاع الدرج؟
+{Expression_Interested}يا للغرابة! حسنا، لا تجعليني أنتظر، افتحيه!
+{Expression_Interested}ما هذا، تقولين؟ صور ورسائل؟
+{Expression_Interested}أوه، إنها لي! كيف انتهى بها المطاف هنا؟ يا له من لغز!
+{Expression_Interested}انظري، هذا خط زوجي.
+أوه، إنه خط فوضوي، لا شك. لم يكن رجلا رقيقا قط.
+لكنه كان ماهرا بيديه، ومحبا جدا جدا!
+أوه، انظري إلى هذه! حديقة بيتي الخلفية!
+أترين كل هذه الأشجار؟ زرع عزيزي يوجين شجرة لكل واحد من أبنائنا.
+ثم لكل واحد من أحفادنا!
+زرعنا التفاح والكرز والكمثرى...
+أذكر حفيدتي وهي تلعب في شجرة التفاح الخاصة بأمها...
+يا لها من ذكريات عذبة!
+أوه، انظري إلي. أثرثر من جديد.
+امضي يا حبيبتي. لن أؤخرك أكثر من ذلك.
+
+@@ hedgehog/conversations.hedgehogconversationfavouritefoodhint._independenttextbubbleloc
+أوه!
+
+@@ hedgehog/conversations.hedgehogconversationfavouritefoodhint.loctext
+{Expression_Happy}أشتهي نوعي ((المفضل)) من الفطائر!
+{Expression_Happy}تحضيرها بسيط جدا في الواقع.
+{Expression_Laugh}وهي لذيذة جدا جدا.
+إنها ((فطيرة قدر الخضار)).
+السر هو... ألا تستعملي مؤقتا.
+عليك فقط أن تنتظري حتى تصبح ذهبية ومقرمشة.
+{Expression_Laugh}وتفوح في البيت كله رائحة شهية.
+
+@@ hedgehog/conversations.hedgehogconversation-gotoportalvalidation.loctext
+أوه، آني، لقد وصلنا، أليس كذلك؟
+هل يمكننا الذهاب الآن؟
+
+@@ hedgehog/conversations.hedgehogconversation-gotoportalvalidation-chainconversation.loctext
+{Expression_Sad|Expression_Empathy}ربما علينا أن ننتظر حتى تنتهي كل هذه الجلبة.
+{Expression_Sad|Expression_Empathy}أظن أن أحدهم يناديك. هلا ذهبت لتعرفي ما الأمر؟
+
+@@ hedgehog/conversations.hedgehogconversation-growatreevalidation._independenttextbubbleloc
+مذهل...
+
+@@ hedgehog/conversations.hedgehogconversation-growatreevalidation.loctext
+هذه الشجرة يا ستيلا، كبرت بسرعة كبيرة!
+أنا واثقة أن الحب الذي منحتها إياه ساعدها كثيرا.
+فقوانين هذا العالم تسمح بذلك!
+حسنا، يسعدني أن الشجرة قد اكتمل نموها الآن.
+أعلم أنك ستصنعين هنا ذكريات رائعة.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}ستيلا، كنت أفكر في أمر ما.
+{|Expression_Idle_Neutral}طوال حياتي، كان علي أن أعتني بالآخرين.
+{|Expression_Idle_Neutral}الطبخ، والتنظيف، ورعاية الأطفال.
+{|Expression_Idle_Neutral}إنهم نعمة حقا، لكن لم يكن لدي وقت قط من أجل...
+{|Expression_Surprise}الإثارة.
+{|Expression_Surprise}المغامرة.
+{|Expression_Idle_Neutral}ففكرت، إن لم يكن في الأمر إزعاج كبير بالطبع،
+{|Expression_Idle_Neutral}وبما أننا نتنقل في كل مكان طوال الوقت،
+{|Expression_Idle_Neutral}حسنا...
+ربما يمكنك أن تأتي معي في رحلة صغيرة؟
+{Expression_Happy}أنا وأنت فقط!
+{Expression_Happy|Expression_Headnod}سيكون الأمر ممتعا، أعدك!
+ما رأيك بتلك القرية الصغيرة؟ ((نوردفايلر))، أليس كذلك؟
+{Expression_Happy}مما سمعته، تبدو تماما مثل رواياتي الرومانسية السويدية!
+{Expression_Happy|Expression_Surprise}أوه، كم ألتهم تلك الروايات التهاما!
+{Expression_Happy|Expression_Surprise}ماذا، أنت أيضا من معجباتها؟ كنت أعرف أنك امرأة مثقفة!
+{Expression_Laugh}على أي حال، إن مررنا يوما بتلك الأنحاء، أظن أننا سنستمتع كثيرا!
+
+@@ hedgehog/conversations.hedgehogconversation-hedgehogaskaboutfrogvalidation.loctext
+كان عشاء رائعا حقا.
+...
+{|Expression_Pensive}لم أر عمك بعد ذلك يا حبيبتي.
+{|Expression_Pensive_to_Idle}غريب.
+
+@@ hedgehog/conversations.hedgehogconversation-hedgehogbigmealfoodintroduction.loctext
+أوه، أتول يعد لنا العشاء.
+أود كثيرا أن أحضر.
+سجليني ضمن الحاضرين.
+{Expression_Laugh|Expression_Headnod}سأريد شيئا دافئا ومريحا!
+((فطيرة قدر الخضار)).
+
+@@ hedgehog/conversations.hedgehogconversationhungry01._independenttextbubbleloc
+يا حبيبتي...
+
+@@ hedgehog/conversations.hedgehogconversationhungry01.loctext
+{|Expression_Idle_Neutral}معدتي تقرقر قليلا...
+{|Expression_Idle_Neutral}هل لديك شيء يؤكل؟
+
+@@ hedgehog/conversations.hedgehogconversationhungry02._independenttextbubbleloc
+يا عزيزتي...
+
+@@ hedgehog/conversations.hedgehogconversationhungry02.loctext
+هل لديك بالصدفة شيء يؤكل؟
+أنا جائعة بعض الشيء، كما تعلمين...
+
+@@ hedgehog/conversations.hedgehogconversationhungry03.loctext
+{|Expression_Idle_Neutral}معدتي تتقلب...
+{|Expression_Idle_Neutral}هل لديك شيء يؤكل؟
+
+@@ hedgehog/conversations.hedgehogconversationhungrymaster._commenttext
+يا صغيرتي!
+
+@@ hedgehog/conversations.hedgehogconversation-invitehedgehogintroduction.loctext
+{|Expression_Idle_Neutral}أوه، مسرحية صغيرة لطيفة.
+{Expression_Laugh|Expression_Idle_Neutral}يا له من صبي ظريف.
+{|Expression_Idle_Neutral}سأحضر يا حبيبتي.
+
+@@ hedgehog/conversations.hedgehogconversation-reporttoalicevalidation._independenttextbubbleloc
+يا للعجب!
+
+@@ hedgehog/conversations.hedgehogconversation-reporttoalicevalidation.loctext
+أوه، يا له من خروف لطيف!
+{|Expression_Happy}لقد تبعك حتى بيته.
+{|Expression_Happy}تتبع معدتك دائما، أليس كذلك يا صغيري؟
+{|Expression_Happy}+=هي هي=+! كان أبنائي هكذا تماما.
+{|Expression_Happy_to_Idle}...
+ألا ترين أنه يبدو وحيدا؟
+ربما لهذا رحل...
+سأؤنسه، لا تقلقي.
+{|Expression_Pensive}لكن، ربما...
+{|Expression_Pensive}حسنا، إن وجدت خروفا ضالا آخر، فهلا أحضرته إلى هنا؟
+{|Expression_Pensive_to_Idle}يمكنهما أن يسليا بعضهما!
+طبعا، إن لم يكن في ذلك إزعاج لك.
+أوه، بالمناسبة، أنا أليس!
+تشرفت بمعرفتك!
+
+@@ hedgehog/conversations.hedgehogconversation-shearsheepintroduction._independenttextbubbleloc
+أوه، لقد أتيت!
+
+@@ hedgehog/conversations.hedgehogconversation-shearsheepintroduction.loctext
+انظري إلى هذا يا ستيلا!
+{Expression_Happy|Expression_Pensive}هذا الخروف الصغير أراد أن يأتي معنا!
+{|Expression_Pensive_to_Idle}يبدو أنه لم يحب رفيقه الجديد كثيرا في النهاية...
+حسنا، لا تقلق، سنعتني بك جيدا!
+لكن أولا...
+{|Expression_Pensive}كل هذا الصوف، يبدو مزعجا جدا، أليس كذلك؟
+{|Expression_Pensive_to_Idle}ثم...
+أوه، لا، نحن على متن قارب!
+هذا يشبه تلك القصة عن قطيع الخراف الذي سقط من فوق قارب!
+أوه، لا يمكننا أن نسمح بذلك.
+هيا يا ستيلا، ((جزي)) الصوف عن ظهره تماما.
+هذا لمصلحته!
+
+@@ hedgehog/conversations.hedgehogconversation-shearsheepvalidation._independenttextbubbleloc
+أفضل بكثير!
+
+@@ hedgehog/conversations.hedgehogconversation-shearsheepvalidation.loctext
+{Expression_Laugh|Expression_Headnod}حسنا، ألا تشعر بتحسن؟
+وصار أكثر أمانا أيضا!
+وذلك المفتاح... ظننت أنني أضعته!
+لكنه كان عالقا في فروك الكثيف طوال هذا الوقت!
+{Expression_Laugh|Expression_Happy}يا لها من مفاجأة سارة!
+أما أنت يا ستيلا، فأنا واثقة أنك ستجدين استعمالا جيدا لكل هذا الصوف الإضافي!
+إنه من خاماتي المفضلة.
+لم أختر غيره لكل بطانياتي!
+أما زوجي، فكان يراها دائما خشنة توخز الجلد.
+{Expression_Laugh|Expression_Idle_Neutral}كان نكدا للغاية...
+{|Expression_Idle_Neutral_to_Idle}على أي حال، سينمو صوف الخروف من جديد بسرعة كبيرة، لكن بشرط أن يحسن إطعامه!
+ويبدو أن لهذا الخروف شهية كبيرة جدا!
+أنصحك بأن تواظبي على إطعامه.
+وإلا فقد يدخل حديقتك ويتلف محاصيلك...
+أوه، أتصور أن بناء ((حظيرة الأغنام)) سيساعد على إبقائه في مكانه.
+ربما عليك أن تفعلي ذلك في أقرب وقت ممكن.
+لمصلحة الخروف، ولمصلحة محاصيلك!
+{Expression_Laugh}+=هي هي=+!
+
+@@ hedgehog/conversations.hedgehogconversation-sheepquestintroduction._independenttextbubbleloc
+أيتها الشابة!
+
+@@ hedgehog/conversations.hedgehogconversation-sheepquestintroduction.loctext
+أوه، مرحبا أيتها الشابة!
+{|Expression_Pensive}كيف حالك؟
+{|Expression_Pensive_to_Idle}أوه! نعم! صحيح!
+لعلك تستطيعين مساعدتي!
+لا بد أنك صادفت خروفا منفوش الصوف طليقا هناك في الأسفل.
+حاولت أن أعيده إلى حظيرته،
+لكن هذا المخلوق العنيد أبى أن يسمع كلامي!
+{|Expression_Pensive}لحسن الحظ، نقطة ضعفه هي شراهته.
+{|Expression_Pensive}لذا سيتبع بالتأكيد كل من ((يطعمه)).
+{|Expression_Pensive_to_Idle}هلا تلطفت وجربت ذلك؟
+
+@@ hedgehog/conversations.hedgehogconversation-sheepquestreminder.loctext
+هل وجدت الخروف؟
+{|Expression_Idle_Neutral}لا بد أنه أسفل الدرج مباشرة.
+{|Expression_Idle_Neutral}((أطعميه)) أي شيء فحسب.
+
+@@ hedgehog/conversations.hedgehogconversation-sleepingoutside.loctext
+أوه، يا حلوتي... أحتاج حقا إلى مكان أنام فيه.
+
+@@ hedgehog/conversations.hedgehogconversationstarving01.loctext
+ستيلا، أليس لديك شيء يؤكل؟
+أنا جائعة جدا...
+
+@@ hedgehog/conversations.hedgehogconversationstarving02.loctext
+ألست جائعة؟ ربما حان وقت الأكل قريبا؟
+أظن أننا ربما فوتنا وجبة...
+
+@@ hedgehog/conversations.hedgehogconversationstarving03.loctext
+{|Expression_Idle_Neutral}ربما علينا أن نأكل قريبا.
+{|Expression_Idle_Neutral}سيفقد الجميع صبرهم.
+
+@@ hedgehog/conversations.hedgehogconversation-talktohedgehogabouttinyowlintroduction.loctext
+أتحدث من وراء ظهر من؟
+بيفرلي؟
+{|Expression_Pensive}لا.
+{|Expression_Pensive}لا، لا أظن ذلك.
+{|Expression_Pensive}لا أذكر أنني قلت شيئا سيئا عن أي راكب آخر.
+
+@@ hedgehog/conversations.hedgehogconversation-toast.loctext
+أعجبني ذلك كثيرا!
+
+@@ hedgehog/conversations.hedgehogconversation-toastreminder.loctext
+يكفيني أنني مدعوة.
+
+@@ hedgehog/conversations.hedgehogconversation-upgradekitchenskipconversation._independenttextbubbleloc
+بديع!
+
+@@ hedgehog/conversations.hedgehogconversation-upgradekitchenskipconversation.loctext
+{Expression_Happy|Expression_Idle_Neutral}لم أضطر حتى إلى أن أطلب.
+{|Expression_Idle_Neutral}واو.
+{|Expression_Idle_Neutral_to_Idle}انظري إلى هذا المطبخ الرائع.
+مجهز بكل ما يخطر على البال.
+شكرا جزيلا لك يا ستيلا.
+
+@@ hedgehog/conversations.hedgehogconversation-welcome.loctext
+ما هذا؟
+أوه، مراسم صغيرة!
+حسنا، سأحاول أن أبذل قصارى جهدي!
+
+@@ hedgehog/conversations.hedgehogconversation-welcomeend.loctext
+{Expression_Happy}أوه، هذا لطيف حقا!
+{Expression_Happy}طري كالوافل ودافئ كالفطيرة!
+{Expression_Laugh}+=هي هي=+، أشعر أنني شابة من جديد!
+شكرا جزيلا لأنك وجدتني يا صغيرتي!
+{|Expression_Headnod}لا تقلقي علي الآن، سأتدبر أموري!
+
+@@ hedgehog/conversations.hedgehogconversation-welcomenewspirit01.loctext
+أوه...
+
+@@ hedgehog/conversations.hedgehogconversation-welcomenewspirit02.loctext
+أحد يساعدنا في الطبخ.
+
+@@ hedgehog/conversations.hedgehogfoodsame.loctext
+{Expression_Sad}أوه... ألديك شيء آخر ربما؟
+{Expression_Sad}لقد أكلت هذا مؤخرا.
+
+@@ hedgehog/conversations.hedgehogfoodsame_fallback01.loctext
+{|Expression_Idle_Neutral}يبدو هذا مألوفا بعض الشيء،
+{|Expression_Idle_Neutral}لنجرب شيئا مختلفا هذه المرة.
+
+@@ hedgehog/conversations.hedgehogfoodsame_fallback02.loctext
+{|Expression_Idle_Neutral}أكلت هذا مؤخرا، أليس كذلك؟
+{|Expression_Idle_Neutral}لم لا نختار وجبة أخرى؟
+
+@@ hedgehog/conversations.hedgehog-housealreadydown.loctext
+{|Expression_Idle_Neutral}من حسن حظها أن بيتها قائم مباشرة على سطح القارب.
+{|Expression_Idle_Neutral}أتخيل أنها كانت ستشعر بوحدة شديدة وهي حبيسة هناك في الأعلى.
+
+@@ hedgehog/conversations.hedgehog-houseup.loctext
+{|Expression_Pensive}لست متأكدة أنها ستخبرك، لكنني أظن أنها عالقة هناك في الأعلى.
+{|Expression_Pensive}ربما يمكنك أن ((تنقلي)) بيتها إلى مستوى سطح القارب؟
+{|Expression_Pensive_to_Idle}أنا واثقة أن ذلك سيساعدها.
+
+@@ hedgehog/conversations.hedgehoghug.loctext
+أوه، كان ذلك لطيفا جدا. شكرا لك!
+
+@@ hedgehog/conversations.hedgehoghughappy01.loctext
+أنا سعيدة دائما
+
+@@ hedgehog/conversations.hedgehoghugrefuse01.loctext
+{|Expression_Idle_Neutral}بعد لحظة، اتفقنا؟
+
+@@ hedgehog/conversations.hedgehoghugrefuse02.loctext
+{|Expression_Idle_Neutral}ربما يحتاج أحد غيري إلى عناق؟
+
+@@ hedgehog/conversations.ingredientshopper.loctext
+أتسوق لشراء بعض المكونات.
+ربما أطبخ لك شيئا لاحقا.
+
+@@ hedgehog/conversations.passenger_startsnailsevent._independenttextbubbleloc
+ماذا لدينا هنا؟
+
+@@ hedgehog/conversations.passenger_startsnailsevent.loctext
+[CancelTimer]{|Expression_Headnod}أوه، أنت متعبة، أليس كذلك؟
+{|Expression_Idle_Neutral}بالطبع، كل هؤلاء الأطفال لا بد أن يرهقوك.
+{|Expression_Idle_Neutral}ربما نلعب معهم قليلا؟ لتستريحي؟
+{|Expression_Idle_Neutral}كل ما عليك هو أن تعيدي كل الصغار إلى ماما.
+{|Expression_Idle_Neutral}لديهم طاقة كبيرة، لذا عليك أن تكوني رشيقة!
+{|Expression_Idle_Neutral}وأحيانا، تنتابهم نوبة من الهياج!
+{|Expression_Idle_Neutral}وفي تلك الحال، تكون لديهم طاقة هائلة يمنحونها!
+ما رأيك يا ستيلا؟
+
+@@ hedgehog/conversations.passenger_startsnailsevent_no.loctext
+{Expression_Sad|Expression_Idle_Neutral}أوه، نعم، حسنا، أفهم ذلك.
+{Expression_Sad|Expression_Idle_Neutral}لا بد أنك مشغولة جدا.
+ربما في المرة القادمة؟
+
+@@ hedgehog/conversations.passenger_startsnailsevent_yes.loctext
+{Expression_Happy|Expression_Idle_Neutral}رائع! أوه، سنستمتع كثيرا!
+{Expression_Happy|Expression_Idle_Neutral}كنت ألعب هذه اللعبة مع أحفادي طوال الوقت.
+ما عليك إلا أن تمسكيهم وتعيديهم إلى ماما!
+
+@@ hedgehog/conversations.verysadconversation.loctext
+{Expression_Sad|Expression_Idle_Neutral}أوه، ماذا؟
+{Expression_Sad|Expression_Idle_Neutral}لا، أنا بخير، بخير تماما.
+{Expression_Sad|Expression_Idle_Neutral}إنه يوم صعب علي فحسب.

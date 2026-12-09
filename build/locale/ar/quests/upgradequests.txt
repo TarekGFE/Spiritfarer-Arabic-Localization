@@ -1,0 +1,93 @@
+key: quests/upgradequests.boatsizequest._descriptionloc 3211302569404293248 v1 Revised
+تحدثي إلى ألبرت صانع السفن.
+
+key: quests/upgradequests.boatsizequest._flavortextloc 703050432418599033 v1 Revised
+هل... هل هذا... شريط لاصق؟
+
+key: quests/upgradequests.boatsizequesthuge._flavortextloc 2632041771140119412 v1 Revised
+هذا أفضل بكثير! ربما سيتسع المكان حتى لحوض استحمام ساخن.
+
+key: quests/upgradequests.boatsizequesthuger._flavortextloc -9063504742029425740 v1 Revised
+كيف يمكن لقارب بهذا الحجم أن يطفو أصلا؟ ألبرت بارع حقا في عمله!
+
+key: quests/upgradequests.boatsizequesthuger_01._flavortextloc 3532349084684737387 v1 Revised
+لم أظن أن هذه الأشياء قد تكبر أكثر من ذلك.
+
+key: quests/upgradequests.boatsizequesthuger_02._flavortextloc 6643825827709648336 v1 Revised
+حسنا، لقد أثبت لي خطئي. قارب أكبر.
+
+key: quests/upgradequests.boatsizequesthuger_03._flavortextloc -4197123690712791292 v1 Revised
+عند هذا الحد، أصبح الأمر سخيفا. المساحة هائلة.
+
+key: quests/upgradequests.boatsizequesthuger_04._flavortextloc 5275967221438112461 v1 Revised
+أرجوك. لنوقف هذا الجنون. ألبرت لا يستطيع مقاومة رغبته في البناء.
+
+key: quests/upgradequests.boatsizequestlarge._flavortextloc 4579170652147648266 v1 Revised
+سيكون هذا تحسنا كبيرا عن... وضعي الحالي.
+
+key: quests/upgradequests.boatupgradefigurehead01._descriptionloc 6175272870896359824 v1 Revised
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) وأضيفي هذا لتبحري أسرع.
+
+key: quests/upgradequests.boatupgradefigurehead01._flavortextloc 3291565433312531267 v1 Revised
+صولجان جميل تلتف حوله أفاع تدندن.
+
+key: quests/upgradequests.boatupgradefigurehead02._flavortextloc 565825865592207915 v1 Revised
+باقة أزهار تغني للبحر.
+
+key: quests/upgradequests.boatupgradefigurehead03._flavortextloc -8195379081646637924 v1 Revised
+قليل من العزف الارتجالي ليعينك على عبور البحر.
+
+key: quests/upgradequests.boatupgradefigurehead04._descriptionloc 8838528034222184828 v1 Revised
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) وأضيفي هذا لتبحري بأقصى سرعة.
+
+key: quests/upgradequests.boatupgradefigurehead04._flavortextloc 1795766140383914184 v1 Revised
+أنشودة آسرة تشق الأمواج.
+
+key: quests/upgradequests.boatupgradefoglifter._flavortextloc -2292523808261012352 v1 Revised
+طوره لاعب كمال أجسام أحبطه أنه لا يستطيع رفع الضباب بنفسه.
+
+key: quests/upgradequests.boatupgradefoglifter._namekeyloc -6739084232317421976 v1 Revised
+رافع الضباب
+
+key: quests/upgradequests.boatupgradeheatmaster._flavortextloc 7576676453800907145 v1 Revised
+أذكر أننا احتجنا إلى واحد منها كلما حاولت غوين الطبخ...
+
+key: quests/upgradequests.boatupgradeheatmaster._namekeyloc 2563127039555589693 v1 Revised
+سيد الحرارة
+
+key: quests/upgradequests.boatupgradeicebreaker._descriptionloc 6937672954644318442 v1 Revised
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) وأضيفي هذا لتعبري الجليد.
+
+key: quests/upgradequests.boatupgradeicebreaker._flavortextloc 5522384230958734260 v1 Revised
+كان ينبغي أن يلقب "مفتاح الحديث" لأنه كاسر جليد بحق!
+
+key: quests/upgradequests.boatupgradeicebreaker_1._descriptionloc 8565995612854320153 v1 Revised
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) وأضيفي رافع الضباب هذا إلى قاربك.
+
+key: quests/upgradequests.boatupgradeicebreaker_1._namekeyloc 4759265362226442777 v1 Revised
+رافع الضباب
+
+key: quests/upgradequests.boatupgradeicebreaker_1_1._descriptionloc -1420613292405624542 v1 Revised
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) وأضيفي هذا لتعبري الصخور.
+
+key: quests/upgradequests.boatupgradeicebreaker_1_1._namekeyloc -3044525886470325707 v1 Revised
+سيد الحرارة
+
+key: quests/upgradequests.boatupgradeicebreaker_1_1_1._namekeyloc 2736921127945556094 v1 Revised
+الناقل الفوري
+
+key: quests/upgradequests.boatupgrademailbox._descriptionloc -7262318934006778752 v1 Revised
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) وأضيفي صندوق البريد الرائع هذا إلى قاربك.
+
+key: quests/upgradequests.boatupgrademailbox._flavortextloc -488243594597143248 v1 Revised
+رسالة كل يوم تبعد الوحدة.
+
+key: quests/upgradequests.generic_boat_size -6091543756884615573 v1 Revised
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) للحصول على قارب أكبر.
+
+key: quests/upgradequests.generic_description 3963835998049187581 v1 Revised
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) لتطوير ((طاولة المخططات))
+
+key: quests/upgradequests.generic_flavor -6612457440815067140 v1 Revised
+أحتاج إلى تطوير ((طاولة المخططات)) حتى أستطيع بناء مبان أكثر!
+

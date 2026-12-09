@@ -1,0 +1,6 @@
+key: achievements/all_decorations_dog.description -5977677187689779650 v1 Revised
+حسني حجرة إيلينا بالكامل.
+
+key: achievements/all_decorations_dog.name 3781959744136928594 v1 Revised
+تحسين كامل: إيلينا
+

@@ -1,0 +1,6 @@
+key: achievements/all_spirits_released.description -7800670086661595822 v1 Revised
+أوصلي جميع الأرواح القابلة للتحرر إلى الباب الأبدي.
+
+key: achievements/all_spirits_released.name 5446149183691119836 v1 Revised
+أرواح عبرت
+

@@ -1,0 +1,9 @@
+key: quests/deershowfloor.cerealfield.description -3374354409184923101 v1 Demo
+اذهبي لزراعة بذرة في ((الحقل))
+
+key: quests/deershowfloor.cerealfield.flavortext 1825266730195681776 v1 Demo
+غوين تؤمن بحديقة وافرة الخيرات. ستيلا، هذا وقتك لتتألقي!
+
+key: quests/deershowfloor.cerealfield.name 2296434912908188939 v1 Demo
+حقل الأحلام
+

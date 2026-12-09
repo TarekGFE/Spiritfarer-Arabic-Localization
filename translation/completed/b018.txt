@@ -1,0 +1,622 @@
+## FILE hyena/conversations.txt  — speaker: Jackie (hyena spirit)
+
+@@ hyena/conversations.foodaccept.loctext
+رائع! شكرا على الوجبة.
+كنت أتضور جوعا.
+
+@@ hyena/conversations.foodaccept_like_junk.loctext
+أووووه، رائحتها +=شهية=+.
+أتعرفين، أحاول مؤخرا أن آكل بشكل صحي أكثر.
+وأن أبتعد عن الوجبات السريعة.
+{|Expression_Idle_Neutral}لذا يجدر بي ألا...
+{|Expression_Idle_Neutral}لكن الحميات الصارمة لا تنجح أبدا، أليس كذلك؟
+{|Expression_Idle_Neutral}السر هو أن تدللي نفسك بين حين وآخر.
+{|Expression_Idle_Neutral}وقد كنت ملتزما!
+{|Expression_Idle_Neutral}ملتزما جدا!
+{|Expression_Idle_Neutral}لذا سآكل هذه ((المقليات))!
+شكرا جزيلا يا ستيلا!
+
+@@ hyena/conversations.foodaccept_like_junk_fallback1.loctext
+المزيد من ((المقليات))؟ أنت تفهمينني حقا يا ستيلا!
+{|Expression_Unhappy}كنت محبطا قليلا، لكن مع هذه سأصبح في أحسن حال.
+
+@@ hyena/conversations.foodaccept_like_junk_fallback2.loctext
+لا بأس بتدليل النفس بين حين وآخر، صح؟
+{|Expression_Idle_Neutral}فقط لا تشي بي!
+شكرا على ((المقليات)).
+
+@@ hyena/conversations.foodaccept_like_meat.loctext
+هذا هو الكلام!
+طبق ((باللحم))!
+أتعرفين يا ستيلو، أنا رجل ضخم.
+و((اللحم)) وحده يمنحني البروتين الذي يحتاجه جسمي!
+{|Expression_Idle_Neutral}المسألة ليست علم صواريخ!
+
+@@ hyena/conversations.foodaccept_like_meat_fallback1.loctext
+هممم...
+المزيد من ((اللحم)) الطري اللذيذ.
+شكرا يا ستيلو!
+
+@@ hyena/conversations.foodaccept_like_meat_fallback2.loctext
+أتعرفين ماذا يقولون!
+الوجبة التي بلا ((لحم)) ليست وجبة!
+
+@@ hyena/conversations.foodaccept_love_chilaquiles.loctext
+هل هذه... ((تشيلاكيليس))؟
+{|Expression_Idle_Neutral}تبا يا ستيلو، هذه لي؟
+يا لك من صديقة! تذكرت طبقي المفضل!
+ساخنة يتصاعد بخارها، ومقرمشة، وحارة لدرجة أنها تحرق مرتين!
+شكرا يا ستيلا، أنت الأفضل!
+
+@@ hyena/conversations.foodaccept_love_chilaquiles_fallback1.loctext
+المزيد من ((التشيلاكيليس))؟ ستيلو، ما كان عليك أن تتعبي نفسك!
+-=لكن لا تتوقفي عن إحضارها، اتفقنا؟=-
+
+@@ hyena/conversations.foodaccept_love_chilaquiles_fallback2.loctext
+((تشي))!
+((لا))!
+((كي))!
+((ليس))!
+((تشيلاكيليس))!
+أنت الأفضل يا ستيلو.
+
+@@ hyena/conversations.foodrefuse.loctext
+لست جائعا.
+
+@@ hyena/conversations.foodrefuse_dislike_healthy.loctext
+أوف...
+يبدو هذا...
+((صحيا))، على ما أظن؟
+نعم، آسف يا ستيلو، لا أجاري موضات الأكل هذه.
+يوما ما تأكلين الكرنب الأجعد والكينوا.
+{|Expression_Unhappy}ثم فجأة تجدين نفسك في طائفة تعبد آلهة العصير.
+لا شكرا، هذا ليس لي.
+
+@@ hyena/conversations.foodrefuse_dislike_healthy_fallback1.loctext
+تعرفين أنني لا آكل الطعام ((الصحي)).
+{|Expression_Unhappy}الأخضر سيئ. البني جيد.
+
+@@ hyena/conversations.foodrefuse_dislike_healthy_fallback2.loctext
+هل أبدو لك بقرة؟
+أحضري لي شيئا أقل ((صحية)) من فضلك.
+
+@@ hyena/conversations.foodrefuse_inedible.loctext
+يع. هذا...
+-=يع.=-
+
+@@ hyena/conversations.foodrefuse_same.loctext
+ألا تعرفين طبخ شيء آخر؟
+بدأت أسأم من هذا.
+
+@@ hyena/conversations.hyena_lastvoyage_tendersequence_a.loctext
+اسمعي يا ستيلا.
+أعرف أن الوقت متأخر بعض الشيء، لكن...
+أردت أن أشكرك على اعتنائك بي.
+أقصد، على القارب.
+أعرف أنني لم أستحق ذلك. ربما هذا هو الفرق بيني وبينك.
+أنت لا تكترثين لكل هذا. لا تحكمين على أحد.
+لا أقصد الإساءة، لكنك بسيطة بهذا الشكل.
+ترين شخصا يحتاج إلى المساعدة فتساعدينه. بلا أسئلة.
+ولا تنتظرين مقابلا. هكذا أنت فحسب.
+و... لم تحاولي منعي حين قلت إنني أريد الرحيل.
+شكرا لأنك احترمت ذلك.
+
+@@ hyena/conversations.hyena_lastvoyage_tendersequence_b.loctext
+أتذكر حين بدأت العمل في المستشفى.
+كان الناس يرددون على مسامعي كم أنا عظيم ونبيل لأنني أعمل هناك.
+وكنت سعيدا بالإطراء. شعرت بالفخر.
+بل وبدأت أصدق ذلك...
+...
+أتعرفين، عملت في ذلك المستشفى خمسة عشر عاما.
+لا أحاول أن أختلق الأعذار، لكن...
+لم أر رؤسائي قط، ولا مرة واحدة.
+مجرد موكب لا ينتهي من المشرفين والمديرين.
+ونصف علبة دونات لطاقم المناوبة الليلية ليلة رأس السنة.
+
+@@ hyena/conversations.hyena_lastvoyage_tendersequence_c.loctext
+كان هناك كتاب.
+أقصد، بين الكتب التي أعطيتني إياها.
+كان عن... الأساطير وما شابه.
+حكايات قديمة جدا، قدم الزمن.
+أحد فصول الكتاب كان عن "الحياة الآخرة".
+ما يحدث بعد أن يموت الناس.
+في إحدى الحكايات، كان هناك نهر.
+إن شربت منه نسيت كل شيء من حياتك. هكذا، صفحة بيضاء.
+تختفي، بلمح البصر.
+أليس هذا جنونا؟
+ثم كان هناك مكان آخر، باسم غريب.
+شيء مثل... "شيول"؟ شيء من هذا القبيل.
+كان أشبه بالجحيم. لكن ليس تماما.
+لا نار فيه، ولا مذاري.
+إلى هناك يذهب الموتى. وليس الأشرار وحدهم. الجميع.
+وفي الشيول، أتذكر هذا، الجميع متساوون.
+ولا راحة فيه.
+هذا لا يعني أنه مكان مزعج. إنه فقط... لا شيء.
+لا شيء جيد. ولا شيء سيئ.
+وتكون محجوبا عن النور، وعن الحساب.
+يذهب الموتى إلى هناك لينساهم الأحياء.
+لكنهم أيضا ينسون، ثم يتحولون إلى غبار.
+حتى لا يبقى منهم شيء.
+غبار ونسيان فقط، في كل مكان وإلى الأبد.
+...
+
+@@ hyena/conversations.hyena_lastvoyage_tendersequence_d.loctext
+أتتخيلين هذا يا ستيلا؟
+غبار ونسيان...
+يا لها من فكرة...
+
+@@ hyena/conversations.hyena_lastvoyage_tendersequence_e.loctext
+نعم، حسنا. لقد وصلنا.
+أنا، آه...
+فقط...
+نعم، اقتربي بالزورق فحسب.
+
+@@ hyena/conversations.hyena_lastvoyage_tendersequence_f.loctext
+أراك على الجانب الآخر يا ستيلو.
+أو لا.
+
+@@ hyena/conversations.hyena_readytoleave_accept.loctext
+[Start]حسنا، لا بأس.
+سأكون في الزورق.
+
+@@ hyena/conversations.hyena_readytoleave_question._independenttextbubbleloc
+وصلنا؟
+
+@@ hyena/conversations.hyena_readytoleave_question.loctext
+{Expression_Negative}أوه، أهلا يا ستيلا.
+{Expression_Negative}حان الوقت، صح؟
+{Expression_Negative}رتبت المكان قليلا. من الأفضل أن أتركه نظيفا.
+{Expression_Negative}وجدت حقيبة سفر قديمة، فوضبت فيها أغراضي.
+{Expression_Negative}لكنني لن أحتاجها بعد الآن على ما أظن. أشعر أن الأمر سخيف نوعا ما.
+{Expression_Negative|Expression_Headnod}حسنا... سأتركها هنا.
+هل أنت مستعدة لهذا؟
+
+@@ hyena/conversations.hyena_readytoleave_refuse.loctext
+أوه، همم، طبعا.
+أبقيني على اطلاع، اتفقنا؟
+
+@@ hyena/conversations.hyena-badattitude1._commenttext
+مهلا، انتبه!
+
+@@ hyena/conversations.hyenacall.loctext
+هذا ليس جيدا...
+
+@@ hyena/conversations.hyenaconversation-askaboutfrogvalidation.loctext
+هل رأيت الرجل الضخم في الجوار؟ أقصد أتول؟
+أردت أن أشكره على العشاء.
+أكل لذيذ، لعنة عليه.
+
+@@ hyena/conversations.hyenaconversation-askaboutplayvalidation.loctext
+نعم، أتعرفين، ظننت أنني أكره المسرح لأنه متعجرف.
+تبين أنني أكره المسرح فحسب.
+من كان ليعرف.
+
+@@ hyena/conversations.hyenaconversation-buildbeehivecompositeintroduction._independenttextbubbleloc
+جنون!
+
+@@ hyena/conversations.hyenaconversation-buildbeehivecompositeintroduction.loctext
+{Expression_Positive}ستيلا، هذا القارب جنوني!
+{Expression_Positive}فيه أشياء كثيرة جدا، تبا!
+{Expression_Positive}مطبخ!
+{Expression_Positive|Expression_Idle_Neutral}()بيوت فردية (لكن ليس لي، فأنا لست مريضا، تذكرين)!
+{Expression_Positive}بقرة، بحق السماء، بقرة!
+{Expression_Positive}وحتى حديقة! أي قارب هذا الذي فيه حديقة؟
+{Expression_Positive}وبتراب حقيقي! من أين تحصلين على التراب؟
+{|Expression_Idle_Neutral}هل هو نوع من الفضلات؟ هل هو...
+{Expression_Negative|Expression_Idle_Neutral}أوه... ستيلا...
+{Expression_Negative|Expression_Unhappy}هل... هل تزرعين خضرواتك في برازنا؟
+ماذا؟
+{|Expression_Unhappy}لا أعرف كيف تعمل هذه الأمور اللعينة!
+هل أبدو لك مزارعا؟
+{|Expression_Unhappy}أليس التراب مجرد... براز وديدان نصف مأكولة؟
+على أي حال!
+{Expression_Positive}قلت لك إنني أستطيع المساعدة على القارب، و((الحقل)) أوحى لي بفكرة عبقرية!
+{Expression_Positive}اتبعيني، اتفقنا؟
+
+@@ hyena/conversations.hyenaconversation-buildbeehivevalidation._independenttextbubbleloc
+رائع!
+
+@@ hyena/conversations.hyenaconversation-buildbeehivevalidation.loctext
+{Expression_Positive}يا لها من تحفة!
+{Expression_Positive}كالعادة يا ستيلو، عمل عظيم!
+{|Expression_Happy}عظيم لدرجة أن النحل بدأ يسكن خليته فعلا!
+والآن تذكري، النحل يأكل الأزهار.
+{|Expression_Pensive|Expression_Idle_Neutral}حسنا، على الأقل هذا ما كان يأكله في مزرعة جدي.
+{|Expression_Pensive|Expression_Idle_Neutral}ربما يستطيع أن يأكل أشياء أخرى؟
+{|Expression_Pensive|Expression_Unhappy}-=عسل بالفلافل؟=-
+{|Expression_Idle_Neutral}لا، الأفضل ألا نعبث بفن صناعة العسل العريق.
+{|Expression_Idle_Neutral}على أي حال، هناك سر لإبقاء نحلك سعيدا.
+{|Expression_Headnod}إن أردت أن يعطيك ((العسل))، احرصي على وجود نباتات ناضجة حول الخلية!
+{|Expression_Headnod}وحين تمتلئ الخلية بالعسل وتنتفخ، فقط، آه، ادخلي يدك فيها، بقوة.
+ثم اخطفي الغنيمة الحلوة اللزجة، بسرعة خاطفة!
+فهمت؟ إن كان لديك أي سؤال، فقط اسألي.
+أوه! وهذا يذكرني بشيء آخر.
+تعرفينني، لا أحتاج إلى الكثير. أستطيع النوم في أي مكان تقريبا.
+لكنني كنت أفكر...
+أقصد، بما أنني مساعدك، فإن العيش في المكان نفسه مع المرضى...
+{|Expression_Idle_Neutral}حسنا، هذا لا يليق، أليس كذلك؟
+{|Expression_Idle_Neutral}أظن حقا أن عليك ((بناء)) غرفة ما للطاقم.
+{|Expression_Blueprint}لا شيء فاخر. مجرد مكان أستلقي فيه بعد المناوبة.
+{|Expression_Blueprint}أربعة جدران وسقف.
+{|Expression_Idle_Neutral}فأنا لست ضيفا هنا في النهاية!
+{|Expression_Idle_Neutral}على أي حال، مجرد فكرة. أتمنى أن تجدي وقتا لها.
+إلى اللقاء!
+
+@@ hyena/conversations.hyenaconversation-buildhyenahousevalidation._independenttextbubbleloc
+إيه...
+
+@@ hyena/conversations.hyenaconversation-buildhyenahousevalidation.loctext
+لقد فعلتها حقا!
+وهي... إمم...
+[hide,lookAway]-
+[show,lookStella]جدا...
+[hide,lookAway]-
+[show,lookStella]نعم، حسنا، إنها تماما ما طلبته تقريبا، صح؟
+أظن أنني لم أتوقع أن تكون بهذا القدر من...
+{Expression_Negative|Expression_Idle_Neutral}الكآبة.
+{Expression_Positive|Expression_Idle_Neutral}لا يعني هذا أنني منزعج. ليتك ترين بعض الأماكن التي عشت فيها!
+{Expression_Positive|Expression_Idle_Neutral}مقارنة بها، تبدو هذه كفندق خمس نجوم.
+{Expression_Negative|Expression_Idle_Neutral}لكن، أممم، أكثر مللا.
+{Expression_Positive|Expression_Idle_Neutral}لكن بمعنى إيجابي!
+{|Expression_Idle_Neutral}مملة كالتأمل، أو القراءة.
+{|Expression_Idle_Neutral}زن؟ هل هذه كلمة أصلا؟
+{|Expression_Idle_Neutral}على أي حال، شكرا جزيلا.
+{|Expression_Idle_Neutral}سأتمكن من مساعدتك أفضل بكثير مع غرفة المناوبة الصغيرة هذه.
+
+@@ hyena/conversations.hyenaconversation-building01validation._independenttextbubbleloc
+المحطة الأولى!
+
+@@ hyena/conversations.hyenaconversation-building01validation.loctext
+إذن، هذا هو جناح القبول العام.
+{|Expression_Idle_Neutral}يستخدم من أجل... مهلا، هذا جيمي!
+{|Expression_Idle_Neutral}[lookDenizen]جيمي! أهلا!
+{|Expression_Idle_Neutral}[pause]-
+{|Expression_Idle_Neutral}[show]أوه، لا شيء يذكر، لا شيء يذكر.
+{|Expression_Idle_Neutral}أصطحب صديقتي هنا في جولة في المستشفى.
+هذه ستيلا بالمناسبة.
+{|Expression_Idle_Neutral}-=بسس، جيمي، لا تذكر أصابع القدم، اتفقنا؟=-
+{|Expression_Surprise}-=سمعت أن لديها ستة منها، وهي حساسة جدا جدا تجاه الموضوع.=-
+{|Expression_Idle_Neutral}[pause]-
+{|Expression_Idle_Neutral}[show,lookStella]أوه، أغضبنا السيدة +=غضبا!=+
+{|Expression_Unhappy}اهدئي يا ستيلو، إنها مجرد مزحة!
+{|Expression_Idle_Neutral}رائحتك كالزهر والحلوى، وكرضيع في مهده يتلوى.
+{|Expression_Idle_Neutral}-= مهلا، هذا مقفى! =-
+{|Expression_Idle_Neutral}[lookDenizen]صح يا جيمي؟
+{|Expression_Idle_Neutral}[pause]-
+{|Expression_Idle_Neutral}[show]شكرا يا جيمي! أكلمك لاحقا!
+{|Expression_Idle_Neutral}[stopDenizenConversation,lookStella]نعم، آسف على ذلك. أنا نجم محلي نوعا ما هنا.
+{Expression_Comb|Expression_Idle_Neutral}لا يشبعون من جاكي العجوز!
+{Expression_Comb|Expression_Unhappy}الجميع يحبونني كثيرا لدرجة أنني أشك أن بعضهم يتظاهر بالمرض ليبقى هنا فقط!
+{|Expression_Idle_Neutral}على أي حال، لنكمل.
+
+@@ hyena/conversations.hyenaconversation-building02validation._independenttextbubbleloc
+صديق آخر!
+
+@@ hyena/conversations.hyenaconversation-building02validation.loctext
+{|Expression_Idle_Neutral}[lookDenizen]أهلا يا صاح! ماذا تفعل...
+{Expression_Negative|Expression_Idle_Neutral}[pause]-
+{Expression_Negative|Expression_Idle_Neutral}[show]أنا، إمم... الأمر...
+{Expression_Negative|Expression_Idle_Neutral}[pause]-
+{Expression_Negative|Expression_Idle_Neutral}[show]...
+{Expression_Negative|Expression_Idle_Neutral}[pause]-
+{|Expression_Idle_Neutral}[show,lookStella]انسي أمر ذلك الرجل يا ستيلو. إنه أحمق.
+{|Expression_Idle_Neutral}[pause]-
+{|Expression_Idle_Neutral}[show]+=نعم، نعم.=+ لنكمل!
+
+@@ hyena/conversations.hyenaconversation-buyfromvendingmachineintroduction.loctext
+أوه!
+لم أكن.. إمم.. ليس الأمر...
+{|Expression_Idle_Neutral}مهلا، إنها أنت!
+{|Expression_Surprise}ستيلو! إنه صديقك القديم، جاكي!
+{|Expression_Surprise}ها! جئت للإنقاذ مرة أخرى، أليس كذلك؟
+{|Expression_Pensive}حسنا، دعيني أخبرك، ليست لدي أدنى فكرة عما حدث.
+{|Expression_Idle_Neutral}كنت مختبئا... آه... أقصد...
+{|Expression_Idle_Neutral}كنت آخذ استراحة قصيرة! نعم. من مناوبتي.
+{|Expression_Idle_Neutral}ثم رأيت آلة البيع القديمة المهترئة هذه.
+{|Expression_Idle_Neutral}-=غريب أنني لم ألحظها من قبل...=-
+{|Expression_Pensive}لكن ما إن اقتربت من الآلة حتى غمر الضباب المكان كله!
+{|Expression_Idle_Neutral}أمور غريبة يا رجل، أمور غريبة.
+{|Expression_Idle_Neutral}ربما تعطل شيء ما في مكان ما؟
+{|Expression_Idle_Neutral}على أي حال، لا نستطيع فعل الكثير حتى ترسل الإدارة فريق صيانة، على ما أظن.
+{|Expression_Idle_Neutral}لا أستطيع العمل هكذا حقا. بالكاد أرى شيئا.
+{|Expression_Idle_Neutral}وفوق ذلك، الآلة شبه فارغة.
+{|Expression_Idle_Neutral}-=الإدارة اللعينة لم تملأها قط على الأرجح. كسالى.=-
+{|Expression_Idle_Neutral}الشيء الجيد الوحيد أنني أرى قطعة ((شوكوبلاسترز)) شهية.
+{|Expression_Idle_Neutral}-=لكنني نسيت محفظتي في معطفي، هناك في الأعلى.=-
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}اسمعي، أتظنين أن بإمكانك أن تشتريها لي؟
+{|Expression_Idle_Neutral}أقسم إنني سأرد المبلغ! سأعيده لك ما إن أصل إلى محفظتي.
+
+@@ hyena/conversations.hyenaconversation-buyfromvendingmachinereminder.loctext
+لا أريد أن أضغط عليك، لكن...
+أشعر أن قطعة ((الشوكوبلاسترز)) تلك تتوق للعودة إلى بيتها.
+وبيتها هو بطني.
+
+@@ hyena/conversations.hyenaconversation-cafeteriavalidation._independenttextbubbleloc
+المحطة الأخيرة!
+
+@@ hyena/conversations.hyenaconversation-cafeteriavalidation.loctext
+وأخيرا، الكافتيريا!
+{|Expression_Idle_Neutral}في الخدمة دائما، لكل احتياجاتك من العصيدة!
+[pause,lookDenizen]-
+[show]أوه، نعم، يبدو أنني كذلك.
+هل احتجت شيئا؟
+{Expression_Positive}[pause]-
+[show]نعم، كما توقعت.
+{|Expression_Pensive|Expression_Idle_Neutral}-=أقسم إن هؤلاء الحمقى في الأعلى سيقتلوننا جميعا جوعا.=-
+{|Expression_Pensive|Expression_Idle_Neutral}-=أنا متأكد أنهم جميعا في رحلة بحرية، في "معتكف للشركة".=-
+{Expression_Positive}مهلا، لا تقلق، جاكي سيتولى الأمر.
+{Expression_Positive}[pause]-
+[show,clean]إيه، لا شكر على واجب.
+حسنا الآن، أين يمكنني أن...
+{Expression_Positive|Expression_Idle_Neutral}+=أوه!=+
+{Expression_Positive|Expression_Idle_Neutral}[lookStella]ستيلو!
+{Expression_Positive|Expression_Idle_Neutral}لطالما كنت +=مفيدة جدا جدا.=+
+{Expression_Positive|Expression_Idle_Neutral}ألا تملكين صدفة بعض مؤن المطبخ على قاربك الكبير ذاك؟
+{Expression_Positive|Expression_Pensive}خمسة أكياس من ((الأرز)) ستفي بالغرض حتى الشحنة التالية.
+{Expression_Positive|Expression_Headnod}سأكون مدينا لك!
+
+@@ hyena/conversations.hyenaconversation-commentaboutplay01.loctext
+فتى لطيف.
+
+@@ hyena/conversations.hyenaconversation-dariastowervalidation._independenttextbubbleloc
+أتصدقين هذا؟
+
+@@ hyena/conversations.hyenaconversation-dariastowervalidation.loctext
+{Expression_Mad|Expression_Idle_Neutral}يا لوقاحة هذا الرجل.
+{Expression_Mad|Expression_Idle_Neutral}حقا، ما كان ذلك؟
+{Expression_Mad|Expression_Idle_Neutral}أنا أكدح هناك حتى الموت، كل يوم وكل ليلة.
+{Expression_Mad|Expression_Idle_Neutral}الأجر زهيد والساعات أسوأ.
+{Expression_Mad|Expression_Angry}وفوق كل هذا، يلاحقني هذا الحقير المدلل بهرائه ليل نهار.
+{Expression_Mad|Expression_Angry}+=هذا المكان قذر، يا للهول، أنا جائع، ماذا أفعل، ماذا أفعل؟=+
+{Expression_Mad|Expression_Angry}هل أعلمك كيف تؤدين عملك؟
+{Expression_Mad|Expression_Angry}لا! لا أفعل! لأنني مهذب!
+{|Expression_Angry}-=ولأنني لا أفقه شيئا في جرف القذارة.=-
+{|Expression_Idle_Neutral}...
+{|Expression_Look_Up}ماذا؟
+[lookLeft]{|Expression_Look_Up}أوه، ما هذا؟ إنها...
+{|Expression_Pensive}أوه، تبا. إنها غرفة مريضة مميزة جدا. مضطربة جدا، وصعبة جدا.
+{|Expression_Pensive}لكن لم يعد هناك طريق للصعود. لا بد أن السلم انكسر بينما كنت أتناول وجبة خفيفة...
+[lookStella]{|Expression_Idle_Neutral}حسنا، لا يمكن فعل الكثير حيال ذلك، ليس قبل أن تصل الإدارة على أي حال.
+{|Expression_Pensive}ستكون بخير لبعض الوقت.
+{|Expression_Idle_Neutral}ثم إنني بحاجة ماسة إلى إجازة.
+{|Expression_Idle_Neutral}إنها مرهقة حقا.
+
+@@ hyena/conversations.hyenaconversation-distributebadslopvalidation.loctext
+{Expression_Positive|Expression_Idle_Neutral}مهلا! لم أعد أسمع نواح المرضى الجائعين المتواصل!
+{Expression_Positive|Expression_Headnod}هل يعني هذا أنك أطعمتهم جميعا؟
+رائع! حمل أقل على كتفي، وطعام أكثر في صحونهم!
+{|Expression_Idle_Neutral}علي أن أعترف: كنت خائفا قليلا ألا تتبعي الإجراءات.
+{|Expression_Idle_Neutral}لكنك فعلت! كجندية صغيرة مطيعة. ممرضة نموذجية حقا!
+على أي حال، شكرا جزيلا على مساعدتك.
+و، حسنا... شيء ما يخبرني أنني سأحتاج إلى مساعدتك قريبا جدا.
+{|Expression_Pensive}فالآنسة صعبة المراس لا يبدو أنها ستهدأ في وقت قريب.
+
+@@ hyena/conversations.hyenaconversation-distributegoodslopvalidation.loctext
+حسنا، حسنا، لقد عدت!
+{|Expression_Headnod}أنهيت جولتك، أليس كذلك؟
+أتعرفين، وصلتني بعض الأخبار من العصافير الصغيرة.
+{Expression_Mad|Expression_Idle_Neutral}"جاكي، الطعام أفضل بكثير اليوم!"
+{Expression_Mad|Expression_Idle_Neutral}"جاكي، لم أعد أشعر أنني أمضغ كرتونا مبللا."
+{Expression_Mad|Expression_Unhappy}"جاكي، تمكنت من التبرز لأول مرة منذ أسابيع!"
+{Expression_Mad}أحسنت يا ستيلا، +=أحسنت=+.
+{Expression_Mad}نعم، أعرف، كانت نيتك حسنة.
+{Expression_Mad|Expression_Idle_Neutral}لكن حين تكونين بعيدة، تتجولين على سفينتك السياحية الصغيرة،
+{Expression_Negative|Expression_Idle_Neutral}من سيضطر إلى الاعتناء بهذا المكان؟
+{Expression_Negative|Expression_Angry}من سيتلقى سيلا من الشتائم حين لا يحصل هؤلاء على وجباتهم الفاخرة بعد الآن؟
+{Expression_Negative|Expression_Idle_Neutral}جاكي العجوز، هذا من.
+{Expression_Negative|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}حسنا، حسنا، ليس ذنبك، أعرف. أنت تحاولين المساعدة دائما.
+{|Expression_Idle_Neutral}وقد ساعدت! لم يعودوا يتذمرون من الجوع.
+{|Expression_Idle_Neutral}على أي حال، علي أن أعود إلى العمل الآن.
+{|Expression_Idle_Neutral}شكرا على المساعدة. أراك قريبا يا نتيلا.
+
+@@ hyena/conversations.hyenaconversation-distributeslopmaster._independenttextbubbleloc
+انتهيت؟
+
+@@ hyena/conversations.hyenaconversation-favouritefoodhintvalidation._independenttextbubbleloc
+ستيلو!
+
+@@ hyena/conversations.hyenaconversation-favouritefoodhintvalidation.loctext
+كنت أفكر للتو.
+أتذكرين ذلك المطعم الصغير بجوار المستشفى؟
+كان رثا بعض الشيء، لكنهم كانوا يقدمون طبقا لذيذا.
+أتعرفين، فيه رقائق التورتيلا، وصلصة حارة من نوع ما.
+وأشياء أخرى.
+ما اسمه مجددا؟ أشتهيه بشدة الآن.
+أوه، نعم، ((تشيلاكيليس))!
+تبا، كان لذيذا بشكل لعين.
+لالتهمت صحنا كاملا منه الآن.
+على أي حال، مجرد فكرة.
+
+@@ hyena/conversations.hyenaconversation-findhyenasquattingvalidation.loctext
+
+{|Expression_Surprise}ما هذا...
+{|Expression_Surprise}أوه! ستيلا!
+{Expression_Negative|Expression_Idle_Neutral}إمم...
+{Expression_Negative|Expression_Idle_Neutral}[lookLeft,hide]...
+{Expression_Negative|Expression_Idle_Neutral}[show]الأمر... إمم...
+{Expression_Negative|Expression_Idle_Neutral}أترين...
+{Expression_Negative|Expression_Idle_Neutral}[hide]...
+{Expression_Positive|Expression_Idle_Neutral}[show,lookRight]الأمر ليس كما يبدو!
+{Expression_Positive|Expression_Idle_Neutral}كنت... إمم...
+{Expression_Negative|Expression_Idle_Neutral}[lookLeft,hide]...
+{Expression_Negative|Expression_Idle_Neutral}[show]كنت...
+{Expression_Negative|Expression_Idle_Neutral}أقوم...
+{Expression_Negative|Expression_Idle_Neutral}[hide]...
+{Expression_Negative|Expression_Idle_Neutral}[show]...
+{Expression_Negative|Expression_Idle_Neutral}[lookRight]آه، اللعنة.
+{Expression_Negative|Expression_Idle_Neutral}نعم، أنا أعيش هنا.
+{Expression_Negative|Expression_Idle_Neutral}لم يكن لدي مكان آخر أذهب إليه!
+{Expression_Negative|Expression_Pensive}بالتأكيد لا أستطيع العودة إلى ذلك المستشفى البائس.
+{Expression_Negative|Expression_Idle_Neutral}ليس بعد ما حدث مع داريا.
+{|Expression_Idle_Neutral}فتسللت إلى الداخل وبدا المكان خاليا، فظننت أن ذلك لن يضر أحدا.
+{|Expression_Idle_Neutral}ماذا؟ إنه بيت صديقتك؟
+{|Expression_Idle_Neutral}حسنا، وكيف لي أن أعرف ذلك؟
+{|Expression_Idle_Neutral}ثم إنها لا تستخدمه أصلا!
+{|Expression_Surprise}أراهن أنها في إجازة فاخرة ما، صح؟
+{|Expression_Angry}تتسكع في إحدى فيلاتها الخمسين!
+{Expression_Mad|Expression_Angry}بعض الناس يملكون كل شيء، بينما نحن المساكين لا نملك شيئا!
+{Expression_Mad|Expression_Angry}لذا أتعرفين ماذا؟
+{Expression_Mad|Expression_Angry}إن أرادت بيتها، فلتأت وتطردني بنفسها!
+{Expression_Mad|Expression_Angry}نعم! هذا هو! سأريها أن...
+{|Expression_Angry}...
+{Expression_Negative|Expression_Idle_Neutral}ماذا؟
+{Expression_Negative|Expression_Idle_Neutral}لقد...
+{Expression_Negative|Expression_Idle_Neutral}أوه.
+{Expression_Negative|Expression_Idle_Neutral}...
+{Expression_Negative|Expression_Idle_Neutral}تبا.
+{Expression_Negative|Expression_Idle_Neutral}أنا... أنا آسف يا ستيلا.
+{Expression_Negative|Expression_Idle_Neutral}لم أكن أعرف.
+{Expression_Negative|Expression_Idle_Neutral}أثرثر أكثر من اللازم مجددا، اللعنة.
+{Expression_Negative|Expression_Idle_Neutral}سوف...
+{Expression_Negative|Expression_Idle_Neutral}أمهليني دقيقة. سأوضب أغراضي وأبتعد عن طريقك.
+{Expression_Negative|Expression_Idle_Neutral}أعرف متى أكون غير مرحب بي.
+{Expression_Negative|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}ماذا؟
+{Expression_Positive|Expression_Headnod}أستطيع العيش هنا؟
+{|Expression_Idle_Neutral}ستفعلين هذا من أجلي، رغم كل ما فعلته؟
+{|Expression_Idle_Neutral}هذا... أنا...
+{|Expression_Idle_Neutral}حسنا، ما دمت تصرين، سأجد لنفسي ركنا بعيدا عن الطريق.
+{|Expression_Idle_Neutral}-=ولا أريد حقا أن أنام في الشوارع مرة أخرى.=-
+{Expression_Positive}نعم، سترين، أستطيع أن أرد لك الجميل بالمساعدة على القارب!
+{Expression_Positive}جاكي ليس عالة على أحد! لست بحاجة إلى مساعدتك! أنت من تحتاجين إلى مساعدتي!
+{Expression_Positive}نعم، تماما كالأيام الخوالي!
+و...
+أتعرفين...
+أنا...
+شكرا يا نتي... أقصد، ستيلا. شكرا يا ستيلا.
+
+@@ hyena/conversations.hyenaconversation-findlostdenizensvalidation._independenttextbubbleloc
+تدبرت الأمر؟
+
+@@ hyena/conversations.hyenaconversation-findlostdenizensvalidation.loctext
+كيف كان الأمر؟ ليس سيئا جدا؟
+{|Expression_Headnod}نعم، لم أظن ذلك.
+صحيح أن غريتا غريبة جدا، لكن أظن أن هذه طبيعتها فحسب.
+{|Expression_Idle_Neutral}ومع ذلك هم مجموعة طيبة، متعاونون جدا، بخلاف من تعرفين في برجها هناك في الأعلى.
+{|Expression_Idle_Neutral}ثم إنني كنت شبه متأكد أنهم سيعودون إلى غرفهم بعد أن يلتقوا بك.
+{Expression_Comb|Expression_Unhappy}أنا نفسي كنت سأفعل، ولو هربا من الرائحة فقط!
+{Expression_Comb|Expression_Unhappy}+=ها، ها!+=
+{|Expression_Idle_Neutral}أوه، هيا، تعرفين أنني أمزح.
+{|Expression_Idle_Neutral}على أي حال...
+{|Expression_Idle_Neutral}نعم، شكرا على المساعدة. أحيانا أتساءل لماذا أتعب نفسي بهذا العمل أصلا.
+{|Expression_Idle_Neutral}أظن أنني لا أعرف ماذا يمكنني أن أعمل غيره.
+{|Expression_Idle_Neutral}ثم إنهم يقولون لي إنني أفعل خيرا بعملي هنا، لذا...
+{|Expression_Idle_Neutral}الكل رابح؟
+{|Expression_Idle_Neutral}لا أدري.
+{|Expression_Idle_Neutral}لم أفهم هذه العبارة يوما.
+{Expression_Positive|Expression_Surprise}+=أوه!=+
+{Expression_Positive|Expression_Surprise}كدت أنسى!
+{Expression_Positive}اضطررت إلى نبش خزانتي كلها حتى وجدتها أخيرا، لكنني أردت أن أكون صادقا معك!
+{Expression_Positive}تفضلي، عملة قديمة، تماما مثل التي أقرضتني إياها ذلك اليوم، أتذكرين؟ من أجل آلة البيع؟
+{Expression_Positive}على أي حال، ها نحن الآن. خالصين.
+{Expression_Positive|Expression_Unhappy}حسنا، أشمك لاحقا!
+
+@@ hyena/conversations.hyenaconversation-fixpowerstationvalidation._independenttextbubbleloc
+هنا!
+
+@@ hyena/conversations.hyenaconversation-fixpowerstationvalidation.loctext
+{Expression_Positive}أرى أن الكهرباء الرئيسية عادت! رائع!
+{Expression_Positive|Expression_Unhappy}هل استخدمت تقنيتي الحاصلة على براءة اختراع: "اضغطي كل الأزرار عشوائيا"؟
+{|Expression_Idle_Neutral}أقسم إنني أستطيع أن أكون مهندسا. عملهم مجرد مزحة.
+{|Expression_Idle_Neutral}الهندسة كلها خدعة على أي حال!
+{|Expression_Idle_Neutral}إنها مجرد أسلاك تتبادل القبلات الحارة مع أسلاك أخرى، فهمنا.
+{|Expression_Idle_Neutral}طريقة أخرى ليبقى الأغنياء أغنياء، بينما يتغوطون علينا نحن الفقراء من أبراجهم العاجية!
+{|Expression_Idle_Neutral}علينا أن ننظم أنفسنا. نشعل ثورة أو شيئا كهذا، أتفهمين؟
+{|Expression_Idle_Neutral}"إلى السلاح يا رفاق!" وكل هذا الهراء.
+{|Expression_Idle_Neutral}يجب أن أكتب منشورا في يوم من الأيام.
+{|Expression_Idle_Neutral}منشورا حقيقيا، سياسيا وما إلى ذلك.
+{|Expression_Idle_Neutral}أحيانا، وأنا تحت الدش، تراودني أفكار لن تصدقيها.
+{|Expression_Idle_Neutral}فقط... أشياء عظيمة.
+{|Expression_Idle_Neutral}...
+{Expression_Negative|Expression_Idle_Neutral}لكن أظن أنني لا أستطيع أخذ إجازة فعلا.
+{Expression_Negative|Expression_Idle_Neutral}هذا المكان كله سينهار من دوني. لا أستطيع أن أفعل هذا بهؤلاء الناس، صح؟
+{Expression_Negative|Expression_Idle_Neutral}إيه. هذا مقرف.
+{Expression_Comb|Expression_Unhappy}ليس بقدر رائحتك، لكن مع ذلك. أمر نتن جدا.
+اسمعي، شكرا يا ستيلو. كالعادة، أنت جوهرة. سأتولى الأمر من هنا.
+
+@@ hyena/conversations.hyenaconversation-followhyenavalidation._independenttextbubbleloc
+هنا.
+
+@@ hyena/conversations.hyenaconversation-followhyenavalidation.loctext
+حسنا، ها نحن، هذا هو ((الحقل)).
+والآن، اصمتي، لدقيقة واحدة فقط.
+أنصتي.
+[hide]-
+{Expression_Negative|Expression_Idle_Neutral}[show]تبا، هل كل القوارب صاخبة هكذا؟
+{Expression_Negative|Expression_Idle_Neutral}كان الأمر أنجح بكثير في مخيلتي.
+{|Expression_Idle_Neutral}كان يفترض أن تسمعي كم المكان هادئ، ثم تفكري:
+{|Expression_Pensive}"هناك شيء ناقص هنا."
+{|Expression_Pensive}فأقول لك: "معك حق، أتعرفين ما الناقص؟"
+{|Expression_Pensive}فتقولين: "لا، أخبرني أرجوك يا جاكو."
+{|Expression_Surprise}ثم أقول: "النحل!"
+{Expression_Positive|Expression_Surprise}هذا صحيح، النحل! أتعرفين، تلك المخلوقات الصغيرة المكسوة بالزغب، تأكل الأزهار، وتصنع العسل.
+{Expression_Positive}لكن إياك أن تغضبيها!
+{|Expression_Unhappy}فلديها سيف في مؤخرتها، حرفيا.
+{|Expression_Unhappy}...
+{|Expression_Unhappy}ربما ليس حرفيا، لكن... على أي حال.
+إذن نعم، بينما كنت أتمشى في الحقل، فكرت في جدي.
+كان... رجلا طيبا. في الحقيقة، هو من رباني تقريبا.
+{|Expression_Idle_Neutral}أترين، بابا وماما لم يكونا حاضرين كثيرا.
+{|Expression_Idle_Neutral}جدي جاكي كانت لديه مزرعة صغيرة. لا شيء فاخر.
+لكنه كان يربي النحل. كان يساعد في الحقل، ويعطينا بعض ((العسل)) أيضا.
+{|Expression_Headnod}لذا هكذا أريد أن أساهم! ((العسل)) سيكون رائعا، أليس كذلك؟
+{|Expression_Headnod}حسنا، أخرجي ورقة، وأصغي جيدا.
+{|Expression_Blueprint}النحل لا يستطيع أن ينام في أي مكان. إنه يحتاج إلى بيت!
+{|Expression_Blueprint}وبلغة أهل الاختصاص، يسمى بيت النحل "خلية". بالخاء، لا بالحاء.
+{|Expression_Blueprint}تأخذين بعض الخشب، وبعض الأشياء الأخرى، وترتبينها هكذا وهكذا.
+{|Expression_Blueprint}نعم، يبدو هذا جيدا بما يكفي!
+{|Expression_Headnod}هيا، ابني لنا ((خلية نحل)) جميلة، أو بيتا للنحل، وسأريك كيف تستخدمينها.
+
+@@ hyena/conversations.hyenaconversation-getcaughttalkingwithdariaoutrovalidation.loctext
+إذن، بخصوص ما حدث هناك...
+أرأيت كيف تفاعلت مع وجودك؟
+{|Expression_Idle_Neutral}إنها في حالة يرثى لها الآن.
+{|Expression_Idle_Neutral}أعرف أنك تحاولين المساعدة، لكن الأمور ليست بهذه السهولة.
+{|Expression_Angry}لا يمكنك دائما أن تبددي المشاكل بابتسامة.
+{|Expression_Angry}صدقيني، أفضل شيء لها أن تبقى هناك في الأعلى، وألا نثيرها.
+{|Expression_Angry}لذا... أرجوك، لا تصعدي مرة أخرى. أنت تؤذينها فقط.
+{|Expression_Idle_Neutral}فهمت؟
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}ماذا؟ أرسلت إليك رسائل غريبة عبر جهاز النداء؟
+{Expression_Negative|Expression_Idle_Neutral}أوه، نعم، تلك... خطئي، كانت لشخص آخر.
+{Expression_Negative|Expression_Idle_Neutral}فقط... لا تقلقي بشأنها، اتفقنا؟
+{Expression_Negative|Expression_Idle_Neutral}وأيضا...
+{Expression_Negative|Expression_Idle_Neutral}لنبق هذا الأمر سرا بيني وبينك، اتفقنا؟
+{Expression_Negative|Expression_Idle_Neutral}ما لا تعرفه الإدارة لن يضرها.
+{Expression_Negative|Expression_Idle_Neutral}لا تريدين أن يقع جاكي العجوز في ورطة، أليس كذلك؟
+
+@@ hyena/conversations.hyenaconversation-getcaughttalkingwithdariavalidation.loctext
+{Expression_Positive|Expression_Idle_Neutral}استيقظي يا نائمة!
+{Expression_Positive|Expression_Idle_Neutral}حان وقت...
+{Expression_Negative|Expression_Angry}ما هذا بحق الجحيم.
+{|Expression_Angry}نتيلا؟
+{|Expression_Idle_Neutral}ماذا تفعلين هنا في الأعلى؟
+{|Expression_Idle_Neutral}أوه، دفعك الفضول، صح؟
+{|Expression_Angry}نعم، نعم، لا ألومك. المجانين غالبا ما يكونون مشهدا مثيرا.
+{|Expression_Angry}لكن أرى أنك التقيت بالفعل بالآنسة لا-أريد-تناول-حبوبي.
+{|Expression_Angry}مخيبة للآمال، صح؟
+{|Expression_Idle_Neutral}الأطباء يسمونها "الجمود الكتاتوني".
+{|Expression_Idle_Neutral}إنها فقط... تبقى هناك. ساكنة. لساعات.
+{|Expression_Idle_Neutral}مخيف نوعا ما، صح؟
+{|Expression_Angry}لكنني أقسم إنها تتظاهر نصف الوقت، لمجرد أن تغيظني.
+{|Expression_Idle_Neutral}ليتك ترينها حين تبدأ بالكلام؛ إنها شيء آخر فعلا.
+{|Expression_Angry}تتقمص دور الكائن العتيق، القادر على كل شيء، وكل هذا الهراء!
+{|Expression_Angry}لقد كشفتك يا داريا!
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}أوه. ربما تكون نوبة حقيقية.
+{|Expression_Angry}مهلا يا داريا، هل أنت هنا؟ إنه صديقك، جاكي!
+{|Expression_Angry}ارمشي مرة واحدة إن كنت تسمعينني!
+{|Expression_Idle_Neutral}...
+{Expression_Negative|Expression_Idle_Neutral}نعم، يبدو أن هذه نوبة شديدة. لا أظنها تتظاهر.
+{Expression_Negative|Expression_Idle_Neutral}...
+{Expression_Negative|Expression_Idle_Neutral}لندعها وشأنها، اتفقنا؟
+
+@@ hyena/conversations.hyenaconversationhungry01.loctext
+أحتاج إلى بعض الطعام يا ستيلو.
+لا أستطيع العمل من دونه.
+
+@@ hyena/conversations.hyenaconversationhungry02.loctext
+ألديك شيء أتسلى به؟
+لست صعب الإرضاء.

@@ -1,0 +1,1057 @@
+key: bull/conversations.bull_favorite_friedchicken.loctext 1249675526410713239 v1 Revised
+حسنا، حسنا.
+قليل من ((خبز الثوم)).
+دعيني أجدد معرفتي بطعامي ((المفضل)).
+{Eat|Expression_Happy}لن أرفض أبدا.
+
+key: bull/conversations.bull_favorite_garlicbread_fallback01.loctext -5272490113379751537 v1 Revised
+لا مجال للإنكار.
+أنا أعشق ((خبز الثوم)) ببساطة.
+{Eat|Expression_Happy}هيا ننقض عليه.
+
+key: bull/conversations.bull_favorite_garlicbread_fallback02.loctext 1184190254798148308 v1 Revised
+{Eat}لن أرفض ((خبز الثوم)) أبدا.
+
+key: bull/conversations.bull_lastvoyage_7_heirloom._independenttextbubbleloc 1065672283151152445 v1 Revised
+كدت أنسى...
+
+key: bull/conversations.bull_lastvoyage_7_heirloom.loctext 3898537530369441469 v1 Revised
+اسمعي.
+لنمض فحسب.
+لا أستطيع إنجاز هذه المهمة من دون أخي.
+لنمض ونتحدث في الأمر.
+
+key: bull/conversations.bull_lastvoyage_fallback1.loctext 3050124535325760011 v1 Revised
+اسمعي، علينا أن ننتظر لحظة.
+
+key: bull/conversations.bull_lastvoyage_fallback2.loctext 4169471978254169513 v1 Revised
+سأشرح لك قريبا.
+
+key: bull/conversations.bull_lastvoyage_intender._independenttextbubbleloc 4487895638161295560 v1 Revised
+يا كشافة
+
+key: bull/conversations.bull_lastvoyage_intender.loctext 5656263531968401374 v1 Revised
+هل نحرك الأمور قليلا؟
+
+key: bull/conversations.bull_lastvoyage_intender_no.loctext -6921106679284575599 v1 Revised
+لا بأس.
+
+key: bull/conversations.bull_lastvoyage_intender_yes.loctext 5518600657683513699 v1 Revised
+جيد.
+
+key: bull/conversations.bull_lastvoyage_tendersequence_a.loctext 8395719455994834690 v1 Revised
+لم أخطط لهذه الحياة لي ولأخي.
+كانوا يلقبونني بالثرثار.
+كنت قادرا على الكلام حتى تتعب أذناك.
+لم أكن أسكت أبدا.
+لكنني الآن... لا أريد الكلام.
+علي أن أكون مثل أخي، وأتمهل قليلا.
+أتوقف، وأصغي.
+
+key: bull/conversations.bull_lastvoyage_tendersequence_b.loctext -6561690583877223737 v1 Revised
+أجل.
+وأفكر، على سبيل التغيير.
+هيهات.
+في عمري هذا، لا شيء ممكن.
+لا أحد يتغير.
+ومن يقول لك غير ذلك فهو يكذب.
+أو يحاول أن يبيعك شيئا.
+كل ما أتمناه هو أن أبقى صادقا مع نفسي.
+ربما يجعلني ذلك وغدا في النهاية.
+وربما يجعلني أخا وفيا لهذا الرجل هنا.
+لا شيء من هذا الهراء يهم.
+لا شيء منه أبدا.
+
+key: bull/conversations.bull_lastvoyage_tendersequence_c.loctext -4791734263139433604 v1 Revised
+أتعرفين لماذا نحن هنا؟
+لأن خيالي ضيق.
+لا أرى أبعد من أزقتي الخلفية، ومدينتي، وأصدقائي، وعائلتي.
+والأهم من ذلك، لا أرى حياة من دون أخي.
+إن رحل، أرحل معه.
+...
+والطريف في الأمر...
+أنه رحل منذ زمن طويل.
+لكنني لم أرد أن أعترف بذلك لنفسي.
+كنت متشبثا بشيء من الماضي.
+سمعتي.
+بيتي.
+سيارتي.
+أيا كان.
+كان جميلا ما دام قائما.
+لكنه لا يغير شيئا.
+فمهما قلبت الأمر، سنظل أولاد ماريا من ساوث برود.
+ولن يتغير ذلك أبدا.
+ولا حتى في النهاية.
+
+key: bull/conversations.bull_lastvoyage_tendersequence_d.loctext 4557446828837265460 v1 Revised
+حسنا يا ميكي.
+خذ نفسا عميقا.
+
+key: bull/conversations.bull_lastvoyage_tendersequence_e.loctext -8378072508972945281 v1 Revised
+هيا نرى ما الذي يتحمس له الجميع إلى هذا الحد.
+
+key: bull/conversations.bull_lastvoyage_tendersequence_f.loctext -7520648432107390853 v1 Revised
+سأرسل لك بطاقة بريدية يا صغيرة.
+
+key: bull/conversations.bull_like_pub.loctext -7285331446447971115 v1 Revised
+هذا هو الكلام!
+طعام لذيذ يا كشافة!
+{|Expression_Happy}طعام ((الحانة)) هو الأفضل حين تشتهي شيئا تقضمه.
+{Eat}ميكي هنا متحمس جدا.
+
+key: bull/conversations.bull_like_pub_fallback01.loctext 6011448844760989309 v1 Revised
+ميكي لا يستطيع أبدا أن يرفض طعام ((الحانة)).
+{Eat}سيجد له مكانا دائما.
+
+key: bull/conversations.bull_like_pub_fallback02.loctext -1642932868292025436 v1 Revised
+{Eat|Expression_Happy}رائع، المزيد من طعام ((الحانة)).
+
+key: bull/conversations.bull_readytoleave_accept.loctext -8259605969918744902 v1 Revised
+[Start]حسنا.
+
+key: bull/conversations.bull_readytoleave_question._independenttextbubbleloc 1222015975050142267 v1 Revised
+حسنا يا كشافة.
+
+key: bull/conversations.bull_readytoleave_question.loctext -4105099049272923125 v1 Revised
+علينا أن نتحدث.
+لقد كنت...
+تعرفين كيف كنت مؤخرا.
+[Particles]أتودين الذهاب إلى مكان ما؟
+
+key: bull/conversations.bull_readytoleave_refuse.loctext -7197097162433965720 v1 Revised
+فكري في الأمر.
+
+key: bull/conversations.bull_refuse_crayfish.loctext 4820605003666253028 v1 Revised
+{|Expression_Surprise}ماذا؟
+{|Expression_Surprise}ماذا تظنين نفسك فاعلة يا صغيرة؟
+{|Expression_Surprise}أخي هنا لديه حساسية من قمامة ((جراد البحر)) هذه!
+{|Expression_Unhappy}إياك أن تعطينا هذه القذارة مرة أخرى!
+{|Expression_Unhappy}والآن انصرفي.
+
+key: bull/conversations.bull_refuse_crayfish_fallback01.loctext -4729071387716547218 v1 Revised
+{|Expression_Surprise}ما اللعبة التي تحاولين لعبها؟
+{|Expression_Surprise}ميكي لديه حساسية من ((جراد البحر))!
+{|Expression_Unhappy}أتحاولين اغتيال الملك؟
+
+key: bull/conversations.bull_refuse_crayfish_fallback02.loctext 9151571605215083197 v1 Revised
+{|Expression_Surprise}أبعدي قذارة ((جراد البحر)) هذه عن وجهي!
+{|Expression_Unhappy}التزمي بالأشياء غير القاتلة يا صغيرة!
+
+key: bull/conversations.bull_refuse_simple.loctext 1891510029200815410 v1 Revised
+اسمعي، دعيني أقول لك شيئا.
+{|Expression_Surprise}هذه القذارة ((بسيطة)) أكثر من اللازم!
+{|Expression_Surprise}مكون واحد لعين؟
+{|Expression_Unhappy}من تظنيننا؟
+{|Expression_Unhappy}فلاحين أغبياء؟
+{|Expression_Unhappy}حثالة لعينة؟
+{|Expression_Unhappy}أخي هنا له معايير!
+{|Expression_Unhappy}لن نقبل هذه القذارة.
+
+key: bull/conversations.bull_refuse_simple_fallback01.loctext 5657720050044634444 v1 Revised
+لن أكرر كلامي!
+{|Expression_Surprise}هذه القذارة ((البسيطة)) لا تكفي!
+{|Expression_Unhappy}نحن لا نمزح هنا.
+
+key: bull/conversations.bull_refuse_simple_fallback02.loctext 8019195862053378769 v1 Revised
+دعيني أبسطها لك.
+{|Expression_Unhappy}((بسيط)) يساوي سيئ!
+
+key: bull/conversations.bullconversation-askaboutfrogvalidation.loctext 7613198724812494758 v1 Revised
+إن رأيت عمك، فقولي له إنها كانت وجبة مقبولة.
+رأيت أفضل منها في أيامي.
+{|Expression_Unhappy}ومع ذلك.
+كانت جيدة نوعا ما.
+
+key: bull/conversations.bullconversation-askaboutplayvalidation.loctext 1414357896611402991 v1 Revised
+{|Expression_Idle_Neutral}تعرفين، إنه ليس مسرحا احترافيا.
+{|Expression_Idle_Neutral}لكن، مهلا، ليس سيئا.
+{|Expression_Idle_Neutral}أعجبنا نوعا ما.
+{|Expression_Idle_Neutral}لكنه كان يفتقر بشدة إلى مشاهد الحركة السريعة.
+{|Expression_Idle_Neutral}على الأقل مات أحدهم في النهاية، وهذا شيء.
+
+key: bull/conversations.bullconversation-atshrineintro._independenttextbubbleloc -3747620396078314686 v1 Revised
+هل ترين هذا؟
+
+key: bull/conversations.bullconversation-atshrineintro.loctext 6026705455595093522 v1 Revised
+هذا ما أتحدث عنه.
+{|Expression_Idle_Neutral}الهواء الطلق.
+{|Expression_Idle_Neutral}استنشقيه يا كشافة!
+هذا هو المطلوب.
+...
+هذا يذكرني.
+{|Expression_Surprise}يجب أن تأخذي هذه.
+ميكي يقول إنه لا يريد ما يخصه.
+{|Expression_Headnod}ويمكنك أخذ ما يخصني أيضا.
+لم نعد بحاجة إليها.
+...
+اسمعي.
+{|Expression_Pensive}أظن أن علينا إعادة النظر في دورك داخل منظمتنا.
+{|Expression_Pensive}إن لم يمانع ميكي، سأحتاج منك أن تتولي القيادة في بعض الأمور.
+{|Expression_Pensive}سيكون لك دور أكبر، إن كنت تفهمين قصدي.
+{|Expression_Headnod}سأطلعك على التفاصيل حين نعود إلى القارب.
+اذهبي وقومي بما عليك.
+لقد استحققت ذلك.
+سننتظر هنا.
+
+key: bull/conversations.bullconversation-buildbullbuildingreminder.loctext 4077834031408080636 v1 Revised
+عليك أن تبني بيتنا.
+فقط تأكدي أن لديك ما يكفي من المواد.
+
+key: bull/conversations.bullconversation-buildbullbuildingvalidation._independenttextbubbleloc 5846053274735503319 v1 Revised
+يا للهول!
+
+key: bull/conversations.bullconversation-buildbullbuildingvalidation.loctext -6120749370656202282 v1 Revised
+هذا ما أتحدث عنه!
+أنت جادة فعلا.
+علينا أن نجد لك لقبا يليق بك.
+{|Expression_Pensive}ميكي، ما رأيك؟
+{|Expression_Pensive}...
+{|Expression_Pensive}أليس كذلك؟
+{|Expression_Pensive}...
+{|Expression_Pensive}لا يعجبني هذا.
+{|Expression_Pensive}...
+{|Expression_Pensive}هذا اللقب مأخوذ.
+{|Expression_Pensive}...
+{|Expression_Pensive}الشبح المرعب؟
+{|Expression_Pensive}هذا لا ينفع.
+{|Expression_Headnod}أمهليه دقيقة.
+
+key: bull/conversations.bullconversation-buildcrusherintroduction._independenttextbubbleloc 561748770339613821 v1 Revised
+حسنا!
+
+key: bull/conversations.bullconversation-buildcrusherintroduction.loctext 8831409844111568140 v1 Revised
+{|Expression_Pensive}ماذا ترين هنا؟
+{|Expression_Pensive}...
+{|Expression_Idle_Neutral}لا شيء!
+{|Expression_Idle_Neutral}ليس لديك شيء على هذا القارب.
+{|Expression_Surprise}هذا يصيب ميكي بالغثيان!
+{|Expression_Unhappy}عليك أن تحسني أداءك، أتسمعين؟
+{|Expression_Idle_Neutral}هيا ((نبني)) شيئا يترك أثرا حقيقيا على هذه السفينة.
+{|Expression_Idle_Neutral}+=ما هو؟=+
+{|Expression_Idle_Neutral}فكرة جيدة يا ميكي!
+{|Expression_Idle_Neutral}تحتاجين إلى ((كسارة)).
+{|Expression_Idle_Neutral}عليك أن تسحقي بعض ((الصخور)) حتى تتلاشى.
+{|Expression_Idle_Neutral}أجل.
+{|Expression_Idle_Neutral}لا تقلقي.
+{|Expression_Unhappy}حتى مغفلة مثلك تستطيع فعلها.
+{|Expression_Idle_Neutral}هيا.
+{|Expression_Unhappy}ماذا تنتظرين؟
+
+key: bull/conversations.bullconversation-buildcrusherreminder._commenttext -1216882961936436051 v1 Revised
+مهلا!
+
+key: bull/conversations.bullconversation-buildcrusherreminder.loctext -794175771184619765 v1 Revised
+لا تنسي بناء ((كسارة)).
+
+key: bull/conversations.bullconversation-buildcrusherskipconversation._independenttextbubbleloc 8318091085180545696 v1 Revised
+واو!
+
+key: bull/conversations.bullconversation-buildcrusherskipconversation.loctext -1215673112831114275 v1 Revised
+الكشافة سريعة البديهة.
+
+key: bull/conversations.bullconversation-buildcrushervalidation._independenttextbubbleloc 569419890108599928 v1 Revised
+انظري إليها!
+
+key: bull/conversations.bullconversation-buildcrushervalidation.loctext -3201622709236266566 v1 Revised
+هذا جميل.
+{|Expression_Happy}ميكي يسمع منذ الآن أصوات التحطيم آتية من داخلها.
+{|Expression_Happy}أنا واثق أنها تحفة!
+جربي ((سحق)) شيء ما.
+ستشعرين بالراحة.
+{|Expression_Idle_Neutral}أخرجي بعضا من ذلك الغضب!
+{|Expression_Headnod}...
+{|Expression_Idle_Neutral}ماذا؟
+{|Expression_Unhappy}لن أشرح ذلك.
+{|Expression_Unhappy}الطفل يستطيع فعلها.
+{|Expression_Idle_Neutral}تشغلين الآلة فتسحق كل شيء.
+{|Expression_Idle_Neutral}الأمر سهل جدا!
+{|Expression_Idle_Neutral}إليك بعض ((الصخور)) لتبدئي.
+{|Expression_Idle_Neutral}دعيها تزأر!
+{|Expression_Idle_Neutral}سأنتظر هنا وأستمع إلى صوت السحق!
+
+key: bull/conversations.bullconversation-bullbigmealfoodintro._independenttextbubbleloc 5810637773769544593 v1 Revised
+يا كشافة!
+
+key: bull/conversations.bullconversation-bullbigmealfoodintro.loctext 2978405283288168375 v1 Revised
+عشاء؟
+{|Expression_Headnod}أتول من؟
+أحب الطعام، لذا سأحضر.
+{|Expression_Unhappy}لكنني لن أكلم أحدا هناك.
+ربما تحضرين شيئا مقليا.
+((كورن دوغ)).
+{|Expression_Headnod}دبري الأمر يا كشافة.
+
+key: bull/conversations.bullconversation-bulldecorationsintroduction._independenttextbubbleloc 4148840607521327247 v1 Revised
+يا كشافة!
+
+key: bull/conversations.bullconversation-bulldecorationsintroduction.loctext 7690809420278359380 v1 Revised
+لدينا مهمة أخرى لك.
+{|Expression_Pensive}هذه المرة ستصلحين مشكلة أنت من صنعها.
+{|Expression_Pensive}أعطيتنا بيتا، وهذا لطيف وما إلى ذلك.
+{|Expression_Pensive}لكنه فارغ.
+{|Expression_Unhappy}ليس فيه شيء.
+{|Expression_Unhappy}عليك أن تضفي عليه شيئا من البريق.
+لطالما عاش ميكي حياة مترفة.
+لكنني لا أستطيع أن أخبرك بما يريده.
+{|Expression_Pensive}عليك أن تكتشفي ذلك بنفسك.
+{|Expression_Pensive}لسنا مصممي ديكور.
+نصيحة مني يا كشافة.
+{|Expression_Unhappy}اشتري أي شيء غال وصاخب.
+
+key: bull/conversations.bullconversation-bulldecorationsreminder._commenttext -1984110101949807114 v1 Revised
+يا كشافة!
+
+key: bull/conversations.bullconversation-bulldecorationsreminder.loctext -673775409533649121 v1 Revised
+ميكي يريد زينة لمكاننا الجديد.
+سيكلفك هذا مالا كثيرا.
+
+key: bull/conversations.bullconversation-bullyintroduction._commenttext -2273179728325145428 v1 Revised
+اسمعي يا صغيرة!
+
+key: bull/conversations.bullconversation-bullyintroduction.loctext -5867662079541448380 v1 Revised
+{|Expression_Idle_Neutral}ساعديني هنا.
+{|Expression_Idle_Neutral}ثمة رجل هناك.
+{|Expression_Idle_Neutral}لا تنظري إليه.
+{|Expression_Idle_Neutral}انظري إلي.
+{|Expression_Idle_Neutral}أجل، ذلك الرجل...
+{|Expression_Pensive}إنه يضايقنا.
+{|Expression_Pensive}إنه ينغص علينا حياتنا.
+{|Expression_Pensive}إنه يفسد عمليتنا بأكملها.
+{|Expression_Pensive}لا أستطيع الخوض معك في التفاصيل.
+{|Expression_Surprise}لنقل فقط إنه سيكون رائعا لو أخذ إجازة دائمة.
+{|Expression_Idle_Neutral}تفهمين؟
+{|Expression_Unhappy}أريدك فقط أن... تتولي أمره.
+{|Expression_Unhappy}مفهوم؟
+{|Expression_Idle_Neutral}افعليها بهدوء ولطف.
+{|Expression_Idle_Neutral}قد لا يبدو عليك ذلك، لكنني أراه فيك.
+{|Expression_Unhappy}لديك عينا قاتلة حقيقية، تبا.
+{|Expression_Idle_Neutral}لنر ما تستطيعين فعله!
+
+key: bull/conversations.bullconversation-bullyvalidation._independenttextbubbleloc -6445866554582610968 v1 Revised
+انظري إلى هذا!
+
+key: bull/conversations.bullconversation-bullyvalidation.loctext 2229362302951035847 v1 Revised
+{|Expression_Idle_Neutral}إنه يرتجف من الخوف.
+{|Expression_Idle_Neutral}يا له من جبان!
+{|Expression_Idle_Neutral}لم أستطع الرؤية من هنا.
+{|Expression_Idle_Neutral}ماذا استخدمت؟
+{|Expression_Unhappy}حركة اليوسفية المعكوسة؟
+{|Expression_Unhappy}رقصة الحبل المشدود القديمة؟
+{|Expression_Idle_Neutral}لا يهم.
+{|Expression_Idle_Neutral}يبدو محطما.
+{|Expression_Unhappy}لقد حطمت ذلك الرجل يا صغيرة!
+{|Expression_Unhappy}ولهذا تنالين شرف توصيلنا.
+{|Expression_Unhappy}هيا بنا إلى قاربك.
+
+key: bull/conversations.bullconversation-buybullhousereminder._commenttext -481468152566844382 v1 Revised
+مهلا!
+
+key: bull/conversations.bullconversation-buybullhousereminder.loctext -9111695347662329128 v1 Revised
+ابنيه فحسب.
+وتأكدي أن لديك ما يكفي من المواد.
+
+key: bull/conversations.bullconversation-call.loctext 5418186023286769287 v1 Revised
+أنت، يا هذه!
+
+key: bull/conversations.bullconversation-commentaboutplay01.loctext -4854150259607599775 v1 Revised
+ياهوو!
+
+key: bull/conversations.bullconversation-crusherintroduction._independenttextbubbleloc 5966323194216494891 v1 Revised
+يا كشافة!
+
+key: bull/conversations.bullconversation-crusherintroduction.loctext -5325436448954358087 v1 Revised
+تمشي معنا قليلا.
+
+key: bull/conversations.bullconversation-crushsomethingreminder._commenttext -8523236025841601200 v1 Revised
+تذكري.
+
+key: bull/conversations.bullconversation-crushsomethingreminder.loctext 1161852307549424508 v1 Revised
+((اسحقي)) ((الصخور)) طوال اليوم، كل يوم!
+
+key: bull/conversations.bullconversation-crushsomethingvalidation._independenttextbubbleloc -3732740009733413084 v1 Revised
+يا للروعة!
+
+key: bull/conversations.bullconversation-crushsomethingvalidation.loctext 3251280677687444 v1 Revised
+{|Expression_Idle_Neutral}((سحقت)) تلك الصخرة كأنه لا غد بعد اليوم.
+{|Expression_Idle_Neutral}كدت أسمعها تتوسل طلبا للرحمة!
+{|Expression_Idle_Neutral}كان ذلك مذهلا حقا.
+شعرت بالارتياح.
+لديك موهبة يا كشافة.
+{|Expression_Idle_Neutral}أعرف أنك ستنجزين المهمة التالية.
+{|Expression_Idle_Neutral}اسمعي، ميكي يحتاج إلى بيت.
+{|Expression_Idle_Neutral}ليس أي بيت.
+{|Expression_Blueprint}يحتاج إلى قصر لعين.
+{|Expression_Blueprint}رخام، ومرايا مذهبة، ونخيل داخل البيت.
+{|Expression_Unhappy}كل شيء على أكمل وجه.
+{|Expression_Unhappy}شيء يجعل جيراننا في الوطن يستشيطون غضبا.
+{|Expression_Unhappy}أنجزي الأمر.
+
+key: bull/conversations.bullconversation-decorationsvalidation._independenttextbubbleloc 653923416773166343 v1 Revised
+يا كشافة! تعالي إلى هنا.
+
+key: bull/conversations.bullconversation-decorationsvalidation.loctext 5072319605156701072 v1 Revised
+{|Expression_Happy}ميكي يحبه.
+{|Expression_Happy}هذا تماما على ذوقه.
+لا تخبريه بهذا.
+لكنه كان يريد أن يتفوق على روميو.
+{|Expression_Pensive}لن تعرفيه.
+{|Expression_Pensive}إنه رجل من الساحل الجنوبي.
+{|Expression_Headnod}ذوقه باذخ.
+لديه قصر فظيع.
+وكان يتباهى ببيته في أرجاء المدينة.
+{|Expression_Headnod}ميكي كان يكرهه.
+اسمعي، لقد ركضت هنا وهناك بما يكفي.
+علينا أن نذهب إلى مكان ما.
+نأخذك في نزهة لترتاحي قليلا.
+{|Expression_Headnod}دعيني أسأل ميكي وأفكر في شيء.
+
+key: bull/conversations.bullconversation-fallingstarshard01._independenttextbubbleloc -4286396255581832713 v1 Revised
+أخي لن يفعل هذا!
+
+key: bull/conversations.bullconversation-fallingstarshard01.loctext -1979205293076695707 v1 Revised
+{|Expression_Surprise}من قد يفعل هذا أصلا؟
+خاض أخي معارك كثيرة في أيامه، لكن هذه دموية أكثر من اللازم.
+لست مستعدة لهذا.
+
+key: bull/conversations.bullconversation-fallingstarshard02._independenttextbubbleloc -9037867014476539925 v1 Revised
+يا للهول!
+
+key: bull/conversations.bullconversation-fallingstarshard02.loctext 1575788998130737616 v1 Revised
+لست في مزاج لعلقة ساخنة.
+لنخرج من هنا.
+
+key: bull/conversations.bullconversation-fallingstarsintroduction._independenttextbubbleloc -6015122764630099278 v1 Revised
+يا صغيرة!
+
+key: bull/conversations.bullconversation-fallingstarsintroduction.loctext -3162534142502655401 v1 Revised
+{|Expression_Idle_Neutral}عليك أن ترينا معدنك الحقيقي.
+{|Expression_Idle_Neutral}عليك أن...
+{|Expression_Idle_Neutral}هممم...
+{Expression_Excited|Expression_Surprise}عليك أن تقاتلي بعض ((أشعة النجم النابض)).
+{Expression_Excited|Expression_Surprise}أجل!
+{|Expression_Idle_Neutral}فكرة جيدة يا ميكي!
+{|Expression_Idle_Neutral}إنه يريد أن يراك في قتال.
+{|Expression_Idle_Neutral}لا بد أن بعضها في الجوار.
+{|Expression_Idle_Neutral}دبري الأمر.
+
+key: bull/conversations.bullconversation-fallingstarsreminder._commenttext -5336398539921818990 v1 Revised
+يا صغيرة!
+
+key: bull/conversations.bullconversation-fallingstarsreminder.loctext -8843272242408749073 v1 Revised
+لا بد أن أشعة النجم النابض تجوب البحار.
+اذهبي وألقي نظرة.
+
+key: bull/conversations.bullconversation-fancyfoodintro._independenttextbubbleloc -8884596048605604716 v1 Revised
+هنا يا كشافة.
+
+key: bull/conversations.bullconversation-fancyfoodintro.loctext -2600630961418221713 v1 Revised
+{|Expression_Headnod}أنا وأخي أناس عمليون.
+نطلب شيئا فتحضرينه.
+ببساطة.
+لكن هناك شيئا لا ينبغي أن نطلبه أصلا.
+{|Expression_Pensive}أتعرفين ما هو؟
+{|Expression_Unhappy}الطعام.
+{|Expression_Unhappy}الناس يأكلون.
+عادة ثلاث مرات في اليوم تقريبا.
+لا نستطيع مغادرة هذا القارب والذهاب إلى محل الأطعمة.
+قد يبدو أنني غاضب الآن.
+{|Expression_Unhappy}هذا لأنني غاضب فعلا.
+{|Expression_Unhappy}لا تطعمينني، حسنا، لا بأس.
+لكن أخي...
+فهذا غير مقبول يا كشافة.
+{|Expression_Headnod}اذهبي فقط وأحضري لنا ((لفافة الكركند)) اللعينة.
+
+key: bull/conversations.bullconversation-fancyfoodreminder._commenttext -3021065635289966431 v1 Revised
+هممم...
+
+key: bull/conversations.bullconversation-fancyfoodreminder.loctext -7566622940284128287 v1 Revised
+ما زلت أفكر في ((لفافة الكركند)) تلك.
+اذهبي وأحضري بعضها!
+
+key: bull/conversations.bullconversation-fancyfoodvalidation._independenttextbubbleloc -5748863695690360873 v1 Revised
+حسنا!
+
+key: bull/conversations.bullconversation-fancyfoodvalidation.loctext -7815505007214877160 v1 Revised
+حسنا، لم تستعجلي على الإطلاق.
+{|Expression_Surprise}مهلا... ما هذا؟
+{|Expression_Surprise}هناك ((سمك)) في ((لفافة الكركند)).
+{|Expression_Unhappy}ميكي لا يستطيع أكل هذا.
+{|Expression_Unhappy}لديه حساسية!
+{|Expression_Unhappy}قد نكون نتضور جوعا، لكننا لن نأكل هذا.
+ميكي لن يأكل شيئا قد يقتله يا كشافة.
+إنه يريد شيئا تقليديا أكثر.
+لا شيء من تلك القمامة الفاخرة.
+أتعرفين؟
+كان هناك مطعم في وودبريدج.
+كان لديهم شعار مذهل.
+ماذا كان؟
+لا يهم.
+{|Expression_Pensive}كان لديهم أفضل ((دجاج مقلي)) على الإطلاق.
+{|Expression_Pensive}إذن...
+{|Expression_Headnod}أحضري له بعض ((الدجاج المقلي)).
+لا تقفي منتظرة.
+هيا.
+
+key: bull/conversations.bullconversationfavouritefoodhint._independenttextbubbleloc 672257025238308760 v1 Revised
+يا كشافة!
+
+key: bull/conversations.bullconversationfavouritefoodhint.loctext 1036976607621750289 v1 Revised
+اسمعي، سأطلعك على سر.
+{|Expression_Unhappy}إن أبقيت فمك مغلقا، فستكونين بخير.
+{|Expression_Unhappy}أكنت تعرفين أن للثوم خصائص "سرية"؟
+{|Expression_Unhappy}أجل، أعرف.
+{|Expression_Unhappy}يبدو الأمر بعيد الاحتمال، لكنه صحيح.
+{|Expression_Unhappy}أمي كانت تأكل الثوم كل يوم، ولم تمرض قط.
+{|Expression_Unhappy}لهذا كان طعامي ((المفضل)) دائما ((خبز الثوم)).
+{|Expression_Unhappy}أبقى جسدي في أفضل حال.
+{|Expression_Unhappy}والآن... خذي هذه النصيحة معك إلى قبرك!
+
+key: bull/conversations.bullconversation-findexocetreminder.loctext -7507364964212172235 v1 Revised
+لا بد أن في عرض البحر عراكا أصيلا كما في الأيام الخوالي.
+اخرجي وابحثي لنا عن قتال.
+
+key: bull/conversations.bullconversation-findobjectvalidation._independenttextbubbleloc 3151377528435853724 v1 Revised
+يا للإثارة!
+
+key: bull/conversations.bullconversation-findobjectvalidation.loctext 3177471585551118463 v1 Revised
+هل رأيت ذلك يا ميكي؟
+{|Expression_Surprise}لقد سحقتهم هناك سحقا.
+...
+أتعرفين؟
+لقد وجد لك أخيرا لقبا جيدا.
+{|Expression_Surprise}إذن، ستحصلين على ترقية.
+{|Expression_Happy}ستنتقلين من "صغيرة" إلى "كشافة".
+{|Expression_Happy}هل يعجبك؟
+{|Expression_Happy}بالطبع يعجبك.
+من لا يحب لقب الكشافة؟
+لا أحد، هذا هو الجواب!
+{|Expression_Unhappy}لكن هذا لا يعني أنك تستطيعين التكاسل.
+{|Expression_Unhappy}ما زلت تحتنا في سلم الحياة.
+{|Expression_Unhappy}والآن انصرفي.
+لدينا أمور نقوم بها!
+
+key: bull/conversations.bullconversation-gathermoresheepreminder._commenttext 171598361663596276 v1 Revised
+صحيح.
+
+key: bull/conversations.bullconversation-homyfoodreminder._commenttext 8214582715854117465 v1 Revised
+حسنا...
+
+key: bull/conversations.bullconversation-homyfoodreminder.loctext -3556668738491282574 v1 Revised
+ذلك الطبق الأخير كان قمامة.
+إن كنت ستعطينني شيئا، فاجعليه مميزا.
+نحتاج إلى بعض ((الدجاج المقلي)).
+
+key: bull/conversations.bullconversation-homyfoodvalidation._independenttextbubbleloc -9053989506927051704 v1 Revised
+حسنا!
+
+key: bull/conversations.bullconversation-homyfoodvalidation.loctext -6246472488278891158 v1 Revised
+هكذا يكون الكلام.
+{|Expression_Happy}طعمه تماما مثل طعم ذلك المطعم.
+{|Expression_Happy}ما كان اسمه؟
+ميكي لا يعرف أيضا.
+ومع ذلك، أشبعني كما ينبغي.
+هذا عمل الكشافة: أن تستكشف الطعام الجيد.
+{|Expression_Headnod}واصلي إحضاره!
+وآمل ألا نضطر إلى الطلب في المرة القادمة.
+
+key: bull/conversations.bullconversationhungry01.loctext -1777919404848302759 v1 Revised
+أخي يسأل متى سنحصل على طعامنا أخيرا.
+
+key: bull/conversations.bullconversationhungry02.loctext 5293018569885415347 v1 Revised
+ما هذا الذي أسمعه عن مطبخ على متن القارب؟
+
+key: bull/conversations.bullconversationhungry03.loctext -7216909162745242796 v1 Revised
+أنا لا أتسول الطعام.
+تذكري ذلك فحسب.
+
+key: bull/conversations.bullconversationhungrymaster._commenttext -5331023311818397927 v1 Revised
+يا صغيرة!
+
+key: bull/conversations.bullconversationhungrymaster._independenttextbubbleloc 7917296279102105113 v1 Revised
+ألا يمكننا طلب طعام جاهز؟
+
+key: bull/conversations.bullconversationhungrymaster-01._commenttext 2764337180425566504 v1 Revised
+يا صغيرة!
+
+key: bull/conversations.bullconversation-impossiblefruitreminder._commenttext 796535401662452991 v1 Revised
+مجددا...
+
+key: bull/conversations.bullconversation-impossiblefruitreminder.loctext -7759885881765202879 v1 Revised
+لقد أفسدت الأمر حقا.
+إنه ((الخوخ)).
+فهمت؟
+
+key: bull/conversations.bullconversation-impossiblevalidation._independenttextbubbleloc -7747863207941291945 v1 Revised
+يا كشافة!
+
+key: bull/conversations.bullconversation-impossiblevalidation.loctext -1455065912285412036 v1 Revised
+{|Expression_Surprise}ما مشكلتك؟
+{|Expression_Surprise}لقد أفسدت العملية بأكملها!
+{|Expression_Pensive}المشتري دقيق جدا بشأن بضاعته.
+{|Expression_Pensive}ما حاجتي إلى ((الجزر)) أو ((الخوخ))؟
+{|Expression_Pensive}أنت +=أسوأ=+ شريكة عملت معها في حياتي.
+{|Expression_Idle_Neutral}لا تستطيعين حتى تنفيذ طلب بسيط كما يجب!
+{|Expression_Idle_Neutral}أخي ما كان ليخطئ هكذا أبدا!
+{|Expression_Idle_Neutral}لا أظن أن هذا سينجح.
+{|Expression_Idle_Neutral}لنذهب.
+{|Expression_Idle_Neutral}لم تكوني مستعدة لتحمل المسؤولية.
+{|Expression_Idle_Neutral}ما كان يجب أن أثق بك.
+{|Expression_Idle_Neutral}آه، تبا.
+{|Expression_Idle_Neutral}اسمعي، لنذهب.
+{|Expression_Idle_Neutral}أعرف مكانا.
+{|Expression_Empathy}...
+{|Expression_Empathy}اسمه ((الباب الأبدي)).
+{|Expression_Empathy}علينا أن نذهب الآن.
+
+key: bull/conversations.bullconversation-impossibleveggiereminder._commenttext 1799082928240837360 v1 Revised
+عليك أن تنجزي هذا.
+
+key: bull/conversations.bullconversation-impossibleveggiereminder.loctext -57773554238554208 v1 Revised
+عليك أن تتداركي أمرك.
+نحتاج إلى ذلك ((الجزر)).
+
+key: bull/conversations.bullconversation-impossibleveggievalidation._independenttextbubbleloc 8107252890842485579 v1 Revised
+ما هذا!؟
+
+key: bull/conversations.bullconversation-impossibleveggievalidation.loctext -6964030459494368548 v1 Revised
+{|Expression_Surprise}بالله عليك، المهمة لم تكن من أجل ((الجزر))!
+{|Expression_Surprise}كانت من أجل ((الخوخ))!
+{|Expression_Unhappy}من يريد ((الجزر)) الغبي؟
+{|Expression_Unhappy}وكأنني سأستخدم ((الجزر)) في هذه المهمة.
+{|Expression_Unhappy}هذا غباء.
+{|Expression_Surprise}عليك أن تصلحي هذا الخطأ.
+{|Expression_Surprise}بسرعة.
+هذه المهمة تعتمد على ((الخوخ)).
+{|Expression_Headnod}الكثير منه.
+{|Expression_Headnod}اذهبي الآن.
+
+key: bull/conversations.bullconversation-invitebullintroduction.loctext -4741375456592625302 v1 Revised
+ماذا؟
+{|Expression_Unhappy}لا، شكرا.
+{|Expression_Unhappy_to_Idle}حسنا، سنرى إن كان لدينا وقت.
+
+key: bull/conversations.bullconversation-islandnarrative_c2_default.loctext -7241100800172860441 v1 Revised
+ربما علينا أن نحاول التسلق عبر النوافذ؟
+
+key: bull/conversations.bullconversation-islandnarrative_c2_main._commenttext 1384772893475529827 v1 Revised
+يا كشافة!
+
+key: bull/conversations.bullconversation-islandnarrative_c2_main.loctext -6945400817785003751 v1 Revised
+{|Expression_Unhappy}أجل، الباب مقفل.
+{|Expression_Unhappy}جربنا من قبل.
+{|Expression_Unhappy}حتى الضخم لم يستطع تحطيمه.
+من يسكن هنا يحرس بيته جيدا.
+لا بد أنه غارق في المال.
+وهذا يعني...
+{|Expression_Unhappy}أن في الداخل شيئا يستحق السرقة.
+{|Expression_Unhappy}لهذا لا أقفل بابي الأمامي أبدا.
+{|Expression_Unhappy}هكذا يعرف الناس أنه ليس لدي ما يستحق الأخذ.
+{|Expression_Unhappy}وهذا ليس صحيحا، لكنها كلها ألاعيب ذهنية.
+{|Expression_Unhappy}تستطيع الدخول، لكن... ستدخل عالما من الألم.
+{|Expression_Unhappy}لست أنا من يضع القواعد يا كشافة!
+{|Expression_Unhappy}هكذا هي الحياة هنا.
+
+key: bull/conversations.bullconversation-islandnarrative_c6_default.loctext 126342961810074425 v1 Revised
+اغربي عن وجهي!
+
+key: bull/conversations.bullconversation-islandnarrative_c6_main._commenttext -5546483455647776695 v1 Revised
+يا كشافة!
+
+key: bull/conversations.bullconversation-islandnarrative_c6_main.loctext 907709450940317625 v1 Revised
+حسنا.
+عدنا إلى حيث بدأنا يا كشافة.
+أصغي جيدا!
+من المفترض أن تصل إلى هذا المكان شحنة كبيرة الليلة.
+علينا فقط أن ندخل المستودع وننتظر.
+أما دورك...
+فأحتاجك فقط لتشتتي انتباه الحراس.
+سأقطع القضبان، ثم يتولى الضخم هنا التخلص من الحراس.
+سيكون الأمر بسيطا.
+سنأخذ زيهم ونكمل جولة دوريتهم لنندمج بينهم.
+مفهوم؟
+...
+مهلا؟
++=لا تريدين فعلها؟=+
+لقد فقدت حدتك يا كشافة.
+قد أضطر إلى تخفيض رتبتك!
+...
+حين التقيتك، كانت لديك عينا قاتلة.
+حمراوان من غضب صادق.
+كان ذلك جميلا.
+والآن لا تستطيعين حتى مراوغة بضعة حراس.
+تبا.
+أظن أننا سنقوم بالعمل الشاق بأنفسنا.
+هذا ما نبرع فيه... تلويث أيدينا.
+انصرفي إذن.
+الأمور على وشك أن تصبح فوضوية.
+
+key: bull/conversations.bullconversation-madwhensheepeatsfieldvalidation._independenttextbubbleloc 8530494516965996511 v1 Revised
+يا للوقاحة!
+
+key: bull/conversations.bullconversation-madwhensheepeatsfieldvalidation.loctext 4096544497639070889 v1 Revised
+{|Expression_Surprise}((حقلك)) يتعرض للدمار.
+{|Expression_Surprise}تحتاجين إلى ((حظيرة الأغنام)) وعليك أن ((تطعميها))!
+{|Expression_Pensive}الجميع يعرف ذلك.
+هذه ((الخراف)) الغبية ستأكل محاصيلك دائما.
+سخافة!
+
+key: bull/conversations.bullconversation-madwhensheepeatsgardenvalidation._independenttextbubbleloc 2596373045543890330 v1 Revised
+يا للوقاحة!
+
+key: bull/conversations.bullconversation-madwhensheepeatsgardenvalidation.loctext 4571920424445369380 v1 Revised
+{|Expression_Surprise}((حديقتك)) تتعرض للخراب.
+{|Expression_Surprise}هل خطر ببالك أصلا أن تضيفي ((حظيرة الأغنام)) إلى القارب؟
+{|Expression_Pensive}هذه ((الخراف)) اللعينة ستظل تأكل محاصيلك.
+{|Expression_Pensive}يا صغيرة، إنها تحتاج فقط إلى مكان تتسكع فيه.
+ثم إن عليك أن ((تطعميها)).
+والسبب... أن ((الخراف)) غبية جدا.
+أنجزي الأمر!
+
+key: bull/conversations.bullconversation-movingobjects01._independenttextbubbleloc 1489468285019132739 v1 Revised
+حسنا.
+
+key: bull/conversations.bullconversation-movingobjects01.loctext 706187674310614223 v1 Revised
+[CancelTimer]أنت قادرة على هذا.
+نحن نعتمد عليك هنا.
+أرينا ما لديك.
+مستعدة؟
+
+key: bull/conversations.bullconversation-movingobjectsobligated._independenttextbubbleloc -4355250310809823324 v1 Revised
+هيا بنا!
+
+key: bull/conversations.bullconversation-movingobjectsobligated.loctext -6760524190049073162 v1 Revised
+[CancelTimer]هل أنت مستعدة لقتال حقيقي؟
+
+سيأتون من كل الاتجاهات.
+
+لذا، ركزي جيدا.
+
+لا تجبني.
+
+انقضي عليهم فحسب!
+
+لا تكوني جبانة.
+
+key: bull/conversations.bullconversation-movingobjecttutorialno._independenttextbubbleloc -3761449101938424528 v1 Revised
+ستيلا! بسرعة، تعالي إلى هنا!
+
+key: bull/conversations.bullconversation-movingobjecttutorialno.loctext 441415296718519702 v1 Revised
+ما الخطب...
+
+key: bull/conversations.bullconversation-movingobjecttutorialyes._independenttextbubbleloc 3297522024221423837 v1 Revised
+ستيلا! بسرعة، تعالي إلى هنا!
+
+key: bull/conversations.bullconversation-movingobjecttutorialyes.loctext -3266926390878885812 v1 Revised
+هيا بنا.
+انظر إلى هذا يا ميكي!
+
+key: bull/conversations.bullconversation-narrativemoment_three_2introduction._commenttext 8172962009822877066 v1 Revised
+هممم...
+
+key: bull/conversations.bullconversation-narrativemoment_three_2introduction.loctext 7579360787581256860 v1 Revised
+{|Expression_Idle_Neutral}حين تفكرين في المستشفيات، تفكرين في الأصوات.
+{|Expression_Idle_Neutral}طنين الأجهزة.
+{|Expression_Idle_Neutral}بيب... بيب... بيب...
+{|Expression_Idle_Neutral}ورغم كل تلك الأجهزة الموصولة به، كانت غرفة أخي صامتة.
+{|Expression_Idle_Neutral}وكانت هناك أزهار.
+{|Expression_Idle_Neutral}من الشباب، ومن عائلتنا، ومن عائلتنا الجديدة.
+{|Expression_Empathy}كان الأمر أشبه بمأتم.
+{|Expression_Empathy}تبا، كان يبدو مأتما فعلا.
+{|Expression_Empathy}كانت أمي هناك +=كل يوم وكل=+ ليلة.
+{|Expression_Idle_Neutral}أنهكها التعب حتى طلب منها الأطباء أن تعود إلى البيت ليلا.
+{|Expression_Idle_Neutral}حاولت أن أقول لها: "يا أمي، أنت متعبة. عودي إلى البيت!"
+{|Expression_Idle_Neutral}لم أستطع أن أزحزحها.
+{|Expression_Idle_Neutral}احتاج الأمر إلى الطبيب ليأذن لها بمغادرة المستشفى.
+{|Expression_Idle_Neutral}أتعرفين يا صغيرة؟
+{|Expression_Idle_Neutral}أظن أن ما قتلني حقا هو أنني لم أعد أسمع ضحكته.
+{|Expression_Idle_Neutral}أكثر من فوهة مسدس في فمي.
+{|Expression_Idle_Neutral}كنت الوحيد القادر على تهدئته، تبا.
+{|Expression_Idle_Neutral}وجعله يحتكم إلى العقل.
+{|Expression_Empathy}حتى حين يصير وجهه أحمر كالطماطم المغلية.
+{|Expression_Empathy}والآن لم أعد أستطيع حتى فعل ذلك.
+
+key: bull/conversations.bullconversation-narrativemoment_threeintroduction._commenttext 1739391722959213179 v1 Revised
+ميكي...
+
+key: bull/conversations.bullconversation-narrativemoment_threeintroduction.loctext 172345044638443696 v1 Revised
+{|Expression_Idle_Neutral}ميكي لم يكن ليسقطه أحد.
+{|Expression_Idle_Neutral}كان لا يمس.
+{|Expression_Idle_Neutral}لم يستطع أحد أن ينال منه.
+{|Expression_Idle_Neutral}وفي ليلة ما، ركب سيارته فحسب.
+{|Expression_Idle_Neutral}ربما كان قد أفرط في الشرب قليلا.
+{|Expression_Idle_Neutral}وقاد تلك السيارة من فوق الجسر العلوي.
+{|Expression_Idle_Neutral}مباشرة إلى البحيرة.
+{|Expression_Idle_Neutral}لم يستيقظ.
+{|Expression_Idle_Neutral}انتهى به المطاف في سرير المستشفى ستة أشهر.
+{|Expression_Idle_Neutral}بلا حراك.
+{|Expression_Idle_Neutral}ومع ذلك كان لا يزال هو نفسه.
+{|Expression_Idle_Neutral}صامتا، لكنه خطير.
+{|Expression_Idle_Neutral}كنت لا تزالين ترين الغضب في وجهه.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}لم يكن يريد أن يبقى في ذلك السرير.
+{|Expression_Idle_Neutral}على الأقل ليس كل تلك المدة.
+
+key: bull/conversations.bullconversation-narrativemoment_two_2introduction._commenttext 3989495766521549180 v1 Revised
+كان هناك شيء واحد.
+
+key: bull/conversations.bullconversation-narrativemoment_two_2introduction.loctext -5567255481767045708 v1 Revised
+{|Expression_Idle_Neutral}أراه بوضوح شديد.
+{|Expression_Idle_Neutral}كان ميكي فتى.
+{|Expression_Idle_Neutral}يافعا.
+{|Expression_Idle_Neutral}يافعا جدا.
+{|Expression_Idle_Neutral}يظهر حقير من العدم ويضربني بمضرب بيسبول.
+{|Expression_Idle_Neutral}لم أر ذلك القذر حتى.
+{|Expression_Idle_Neutral}يرتخي جسدي ويسقط على الأرض.
+{|Expression_Idle_Neutral}يحمر وجه ميكي.
+{|Expression_Idle_Neutral}كحبة طماطم.
+{|Expression_Idle_Neutral}يمسك الرجل، الذي كان لا يزال يضربني بالمضرب بالمناسبة.
+{|Expression_Idle_Neutral}ويقذف ذلك الوغد على جانب سيارة.
+{|Expression_Idle_Neutral}تتحطم النوافذ.
+{|Expression_Idle_Neutral}والزجاج يغطي ذلك الرجل.
+{|Expression_Idle_Neutral}يصرخ مرارا: "إنه في عيني، إنه في عيني!"
+{|Expression_Idle_Neutral}الدم يسيل من عينيه، وميكي... كان يضحك فحسب.
+{|Expression_Idle_Neutral}يا لها من ضحكة!
+{|Expression_Idle_Neutral}كانت تلك الضحكة قادرة على أن تهدهدني حتى أنام.
+
+key: bull/conversations.bullconversation-narrativemoment_twointroduction._commenttext 8497799369752482718 v1 Revised
+كانت أياما جامحة.
+
+key: bull/conversations.bullconversation-narrativemoment_twointroduction.loctext 7295483152040433754 v1 Revised
+{|Expression_Idle_Neutral}قضينا وقتا رائعا.
+{|Expression_Idle_Neutral}ميكي يجني الكثير من المال.
+{|Expression_Idle_Neutral}+=المال=+.
+{|Expression_Idle_Neutral}لم يكن هناك شيء لا نستطيع شراءه.
+{|Expression_Idle_Neutral}لم تر أمنا من قبل مالا بهذه الكثرة.
+{|Expression_Idle_Neutral}كانت سيدة عظيمة.
+{|Expression_Idle_Neutral}متمسكة بعاداتها القديمة.
+{|Expression_Idle_Neutral}كانت تعرف أن ميكي يعرض نفسه للخطر.
+{|Expression_Idle_Neutral}لكنها لم تقل شيئا، فثمن البيت كان قد دفع مرتين.
+
+key: bull/conversations.bullconversation-narrativemoment-oneintroduction._commenttext 2285535226987572944 v1 Revised
+اسمعي يا صغيرة!
+
+key: bull/conversations.bullconversation-narrativemoment-oneintroduction.loctext 5458176239976375182 v1 Revised
+{|Expression_Idle_Neutral}إعطاؤك الأوامر يذكرني بالأيام التي كنت أتلقى فيها الأوامر.
+{|Expression_Idle_Neutral}أعرف... أنا!
+{|Expression_Idle_Neutral}صدقي أو لا تصدقي.
+{|Expression_Idle_Neutral}يذكرني بعملي الأخير.
+{|Expression_Idle_Neutral}أخي لا يحب أن أذكره كثيرا.
+{|Expression_Idle_Neutral}كنا الذراع الضاربة للسيد كارمينو.
+{|Expression_Idle_Neutral}أي أوامر، كنا ننفذها.
+{|Expression_Idle_Neutral}لم يكن أي طلب أصغر من أن نقوم به.
+{|Expression_Idle_Neutral}وكنا فعالين.
+{|Expression_Idle_Neutral}كنا ننجز المهمة دائما.
+{|Expression_Idle_Neutral}لم يكن أحد يستطيع إيقافنا.
+{|Expression_Idle_Neutral}ولا حتى المباحث الفدرالية.
+{|Expression_Idle_Neutral}إن أحسنت اللعب بأوراقك، فقد تصلين إلى مستوانا قريبا.
+
+key: bull/conversations.bullconversation-sleepingoutside.loctext 2657978485675529039 v1 Revised
+ماذا؟ أحاول أن أغفو قليلا في الخارج وأفشل.
+
+key: bull/conversations.bullconversationstarving01.loctext 8981184262909215657 v1 Revised
+أخي يموت جوعا هنا.
+نحتاج إلى طعام.
+كان الموعد قبل 30 دقيقة.
+
+key: bull/conversations.bullconversationstarving02.loctext -1428902702765879081 v1 Revised
+طعام في بطني!
+الآن!
+
+key: bull/conversations.bullconversationstarving03.loctext 323824958185683736 v1 Revised
+ماذا تفعلين طوال اليوم؟
+هذه العملية تحتاج إلى طاه متفرغ.
+
+key: bull/conversations.bullconversationstarvingmaster-01._commenttext 8790119841912085169 v1 Revised
+يا صغيرة!
+
+key: bull/conversations.bullconversationstarvingmaster-02._commenttext 2083238212163996789 v1 Revised
+يا كشافة!
+
+key: bull/conversations.bullconversation-talktobullabouttinyowlintroduction.loctext 5848257921624633093 v1 Revised
+{|Expression_Pensive}ماذا؟ بيف العجوز؟ من وراء ظهرها؟ لا.
+{|Expression_Pensive}لا نقول شيئا عن أحد أبدا.
+لسنا من النوع الذي يشي بالآخرين.
+قاعدة ذهبية: يجب أن تعاملي من هم أكبر منك باحترام.
+العائلة هي كل شيء.
+
+key: bull/conversations.bullconversation-toastreminder.loctext 5278489769772679867 v1 Revised
+نحن جائعون.
+هيا بنا.
+
+key: bull/conversations.bullconversation-unclegonereminder.loctext -898182326107866659 v1 Revised
+إن رأيت عمك، فقولي له إنها كانت وجبة مقبولة.
+{|Expression_Unhappy}رأيت أفضل منها في أيامي.
+{|Expression_Unhappy}ومع ذلك.
+{|Expression_Unhappy}كانت جيدة نوعا ما.
+
+key: bull/conversations.bullconversation-vacationintro._independenttextbubbleloc -1747768922881092034 v1 Revised
+ميكي خطرت له فكرة.
+
+key: bull/conversations.bullconversation-vacationintro.loctext 679258186895622728 v1 Revised
+يبدو أن هناك مكانا اسمه ((قمم الضباب الرمادي)).
+لا ينبغي أن يكون بعيدا عن هنا.
+{|Expression_Pensive}ميكي يظن أنك...
+{|Expression_Pensive}حسنا...
+{|Expression_Happy}كلانا يظن أنك تقومين بعمل لا بأس به.
+اسمعي.
+لقد طلبنا منك الكثير.
+...
+اعتبري هذا هدية منا.
+{|Expression_Happy}رحلة تخييم صغيرة مكافأة على جهودك.
+وتقديرا لكتمانك في شؤوننا.
+لم نذهب للتخييم من قبل في الواقع.
+{|Expression_Headnod}لكننا سنفعلها هدية لك.
+هيا نتفرج على بعض الصخور والأشجار وما شابه من هراء.
+
+key: bull/conversations.bullconversation-vacationreminder.loctext -4798269286650160211 v1 Revised
+أريد أن أرى هذا المكان.
+عليك أن تأخذينا إلى هناك.
+
+key: bull/conversations.bullconversation-vacationvalidation._independenttextbubbleloc 1758284048889321723 v1 Revised
+يا كشافة.
+
+key: bull/conversations.bullconversation-vacationvalidation.loctext 6553137417255502132 v1 Revised
+كما كنت أقول...
+{|Expression_Headnod}عليك أن ترتقي في منظمتنا.
+{|Expression_Pensive}إن كان لهذه العملية أن تصمد، فعلينا أن ننفذ ضربة كبيرة.
+{|Expression_Pensive}غنيمة كبرى.
+{|Expression_Pensive}أخطط لهذه المهمة مع أخي منذ مدة.
+{|Expression_Pensive}لكنه لا يريد تنفيذها الآن.
+{|Expression_Headnod}أحتاج إليك لتتدخلي وتساعدي.
+إذن اسمعي، هذه هي الخطة.
+{|Expression_Surprise}أريدك أن تجمعي مخزونا من ((الجزر)).
+{|Expression_Surprise}أجل، هذا صحيح.
+لقد سمعتني!
+{|Expression_Pensive}((الجزر)).
+{|Expression_Pensive}لا أتحدث عن بضع حبات.
+{|Expression_Pensive}أتحدث عن كمية لعينة هائلة من ((الجزر)).
+{|Expression_Pensive}هذا ما نحتاجه لهذه المهمة.
+{|Expression_Pensive}وإن لم يكن هذا منطقيا بالنسبة إليك، فهذه مشكلتك.
+لست بحاجة إلى معرفة كل شيء.
+لهذا أنا من يصدر الأوامر.
+
+key: bull/conversations.bullconversation-visith2reminder._commenttext 5427393585300000832 v1 Revised
+هنا!
+
+key: bull/conversations.bullconversation-visith2reminder.loctext -7209384974107023332 v1 Revised
+هيا نقضي تلك الإجازة في ((قمم الضباب الرمادي)).
+
+key: bull/conversations.bullconversation-welcome.loctext -8090788530038718017 v1 Revised
+إلام تنظرين؟
+
+key: bull/conversations.bullconversation-welcomebullreminder01.loctext -3436758514214804089 v1 Revised
+هيا، لا داعي للانتظار بلا طائل.
+
+key: bull/conversations.bullconversation-welcomebullreminder02.loctext 8261570725537121247 v1 Revised
+لنخرج من هنا.
+
+key: bull/conversations.bullconversation-welcomeend.loctext 6081783452287317371 v1 Revised
+{|Expression_Surprise}آه، صحيح...
+{|Expression_Surprise}لا تنظري إليه.
+{|Expression_Idle_Neutral}أنا من يتكلم.
+{|Expression_Idle_Neutral}أخي ميكي من النوع الصامت.
+{|Expression_Idle_Neutral}إن كان لديك سؤال، فعليك أن تمري عبري.
+{|Expression_Idle_Neutral}كابيشي؟
+{|Expression_Idle_Neutral}جيد.
+{|Expression_Idle_Neutral}أحسنت صنعا في إرهاب ذلك الأحمق.
+{|Expression_Idle_Neutral}أمر سهل.
+{|Expression_Idle_Neutral}أخي لا يظن أن لديك ما يلزم لإدارة هذا القارب.
+{|Expression_Idle_Neutral}قد نأخذه منك ببساطة.
+{|Expression_Idle_Neutral}أجل!
+{|Expression_Idle_Neutral}فكري في ذلك جيدا!
+{|Expression_Idle_Neutral}أراك لاحقا.
+
+key: bull/conversations.bullconversation-welcomenewspirit01.loctext -7297124971373110202 v1 Revised
+مزدحم أكثر من اللازم.
+
+key: bull/conversations.bullconversation-welcomenewspirit02.loctext -1063352632704506993 v1 Revised
+كفى.
+
+key: bull/conversations.bullfoodaccept.loctext 7230005099542129065 v1 Revised
+{Eat}طعام مجاني. أخيرا.
+
+key: bull/conversations.bullfoodsame.loctext 5619562796648821050 v1 Revised
+لا أريد أن آكل الشيء نفسه مرتين.
+
+key: bull/conversations.bull-givepulsarore.loctext -17115862790896108 v1 Revised
+فكرت أن أساعدك خلال هجوم أشعة النجم النابض تلك.
+بدا أنك بحاجة إلى المساعدة!
+إليك بعض ((خام النجم النابض)).
+اجتهدي أكثر في المرة القادمة.
+
+key: bull/conversations.bull-gossipmean1._commenttext -4879200521278683152 v1 Revised
+تحركي أيتها الغبية!
+
+key: bull/conversations.bullhug.loctext -1855132420791970892 v1 Revised
+حسنا، حسنا. لا تخبري أحدا.
+
+key: bull/conversations.bullhugrefuse01.loctext -1739253751534073860 v1 Revised
+{|Expression_Idle_Neutral}لا.
+
+key: bull/conversations.bullhugrefuse02.loctext 6338958266029697875 v1 Revised
+{|Expression_Idle_Neutral}الضخم في غنى عن ذلك.
+
+key: bull/conversations.bullhugrefuse03.loctext -5908752387772392696 v1 Revised
+{|Expression_Idle_Neutral}أليس لديك ما هو أهم لتفعليه؟
+
+key: bull/conversations.bull-letsheepout._commenttext 6034595222213810369 v1 Revised
+ها هي الخراف قادمة!
+
+key: bull/conversations.bull-letsheepout.loctext -2806378472839010143 v1 Revised
+شعرت بالإهمال، فأطلقت ((خرافك)).
+ربما يلفت هذا انتباهك.
+
+key: bull/conversations.bull-verysadconversation.loctext -2250605063543681066 v1 Revised
+{Expression_Sad}أنا محبط إلى حد لا أقدر معه على فعل أي شيء.
+
+key: bull/conversations.deerfoodsamefood.loctext -1924801387915014352 v1 Revised
+أرجوك... لا أستطيع أكل الشيء نفسه مرتين.
+لا أكره نفسي إلى هذا الحد.
+
+key: bull/conversations.dogconversation-fallingstarstutorialno._independenttextbubbleloc 7982857135678145360 v1 Revised
+ستيلا! بسرعة، تعالي إلى هنا!
+
+key: bull/conversations.dogconversation-fallingstarstutorialno.loctext 7648127127242675011 v1 Revised
+هذا مخيب للآمال.
+
+key: bull/conversations.dogconversation-fallingstarstutorialyes._independenttextbubbleloc -9134010576960540442 v1 Revised
+ستيلا! بسرعة، تعالي إلى هنا!
+
+key: bull/conversations.dogconversation-fallingstarstutorialyes.loctext 5124199938119542012 v1 Revised
+ممتاز.
+
+key: bull/conversations.foodaccept_dislike.loctext -1199865578719123770 v1 Revised
+{Eat}طعمه مقرف.
+
+key: bull/conversations.foodaccept_like.loctext 6306313434567878060 v1 Revised
+{Eat}ذقت أفضل منه، لكنه سيفي بالغرض.
+
+key: bull/conversations.foodaccept_love.loctext -7400957735649406399 v1 Revised
+{Eat}كنت أحلم بهذه الوجبة.
+لن أنسى هذا.
+
+key: bull/conversations.foodrefuse.loctext -1083416814692560117 v1 Revised
+لا رغبة لي فيه.
+احتفظي به.
+
+key: bull/conversations.foodrefuse_inedible.loctext 604539263956929471 v1 Revised
+هذا بالكاد يمكن تقبله.
+لا تكوني حمقاء.
+
+key: bull/conversations.foodrefuse_same.loctext -8577899608554271121 v1 Revised
+لا يمكنك أن تعطيني هذا مرة أخرى.
+
+key: bull/conversations.foodrefuse_same_fallback01.loctext -5438017531161426899 v1 Revised
+{|Expression_Idle_Neutral}أنا أحذرك.
+{|Expression_Idle_Neutral}لا تعودي بهذه القمامة مرة ثانية.
+
+key: bull/conversations.foodrefuse_same_fallback02.loctext -5478532626906956125 v1 Revised
+{|Expression_Idle_Neutral}لنكف عن هذه التمثيلية.
+{|Expression_Idle_Neutral}اغربي عن وجهي.
+{|Expression_Idle_Neutral}لن آكل الشيء نفسه طوال اليوم، كل يوم.
+
+key: bull/conversations.frog_lynx_lastvoyagecomment_atlocation.loctext -2544133036338285870 v1 Revised
+جدتك مقاتلة عنيدة.
+حتى أنا أخافها أحيانا.
+إنها تحتاج إليك الآن.
+

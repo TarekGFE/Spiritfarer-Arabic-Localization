@@ -1,0 +1,1177 @@
+## FILE mushroom/conversations.txt  — speaker: Stanley (mushroom spirit)
+
+@@ mushroom/conversations.foodaccept.loctext
+واو!
+شكرا!!
+{Eat}هذا لذيييذ جدا!!
+
+@@ mushroom/conversations.foodaccept_dislike.loctext
+{Eat}طعمه مثل طعام الكلاب.
+
+@@ mushroom/conversations.foodaccept_like.loctext
+{Eat}كان هذا لذيذا جدا. هل أنت طاهية؟
+
+@@ mushroom/conversations.foodaccept_love.loctext
+{Eat}كان هذا مدهشا. أطيب من طبخ جدتي!
+
+@@ mushroom/conversations.foodrefuse.loctext
+{|Expression_Idle_Neutral}لست جائعا.
+{Call|Expression_Idle_Neutral}هذا غريب، فأنا دائما جائع جدا.
+{|Expression_Idle_Neutral}لكن ليس الآن، لسبب ما.
+{Call|Expression_Idle_Neutral}هل أعطيتني طعاما قبل قليل؟
+{|Expression_Idle_Neutral}ربما لهذا السبب...
+
+@@ mushroom/conversations.foodrefuse_inedible.loctext
+أنا لا آكل طعام القطط.
+
+@@ mushroom/conversations.foodrefuse_same.loctext
+{Call|Expression_Idle_Neutral}أظن أنني أكلت هذا قبل قليل.
+{|Expression_Idle_Neutral}هل عندك شيء آخر؟
+
+@@ mushroom/conversations.foodrefuse_same_fallback01.loctext
+{|Expression_Idle_Neutral}لا، شكرا!
+{|Expression_Idle_Neutral}أريد شيئا آخر.
+
+@@ mushroom/conversations.foodrefuse_same_fallback02.loctext
+{|Expression_Idle_Neutral}أهذا هو الطعام الوحيد على هذا القارب؟
+
+@@ mushroom/conversations.mushroom_favorite_frenchfries_fallback01.loctext
+{Expression_Surprise}+=ستيلا=+
+{Expression_Happy}هذه ((بطاطا مقلية))!!!
+{Expression_Happy}أنا أحبها!
+{Eat}إنها أكلتي ((المفضلة)).
+
+@@ mushroom/conversations.mushroom_favorite_frenchfries_fallback02.loctext
+{Expression_Happy}((البطاطا المقلية)) هي فعلا أكلتي ((المفضلة)).
+{Eat}وصنعها صعب جدا!
+{Eat}لا يقدر عليها إلا أمهر الطهاة!
+{Eat}أنت بالتأكيد أمهر طاهية على هذا القارب!
+
+@@ mushroom/conversations.mushroom_favorite_tomatopizza.loctext
+{Expression_Surprise}+=ماااااذا!!!!!=+
+{Expression_Happy}((بطاطا مقلية))!!!
+{Expression_Happy}كيف +=عرفت=+!؟
+{Expression_Happy}إنها أكلتي ((المفضلة)) في العالم كله!!
+{Eat}أنت رائعة يا صاحبة القبعة الكبيرة!
+{Eat}لحظة، هل أنت طاهية؟
+{Eat}هل أنت +=متأكدة+= أنك لست طاهية؟
+{Eat}لأن هذا طعام يليق بالمطاعم!
+{Eat}يم يم...
+
+@@ mushroom/conversations.mushroom_frog_lastvoyagecomment_atlocation.loctext
+<spirit>_تعليق_الضفدع_على_الرحلة_الأخيرة_عند_الوصول
+
+@@ mushroom/conversations.mushroom_frog_lastvoyagecomment1.loctext
+<spirit>_تعليق_الضفدع_على_الرحلة_الأخيرة_1
+
+@@ mushroom/conversations.mushroom_frog_lastvoyagecomment2.loctext
+<spirit>_تعليق_الضفدع_على_الرحلة_الأخيرة_2
+
+@@ mushroom/conversations.mushroom_lastvoyage_7_giveitem._independenttextbubbleloc
+كدت أنسى...
+
+@@ mushroom/conversations.mushroom_lastvoyage_7_giveitem.loctext
+{Expression_Sad|Expression_Idle_Neutral}كنت أحب الأوقات التي كنا فيها وحدنا، أنت وأنا.
+{Expression_Sad|Expression_Empathy}نجري التجارب ونركض هنا وهناك نطارد أشباح الغبار.
+{Expression_Sad|Expression_Empathy}لا تنسي أن تفعلي ذلك من حين لآخر.
+{Expression_Sad|Expression_Empathy}لن أكون معك، لكنني متأكد أنه سيبقى ممتعا.
+
+@@ mushroom/conversations.mushroom_lastvoyage_fallback1.loctext
+هل وصلنا؟
+
+@@ mushroom/conversations.mushroom_lastvoyage_fallback2.loctext
+ماذا ننتظر؟
+
+@@ mushroom/conversations.mushroom_lastvoyage_intender._independenttextbubbleloc
+ستيلا!
+
+@@ mushroom/conversations.mushroom_lastvoyage_intender.loctext
+هل هذا هو المكان؟
+
+@@ mushroom/conversations.mushroom_lastvoyage_intender_no.loctext
+همم...
+
+@@ mushroom/conversations.mushroom_lastvoyage_intender_yes.loctext
+همم...
+
+@@ mushroom/conversations.mushroom_lastvoyage_tendersequence_a.loctext
+الناس قد يكونون قساة.
+قساة جدا.
+لماذا عليهم أن يكونوا هكذا؟
+أمي تقسو علي أحيانا.
+مثلما فعل أصدقاؤك بعد مسرحيتي.
+ويحزنني أن يقسو الناس.
+وأحيانا أبكي عندما أحزن.
+لكنني بعد ذلك أتذكر.
+أتذكر ما كان أبي يقوله.
+"يا ستانلي، الناس ليسوا قساة حقا."
+"أحيانا تضل نواياهم الطريق فقط."
+أنا لا أكره أصدقاءك.
+إنهم ليسوا أشرارا.
+هذا ما كان أبي سيقوله.
+هم فقط يفعلون أشياء سيئة أحيانا.
+
+@@ mushroom/conversations.mushroom_lastvoyage_tendersequence_b.loctext
+لم أرد أبدا أن أخيب ظن أمي.
+ولا أن أجعل الناس لا يحبونني.
+أنا لا أريد أن أفعل أشياء سيئة!
+لكنني أفعلها أحيانا.
+وأندم عليها دائما!
+لا أظن أن هذا يجعلني سيئا.
+هل تظنين أن أمي سيخيب أملها بي؟
+سيخيب أملها لأنني اضطررت إلى الرحيل؟
+لقد حاولت!
+حاولت حقا!
+لكنني لا أظن أنني نجحت.
+أحب أن أفوز!
+لكنني لم أستطع هذه المرة.
+أظن أن الأمر لا بأس به.
+لا بأس أن نخسر أحيانا.
+أظن ذلك حقا.
+
+@@ mushroom/conversations.mushroom_lastvoyage_tendersequence_c.loctext
+أنا أحاول جاهدا أن أكون شجاعا.
+لكن...
+أنا...
+أنا خائف جدا.
+ليتني كنت بطلا خارقا.
+ولا أخاف أبدا.
+تمنيت كثيرا لو كان كل هذا مجرد كابوس.
+إن كان هذا كابوسا، فلماذا لا أستطيع أن أستيقظ؟
+كنت أحاول.
+أحاول وأحاول.
+أردت أن أستيقظ.
+كنت أكلم نفسي دائما.
+"ستانلي يريد أن يستيقظ!"
+لكن ذلك لم ينجح أبدا.
+لم أستيقظ قط.
+كان كل شيء يبدو حقيقيا جدا.
+وهذا أحزنني.
+أحزنني كثيرا، حتى صرت لا أفكر في شيء غير الحزن.
+اعتني بجيكوب، اتفقنا؟
+جيكوب خنفساء طيبة.
+وكان صديقي.
+
+@@ mushroom/conversations.mushroom_lastvoyage_tendersequence_d.loctext
+هذا تماما مثل مسرحيتي!
+لكنني هذه المرة البطل!
+سأقدم عرضا جميلا، أعدك!
+
+@@ mushroom/conversations.mushroom_lastvoyage_tendersequence_e.loctext
+أشعر بشيء غريب.
+أشعر بالبرد.
+ليت أمي كانت هنا.
+وأبي.
+لكنك أنت هنا يا صاحبة القبعة الكبيرة.
+أنا أحبك كثيرا.
+
+@@ mushroom/conversations.mushroom_lastvoyage_tendersequence_f.loctext
+أتمنى أن يكون الأمر مثل أن أغفو.
+
+@@ mushroom/conversations.mushroom_like_breakfast.loctext
+{Expression_Surprise}واو!!!
+{Call}لحظة...
+{|Expression_Idle_Neutral}هل تقرئين الأفكار؟
+{|Expression_Unhappy}هل أنت +=متأكدة=+ أنك لا تقرئين الأفكار؟
+أوه، حسنا، حسنا، أصدقك...
+{Eat}أحببته!!!!
+{Eat}يمكنني أن آكل ((الفطور)) طوال اليوم، كل يوم!
+
+@@ mushroom/conversations.mushroom_like_breakfast_fallback01.loctext
+{Expression_Happy}((فطور))!
+{Eat}تماما مثل المرة السابقة!
+{Eat}رائع!
+
+@@ mushroom/conversations.mushroom_like_breakfast_fallback02.loctext
+{Expression_Surprise|Expression_Idle_Neutral}هل أنا بطل؟
+{Eat}سآكل هذا ((الفطور)) الآن!
+
+@@ mushroom/conversations.mushroom_like_dessert.loctext
+{Expression_Happy}يجب أن أرقص الرقصة!
+رقصة ((الحلوى))!
+أرقصها عندما أكون سعيدا!!
+{Eat}لكنني سآكل هذه ((الحلوى)) اللذيذة أولا.
+{Eat}حان وقت ((الحلوى))!
+{Eat}يا سلام، ما ألذها...
+
+@@ mushroom/conversations.mushroom_like_dessert_fallback01.loctext
+{Expression_Happy}وقت ((الحلوى)) من جديد!
+{Eat}هذا مدهش!
+{Expression_Happy}أنا سعيد جدا!
+{Eat}شكرا جزيلا يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroom_like_dessert_fallback02.loctext
+{Expression_Happy}أوه، واو، ((حلوى)) مرة أخرى!
+{Eat}يمكنني أن آكل ((الحلوى)) في كل وجبة!
+{Eat}طوال الوقت!
+{Eat}شكرا يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroom_readytoleave_accept.loctext
+[Start]شكرا.
+
+@@ mushroom/conversations.mushroom_readytoleave_question._independenttextbubbleloc
+يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroom_readytoleave_question.loctext
+[Particles]هل يمكننا الذهاب الآن؟
+القرار لك!
+
+@@ mushroom/conversations.mushroom_readytoleave_refuse.loctext
+أوه...
+
+@@ mushroom/conversations.mushroom_refuse_finedining.loctext
+{Expression_Surprise|Expression_Idle_Neutral}إييييع!
+{Expression_Surprise|Expression_Idle_Neutral}ما هذا؟
+{|Expression_Idle_Neutral}هل هذا...
+{|Expression_Idle_Neutral}في هذا الشيء ((فاكهة))، أليس كذلك؟
+{|Expression_Idle_Neutral}((الفاكهة)) مقرفة!
+{|Expression_Idle_Neutral}لا، شكرا يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroom_refuse_fruits_fallback01.loctext
+{|Expression_Idle_Neutral}((الفاكهة)) ليست صديقتي!
+{|Expression_Idle_Neutral}لا أريدها بقربي.
+
+@@ mushroom/conversations.mushroom_refuse_fruits_fallback02.loctext
+{|Expression_Idle_Neutral}لا أظن أنني أستطيع!
+{|Expression_Idle_Neutral}لا أريد أن أمرض.
+{|Expression_Idle_Neutral}((الفاكهة)) فظيعة!
+
+@@ mushroom/conversations.mushroom_refuse_stimulant.loctext
+{|Expression_Idle_Neutral}حسنا...
+{|Expression_Idle_Neutral}لا أظن أنني أستطيع أكل هذا...
+{|Expression_Idle_Neutral}أمي كانت تقول دائما إنه ممنوع علي...
+{|Expression_Idle_Neutral}وما هو ((المنبه)) أصلا؟
+
+@@ mushroom/conversations.mushroom_refuse_stimulant_fallback01.loctext
+{|Expression_Idle_Neutral}لا يمكن أن يكون هذا لي.
+{|Expression_Idle_Neutral}((المنبهات)) تجعلني مشاغبا جدا جدا جدا!
+{|Expression_Idle_Neutral}هذا ما تقوله أمي...
+
+@@ mushroom/conversations.mushroom_refuse_stimulant_fallback02.loctext
+{|Expression_Idle_Neutral}لقد حذروني من ((المنبهات)).
+{|Expression_Idle_Neutral}قد تحولني إلى وحش!
+
+@@ mushroom/conversations.mushroom_refuse_veggies.loctext
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}رائحته غريبة جدا يا صاحبة القبعة الكبيرة...
+{|Expression_Idle_Neutral}هل هذه الأشياء ((خضار))؟
+{|Expression_Idle_Neutral}لأنها تشبه ((الخضار)) تماما...
+{|Expression_Idle_Neutral}أنا لا آكل ((الخضار)).
+{|Expression_Idle_Neutral}((الخضار)) مقرفة.
+
+@@ mushroom/conversations.mushroom_refuse_veggies_fallback01.loctext
+{|Expression_Idle_Neutral}لا أحب ((الخضار)).
+{|Expression_Idle_Neutral}طعمها سيئ جدا!
+
+@@ mushroom/conversations.mushroom_refuse_veggies_fallback02.loctext
+{|Expression_Idle_Neutral}ما هذه الرائحة؟
+{|Expression_Idle_Neutral}هذه ((خضار))!
+{|Expression_Idle_Neutral}يع!
+
+@@ mushroom/conversations.mushroom-breakstations._commenttext
+هذا مكسور!
+
+@@ mushroom/conversations.mushroom-breakstations.loctext
+{Expression_Sad|Expression_Idle_Neutral}كنت حزينا فجئت لألعب هنا.
+{Call|Expression_Idle_Neutral}انكسر وحده، أقسم لك!!!
+{Expression_Sad|Expression_Idle_Neutral}...
+{Expression_Sad|Expression_Idle_Neutral}سأصلحه عندما أشعر بتحسن...
+
+@@ mushroom/conversations.mushroomcall.loctext
+مرحبا!
+
+@@ mushroom/conversations.mushroomconversation-askaboutfrogvalidation.loctext
+{Call|Expression_Idle_Neutral}يا صاحبة القبعة الكبيرة، أين عمك؟
+{|Expression_Idle_Neutral}الرجل الكبير اللطيف المضحك؟
+{|Expression_Idle_Neutral}كان لطيفا جدا معي!
+
+@@ mushroom/conversations.mushroomconversation-askedpassengersaboutplayintroduction._independenttextbubbleloc
+تا-دا!
+
+@@ mushroom/conversations.mushroomconversation-askedpassengersaboutplayintroduction.loctext
+{Expression_Happy}كانت رائعة، صح؟
+{Expression_Happy}أنا متأكد أنها أعجبت الجميع.
+{Expression_Happy}أرجوك يا ستيلا، اذهبي واسألي الجميع!!!
+{Call|Expression_Idle_Neutral}لكن انتظري، انتظري، انتظري...
+{Call|Expression_Idle_Neutral}لا +=تسأليهم=+ عنها بشكل مباشر!
+{Call|Expression_Idle_Neutral}لا تجعلي الأمر واضحا جدا!
+{Call|Expression_Idle_Neutral}كوني هادئة يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-askedpassengersaboutplayvalidation._independenttextbubbleloc
+ماذا قالوا؟
+
+@@ mushroom/conversations.mushroomconversation-askedpassengersaboutplayvalidation.loctext
+{Expression_Surprise}حقا؟
+{Expression_Surprise|Expression_Headnod}+=حقااااا؟=+
+{Expression_Surprise|Expression_Headnod}قالوا +=كلهم=+ إنها أعجبتهم؟
+{|Expression_Headnod}أعجبتهم جدا جدا؟
+{|Expression_Headnod}هل أنت متأكدة يا صاحبة القبعة الكبيرة؟
+لا أعرف...
+{|Expression_Idle_Neutral}لست مقتنعا...
+{|Expression_Idle_Neutral}...
+{Expression_Sad|Expression_Idle_Neutral}أرى ذلك على وجهك.
+{Expression_Sad|Expression_Idle_Neutral}قالوا لك إنها أعجبتهم، لكنها لم تكن جيدة.
+{Expression_Sad|Expression_Idle_Neutral}كانت سيئة جدا ولم أؤدها كما يجب.
+{Expression_Sad|Expression_Idle_Neutral}...
+{Expression_Sad|Expression_Idle_Neutral}أنا أعرف، حتى لو حاولت أن تخفي ذلك.
+{Expression_Sad|Expression_Idle_Neutral}لا أستطيع أن أفعل أي شيء كما يجب.
+{Expression_Sad|Expression_Idle_Neutral}لن أقدم مسرحية أخرى أبدا.
+{Expression_Sad|Expression_Idle_Neutral}أنا أكرهها.
+
+@@ mushroom/conversations.mushroomconversation-borninthegardenvalidation._independenttextbubbleloc
+مرحبا!
+
+@@ mushroom/conversations.mushroomconversation-borninthegardenvalidation.loctext
+{Expression_Surprise|Expression_Surprise}+=واااااااو!!!=+
+{Expression_Surprise|Expression_Surprise}قبعتك +=كبيرة=+ جدا!!
+{Expression_Surprise|Expression_Surprise}يا إلهي، انظري إلى هذا +=القط=+!!
+{Expression_Surprise|Expression_Pensive}واو...
+{Expression_Surprise|Expression_Pensive}هل أنا في حديقة؟
+{Expression_Surprise|Expression_Headnod}هل هذا قارب؟
+{Expression_Surprise|Expression_Headnod}فوق الماء؟
+{Expression_Happy}أوه... هذا +=جنوووني=+!
+{|Expression_Surprise}التقطي هذا!
+كان معي في التراب.
+إلى اللقاء!
+
+@@ mushroom/conversations.mushroomconversation-buildshelfintroduction._independenttextbubbleloc
+يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-buildshelfintroduction.loctext
+{|Expression_Idle_Neutral}أنا أشعر بالملل.
+{|Expression_Idle_Neutral}ستانلي يشعر بالملل.
+{Call|Expression_Idle_Neutral}ماذا يمكن أن نفعل هنا؟
+{Call|Expression_Unhappy}هل عندك شيء خطير؟
+{Call|Expression_Unhappy}شيء قد يسبب انفجارات؟
+{Call|Expression_Idle_Neutral}أنت... كبيرة، صح؟
+{|Expression_Surprise}إذا كنت مع شخص كبير، يمكنني أن أفعل أشياء خطيرة!!
+{Expression_Happy|Expression_Idle_Neutral}رأيي أن نضيف مكانا نجرب فيه تجارب رائعة، وربما خطيرة!
+{Expression_Happy|Expression_Idle_Neutral}أوه، +=نعم!=+
+{Expression_Happy|Expression_Idle_Neutral}هيا!!
+
+@@ mushroom/conversations.mushroomconversation-buildshelfreminder._commenttext
+مهلا!
+
+@@ mushroom/conversations.mushroomconversation-buildshelfreminder.loctext
+{Call}أرجوك لا تنسي أن تبني ((قبوا)) يا صاحبة القبعة الكبيرة.
+{Expression_Happy}لا أطيق صبرا لأرى ماذا يفعل!!
+
+@@ mushroom/conversations.mushroomconversation-buildshelfskipconversation._independenttextbubbleloc
+أوه!
+
+@@ mushroom/conversations.mushroomconversation-buildshelfskipconversation.loctext
+{Expression_Happy}لقد بنيته بالفعل!
+
+@@ mushroom/conversations.mushroomconversation-buildshelfvalidation._independenttextbubbleloc
+ماذا؟!
+
+@@ mushroom/conversations.mushroomconversation-buildshelfvalidation.loctext
+{|Expression_Idle_Neutral}ما هذا؟؟
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}لحظة...
+{|Expression_Idle_Neutral}+=هذا=+ هو ((القبو))؟؟
+{|Expression_Idle_Neutral}تضعين فيه الأشياء ثم...
+{|Expression_Idle_Neutral}تنتظرين؟؟
+{|Expression_Idle_Neutral}هذا كل شيء؟؟
+{|Expression_Unhappy}يا للخيبة، هذا +=ممممل=+ جدا!
+{|Expression_Unhappy}+=ليس+=
+{|Expression_Unhappy}+=هذا=+
+{|Expression_Unhappy}+=أبدا=+
+{|Expression_Unhappy}ما كنت أتخيله...
+{Expression_Sad|Expression_Unhappy}خاب أملي كثيرا!
+{Expression_Sad|Expression_Unhappy}كنت أريد نيرانا وانفجارات!
+{Expression_Sad|Expression_Unhappy}بففففف...
+{Expression_Sad|Expression_Unhappy}ماذا سأفعل الآن؟
+{Expression_Sad|Expression_Unhappy}هذا سخيف جدا...
+
+@@ mushroom/conversations.mushroomconversation-cookpaperintroduction._independenttextbubbleloc
+مهلا يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-cookpaperintroduction.loctext
+حسنا، وجدت ((نشارة الخشب)) و((الغراء)).
+{Expression_Sad|Expression_Unhappy}أوه، لكن أمي لم تكن تصنع الورق هكذا.
+{Expression_Sad|Expression_Surprise}هذا الورق سيكون +="مسلوقا سلقا"!=+
+{|Expression_Unhappy}-=هذا شيء كانت أمي تقوله أحيانا...=-
+{Expression_Happy|Expression_Idle_Neutral}لكن يمكنك أن تخلطي الاثنين معا!
+{Expression_Happy|Expression_Idle_Neutral}وربما يصبح أفضل!
+{|Expression_Idle_Neutral}لا أعرف...
+{|Expression_Idle_Neutral}الآن عليك فقط أن تجدي طريقة لصنعه فعلا.
+{|Expression_Idle_Neutral}ربما تسخنينه؟
+{Expression_Happy|Expression_Idle_Neutral}نعم، جربي ((طبخه))!
+{Expression_Happy|Expression_Idle_Neutral}أطيب الأشياء مطبوخة، صح؟
+{|Expression_Idle_Neutral}أظن ذلك؟
+{Expression_Sad|Expression_Idle_Neutral}ممنوع علي دخول المطبخ...
+{Expression_Sad|Expression_Idle_Neutral}أنا أرتكب أخطاء...
+
+@@ mushroom/conversations.mushroomconversation-crusherexperimentcomment01.loctext
+فشلت!
+
+@@ mushroom/conversations.mushroomconversation-crusherexperimentcomment02.loctext
+هذا لا ينجح!
+
+@@ mushroom/conversations.mushroomconversation-drawingintroduction._independenttextbubbleloc
+يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-drawingintroduction.loctext
+سمعت الآخرين يتحدثون عن بيوتهم...
+{Expression_Surprise}ما قصة ذلك؟
+لا أفهم.
+كل واحد له بيت شجرة خاص به؟
+{Expression_Surprise}له +=وحده=+؟
+لماذا كل هذا التعب؟
+والداي لن يقبلا بهذا أبدا.
+{Call}بيت واحد للجميع.
+{Call}هذا أكثر منطقية.
+{Call}وتنظيف أقل.
+...
+{Expression_Surprise}لحظة واحدة!!!
+{Call|Expression_Headnod}هل يمكن أن يكون لي +=أنا=+ بيت أيضا؟
+{Expression_Surprise|Expression_Headnod}لي +=وحدي=+؟؟؟
+حسنا، حسنا، حسنا، حسنا، حسنا...
+أنا...
+أنا...
+{|Expression_Idle_Neutral}أحتاج إلى ((ورق))!
+{|Expression_Idle_Neutral}نعم، ((ورق))!!
+{|Expression_Idle_Neutral}يجب أن تجدي بعض ((الورق)).
+{|Expression_Idle_Neutral}أظن أنني أعرف كيف يصنع!
+{Call}أمي كانت تخلط أشياء معا لتصنعه!
+{|Expression_Headnod}يمكنك أن تفعلي ذلك، أليس كذلك؟
+{Expression_Happy}ياي، شكرا!
+{Expression_Happy}أنت رائعة يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-dustbunniesintroduction._independenttextbubbleloc
+أوه، أوه!
+
+@@ mushroom/conversations.mushroomconversation-dustbunniesintroduction.loctext
+{|Expression_Pensive}يا ستيلا، ما رأيك فيها؟
+{|Expression_Surprise}أتعرفين، ((أشباح الغبار)) التي على القارب؟
+{|Expression_Pensive}أقصد، شكلها مضحك، لكنها كئيييبة طوال الوقت...
+{|Expression_Pensive}وما إن تأتي حتى تلتصق بك مثل العلكة الممضوغة، ولا تتركك في حالك أبدا...
+{|Expression_Idle_Neutral}إنها تزعجني، أتعرفين؟
+{|Expression_Idle_Neutral}ليتها ترحل...
+{|Expression_Idle_Neutral}إنها تحزنني وتحزن الجميع!
+{|Expression_Idle_Neutral}...
+{Expression_Surprise|Expression_Idle_Neutral}ماذا؟؟
+{Expression_Surprise|Expression_Idle_Neutral}لم تريها أبدا؟؟
+{Call|Expression_Idle_Neutral}هه، هذا غريب...
+{|Expression_Idle_Neutral}...
+{Call|Expression_Idle_Neutral}أوه!
+{Expression_Happy|Expression_Idle_Neutral}عرفت!
+{Expression_Happy|Expression_Surprise}جيكوب يستطيع مساعدتك!
+{Expression_Happy|Expression_Surprise}هو أيضا يستطيع أن يراها!
+{Call|Expression_Pensive}فهو خنفساء شبحية في النهاية!
+{Call|Expression_Pensive}ويمكنك أن تأخذيه معك!
+{Call|Expression_Pensive}إنه يحب أن نخرجه من صندوقه!
+{|Expression_Pensive}ما عليك إلا أن تلمسي الزجاج، وسيقفز ليطير معك!
+{|Expression_Pensive}وعندها سترينها أنت أيضا!
+{Call|Expression_Pensive}لكن عليك أن تمسكيها لكي ترحل.
+{Call|Expression_Idle_Neutral}لكن انتبهي، إنها سريعة جدا جدا!
+{|Expression_Idle_Neutral}البسي حذاء الجري!
+
+@@ mushroom/conversations.mushroomconversation-dustbunnies-no.loctext
+لاااااا!
+
+@@ mushroom/conversations.mushroomconversation-dustbunnies-obligated.loctext
+[CancelTimer]((أشباح الغبار)) عادت، وهي كثيرة جدا!
+جيكوب يستطيع أن يريك إياها!
+لن تستسلم بسهولة.
+إنها سريعة!
+البسي حذاء الجري.
+
+@@ mushroom/conversations.mushroomconversation-dustbunnies-question01.loctext
+[CancelTimer]هل تتذكرين ((أشباح الغبار)) الكئيبة؟
+إنها في كل مكان!
+هل أنت مستعدة لتمسكيها؟
+اذهبي فقط وأيقظي جيكوب في غرفتي.
+إنه يأخذ قيلولة صغيرة، لكنه لن يمانع...
+
+@@ mushroom/conversations.mushroomconversation-dustbunniesreminder._commenttext
+انظري.
+
+@@ mushroom/conversations.mushroomconversation-dustbunniesreminder.loctext
+جربي أن تلمسي الزجاج!
+
+@@ mushroom/conversations.mushroomconversation-dustbunniesvalidation._independenttextbubbleloc
+هل رأيت ذلك؟
+
+@@ mushroom/conversations.mushroomconversation-dustbunniesvalidation.loctext
+{Call}كانت في كل مكان!
+{Expression_Happy}الآن بعد أن رحلت، أشعر أنني أستطيع التنفس من جديد!
+لكن ((أشباح الغبار)) هذه رائعة نوعا ما.
+{Call}إنها تتوهج وتركض بسرعة!
+{Call}+=بسرعة كبيييرة=+!
+{Expression_Sad}أنا لا أتوهج.
+{Expression_Sad}ولا أستطيع الركض بهذه السرعة.
+{Expression_Sad}ليتني أستطيع.
+{Expression_Sad}ربما في يوم من الأيام.
+لا تقلقي يا صاحبة القبعة الكبيرة.
+إذا عادت ((أشباح الغبار)) يوما، سأخبرك فورا!
+وإذا أردت التخلص منها، فاذهبي والمسي الزجاج في غرفتي لتوقظي جيكوب.
+
+@@ mushroom/conversations.mushroomconversation-dustbunnies-yes.loctext
+هييه!
+
+@@ mushroom/conversations.mushroomconversation-eggmanualconversation.loctext
+{Expression_Surprise}((بيضة))... تقولين؟؟؟
+{|Expression_Idle_Neutral}هذا لا يبدو صحيحا...
+{|Expression_Pensive}هذه ليست ((بيضة))!
+{Expression_Happy|Expression_Surprise}هذه +=فاكينهاج=+!
+{|Expression_Idle_Neutral}هكذا تسميها أمي على أي حال.
+{|Expression_Idle_Neutral}كلما دخلت المطبخ وقت الفطور وبدأت ألعب،
+{Call|Expression_Unhappy}كانت تقول: "ستانلي، لا تلمس الفاكينهاج."
+{Expression_Sad|Expression_Idle_Neutral}كانت تغضب أحيانا.
+{Call|Expression_Idle_Neutral}لم يكن ذنبي، أقسم لك!
+
+@@ mushroom/conversations.mushroomconversation-eggreminder.loctext
+{|Expression_Idle_Neutral}ما زلنا بلا حظ.
+{Call|Expression_Pensive}ربما تجدين فاكينهاج على جزيرة ما؟
+{Call|Expression_Pensive}في متجر أو شيء كهذا؟
+{|Expression_Pensive}أحيانا كانت أمي تشتري بعضها من البقالة قبل أن تحضر الفطور...
+
+@@ mushroom/conversations.mushroomconversation-fabricpleaseintroduction._independenttextbubbleloc
+ستيلا!
+
+@@ mushroom/conversations.mushroomconversation-fabricpleaseintroduction.loctext
+{Expression_Happy|Expression_Surprise}انظري يا صاحبة القبعة الكبيرة!
+{Expression_Happy|Expression_Surprise}فعلت ما قلته لي!
+{Expression_Happy|Expression_Unhappy}بيت الضيافة هذا صار الآن +=غرفة ستانلي=+!
+{|Expression_Idle_Neutral}لكنها ليست جاهزة تماما بعد.
+{|Expression_Idle_Neutral}ما زلت أحتاج إلى أشياء كثيرة لأجعلها +=جميلة=+.
+{Expression_Surprise|Expression_Idle_Neutral}تريدين أن تساعديني؟
+{Expression_Surprise|Expression_Headnod}يعني، هل يمكنك ذلك؟
+{Expression_Happy}سيكون هذا رائعا.
+{Call}أحتاج إلى بعض ((قماش الكتان)).
+أنا أصنع شيئا.
+{|Expression_Idle_Neutral}لا أستطيع أن أخبرك ما هو!
+{|Expression_Idle_Neutral}-=إنه سر!=-
+
+@@ mushroom/conversations.mushroomconversation-fabricpleasemanualconversation._independenttextbubbleloc
+هذا هو!
+
+@@ mushroom/conversations.mushroomconversation-fabricpleasemanualconversation.loctext
+{Expression_Surprise}أوه!!
+{Expression_Surprise}ومن النوع الناعم أيضا!!!
+{Expression_Happy}شكرا جزيلا يا صاحبة القبعة الكبيرة!!
+{Expression_Happy}أنت الأفضل!
+لا أصدق أنني على هذه السفينة.
+أظن أنني سمعت نورسا قبل قليل.
+{Expression_Happy}هذا +=راااائع=+!
+{|Expression_Idle_Neutral}حسنا... أظن ذلك.
+{|Expression_Unhappy}ربما كانت حمامة، أو قرقرة بطني.
+{Call|Expression_Idle_Neutral}لكن إن كان نورسا، فهذا مدهش جدا!!
+
+@@ mushroom/conversations.mushroomconversation-fabricpleasereminder.loctext
+تذكري، أحتاج إلى ((قماش الكتان)).
+ومن النوع الجيد.
+أنا أصنع شيئا مميزا.
+ممنوع التلصص!
+
+@@ mushroom/conversations.mushroomconversationfavouritefoodhint._independenttextbubbleloc
+يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversationfavouritefoodhint.loctext
+{Expression_Surprise}لماذا لا أستطيع أن آكل ما أريد طوال الوقت؟
+{Expression_Surprise}يا صاحبة القبعة الكبيرة!
+{Expression_Surprise}أرجوك؟
+{Expression_Surprise}+=أرجوك أرجوك؟=+
+هذا ليس عدلا!
+أمي أيضا كانت قد ملت من تذمري بشأن الطعام!
+حتى إنها وضعت قاعدة تمنعني من قول كلمات معينة.
+كلمات إذا وضعتها جنبا إلى جنب تقول ما أريد أن آكله!
+مثل...
+أوه، لا أستطيع قولها.
+أمي ستغضب.
+لكنني وجدت ثغرة.
+هي لم تقل أبدا إنني لا أستطيع طلب ((بطيطا مقلوية))!
+
+@@ mushroom/conversations.mushroomconversation-gameeventquest_1reminder._commenttext
+-PH- تعالي إلى هنا!
+
+@@ mushroom/conversations.mushroomconversation-gameeventquest_1reminder.loctext
+تذكير_مهمة_حدث_اللعبة_1_لمحادثة_الفطر
+
+@@ mushroom/conversations.mushroomconversation-givepaperintroduction._independenttextbubbleloc
+شكرا!
+
+@@ mushroom/conversations.mushroomconversation-givepaperintroduction.loctext
+{Expression_Surprise}هذا يشبه الورق +=تماما=+!
+بل إنه رائع أيضا!
+{Expression_Happy}نعم!
+{Expression_Happy}هذا سيفي بالغرض!
+فقط ((أعطيني)) إياه الآن.
+أراهن أنني أستطيع أن أرسم عليه بعض المخططات!
+
+@@ mushroom/conversations.mushroomconversation-hoursaboardquestreminder.loctext
+لا تشغلي بالك بما أفعله.
+أنا مشغول.
+ستانلي مشغول، مشغول جدا.
+
+@@ mushroom/conversations.mushroomconversationhungry01.loctext
+{|Expression_Idle_Neutral}أنا جائع.
+{|Expression_Unhappy}ترك الأطفال جائعين مخالف للقانون!
+
+@@ mushroom/conversations.mushroomconversationhungry02.loctext
+{|Expression_Idle_Neutral}هل عندك وجبة خفيفة أو شيء كهذا؟
+{|Expression_Idle_Neutral}نصيحة مني يا صاحبة القبعة الكبيرة:
+{|Expression_Unhappy}يجب أن تحملي معك بسكويتة واحدة على الأقل دائما.
+{|Expression_Unhappy}أو هريس تفاح.
+
+@@ mushroom/conversations.mushroomconversationhungrymaster._commenttext
+ماذا على الغداء؟
+
+@@ mushroom/conversations.mushroomconversation-invitepassengerstoplayintroduction._independenttextbubbleloc
+يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-invitepassengerstoplayintroduction.loctext
+{|Expression_Idle_Neutral}كان ذلك مملا جداااا...
+{|Expression_Idle_Neutral}كدت أنام طوال الوقت!
+{Expression_Surprise}مهلا!
+{|Expression_Surprise}عندي فكرة!
+شيء سيقلب كل شيء!
+{Call|Expression_Headnod}أريد أن أقدم مسرحية!!
+{Call|Expression_Headnod}مسرحية لكل من على القارب!!
+عندي قصة أريد أن أرويها.
+ستكون رائعة.
+إذن...
+عليك أن تدعي أحب أصدقائك إليك.
+يمكنك أن تقرري كم شخصا تريدين.
+{|Expression_Headnod}اعثري على أفضل جمهور لمسرحيتي العظيمة!
+
+@@ mushroom/conversations.mushroomconversation-invitepassengerstoplayreminder._commenttext
+يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-invitepassengerstoplayreminder.loctext
+{Call|Expression_Idle_Neutral}هل قررت من تريدين دعوته إلى مسرحيتي؟
+
+@@ mushroom/conversations.mushroomconversation-islandnarrative_a1_default.loctext
+أراك على القارب.
+أريد أن أبقى قليلا بعد.
+
+@@ mushroom/conversations.mushroomconversation-islandnarrative_a1_main._commenttext
+يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-islandnarrative_a1_main.loctext
+{Expression_Happy|Expression_Surprise}+=واو!=+
+{Expression_Happy|Expression_Headnod}هذا المكان مدهش.
+انظري إلى الجبال.
+إنها ضخمة جدا!
+أوه...
+في العادة لا يسمح لي بالصعود إلى مكان عال هكذا.
+أمي تقول إنني أخاف بسرعة.
+{Expression_Sad|Expression_Empathy}-=لا تنظر إلى الأسفل يا ستانلي!=-
+هل تعرفين كيف وصلت إلى هنا؟
+...
+لا بد أنه سوء تفاحم.
+أقصد... سوء تفاهم.
+أحيانا تتعبني هذه الكلمة.
+{Expression_Happy|Expression_Headnod}هذا المكان مميز.
+لا أظن أن كثيرا من الناس يأتون إلى هنا.
+يبدو رائعا في الليل والنهار.
+أراك لاحقا.
+سأعرف كيف أنزل في النهاية.
+أراك لاحقا.
+
+@@ mushroom/conversations.mushroomconversation-islandnarrative_c4_default.loctext
+ربما إذا وقفت هنا مدة كافية، فستتغير في النهاية.
+
+@@ mushroom/conversations.mushroomconversation-islandnarrative_c4_main._commenttext
+أوه!
+
+@@ mushroom/conversations.mushroomconversation-islandnarrative_c4_main.loctext
+مرحبا يا صاحبة القبعة الكبيرة!
+{|Expression_Pensive}هل تعرفين كيف نغير القناة؟
+{|Expression_Pensive}لا يوجد إلا إعلانات!
+{Expression_Sad|Expression_Pensive}+=أكرهها.=+
+لا يعقل أن يكون عندنا تلفاز بهذا الحجم ولا نشاهد عليه إلا الإعلانات.
+هذا غير منطقي أبدا.
+{Expression_Happy|Expression_Happy}لكنني أحب إعلان السمكة الكبيرة.
+تبدو ودودة جدا.
+
+@@ mushroom/conversations.mushroomconversation-itemgiftquestmanualconversation.loctext
+هذا سينفع!
+{Call}عندي أقلام تلوين في بيتي.
+كثير منها مختبئ في الأريكة.
+{Expression_Happy}شكرا يا صاحبة القبعة الكبيرة!
+{Expression_Happy}سأبدأ برسم أجمل مخططات في الدنيا!!
+{Expression_Happy}أكبر البيوت وأجملها!
+{Call}ربما أستطيع يوما ما أن أرسم مباني حقيقية؟
+نعم.
+يوما ما.
+
+@@ mushroom/conversations.mushroomconversation-kidsplayintroduction._independenttextbubbleloc
+مرحبا!
+
+@@ mushroom/conversations.mushroomconversation-lastvoyageplayintroduction._independenttextbubbleloc
+مهلا يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-lastvoyageplayintroduction.loctext
+{Expression_Happy}أنا متحمس جدا!
+{Expression_Happy}سيكون هذا أفضل شيء على الإطلاق!
+{Call}هل أنت مستعدة لمشاهدة مسرحيتي؟
+
+@@ mushroom/conversations.mushroomconversation-lastvoyageplayintroduction-noanswer_conversation.loctext
+أوه... هذا... أوه...
+
+@@ mushroom/conversations.mushroomconversation-lastvoyageplayintroduction-yesanswer_conversation.loctext
+استعدي!
+
+@@ mushroom/conversations.mushroomconversation-lastvoyageplayreminder.loctext
+هل أنت مستعدة الآن لمشاهدة مسرحيتي؟
+
+@@ mushroom/conversations.mushroomconversation-loomexperimentcomment01.loctext
+لا!
+
+@@ mushroom/conversations.mushroomconversation-loomexperimentcomment02.loctext
+أووووبس...
+
+@@ mushroom/conversations.mushroomconversation-mushroombigmealfoodintroduction.loctext
+{Call|Expression_Happy}أوه!
+{Call|Expression_Happy}ستانلي يحب طعام الآخرين.
+{Call|Expression_Happy_to_Idle}أحضري لي بعض ((البطاطا المقلية))!
+
+@@ mushroom/conversations.mushroomconversation-narrativemoment_one_2introduction._commenttext
+أوه...
+
+@@ mushroom/conversations.mushroomconversation-narrativemoment_one_2introduction.loctext
+{|Expression_Idle_Neutral}يا صاحبة القبعة الكبيرة، هل لديك راكب مفضل؟
+{Call|Expression_Idle_Neutral}لحظة، لحظة، لحظة، لحظة...
+{Call|Expression_Idle_Neutral}لا تخبريني!!!
+{Call}هذا سرك.
+وأنا أيضا عندي واحد!
+وهذا سري.
+...
+{Call|Expression_Pensive}لحظة!
+{Call|Expression_Unhappy}وماذا لو كان نفس الشخص؟
+{Call|Expression_Unhappy}أوه!
+{Call|Expression_Unhappy}أوه، أوه...
+{Call|Expression_Unhappy}الآن صار لا بد أن أعرف...
+{|Expression_Idle_Neutral}أوه لا، سيظل هذا يشغلني طوال اليوم.
+{Call|Expression_Unhappy}أرجوك أخبريني!!
+{Call|Expression_Unhappy}هيا!
+{Call|Expression_Unhappy}لحظة! لا! لا تخبريني...
+{|Expression_Idle_Neutral}يا للخيبة، ما كان يجب أن أقول شيئا...
+{|Expression_Idle_Neutral}انسي الأمر...
+
+@@ mushroom/conversations.mushroomconversation-narrativemoment_three_2introduction._commenttext
+همم...
+
+@@ mushroom/conversations.mushroomconversation-narrativemoment_three_2introduction.loctext
+{|Expression_Idle_Neutral}عندما أقضي اليوم مع أبي، يكون ذلك لأن شيئا سيئا قد حدث.
+{|Expression_Idle_Neutral}لا نرى أمي لبضعة أيام.
+{|Expression_Idle_Neutral}أبقى وحدي في البيت مع أبي.
+{|Expression_Idle_Neutral}وأحيانا لا أضطر حتى إلى الذهاب إلى المدرسة!
+{|Expression_Idle_Neutral}أنا وأبي... نلبس ملابس النوم ونلعب طوال اليوم.
+{|Expression_Idle_Neutral}نلعب في الثلج.
+{|Expression_Idle_Neutral}نأكل أمام التلفاز.
+{|Expression_Idle_Neutral}نأخذ قيلولة.
+{|Expression_Idle_Neutral}ثم بعد بضعة أيام، تعود أمي.
+{|Expression_Idle_Neutral}أحب ذلك.
+{|Expression_Idle_Neutral}وأبي يحب ذلك أيضا.
+{|Expression_Idle_Neutral}لم يعد حزينا.
+{|Expression_Idle_Neutral}وأنا أحب ذلك أيضا.
+
+@@ mushroom/conversations.mushroomconversation-narrativemoment_two_2introduction._commenttext
+ستيلا.
+
+@@ mushroom/conversations.mushroomconversation-narrativemoment_two_2introduction.loctext
+{|Expression_Idle_Neutral}لا أرى أحلاما مزعجة هنا.
+{|Expression_Idle_Neutral}لا أظن أنني أحلم أصلا.
+{|Expression_Idle_Neutral}كل شيء يصير أسود عندما أغمض عيني في الليل.
+{|Expression_Idle_Neutral}وعندما أستيقظ، لا أفكر إلا في شيء واحد.
+قبعتك الكبيرة.
+ووجهك.
+وهو يبتسم لي.
+لم أكن أحب الذهاب إلى النوم.
+لكنني صرت أحبه، لأنني أعرف أنني سأستيقظ وأجدك هنا.
+
+@@ mushroom/conversations.mushroomconversation-narrativemoment-oneintroduction._commenttext
+يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-narrativemoment-oneintroduction.loctext
+{|Expression_PensiveCall}لا أعرف إن كانت هناك خنافس شبحية أخرى على قاربك...
+{|Expression_Pensive}كان يمكن أن يجد جيكوب صديقا آخر يلعب معه!
+{Expression_Happy}لكنني من جهة أخرى أحب أنه معي.
+{|Expression_Idle_Neutral}إنه يراها.
+{|Expression_Idle_Neutral}إنها تملؤني بالحزن، وبفضل جيكوب أستطيع أن أتجنبها...
+{|Expression_Surprise}ذات مرة، عضني واحد منها في أنفي.
+{|Expression_Idle_NeutralCall}هل كنت تعرفين ذلك؟
+{|Expression_Idle_Neutral}أشعلت الضوء فخاف.
+{|Expression_Idle_Neutral}هكذا هي ((أشباح الغبار)).
+{|Expression_Idle_NeutralCall}الضوء يخيفها كثيرا جدا!
+{|Expression_Idle_NeutralCall}لهذا تختبئ في الظلال ولا يستطيع أحد أن يراها.
+{|Expression_Idle_NeutralCall}ولهذا لا تحب إبزيم حزامك.
+{|Expression_Idle_Neutral}إنه يفيض بالنور.
+
+@@ mushroom/conversations.mushroomconversation-narrativemoment-threeintroduction._commenttext
+ستيلا!
+
+@@ mushroom/conversations.mushroomconversation-narrativemoment-threeintroduction.loctext
+من بيتي، كنت أرى الثلج دائما.
+هناك، أعلى الجبال.
+وأحيانا كان الثلج يغطي بيتنا أيضا.
+كان أبي يريدني أن أخرج معه.
+كنا نلعب في الثلج.
+ثم يركض خلفي.
+وفجأة، يصير وحشا!!
+لكن لا تقلقي.
+كان كل ذلك تمثيلا.
+أعرف أن أبي لم يكن وحشا حقيقيا.
+لكن عندما كان يرفع ذراعيه ويغير صوته بطريقة مضحكة، كنت أركض فقط.
+كان يطاردني!
+لكنه لم يستطع أن يمسكني!
+ثم يعود أبي من جديد عندما أتوقف، ويبدأ بالضحك!
+أشتاق إلى الثلج أحيانا...
+
+@@ mushroom/conversations.mushroomconversation-narrativemoment-twointroduction._commenttext
+ستيلا!
+
+@@ mushroom/conversations.mushroomconversation-narrativemoment-twointroduction.loctext
+أحيانا لم أكن أستطيع النوم.
+كانت تأتيني كوابيس.
+كل الناس في المدرسة كانوا هناك.
+وأمي وأبي كانا هناك.
+وكان الجميع يصرخون: اسقط! اسقط! اسقط!
+ثم لم أعد أرى إلا السماء..
+وكانت الريح في شعري.
+ثم استيقظت.
+{|Expression_Idle_Neutral}عندما أخاف وأستيقظ، يكون سريري دائما مبللا.
+{|Expression_Idle_Neutral}أمي لا تحب ذلك...
+
+@@ mushroom/conversations.mushroomconversation-needgluereminder._commenttext
+صحيح.
+
+@@ mushroom/conversations.mushroomconversation-needgluereminder.loctext
+هل جربت أن تضعي شيئا في ((المسبك))؟
+لكنني لا أعرف ماذا!
+
+@@ mushroom/conversations.mushroomconversation-needsawdustreminder._commenttext
+فكري في الأمر...
+
+@@ mushroom/conversations.mushroomconversation-needsawdustreminder.loctext
+تحتاجين إلى ذرات صغيرة من الغبار.
+أتعرفين، النوع الذي يتطاير عندما تقطعين الجذوع إلى ألواح!
+أظن أن هذا سينفع!
+
+@@ mushroom/conversations.mushroomconversation-sleepinginstellabedreminder.loctext
+{Expression_Surprise}آه!
+{Expression_Surprise|Expression_Idle_Neutral}لقد أيقظتني!
+{|Expression_Idle_Neutral}غرفتك تسبب الحكة...
+{|Expression_Idle_Neutral}لا أحب النوم هنا.
+{|Expression_Idle_Neutral}أين أنام إذن؟
+{|Expression_Idle_Neutral}...
+{|Expression_Surprise}بيت الضيافة؟
+{Call|Expression_Idle_Neutral}نعم!
+{Expression_Happy|Expression_Surprise}يمكنني أن أجعله... غرفة ستانلي!
+{Expression_Happy|Expression_Idle_Neutral}فهمت!
+{Expression_Happy|Expression_Idle_Neutral}شكرا يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-smelterexperiment_gluevalidation._independenttextbubbleloc
+نعم!
+
+@@ mushroom/conversations.mushroomconversation-smelterexperiment_gluevalidation.loctext
+{Expression_Happy}كان هذا مدهشا يا صاحبة القبعة الكبيرة!!
+{|Expression_Idle_Neutral}والآن لنجرب أشياء أكثر جنونا!!
+{|Expression_Idle_Neutral}لنذهب إلى ((النول))!
+{|Expression_Idle_Neutral}لنلعب في ((الكسارة))!
+{|Expression_Idle_Neutral}لنجرب!
+{Call|Expression_Idle_Neutral}أوه، أوه، أوه!
+{Expression_Happy|Expression_Idle_Neutral}هذا جنوووني جدا!
+{Call|Expression_Unhappy}أرجوك، أرجوك، أرجوك، أرجوك، أرجوك!!!
+{Call|Expression_Unhappy}قولي نعم!!
+{|Expression_Headnod}...
+{Expression_Happy}+=رائع=+!!
+{Expression_Happy}خذي، هذه مجموعة من الخردة لتجربيها!
+
+@@ mushroom/conversations.mushroomconversation-smelterexperimentcomment01.loctext
+خطأ كبير.
+
+@@ mushroom/conversations.mushroomconversation-smelterexperimentcomment02.loctext
+يا لها من فوضى...
+
+@@ mushroom/conversations.mushroomconversation-smelterexperimentreminder01._independenttextbubbleloc
+ليس هذا!
+
+@@ mushroom/conversations.mushroomconversation-smelterexperimentreminder01.loctext
+كان يجب أن أعرف أن هذا لن ينجح أبدا!
+
+@@ mushroom/conversations.mushroomconversation-smelterexperimentreminder02._independenttextbubbleloc
+أوه لا!
+
+@@ mushroom/conversations.mushroomconversation-smelterexperimentreminder02.loctext
+هذا لا ينفع! يا لها من فوضى.
+
+@@ mushroom/conversations.mushroomconversation-stanexperimentsintroduction._independenttextbubbleloc
+مهلا يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-stanexperimentsintroduction.loctext
+{|Expression_Idle_Neutral}أنا أشعر بالملل.
+{|Expression_Idle_Neutral}بالملل والغضب.
+{|Expression_Idle_Neutral}لا نلعب أبدا!
+{|Expression_Idle_Neutral}كل شيء صارم جدا على هذا القارب!
+{|Expression_Idle_Neutral}لماذا لا نستمتع قليلا؟
+{|Expression_Pensive}ماذا لو استطعت أن تضعي أي شيء تريدينه في تلك الآلات؟
+{|Expression_Pensive}مثل ((المسبك))!
+{Expression_Happy|Expression_Pensive}نعم!
+{Expression_Happy|Expression_Pensive}سيكون ذلك مدهشا!
+{|Expression_Idle_Neutral}لنرم فيه بعض ((الخردة))!!
+{|Expression_Idle_Neutral}ربما ((حذاء قديما))؟
+{Expression_Happy|Expression_Idle_Neutral}مقرف، لكنه ممتع!
+
+@@ mushroom/conversations.mushroomconversation-stanexperimentsvalidation._independenttextbubbleloc
+أوه، لا...
+
+@@ mushroom/conversations.mushroomconversation-stanexperimentsvalidation.loctext
+{|Expression_Idle_Neutral}لقد ارتكبت أخطاء كثيرة جدا!
+{|Expression_Idle_Neutral}أنا ما كنت لأرتكب كل هذه الأخطاء.
+{|Expression_Idle_Neutral}أبي كان سيقول: "لا تقلق كثيرا بشأن ذلك."
+{|Expression_Idle_Neutral}وهذا كان سيغضب أمي كثيرا.
+
+@@ mushroom/conversations.mushroomconversationstarving01.loctext
+{|Expression_Idle_Neutral}+=ستيلا=+!
+{|Expression_Idle_Neutral}أنا +=جائع=+!
+{|Expression_Idle_Neutral}أريد +=طعاما=+!
+{|Expression_Idle_Neutral}أريني ما عندك!
+
+@@ mushroom/conversations.mushroomconversationstarving02.loctext
+{|Expression_Idle_Neutral}أوه، هيا، أنا جائع +=جداااااااا=+...
+{Call|Expression_Idle_Neutral}يمكنني أن آكل حصانا!
+{Call|Expression_Idle_Neutral}لا! حصانين!
+{|Expression_Idle_Neutral}مع الكاتشب والمشروب الغازي!
+{|Expression_Idle_Neutral}هل تستطيعين طبخ حصان؟
+{|Expression_Idle_Neutral}هل يتسع له فرنك؟
+
+@@ mushroom/conversations.mushroomconversationstarvingmaster._commenttext
+وقت الطعام!
+
+@@ mushroom/conversations.mushroomconversation-talktomushroomabouttinyowlintroduction.loctext
+...
+لا أفهم.
+تلك السيدة اللطيفة.
+...
+يا صاحبة القبعة الكبيرة...
+{|Expression_Pensive}لا أحب أن يقول الناس عني أكاذيب.
+
+@@ mushroom/conversations.mushroomconversation-tchotchkepleaseintroduction._independenttextbubbleloc
+مرحبا!
+
+@@ mushroom/conversations.mushroomconversation-tchotchkepleaseintroduction.loctext
+هذا المكان ينقصه شيء...
+{Call}أوه!
+{Call}عرفت!
+{Call}يحتاج إلى زينة فاخرة!
+{Expression_Happy}أحتاج إلى شيء رائع!
+{|Expression_Idle_NeutralExpression_Happy}+=كنز=+!
+{|Expression_Idle_Neutral}شيء لامع ويبدو ثمينا!
+{|Expression_Idle_Neutral}ربما ((تحفة صغيرة))؟
+{|Expression_Idle_Neutral}أي شيء.
+{|Expression_Idle_Neutral}هدية!
+{|Expression_Idle_Neutral}أرجوك يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-tchotchkepleasemanualconversation._independenttextbubbleloc
+مهلا يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-tchotchkepleasemanualconversation.loctext
+{Expression_Happy}واو!
+{Expression_Happy}رائع جدا!!
+{Expression_Happy}هذا +=مثالي=+!!
+{Expression_Happy}هذه هي اللمسة الأخيرة على +=تحفتي الفنية=+!
+{Expression_Happy}غرفتي السرية المميزة الخارقة الرائعة!
+{Expression_Happy}قد تبدو غريبة، لكنها تخفي ممرات سرية كثيرة وأشياء رائعة أخرى!
+{Expression_Happy|Expression_Surprise}إنها بيتي الآن!
+{|Expression_Idle_Neutral}لا تقلقي، سأنظف كل هذه الأشياء على النوافذ.
+{|Expression_Pensive}وبالمناسبة، كانت هناك خنفساء شبحية مختبئة في أريكتك.
+{|Expression_Pensive}على الأرجح لم تلاحظيه.
+{|Expression_Pensive}الخنافس الشبحية ماهرة جدا في الاختباء.
+لكنه صديقي الآن، واسمه جيكوب.
+قال لي إنه يستطيع أن يرى أشياء لا يراها أحد غيره.
+جيكوب رائع!
+لديه قوى خارقة.
+{|Expression_Headnod}ربما أسمح لك أن تلعبي معه يوما ما!
+
+@@ mushroom/conversations.mushroomconversation-tchotchkepleasereminder.loctext
+{|Expression_Idle_Neutral}هل وجدت لي كنزا بعد؟
+{|Expression_Idle_Neutral}سيكون ذلك رائعا.
+{|Expression_Idle_Neutral}شكرا يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-toast.loctext
+طعام!!!!
+
+@@ mushroom/conversations.mushroomconversation-toastreminder.loctext
+الخروج من القارب مدهش!
+لنفعل هذا أكثر!
+
+@@ mushroom/conversations.mushroomconversation-useshelfreminder._commenttext
+نعم.
+
+@@ mushroom/conversations.mushroomconversation-useshelfreminder.loctext
+{|Expression_Idle_Neutral}يمكنك أن تجربي ((الرف)) ذاك وتتركي شيئا يتخمر.
+{|Expression_Idle_Neutral}أما أنا فلا.
+{|Expression_Idle_Neutral}لا يهمني.
+{|Expression_Unhappy}إنه سخيف.
+
+@@ mushroom/conversations.mushroomconversation-vistc1introduction._independenttextbubbleloc
+يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-vistc1introduction.loctext
+{Call}عندي فكرة رائعة!
+الآن بعد أن وجدت بعض المتطوعين،
+لم يبق إلا أن نجد مكانا للمسرحية.
+كنت أفكر في تلك المدينة الكبيرة، ((أوكسبري)).
+{Call}كل تلك الأضواء!
+{Call}كل تلك المباني!
+{Expression_Happy}ستكون +=رائعة=+!!.
+
+@@ mushroom/conversations.mushroomconversation-waitafterplay01.loctext
+{Expression_Sad}همم...
+{Expression_Sad}لا أحب أن أسمع كل هذه الأشياء السيئة.
+{Expression_Sad}...عني.
+{Expression_Sad}لماذا كان الناس قساة؟
+
+@@ mushroom/conversations.mushroomconversation-waitafterplay02.loctext
+{|Expression_Idle_Neutral}لا أفهم.
+{|Expression_Idle_Neutral}الناس عادة يحبون مسرحياتي!
+{|Expression_Idle_Neutral}وأنا أحب أن أقدمها.
+{Expression_Sad|Expression_Empathy}الآن لم أعد أرغب في تقديمها حقا.
+{Expression_Sad|Expression_Empathy}همم...
+
+@@ mushroom/conversations.mushroomconversation-waitafterplay03.loctext
+{|Expression_Idle_Neutral}أمي تصرخ في وجهي أحيانا.
+{|Expression_Idle_Neutral}لا أعرف لماذا تفعل ذلك.
+{|Expression_Idle_Neutral}أشعر بالشيء نفسه الآن تقريبا.
+{|Expression_Idle_Neutral}بشعور سيئ.
+
+@@ mushroom/conversations.mushroomconversation-waitafterplay04.loctext
+{Expression_Sad|Expression_Empathy}لست على ما يرام.
+{Expression_Sad|Expression_Empathy}أظن أن علي أن أبقى وحدي.
+
+@@ mushroom/conversations.mushroomconversation-waitafterplayvalidation._independenttextbubbleloc
+ستيلا...
+
+@@ mushroom/conversations.mushroomconversation-waitafterplayvalidation.loctext
+{|Expression_Idle_Neutral}كنت أفكر في مسرحيتي.
+{|Expression_Idle_Neutral}وفي أن الناس لم يحبوها.
+{|Expression_Idle_Neutral}لا بأس.
+{|Expression_Idle_Neutral}كما تقول أمي، لكل واحد الحق في رائبه.
+{|Expression_Idle_Neutral}لم أعد غاضبا أو حزينا بسبب ذلك.
+{|Expression_Idle_Neutral}أظن أن في الحياة أشياء لا نستطيع التحكم فيها حقا، أليس كذلك؟
+{|Expression_Idle_Neutral}مثل...
+{|Expression_EmpathyExpression_Sad}يا صاحبة القبعة الكبيرة...
+{|Expression_EmpathyExpression_Sad}...
+{|Expression_EmpathyExpression_Sad}لا أظن أنني أستطيع البقاء هنا بعد الآن.
+{|Expression_Empathy}يجب أن نذهب إلى ((الباب الأبدي)).
+{|Expression_Headnod}هل ستأتين معي؟
+{|Expression_EmpathyExpression_Sad}أظن أنني خائف.
+{|Expression_Headnod}لا أظن أنني أحب الأماكن الجديدة كثيرا، لكن إن كنت معي، فأظن أن كل شيء سيكون بخير.
+
+@@ mushroom/conversations.mushroomconversation-waitatguesthousereminder.loctext
+{Expression_Happy}هذا +=جميل=+!
+{Expression_Happy}فيه مساحة +=كبيييييرة=+ جدا!!!
+يمكنني أن أعتاد على هذا!
+{Expression_Happy}غرفة ستانلي ستكون رائعة!
+
+@@ mushroom/conversations.mushroomconversation-welcomenewspirit01.loctext
+لامع!
+
+@@ mushroom/conversations.mushroomconversation-welcomenewspirit02.loctext
+واو!
+
+@@ mushroom/conversations.mushroomconversation-whatintroduction._independenttextbubbleloc
+يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-whatintroduction.loctext
+حسنا، أحتاج إلى ((فاكينهاج)).
+{|Expression_Idle_Neutral}أنت تعرفين!!
+{|Expression_Idle_Neutral}((فاكينهاج))!
+{|Expression_Idle_Neutral}...
+{Call|Expression_Idle_Neutral}ماذا؟
+{Call|Expression_Idle_Neutral}لا تعرفين ما هي؟
+{|Expression_Idle_Neutral}-=كيف يعقل هذا؟=-
+{Call|Expression_Pensive}إنها مشهورة جدا وعادية!
+{Call|Expression_Pensive}كل الناس عندهم منها في المطبخ!
+{|Expression_Pensive}...
+{Call|Expression_Pensive}الجميع يحبونها!
+{Call|Expression_Pensive}أوه، هيا...
+{Expression_Surprise|Expression_Idle_Neutral}هل تسخرين مني؟
+{|Expression_Idle_Neutral}لا أحب أن يسخر الناس مني!
+{|Expression_Pensive}اسمعي، أنا أحلم بها.
+{|Expression_Pensive}أحتاج إلى ((فاكينهاج))!
+
+@@ mushroom/conversations.mushroomconversation-wonderreminder._commenttext
+مهلا!
+
+@@ mushroom/conversations.mushroomconversation-wonderreminder._independenttextbubbleloc
+يا صاحبة القبعة الكبيرة!
+
+@@ mushroom/conversations.mushroomconversation-wonderreminder.loctext
+{Expression_Surprise|Expression_Idle_Neutral}ليس عندك فاكينهاج بعد؟
+{Call|Expression_Pensive}عادة تكون بيضاء ومستديرة وصلبة!
+{Call|Expression_Pensive}نأكلها على الفطور طوال الوقت!
+{Call|Expression_Pensive}أحبها مع الخبز المحمص!
+{Call|Expression_Pensive}وتأتي دائما بالدزينة!
+
+@@ mushroom/conversations.mushroom-following.loctext
+ماذا تفعلين؟
+{|Expression_Idle_Neutral}إلى أين تذهبين؟
+{Expression_Happy|Expression_Idle_Neutral}أريد أن أتعلم كيف أصبح قبطانا، لذلك أنا أتبعك!
+
+@@ mushroom/conversations.mushroomfoodaccept.loctext
+<spirit>قبول الطعام
+
+@@ mushroom/conversations.mushroomfoodrefuse.loctext
+<spirit>رفض الطعام
+
+@@ mushroom/conversations.mushroomfoodsame.loctext
+{|Expression_Idle_Neutral}أظن أنك أعطيتني هذا قبل بضع دقائق.
+{|Expression_Idle_Neutral}أو ربما ساعات؟
+{|Expression_Idle_Neutral}على أي حال، لا أريد أن آكله مرة أخرى.
+
+@@ mushroom/conversations.mushroom-givedrawings._commenttext
+انظري ماذا رسمت!
+
+@@ mushroom/conversations.mushroom-givedrawings.loctext
+رسمت هذا الرسم لك.
+
+@@ mushroom/conversations.mushroom-givegarbage._commenttext
+عندي هدية لك!
+
+@@ mushroom/conversations.mushroom-givegarbage.loctext
+وجدت هذا في غرفتي وظننت أنك قد تحتاجين إليه.
+
+@@ mushroom/conversations.mushroomhugaccept.loctext
+هذا شعور جميل!
+
+@@ mushroom/conversations.mushroomhughappy01.loctext
+أوه، واو، أنت ماهرة في هذا!
+
+@@ mushroom/conversations.mushroomhughappy02.loctext
+هذا رائع!
+
+@@ mushroom/conversations.mushroomhugrefuse.loctext
+{|Expression_Idle_Neutral}ليس الآن...
+
+@@ mushroom/conversations.mushroomhugrefuse01.loctext
+{|Expression_Idle_Neutral}آسف يا صاحبة القبعة الكبيرة، أنا مشغول...
+
+@@ mushroom/conversations.mushroomhugrefuse02.loctext
+{|Expression_Idle_Neutral}لا أعرف... ربما لاحقا؟
+
+@@ mushroom/conversations.mushroommedecineaccept.loctext
+<spirit>قبول الدواء
+
+@@ mushroom/conversations.mushroommedecinebad.loctext
+<spirit>دواء سيئ
+
+@@ mushroom/conversations.mushroommedecinerefuse.loctext
+<spirit>رفض الدواء
+
+@@ mushroom/conversations.mushroom-verysadconversation.loctext
+{Expression_Sad|Expression_Idle_Neutral}أنا حزين، لكنني لا أعرف لماذا...
+{Expression_Sad|Expression_Idle_Neutral}أشتاق إلى أمي...
+{Expression_Sad|Expression_Idle_Neutral}وإلى أبي أيضا...
+
+@@ mushroom/conversations.mushroomwelcome.loctext
+<spirit>أهلا بك
+
+@@ mushroom/conversations.mushroomwelcomeend.loctext
+<spirit>نهاية الترحيب
+

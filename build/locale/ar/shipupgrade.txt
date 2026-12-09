@@ -1,0 +1,12 @@
+key: shipupgrade.category.blueprint 8013365544077534354 v1 Revised
+طاولة المخططات
+
+key: shipupgrade.category.improvements -1626640588148607801 v1 Revised
+تحسينات القارب
+
+key: shipupgrade.category.size 4972918167033677810 v1 Revised
+حجم القارب
+
+key: shipupgrade.category.title -1879032398029554197 v1 Revised
+التطويرات
+

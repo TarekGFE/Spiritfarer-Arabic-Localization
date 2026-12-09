@@ -1,0 +1,81 @@
+key: quests/lion.buildlounge.description -7645545403808319015 v1 Revised
+((ابني)) ((الصالة))
+
+key: quests/lion.buildlounge.flavortext -6833514788442822961 v1 Revised
+((صالة)) فكرة جميلة فعلا. مكان هادئ للركاب. ربما يكفون عن طلب الأشياء مني طوال الوقت.
+
+key: quests/lion.buildlounge.name 4415358152275060174 v1 Revised
+مكان للغرباء
+
+key: quests/lion.buymeat._descriptionloc 4151240047295988255 v1 Revised
+جدي ((ورودا)) في ((حديقة أمبرتاون)).
+
+key: quests/lion.buytea._descriptionloc 5568724965115759768 v1 Revised
+((اشتري)) ((علبة شوكولاتة)) من المتجر في ((شركة بوتوم لاين)).
+
+key: quests/lion.explorea1._descriptionloc -2712547000832780973 v1 Revised
+توجهي إلى ((شركة بوتوم لاين)).
+
+key: quests/lion.explorebl._descriptionloc 2964248951991214382 v1 Revised
+توجهي إلى ((حديقة أمبرتاون)).
+
+key: quests/lion.explorec1._descriptionloc -4455130835742902139 v1 Revised
+توجهي إلى ((أوكسبري)).
+
+key: quests/lion.givemeat._descriptionloc 4635229558355497859 v1 Revised
+((أعطي)) جيوفاني ((ورودا)).
+
+key: quests/lion.givetea._descriptionloc 3986857525059093701 v1 Revised
+((أعطي)) جيوفاني ((علبة الشوكولاتة)).
+
+key: quests/lion.gotoportal._descriptionloc -9050707369839554174 v1 Revised
+أوصلي جيوفاني إلى ((الباب الأبدي)).
+
+key: quests/lion.gotoportal._flavortextloc -3046961172963355341 v1 Revised
+جيوفاني يحتاج إلى توصيلة. لا أشعر برغبة حقيقية في ذلك، لكنه يبدو متعبا.
+
+key: quests/lion.gotoportal._namekeyloc 7925026331766183153 v1 Revised
+كأس أخير قبل الرحيل
+
+key: quests/lion.indiscreetmeeting._flavortextloc -883975819793832628 v1 Revised
+لماذا أتولى مهمة الجليسة دائما؟ حسنا، سأتبع جيوفاني أينما ذهب!
+
+key: quests/lion.indiscreetmeeting._namekeyloc 8556919623854040475 v1 Revised
+لقاء مريب
+
+key: quests/lion.lion._talktodescription -4558692953400169983 v1 Revised
+تحدثي إلى جيوفاني.
+
+key: quests/lion.meetinglover._descriptionloc -2342626200788232062 v1 Revised
+اتبعي جيوفاني في ((أوكسبري)).
+
+key: quests/lion.moreshopping._flavortextloc 6023447784727251255 v1 Revised
+ورود؟ يا لهذا الاهتمام الرقيق! ستفرح أستريد كثيرا!
+
+key: quests/lion.moreshopping._namekeyloc -6189542962161215838 v1 Revised
+تسوق مريب
+
+key: quests/lion.recruit.description 1364219916697530204 v1 Revised
+تحدثي إلى جيوفاني.
+
+key: quests/lion.recruit.flavortext -9223307344348142982 v1 Revised
+هذا العجوز يبدو مألوفا. لكن أين رأيته من قبل؟
+
+key: quests/lion.recruit.name -548869904067595374 v1 Revised
+وجه مألوف
+
+key: quests/lion.seetheworld._flavortextloc -6114391980040532838 v1 Revised
+تسوق؟ حقا؟ إنه بالتأكيد أكثر رومانسية مما تخيلت!
+
+key: quests/lion.seetheworld._namekeyloc 3124014296728177783 v1 Revised
+تسوق مريب
+
+key: quests/lion.talkonboat._descriptionloc 2344846171536387462 v1 Revised
+تحدثي إلى جيوفاني على القارب.
+
+key: quests/lion.welcomelion.description -5014293144852932285 v1 Revised
+رحبي براكبك الجديد
+
+key: quests/lion.welcomelion.name -489855873228763465 v1 Revised
+أهلا بك على المتن
+

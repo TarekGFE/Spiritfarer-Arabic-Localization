@@ -1,0 +1,473 @@
+key: items/misc.acetate_souvenir01.description -7046816456255525562 v1 Revised
+أول نسخة تجريبية من أول أسطوانة قصيرة لفتية النرد، تحذير: كلب مقدس.
+
+key: items/misc.acetate_souvenir01.displayname 4076564700923442062 v1 Revised
+أسطوانة فتية النرد الأولى
+
+key: items/misc.acetate_souvenir02.description 2512308682712559401 v1 Revised
+هذا ما يحدث حين لا تعرفين إلى أين أنت ذاهبة.
+
+key: items/misc.acetate_souvenir02.displayname 5820817916836579664 v1 Revised
+التائه في البحر
+
+key: items/misc.acetate_souvenir03.description -2605989397983992316 v1 Revised
+إعلان للمصلحة العامة: أطعمي أغنامك دائما.
+
+key: items/misc.acetate_souvenir03.displayname 4900234312808219886 v1 Revised
+الخروف المخيف
+
+key: items/misc.acetate_souvenir04.description -8080324413202711468 v1 Revised
+تذكري الأصدقاء الذين كسبتهم في الطريق.
+
+key: items/misc.acetate_souvenir04.displayname 5017464780427762988 v1 Revised
+منتصف الليل الميت
+
+key: items/misc.acetate_souvenir05.description -1003142184254924058 v1 Revised
+حان الوقت لأن يبدأ أحدهم بحماية هذه الأشجار.
+
+key: items/misc.acetate_souvenir05.displayname 6510775932926586747 v1 Revised
+الحياة السرية للأشجار
+
+key: items/misc.acetate_tinyowl_quest1.description 2913612450447743874 v1 Revised
+معادلة رياضية رسمها ديفيد، زوج بيفرلي.
+
+key: items/misc.acetate_tinyowl_quest1.displayname -1931810080637523664 v1 Revised
+رياضيات 116 - ملاحظات المحاضرة
+
+key: items/misc.acetate_tinyowl_quest2.description 4151648460911044753 v1 Revised
+صورة لبيفرلي وهي تحيك جالسة على كرسي.
+
+key: items/misc.acetate_tinyowl_quest2.displayname 1975768853496707869 v1 Revised
+هنري، عمره 8 سنوات
+
+key: items/misc.acetate_tinyowl_quest3.description 1613079738538028166 v1 Revised
+البيوت التي ما زالت قائمة في ستراسبورغ التي مزقتها الحرب.
+
+key: items/misc.acetate_tinyowl_quest3.displayname 1536416760838757174 v1 Revised
+ستراسبورغ، 1944
+
+key: items/misc.acetate_treasuremap01.description -8756392942005762791 v1 Revised
+خريطة ملاحية تحدد موقع كنز سري للغوص
+
+key: items/misc.acetate_treasuremap01.displayname -7358334547865798135 v1 Revised
+خريطة ملاحية من مجلة الناهبين الأدبية رقم 1
+
+key: items/misc.acetate_treasuremap02.displayname -2790139080607155772 v1 Revised
+خريطة ملاحية من مجلة الناهبين الأدبية رقم 2
+
+key: items/misc.acetate_treasuremap03.displayname 1915770609630970797 v1 Revised
+خريطة ملاحية من مجلة الناهبين الأدبية رقم 3
+
+key: items/misc.acetate_treasuremap04.displayname -1748900755475205005 v1 Revised
+خريطة ملاحية من مجلة الناهبين الأدبية رقم 4
+
+key: items/misc.acetate_treasuremap05.displayname 7362384900237894444 v1 Revised
+خريطة ملاحية من مجلة الناهبين الأدبية رقم 5
+
+key: items/misc.acetate_treasuremap06.displayname -2819609300850544263 v1 Revised
+خريطة ملاحية من مجلة الناهبين الأدبية رقم 6
+
+key: items/misc.eventitem_dustbunnies.description -4967374219409385047 v1 Revised
+شبح مرعب محبوس في زجاجة.
+
+key: items/misc.eventitem_dustbunnies.displayname 2254070325165668461 v1 Revised
+سائل شبحي في زجاجة
+
+key: items/misc.eventitem_jellyfish.description 5525678141511922339 v1 Revised
+مادة غريبة لا تصلح لدهن الخبز المحمص.
+
+key: items/misc.eventitem_jellyfish.displayname 3001095020514466845 v1 Revised
+هلام لامع
+
+key: items/misc.eventitem_meteors.description -2769078487052618875 v1 Revised
+آثار ظاهرة غريبة عابرة.
+
+key: items/misc.eventitem_meteors.displayname 2816707974875860603 v1 Revised
+غبار المذنبات
+
+key: items/misc.eventitem_peekaboos.description -3183830860798767938 v1 Revised
+قد تمنحك مستوى جديدا. من يدري؟
+
+key: items/misc.eventitem_peekaboos.displayname 7706462080020867915 v1 Revised
+جرعة نقاط الخبرة
+
+key: items/misc.eventitem_rabbits.description 4721757822198932281 v1 Revised
+لفائف متوهجة من وراء هذا العالم.
+
+key: items/misc.eventitem_rabbits.displayname 7847586384526177674 v1 Revised
+نابض متألق
+
+key: items/misc.eventitem_thunderstorm.description 6975559522901314390 v1 Revised
+صاعقة من السماء حبستها في زجاجة.
+
+key: items/misc.eventitem_thunderstorm.displayname -3574690012164270224 v1 Revised
+برق في زجاجة
+
+key: items/misc.heirloom_deer.description 862063161401164829 v1 Revised
+ولاعة قديمة لم يبق فيها سوى القليل من الوقود. كانت محبوسة داخل صندوق موسيقى غوين.
+
+key: items/misc.heirloom_deer.displayname 6804039101682018649 v1 Revised
+ولاعة
+
+key: items/misc.heirloom_deer_unknown.description -2974356845891200837 v1 Revised
+لست متأكدة ما هذا، لكنه يبدو مهما!
+
+key: items/misc.heirloom_deer_unknown.displayname -3388305730857003722 v1 Revised
+غرض مجهول
+
+key: items/misc.key_a1_sidea.description 2384741245758152822 v1 Revised
+هذا المفتاح يفتح بيت عامل المنجم الملول في ((فوروغاوا)).
+
+key: items/misc.key_a1_sidea.displayname -9182233840094922883 v1 Revised
+مفتاح بيت فوروغاوا
+
+key: items/misc.key_a2_sideb.description -8113587553195206450 v1 Revised
+هذا المفتاح يفتح باب البيت الموحش في ((جبل تورواياما)).
+
+key: items/misc.key_a2_sideb.displayname 8073489565744452493 v1 Revised
+مفتاح بيت جبل تورواياما
+
+key: items/misc.key_al.description -8536137472837125414 v1 Revised
+هذا المفتاح يفتح باب ((منارة هيكاريشيما)).
+
+key: items/misc.key_al.displayname 947655853827311176 v1 Revised
+مفتاح منارة هيكاريشيما
+
+key: items/misc.key_b.description -2652779733417149996 v1 Revised
+هذا المفتاح يفتح باب المنجم المهجور في ((مناجم كالتشتاين)).
+
+key: items/misc.key_b.displayname -7734186850827007608 v1 Revised
+مفتاح مناجم كالتشتاين
+
+key: items/misc.key_b1_canalcity.description 256684786783707104 v1 Revised
+هذا المفتاح يفتح الباب المجاور للسلم المكسور في ((هامينغبرغ)).
+
+key: items/misc.key_b1_canalcity.displayname -4375968189678295868 v1 Revised
+مفتاح هامينغبرغ
+
+key: items/misc.key_b1_canalcity_tinyowl.description 399460571699235377 v1 Revised
+هذا المفتاح يفتح الباب المجاور للسلم المكسور في ((هامينغبرغ)).
+
+key: items/misc.key_b1_canalcity_tinyowl.displayname -5563861608970996028 v1 Revised
+مفتاح هامينغبرغ
+
+key: items/misc.key_b3.description 6482957042532114644 v1 Revised
+هذا المفتاح يفتح باب أحد البيوت في ((نوردفايلر)).
+
+key: items/misc.key_b3.displayname -9093096899490349399 v1 Revised
+مفتاح بيت نوردفايلر
+
+key: items/misc.key_br4_mine.description -6960210110918420809 v1 Revised
+هذا المفتاح يفتح باب المنجم المهجور في ((مناجم كالتشتاين)).
+
+key: items/misc.key_br4_mine.displayname 202294804031351265 v1 Revised
+مفتاح مناجم كالتشتاين
+
+key: items/misc.key_c1.description 8164118134784842355 v1 Revised
+هذا المفتاح الرئيسي يفتح كل باب في ((أوكسبري)).
+
+key: items/misc.key_c1.displayname -3373492604046784547 v1 Revised
+مفتاح أوكسبري
+
+key: items/misc.key_d1.description -7242536741403506465 v1 Revised
+هذا المفتاح يفتح باب مكتب المدير التنفيذي في ((شركة بوتوم لاين)).
+
+key: items/misc.key_d1.displayname 4430019149501273499 v1 Revised
+مفتاح شركة بوتوم لاين
+
+key: items/misc.key_e_elevator.description 3526841290823855197 v1 Revised
+مفتاح الرافعة التي تتحكم بالمصعد في أقصى شرق ((أوفربروك)).
+
+key: items/misc.key_e_elevator.displayname 4463904803237108187 v1 Revised
+مفتاح مصعد أوفربروك
+
+key: items/misc.key_manor.description -7953364798034810339 v1 Revised
+هذا المفتاح يفتح الباب في ((فيلا ماجوري))
+
+key: items/misc.key_manor.displayname -3163891411705617425 v1 Revised
+مفتاح فيلا ماجوري
+
+key: items/misc.key_stellahouse.description 5768697792962549618 v1 Revised
+هذا المفتاح يفتح باب كوخ ستيلا.
+
+key: items/misc.key_stellahouse.displayname 7864868961130955431 v1 Revised
+مفتاح كوخ ستيلا
+
+key: items/misc.necklace_summersnecklace.description 696169126844703397 v1 Revised
+يبدو قديما ولا يقدر بثمن.
+
+key: items/misc.necklace_summersnecklace.displayname 8029819889126224874 v1 Revised
+قلادة سمر المفقودة
+
+key: items/misc.obol.description 280783536751524178 v1 Revised
+علامة عبور سدد ثمنه بالكامل.
+
+key: items/misc.obol.displayname 3836089849759773846 v1 Revised
+أوبول
+
+key: items/misc.paper_warpedpaper.description -8614224619359740430 v1 Revised
+الفنون والحرف 101
+
+key: items/misc.paper_warpedpaper.displayname -6344576883224780625 v1 Revised
+ورق صنع يدويا
+
+key: items/misc.quest_adventurercard.description -2224672219480770720 v1 Revised
+إثبات لجدارتك كمغامرة. مصدق من مجلة الناهبين الأدبية.
+
+key: items/misc.quest_adventurercard.displayname -2395024013561769942 v1 Revised
+بطاقة عضوية المغامر البارع
+
+key: items/misc.quest_bouquet.description 3794344997947046920 v1 Revised
+كل تلك الورود التي في الحديقة.
+
+key: items/misc.quest_bouquet.displayname 4103531718550937907 v1 Revised
+باقة ورود
+
+key: items/misc.quest_chocolatebox.description 4246537537980508854 v1 Revised
+مليئة بأشهى أنواع الشوكولاتة.
+
+key: items/misc.quest_chocolatebox.displayname 6713882575388251470 v1 Revised
+علبة شوكولاتة
+
+key: items/misc.quest_couponbook.description -5971502874686891583 v1 Revised
+العروض! والتوفير! كل شيء في مكان واحد مريح. قسائم لمنتجاتك المفضلة من شركة الراكون.
+
+key: items/misc.quest_couponbook.displayname 8122172165896011063 v1 Revised
+دفتر التوفير الخارق
+
+key: items/misc.quest_figurine_01.description -8773533512535819239 v1 Revised
+تمثال صغير "ساحر" جدا.
+
+key: items/misc.quest_figurine_01.displayname 5174012042439210652 v1 Revised
+تمثال خزفي
+
+key: items/misc.quest_figurine_02.description 513417692592804629 v1 Revised
+تمثال صغير "رقيق" جدا.
+
+key: items/misc.quest_figurine_02.displayname 3569809624172497943 v1 Revised
+تمثال خزفي
+
+key: items/misc.quest_figurine_03.description -7037668913161598397 v1 Revised
+تمثال صغير "فخم" جدا.
+
+key: items/misc.quest_figurine_03.displayname -5285775477495117184 v1 Revised
+تمثال خزفي
+
+key: items/misc.quest_figurine_04.description -9149988779593369511 v1 Revised
+تمثال صغير "بديع" جدا.
+
+key: items/misc.quest_figurine_04.displayname -5661428571712771978 v1 Revised
+تمثال خزفي
+
+key: items/misc.quest_japaneseprint.description -2369117647428757573 v1 Revised
+ورقة مختومة بتصميم... مثير للاهتمام.
+
+key: items/misc.quest_japaneseprint.displayname 4077174975516059939 v1 Revised
+مطبوعة خشبية
+
+key: items/misc.quest_lemon.description 5905706864495930405 v1 Revised
+عن قرب تكتشف أنه مصنوع من البلاستيك.
+
+key: items/misc.quest_lemon.displayname -6154877797788895325 v1 Revised
+ليمونة
+
+key: items/misc.quest_lightbulb.description -8355303493772236395 v1 Revised
+سيسطع مثل النور الأبدي!
+
+key: items/misc.quest_lightbulb.displayname -5217696666777530919 v1 Revised
+مصباح كهربائي
+
+key: items/misc.quest_musicbox.description 7853706285940785 v1 Revised
+صندوق الموسيقى القديم المغبر هذا مقفل.
+
+key: items/misc.quest_musicbox.displayname -712091478015094729 v1 Revised
+صندوق موسيقى
+
+key: items/misc.quest_pager.description 3896003936753665365 v1 Revised
+جهاز نداء قديم يستقبل رسائل قصيرة. أعطتني إياه جاكي.
+
+key: items/misc.quest_pager.displayname 4122115583331131897 v1 Revised
+جهاز نداء
+
+key: items/misc.quest_scorebook.description -4015220249974650698 v1 Revised
+مؤثرة جدا إن استطعت قراءة النوتة الباهتة.
+
+key: items/misc.quest_scorebook.displayname -7802054697489091277 v1 Revised
+السيمفونية التاسعة لهايدينسكي
+
+key: items/misc.quest_strangeinstrument.description -5193820323037083512 v1 Revised
+آلة غريبة مركبة من قضبان زجاجية طويلة ومرنانات فولاذية. طلبت داريا واحدة منها.
+
+key: items/misc.quest_strangeinstrument.displayname -6967101557199333826 v1 Revised
+آلة غريبة
+
+key: items/misc.quest_tomato.description 2882867502612238241 v1 Revised
+هذه طماطم مزيفة. مصنوعة من البلاستيك.
+
+key: items/misc.quest_tomato.displayname -2988949591123436219 v1 Revised
+طماطم
+
+key: items/misc.quest_vinylrecord.description -5919642964296329200 v1 Revised
+أسطوانتهم الجديدة "تحذير: كلاب مقدسة".
+
+key: items/misc.quest_vinylrecord.displayname 4564191074020728593 v1 Revised
+أسطوانة فتية النرد
+
+key: items/misc.questitem_marriagering.description -3433044885144607178 v1 Revised
+كان يوما رمزا لوعد. أما الآن فهو مجرد خاتم ضائع.
+
+key: items/misc.questitem_marriagering.displayname -2003945390535330077 v1 Revised
+خاتم الزواج
+
+key: items/misc.questitem_rarecoincollection.description -5205075091410043094 v1 Revised
+مجموعة عملات نادرة صدئة. لا بد أنها ثمينة، ولكن من يدري!
+
+key: items/misc.questitem_rarecoincollection.displayname -8626333791489171642 v1 Revised
+مجموعة عملات نادرة
+
+key: items/misc.score_bat.description -7081056541555320703 v1 Revised
+نوتة لحن غريب. وجدتها في غرفة أحد المرضى في ((أوفربروك)).
+
+key: items/misc.score_bat.displayname -2004567911455683967 v1 Revised
+لحن غريب
+
+key: items/misc.score_fightsong.description -4898181672380973640 v1 Revised
+نوتة لأغنية مثالية لوقت تساقط الأوراق.
+
+key: items/misc.score_fightsong.displayname -7128950424283922787 v1 Revised
+نهاية الخريف
+
+key: items/misc.score_gardening.description -2324632931470966833 v1 Revised
+نوتة لأغنية صممت خصيصا لتسريع نمو النباتات.
+
+key: items/misc.score_gardening.displayname -7033734715640426770 v1 Revised
+بلانتاسيا فانتاستيكا
+
+key: items/misc.spirit_mushroom.displayname -4285644251415259210 v1 Revised
+فطريات مجهولة
+
+key: items/misc.spirit_stanley.displayname -5032231960769294702 v1 Revised
+ستانلي
+
+key: items/misc.spiritflower.name -7665509078256678192 v1 Revised
+زهرة الروح
+
+key: items/misc.spiritflower_basilisk.description -2980745029548863743 v0 Obsolete
+
+key: items/misc.spiritflower_bat.description -6961751085416415067 v1 Revised
+هذه ((زهرة الروح)) الخاصة بداريا، زعفران لافت. يمكن استخدامها لتطوير قاربك.
+
+key: items/misc.spiritflower_bullsparrow.description 2752477040832367181 v1 Revised
+زهرة شمر، ((زهرة الروح)) الخاصة ببروس. يمكن استخدامها لتطوير قاربك.
+
+key: items/misc.spiritflower_deer.description -4786815101181702172 v1 Revised
+زهرة أسفوديل رقيقة، ((زهرة الروح)) الخاصة بغوين. يمكن استخدامها لتطوير قاربك.
+
+key: items/misc.spiritflower_dog.description 1629932451249879494 v1 Revised
+غصن سرو خشن، ((زهرة الروح)) الخاصة بإيلينا. يمكن استخدامه لتطوير قاربك.
+
+key: items/misc.spiritflower_frog.description -5398745382710297585 v1 Revised
+زنبقة بيضاء متواضعة، ((زهرة الروح)) الخاصة بأتول. يمكن استخدامها لتطوير قاربك.
+
+key: items/misc.spiritflower_hedgehog.description 4408225021326006814 v1 Revised
+هذه ((زهرة الروح)) الخاصة بأليس، زنبقة سلام جميلة. يمكن استخدامها لتطوير قاربك.
+
+key: items/misc.spiritflower_hyena.description -2409806108591992282 v1 Revised
+هذه ((زهرة الروح)) الخاصة بجاكي، داليا حمراء. يمكن استخدامها لتطوير قاربك.
+
+key: items/misc.spiritflower_lion.description 1580900426993536076 v1 Revised
+((زهرة الروح)) الخاصة بجيوفاني، زهرة لسان الثور أو زهرة النجمة. يمكن استخدامها لتطوير قاربك.
+
+key: items/misc.spiritflower_lynx.description 5689005814768741274 v1 Revised
+زهرة خبيزة ساطعة، ((زهرة الروح)) الخاصة بأستريد. يمكن استخدامها لتطوير قاربك.
+
+key: items/misc.spiritflower_mushroom.description 4130642800175751186 v1 Revised
+هذه ((زهرة الروح)) الخاصة بستانلي. يمكن استخدامها لتطوير قاربك.
+
+key: items/misc.spiritflower_owl.description 9007026128570279376 v1 Revised
+((زهرة الروح)) الخاصة بغوستاف، خشخاش أحمر. يمكن استخدامها لتطوير قاربك.
+
+key: items/misc.spiritflower_snake.description 7010986576022347387 v1 Revised
+أقحوانة بسيطة، ((زهرة الروح)) الخاصة بسمر. يمكن استخدامها لتطوير قاربك.
+
+key: items/misc.spiritflower_tinyowl.description -5026381203197081677 v1 Revised
+زهرة شقائق نعمان حمراء رقيقة، ((زهرة الروح)) الخاصة ببيفرلي. يمكن استخدامها لتطوير قاربك.
+
+key: items/misc.tchotchke_antiquebust.description 6550582776534849923 v1 Revised
+منحوتة كلاسيكية رائعة. قد تلاحقك عيناها وأنت تمر بجانبها. يجب بيعها.
+
+key: items/misc.tchotchke_antiquebust.displayname -6384441084104404929 v1 Revised
+تمثال نصفي أثري
+
+key: items/misc.tchotchke_ceramicbowl.description -9046249355084519382 v1 Revised
+وعاء بديع، أثمن من أن يوضع فيه أي شيء. يجب بيعه.
+
+key: items/misc.tchotchke_ceramicbowl.displayname 9065572729580159446 v1 Revised
+وعاء خزفي
+
+key: items/misc.tchotchke_crystalchandelier.description 3245275181289898265 v1 Revised
+قطعة لامعة لكنها متفاخرة. كابوس عمال النقل. يجب بيعها.
+
+key: items/misc.tchotchke_crystalchandelier.displayname -104441396384813356 v1 Revised
+ثريا كريستال
+
+key: items/misc.tchotchke_fancyvase.description 8076159168123869002 v1 Revised
+قطعة رائعة. وللعلم، لا تقولي "إناء"، بل "مزهرية" بنبرة أرستقراطية. يجب بيعها.
+
+key: items/misc.tchotchke_fancyvase.displayname 2210135502149625440 v1 Revised
+مزهرية فاخرة
+
+key: items/misc.tchotchke_miniaturediorama.description -2718951541418919225 v1 Revised
+مليئة بالتفاصيل الدقيقة وتعابير وجوه مجهرية. يجب بيعها.
+
+key: items/misc.tchotchke_miniaturediorama.displayname -4604709999817950018 v1 Revised
+مجسم مصغر
+
+key: items/misc.tchotchke_mintcollectiblecard.description -4785552869738634460 v1 Revised
+السحر: اللقاء، الطبعة الأولى. لنأمل أن تكون لوتس الرعد الأسود. يجب بيعها.
+
+key: items/misc.tchotchke_mintcollectiblecard.displayname -1516232301931343664 v1 Revised
+بطاقة تجميعية بحالة ممتازة
+
+key: items/misc.tchotchke_oldcarpet.description 8340448747952646947 v1 Revised
+مغبرة لكنها ثمينة رغم ذلك. تصيبك بالدوار قليلا إن أطلت النظر إليها. يجب بيعها.
+
+key: items/misc.tchotchke_oldcarpet.displayname 606124102080864689 v1 Revised
+سجادة قديمة
+
+key: items/misc.tchotchke_oldcoincollection.description -5092010358657179851 v1 Revised
+حلم كل هاو محترم لعلم النميات. نعم، إنها كلمة حقيقية. يجب بيعها.
+
+key: items/misc.tchotchke_oldcoincollection.displayname 5315692768889133330 v1 Revised
+مجموعة عملات قديمة
+
+key: items/misc.tchotchke_oldpainting.description -7754738644295915328 v1 Revised
+زيت على قماش، توقيع شبه مقروء، وبراعة في التباين الضوئي والتدرج الدخاني. يجب بيعها.
+
+key: items/misc.tchotchke_oldpainting.displayname 7032790865898663922 v1 Revised
+لوحة قديمة
+
+key: items/misc.tchotchke_signedvintageposter.description -7041820183255850530 v1 Revised
+موكب السحر والغموض، 1967. من الكلاسيكيات. يجب بيعه.
+
+key: items/misc.tchotchke_signedvintageposter.displayname 5487183492795757775 v1 Revised
+ملصق عتيق موقع
+
+key: items/misc.tchotchke_valuablenecklace.description -8915652760929775263 v1 Revised
+جوهرة بديعة ذات أعرق منشأ. يجب بيعها.
+
+key: items/misc.tchotchke_valuablenecklace.displayname 5700995486430580816 v1 Revised
+قلادة ثمينة
+
+key: items/misc.tchotchke_valuablering.description 8273926858527407489 v1 Revised
+نموذج جميل عن "الخاتم الأوحد". لكن هذا الخاتم لا يتحكم بشيء سوى محفظتك. يجب بيعه.
+
+key: items/misc.tchotchke_valuablering.displayname 4112224241058692513 v1 Revised
+خاتم ثمين
+
+key: items/misc.tchotchke_vibrantnecklace.description -2707134291667348454 v1 Revised
+كان يستخدم للعثور على الحراس في حياة أخرى. لم يعد له أي نفع. يجب بيعه.
+
+key: items/misc.tchotchke_vibrantnecklace.displayname 6378627171608534270 v1 Revised
+قلادة نابضة
+

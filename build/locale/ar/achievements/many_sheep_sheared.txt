@@ -1,0 +1,6 @@
+key: achievements/many_sheep_sheared.description 8370261031796829597 v1 Revised
+جزي الأغنام 50 مرة على الأقل.
+
+key: achievements/many_sheep_sheared.name 287811424051939857 v1 Revised
+منظفة الأغنام
+

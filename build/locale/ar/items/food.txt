@@ -1,0 +1,1231 @@
+key: items/food.aloogobi.description 6973651163000969203 v1 Revised
+متعة نباتية بنكهة لا تقاوم.
+
+key: items/food.aloogobi.displayname -4552770754966693537 v1 Revised
+ألو جوبي
+
+key: items/food.applepie.description -842009920699021852 v1 Revised
+أشهر فطيرة بين كل الفطائر.
+
+key: items/food.applepie.displayname -4067165914509437594 v1 Revised
+فطيرة التفاح
+
+key: items/food.baconandeggs.description 9001598188437194533 v1 Revised
+إفطار الأبطال.
+
+key: items/food.baconandeggs.displayname 3623255801847296203 v1 Revised
+لحم مقدد وبيض
+
+key: items/food.balancedmeal.displayname 2962299416016777661 v1 Revised
+وجبة متوازنة
+
+key: items/food.beeffondue.description 1759229302471932206 v1 Revised
+من كان يعلم أن اللحم البقري يمكن أن يقلى؟
+
+key: items/food.beeffondue.displayname 8357114494230634854 v1 Revised
+فوندو اللحم البقري
+
+key: items/food.berrypie.description -7385185338106538325 v1 Revised
+المفضلة عند رواد المطاعم الشعبية.
+
+key: items/food.berrypie.displayname -3948594340261759235 v1 Revised
+فطيرة التوت
+
+key: items/food.bisque.description -4682539277551174342 v1 Revised
+أرقى حساء بطعم البحر.
+
+key: items/food.bisque.displayname -7207105882031523230 v1 Revised
+بيسك
+
+key: items/food.blackcoffee.description -2247689942021605363 v1 Revised
+أسود كمنتصف الليل في ليلة بلا قمر.
+
+key: items/food.blackcoffee.displayname 1565857982426313301 v1 Revised
+قهوة سوداء
+
+key: items/food.bouillabaisse.description -6950225959567594978 v1 Revised
+طبق بحري ممتع. يقدم على أفضل وجه مع لكنة مضحكة.
+
+key: items/food.bouillabaisse.displayname -327628346139849556 v1 Revised
+بويابيس
+
+key: items/food.bread.description 713298332980831943 v1 Revised
+شريحة يومية من البهجة الطرية.
+
+key: items/food.bread.displayname -762721410865069801 v1 Revised
+خبز
+
+key: items/food.burntfood.description 6934168554153506731 v1 Revised
+حسنا، على الأقل بذلت قصارى جهدك.
+
+key: items/food.burntfood.displayname 9053092382662389344 v1 Revised
+طعام محروق
+
+key: items/food.cake.description 6595713177942079368 v1 Revised
+يمكنك أن تأكلي الكعك على الإفطار أيضا!
+
+key: items/food.cake.displayname 8078455621787056923 v1 Revised
+كعكة
+
+key: items/food.calamarirings.description -7447610629434110196 v1 Revised
+لذيذ إلى حد أنك لا تستطيعين التوقف عن أكله. إنه فخ!
+
+key: items/food.calamarirings.displayname 1248041696434616196 v1 Revised
+حلقات الكالاماري
+
+key: items/food.candy.displayname 2270206533026235680 v1 Revised
+حلوى
+
+key: items/food.casserole.description 1845931172333427524 v1 Revised
+أكثر أطباق الفرن دفئا وراحة.
+
+key: items/food.casserole.displayname -7270994245085799896 v1 Revised
+طاجن
+
+key: items/food.cereal_corn.description 3960613253327803534 v1 Revised
+الذرة ((حبوب)) ذهبية لها استعمالات كثيرة مختلفة. وهي أحيانا مبتذلة. يمكن طحنها إلى ((طحين الذرة)) في ((الطاحونة)).
+
+key: items/food.cereal_corn.displayname -2366338250789006524 v1 Revised
+ذرة
+
+key: items/food.cereal_cornflour.description 7360331651791400268 v1 Revised
+((طحين)) سهل لتكثيف أي صلصة.
+
+key: items/food.cereal_cornflour.displayname 2985470417805921303 v1 Revised
+طحين الذرة
+
+key: items/food.cereal_rice.description -7399561273786398724 v1 Revised
+عند الحاجة، زيدي كمية وصفتك بالأرز العادي، فهو ((حبوب)) مفيدة. يمكن طحنه إلى ((طحين الأرز)) في ((الطاحونة)).
+
+key: items/food.cereal_rice.displayname -7336368747075826306 v1 Revised
+أرز
+
+key: items/food.cereal_riceflour.description -916902327589102505 v1 Revised
+هذا ((الطحين)) كان أرزا. وما زال أرزا، لكنه صار صغيرا جدا.
+
+key: items/food.cereal_riceflour.displayname 4661074242293129819 v1 Revised
+طحين الأرز
+
+key: items/food.cereal_wheat.description -1285141545063029938 v1 Revised
+القمح هو ((الحبوب)) التي تدخل في كل شيء تقريبا. يمكن طحنه إلى ((طحين القمح)) في ((الطاحونة)).
+
+key: items/food.cereal_wheat.displayname 4120120963133377401 v1 Revised
+قمح
+
+key: items/food.cereal_wheatflour.description 4786522920029343420 v1 Revised
+عندما أطحن قمحي، يتحول إلى ((طحين)) القمح.
+
+key: items/food.cereal_wheatflour.displayname 679566003722734735 v1 Revised
+طحين القمح
+
+key: items/food.cerealbowl.description 6976033199312543811 v1 Revised
+لا توجد طريقة أفضل من هذه لبدء اليوم!
+
+key: items/food.cerealbowl.displayname 159040781907176177 v1 Revised
+وعاء حبوب
+
+key: items/food.cerealsalad.description 8149311115741118709 v1 Revised
+خليط من الحبوب والخضار ليكون يومك أجمل.
+
+key: items/food.cerealsalad.displayname -4107780797840298330 v1 Revised
+سلطة الحبوب
+
+key: items/food.chailatte.description -1105225226913860450 v1 Revised
+مشروب حار الطعم لأيام البرد والحر.
+
+key: items/food.chailatte.displayname 1102492885146580184 v1 Revised
+شاي لاتيه
+
+key: items/food.cheesefondue.description 4042406947621388308 v1 Revised
+ما الذي يمنح الراحة أكثر من الجبن الساخن الذائب؟
+
+key: items/food.cheesefondue.displayname -2647797512591577739 v1 Revised
+فوندو الجبن
+
+key: items/food.cheesesticks.description -7293361202587121998 v1 Revised
+ممتعة ومالحة وعلكية. وتأتي دائما بكميات كبيرة.
+
+key: items/food.cheesesticks.displayname 8349162981620670751 v1 Revised
+أصابع الجبن
+
+key: items/food.cherrypie.description -4662237098532610586 v1 Revised
+لا بد أن هذا هو المكان الذي تذهب إليه الفطائر عندما تموت.
+
+key: items/food.cherrypie.displayname 4969130728078782012 v1 Revised
+فطيرة الكرز
+
+key: items/food.chilaquiles.description 5226496093438127545 v1 Revised
+طبق ((إفطار)) كلاسيكي لمن يعرفون الأصول.
+
+key: items/food.chilaquiles.displayname 2228959657804064819 v1 Revised
+تشيلاكيليس
+
+key: items/food.clamcake.description -1414403872920807152 v1 Revised
+عكس ما يوحي به اسمها، يمكن أن تحتوي على أنواع مختلفة من المحار.
+
+key: items/food.clamcake.displayname -7615785461877624917 v1 Revised
+كعكة المحار
+
+key: items/food.clamchowder.description 911071648537240655 v1 Revised
+مزيج لذيذ وغير معقول من الألبان والمحار. ويصلح أيضا ككلمة سر.
+
+key: items/food.clamchowder.displayname 7642769794380788761 v1 Revised
+شاودر المحار
+
+key: items/food.cornbread.description 380557738758867644 v1 Revised
+طري إلى حد أنك تستطيعين صنع وسادة منه. وسادة يمكنك أكلها أيضا!
+
+key: items/food.cornbread.displayname 4695949826801701324 v1 Revised
+خبز الذرة
+
+key: items/food.corndog.description 8601009542424460220 v1 Revised
+لا يؤكل إلا على عود. لا تسأليني لماذا.
+
+key: items/food.corndog.displayname 5344919200116486779 v1 Revised
+كورن دوغ
+
+key: items/food.coughdrops.description -465578442999473884 v1 Revised
+تحرق الحلق السليم، وتطفئ الحلق الملتهب. يا له من لغز!
+
+key: items/food.coughdrops.displayname -6545235936391683560 v1 Revised
+أقراص السعال
+
+key: items/food.cow_voucher.description -6533148555231711126 v1 Revised
+صالحة لشراء 1 ((بقرة)) بحالة ممتازة.
+
+key: items/food.cow_voucher.displayname 2348092612933002841 v1 Revised
+رخصة بقر
+
+key: items/food.crabcake.description 7959079379795037318 v1 Revised
+هل هو سلطعون؟ هل هو شيء آخر؟ من يهتم! إنه لذيذ!
+
+key: items/food.crabcake.displayname -7464878039046958468 v1 Revised
+كعكة السلطعون
+
+key: items/food.cremebrulee.description 2615475424275258771 v1 Revised
+يجب كسر القشرة العليا برفق بالملعقة.
+
+key: items/food.cremebrulee.displayname -4909479186284078080 v1 Revised
+كريم بروليه
+
+key: items/food.crepes.description 993456175975710724 v1 Revised
+لفيها، اطويها، اقلبيها، وكليها.
+
+key: items/food.crepes.displayname -5763841377811830516 v1 Revised
+كريب
+
+key: items/food.cupoftea.description 368080767249983099 v1 Revised
+إنه وقت الشاي!
+
+key: items/food.cupoftea.displayname 4621377572802666842 v1 Revised
+كوب شاي
+
+key: items/food.dairy_butter.description 3562077473442470599 v1 Revised
+الزبدة أفضل. المزيد من ((الدهون)) من فضلك.
+
+key: items/food.dairy_butter.displayname 5436159672073674303 v1 Revised
+زبدة
+
+key: items/food.dairy_cheese.description -7964213039115685504 v1 Revised
+حادا كان أم معتدلا، لا شيء يعبر عن النكهة مثل الجبن.
+
+key: items/food.dairy_cheese.displayname 7793717203507124696 v1 Revised
+جبن
+
+key: items/food.dairy_cream.description 6016315816113228838 v1 Revised
+حلم من ((الألبان)).
+
+key: items/food.dairy_cream.displayname -60811580566982801 v1 Revised
+قشدة
+
+key: items/food.dairy_milk.description -2844663535484173278 v1 Revised
+أفضل صديق للحبوب بين ((الألبان)). يمكن تعتيقه إلى ((زبادي)) في ((القبو)).
+
+key: items/food.dairy_milk.displayname 3469893910021356633 v1 Revised
+حليب
+
+key: items/food.dairy_yoghurt.description 4656638245978039477 v1 Revised
+لو استطاع الزبادي الكلام لبدا مثقفا حقا.
+
+key: items/food.dairy_yoghurt.displayname 845176837865041166 v1 Revised
+زبادي
+
+key: items/food.dakgangjeong.description -5558088146031915082 v1 Revised
+حلو ومقرمش وحار. ثلاث كلمات لذيذة!
+
+key: items/food.dakgangjeong.displayname -3434614105919941653 v1 Revised
+داكغانغجونغ
+
+key: items/food.eggsalad.description 627348955957220730 v1 Revised
+سلطة دسمة. تفوح منها رائحة غريبة بعد ليلة في الثلاجة.
+
+key: items/food.eggsalad.displayname 4174145523801043207 v1 Revised
+سلطة البيض
+
+key: items/food.eggssunnysideup.description -523122339840192124 v1 Revised
+من السهل أن تفشلي فيه بشكل مدهش.
+
+key: items/food.eggssunnysideup.displayname 5501341469339076533 v1 Revised
+بيض عيون
+
+key: items/food.englishtea.description 5561602475506394779 v1 Revised
+إنه وقت الشاي مرة أخرى!
+
+key: items/food.englishtea.displayname 43657273616544882 v1 Revised
+شاي إنجليزي
+
+key: items/food.expiredfood.description -1098603400471843701 v1 Revised
+الطعام يفسد فعلا، أتعلمين؟!
+
+key: items/food.expiredfood.displayname -4048941402049895462 v1 Revised
+طعام منتهي الصلاحية
+
+key: items/food.failedexperiment_crusher.description 836678726820792203 v1 Revised
+أحيانا، لا تجري الأمور كما نشتهي!
+
+key: items/food.failedexperiment_crusher.displayname -2487996801112815889 v1 Revised
+تجربة فاشلة
+
+key: items/food.failedexperiment_loom.description -997033250091728200 v1 Revised
+أحيانا، لا تجري الأمور كما نشتهي!
+
+key: items/food.failedexperiment_loom.displayname 6247549438182897936 v1 Revised
+تجربة فاشلة
+
+key: items/food.failedexperiment_smelter.description -6605564501619703982 v1 Revised
+أحيانا، لا تجري الأمور كما نشتهي!
+
+key: items/food.failedexperiment_smelter.displayname -3068625748192332749 v1 Revised
+تجربة فاشلة
+
+key: items/food.fish_albacoretuna.description -7786291026987450569 v1 Revised
+كل شيء نسبي. تونة الألباكور هذه وحش ((ضخم)). صغيرة بين أسماك التونة، كبيرة بين ((الأسماك)).
+
+key: items/food.fish_albacoretuna.displayname 4177839127823751177 v1 Revised
+تونة الألباكور
+
+key: items/food.fish_anchovy.description -729175689198598125 v1 Revised
+قد تكون الأنشوجة ((سمكة)) ((صغيرة))، لكنها تحمل نكهة قوية بلا شك.
+
+key: items/food.fish_anchovy.displayname 9150509604069633397 v1 Revised
+أنشوجة
+
+key: items/food.fish_bayshrimp.description 5775592610792164493 v1 Revised
+روبيان الخليج من ((القشريات)) اللذيذة، وإن كان شرسا بشكل مدهش بالنسبة لحجمه ((الصغير)).
+
+key: items/food.fish_bayshrimp.displayname 3938110817234247703 v1 Revised
+روبيان الخليج
+
+key: items/food.fish_blacktigershrimp.description 6563172213771133636 v1 Revised
+الروبيان النمري الأسود ملكة كل أنواع الروبيان. هذا ((القشري)) الرائع ((متوسط)) الحجم، ومقاتل لا يستهان به.
+
+key: items/food.fish_blacktigershrimp.displayname 8161952065256686435 v1 Revised
+روبيان نمري أسود
+
+key: items/food.fish_bluefintuna.description 1974053128830764068 v1 Revised
+هذه التونة ذات الزعنفة الزرقاء ((الضخمة)) تفزعني حتى النخاع. أفضل أن أرى هذه ((السمكة)) على طبق سوشي.
+
+key: items/food.fish_bluefintuna.displayname -3318132883907631452 v1 Revised
+تونة زرقاء الزعنفة
+
+key: items/food.fish_bluesalmon.description -2570504613534466743 v1 Revised
+السلمون الأزرق ((سمكة)) ((متوسطة)) الحجم، يزداد طعمها لذة كلما فكرت في نوع آخر من السمك.
+
+key: items/food.fish_bluesalmon.displayname 5087945710439452392 v1 Revised
+سلمون أزرق
+
+key: items/food.fish_char.description -8096825128022514920 v1 Revised
+قد يكون الشار ((سمكة)) ((كبيرة))، لكنه يبدو لطيفا جدا ويغري بالعناق.
+
+key: items/food.fish_char.displayname 8800933968206445622 v1 Revised
+سمك الشار
+
+key: items/food.fish_clam.description -2687991826515826837 v1 Revised
+المحارة ((الصغيرة)) من ((ذوات الصدف)) الغريبة ذات المذاق المضحك.
+
+key: items/food.fish_clam.displayname -9037476106820512291 v1 Revised
+محارة
+
+key: items/food.fish_cobia.description -6661344946889207260 v1 Revised
+الكوبيا ((سمكة)) ((كبيرة))، وهي حقا من الأطايب حين تؤكل طازجة ونيئة.
+
+key: items/food.fish_cobia.displayname -1255877322812281496 v1 Revised
+كوبيا
+
+key: items/food.fish_cod.description -4953143445836029939 v1 Revised
+القد ((سمكة)) ((كبيرة)) لها لحية صغيرة لطيفة.
+
+key: items/food.fish_cod.displayname -5051938557393531864 v1 Revised
+سمك القد
+
+key: items/food.fish_cuttlefish.description -1432388928789446598 v1 Revised
+الحبار الأسود من ((رأسيات الأرجل)) ((الصغيرة))، وله من الشخصية والجرأة ما يناسبه.
+
+key: items/food.fish_cuttlefish.displayname 6631745406672071566 v1 Revised
+حبار أسود
+
+key: items/food.fish_eel.description 8487364650105243312 v1 Revised
+الأنقليس ((سمكة)) ((متوسطة)) الحجم، متموجة ولامعة. وباردة قليلا أيضا.
+
+key: items/food.fish_eel.displayname -7240319325611195013 v1 Revised
+أنقليس
+
+key: items/food.fish_emptyshell.description 7313653667859598584 v1 Revised
+تكلس بحري مقزز نوعا ما. شائع جدا على بدن السفن البحرية. وما زالت رائحته كريهة جدا.
+
+key: items/food.fish_emptyshell.displayname 4598001795062540973 v1 Revised
+صدفة فارغة
+
+key: items/food.fish_flounder.description -5572411620686810247 v1 Revised
+سمك موسى ((سمكة)) ((متوسطة)) الحجم تبدو كأن عجلة دهستها.
+
+key: items/food.fish_flounder.displayname -6220350804650252885 v1 Revised
+سمك موسى
+
+key: items/food.fish_giantscallop.description 7256698550751414656 v1 Revised
+الإسكالوب العملاق من ((ذوات الصدف)) ((الكبيرة)). يمكنني أن أدخل رأسي كله فيه.
+
+key: items/food.fish_giantscallop.displayname 1014908631149756021 v1 Revised
+إسكالوب عملاق
+
+key: items/food.fish_haddock.description 6323603716890471729 v1 Revised
+الحدوق ((سمكة)) ((كبيرة)). وهي خياري الدائم لطبق السمك والبطاطا.
+
+key: items/food.fish_haddock.displayname -3789149643329123075 v1 Revised
+سمك الحدوق
+
+key: items/food.fish_halibut.description 7954203605363289169 v1 Revised
+من أكثر الأسماك تسطحا، الهلبوت ((سمكة)) ((كبيرة)) ذات لحم أبيض رقيق حقا.
+
+key: items/food.fish_halibut.displayname 7487962962069741542 v1 Revised
+هلبوت
+
+key: items/food.fish_hardshellclam.description -6225503824409498261 v1 Revised
+المحارة الصلبة من ((ذوات الصدف)) ((الصغيرة)) ذات قشرة قاسية.
+
+key: items/food.fish_hardshellclam.displayname 1473825178172369389 v1 Revised
+محارة صلبة القشرة
+
+key: items/food.fish_herring.description -3878748163712243230 v1 Revised
+الرنجة ((سمكة)) ((صغيرة)) بلا طموح. يقال إنها تؤكل مخمرة، على غرابة ذلك...
+
+key: items/food.fish_herring.displayname 8794643517699122246 v1 Revised
+رنجة
+
+key: items/food.fish_kingsalmon.description -3976735788021609435 v1 Revised
+للسلمون الملكي اسم يوحي بالفخامة ل((سمكة)) ((كبيرة)) كهذه.
+
+key: items/food.fish_kingsalmon.displayname -4826947933891988929 v1 Revised
+سلمون ملكي
+
+key: items/food.fish_lobster.description 4254155651783182601 v1 Revised
+أفضل صديق للزبدة، هذا ((القشري)) ((المتوسط)) الحجم لا يبادلها هذه الصداقة.
+
+key: items/food.fish_lobster.displayname -7857211518391539692 v1 Revised
+كركند
+
+key: items/food.fish_mackerel.description -806596366919117278 v1 Revised
+قد يكون الماكريل ((سمكة)) ((متوسطة)) الحجم، لكنه شديد التجارية بالنسبة لي.
+
+key: items/food.fish_mackerel.displayname 8716519337099958235 v1 Revised
+ماكريل
+
+key: items/food.fish_mahimahi.description -988829774968895651 v1 Revised
+سمكة ماهي ماهي ((الكبيرة)) اسمها الأول والأخير متطابقان. غريب على إنسان، لكنه ليس غريبا على ((سمكة)).
+
+key: items/food.fish_mahimahi.displayname -2184503649000055752 v1 Revised
+ماهي ماهي
+
+key: items/food.fish_mussel.description 4532638436075040117 v1 Revised
+بلح البحر من ((ذوات الصدف)) ((الصغيرة)) اللذيذة، ويليق دائما مع البطاطا المقلية.
+
+key: items/food.fish_mussel.displayname -3172287558101891960 v1 Revised
+بلح البحر
+
+key: items/food.fish_octopus.description 2058915208884300245 v1 Revised
+الأخطبوط من ((رأسيات الأرجل)) ((المتوسطة)) ويكتب بخط جميل. هل كنت تعلمين ذلك؟
+
+key: items/food.fish_octopus.displayname 2738947328555913969 v1 Revised
+أخطبوط
+
+key: items/food.fish_oldshoe.description 4659557849217596073 v1 Revised
+مبتل وكريه الرائحة.
+
+key: items/food.fish_oldshoe.displayname 4867954266328231841 v1 Revised
+حذاء قديم
+
+key: items/food.fish_oyster.description 7099489230516552422 v1 Revised
+هذه المحارة ((الصغيرة)) من ((ذوات الصدف)) اللذيذة. فقط لا تفكري فيها كثيرا حين تأكلينها!
+
+key: items/food.fish_oyster.displayname 7204205312265101956 v1 Revised
+محار
+
+key: items/food.fish_scallop.description -1467023502530506781 v1 Revised
+الإسكالوب من ((ذوات الصدف)) ((المتوسطة)) الحجم. وصدفته تصلح كطفاية سجائر جميلة.
+
+key: items/food.fish_scallop.displayname 2302754234693887752 v1 Revised
+إسكالوب
+
+key: items/food.fish_snowcrab.description 5761475364435522455 v1 Revised
+بوصفه من ((القشريات))، يستطيع سلطعون الثلج ((الكبير)) تحمل أقسى الشتاءات. احذري على أصابعك!
+
+key: items/food.fish_snowcrab.displayname 153339796306271788 v1 Revised
+سلطعون الثلج
+
+key: items/food.fish_sockeyesalmon.description -8623936238347685401 v1 Revised
+السلمون الأحمر ((المتوسط)) عاشق لا يعرف الخوف. بالنسبة ل((سمكة))، سيفعل أي شيء من أجل الحب.
+
+key: items/food.fish_sockeyesalmon.displayname 8133872698065967923 v1 Revised
+سلمون أحمر
+
+key: items/food.fish_sole.description -5993651087952642642 v1 Revised
+سمك موسى الأحمر ((سمكة)) ((متوسطة)) الحجم، مسطحة ولذيذة.
+
+key: items/food.fish_sole.displayname -216647244237464079 v1 Revised
+سمك موسى أحمر
+
+key: items/food.fish_squid.description 2679226595211649059 v1 Revised
+الحبار من ((رأسيات الأرجل)) ((الصغيرة))، مشهور بتنوع مذاقه وبأخ أكبر عدائي.
+
+key: items/food.fish_squid.displayname 1545384375819349139 v1 Revised
+حبار
+
+key: items/food.fish_urchin.description -8414363870428050562 v1 Revised
+قنفذ البحر من ((ذوات الصدف)). إنه مدبب جدا!
+
+key: items/food.fish_urchin.displayname 7817265075887742099 v1 Revised
+قنفذ البحر
+
+key: items/food.fish_yellowfintuna.description 2884053317729643516 v1 Revised
+التونة صفراء الزعنفة مخلوق ((ضخم)). شريحة ((سمك)) جميلة لقطعة ساشيمي رائعة.
+
+key: items/food.fish_yellowfintuna.displayname 3927641542675592757 v1 Revised
+تونة صفراء الزعنفة
+
+key: items/food.fishcurry.description 2858038459302210192 v1 Revised
+رائحته رائعة تماما. ولساعات طويلة أيضا!
+
+key: items/food.fishcurry.displayname 2046582213092843478 v1 Revised
+كاري السمك
+
+key: items/food.fishermanspie.description -3781950169560027639 v1 Revised
+وجبة تقليدية تماما. ولا، لا يأكلها الصيادون وحدهم.
+
+key: items/food.fishermanspie.displayname -304926045746692406 v1 Revised
+فطيرة الصياد
+
+key: items/food.fishsticks.description -5424323754670790689 v1 Revised
+بسيطة ولذيذة. يوم الأربعاء هو يوم أصابع السمك.
+
+key: items/food.fishsticks.displayname -2737042836712406183 v1 Revised
+أصابع السمك
+
+key: items/food.focaccia.description -7725169202665176887 v1 Revised
+أكثر من خبز، وأقل من بيتزا.
+
+key: items/food.focaccia.displayname -367241414498789343 v1 Revised
+فوكاتشيا
+
+key: items/food.frenchfries.description 5562442136238173607 v1 Revised
+بطاطا، من النوع المقلي!
+
+key: items/food.frenchfries.displayname -5208029023079202740 v1 Revised
+بطاطا مقلية
+
+key: items/food.friedchicken.description -7017787128522916190 v1 Revised
+يؤكل بالدلو.
+
+key: items/food.friedchicken.displayname 554930226582688706 v1 Revised
+دجاج مقلي
+
+key: items/food.friedcrawfish.description 2937620607553485626 v1 Revised
+يمكن طهيه بأي نوع من القشريات في الواقع. ويبقى لذيذا بالقدر نفسه.
+
+key: items/food.friedcrawfish.displayname 2837691377628302543 v1 Revised
+جراد البحر المقلي
+
+key: items/food.friedmushroom.description -7036210220481679706 v1 Revised
+يكسب في المذاق ما يخسره في الفائدة الصحية.
+
+key: items/food.friedmushroom.displayname -6758410196881075830 v1 Revised
+فطر مقلي
+
+key: items/food.friedrice.description -2385928824001843110 v1 Revised
+أفضل طريقة لإضفاء النكهة على أبسط الأطباق!
+
+key: items/food.friedrice.displayname 2715417397149872423 v1 Revised
+أرز مقلي
+
+key: items/food.friedsurf.description 7962694910771566990 v1 Revised
+طبق كلاسيكي في مطاعم الواجهة البحرية. تلك التي تعلق فيها كرات زجاجية داخل شباك الصيد.
+
+key: items/food.friedsurf.displayname -3969390683789132872 v1 Revised
+مقليات البحر
+
+key: items/food.fritata.description 6450072756187259867 v1 Revised
+بيض مخفوق مقلي بلمسة حارة.
+
+key: items/food.fritata.displayname 7092185684717655809 v1 Revised
+فريتاتا
+
+key: items/food.fruit_apple.description 2571180182223568566 v1 Revised
+تفاحة في اليوم تغنيك عن الطبيب. وفي الطبخ، يعد التفاح من ((فاكهة الأشجار)).
+
+key: items/food.fruit_apple.displayname 2911169252698529879 v1 Revised
+تفاح
+
+key: items/food.fruit_blueberry.description 3773704176482638678 v1 Revised
+يمكن أكل العنب البري نيئا وطازجا. وفي المطبخ، يعد من ((التوت)) ((الصغير)).
+
+key: items/food.fruit_blueberry.displayname -8896676482909221206 v1 Revised
+عنب بري
+
+key: items/food.fruit_cherry.description 2012929195807486010 v1 Revised
+طعم الكرز رائع، لكن قشرته غريبة. وهو من ((فاكهة الأشجار)) في الطبخ.
+
+key: items/food.fruit_cherry.displayname 7304401542876815572 v1 Revised
+كرز
+
+key: items/food.fruit_peach.description -5122484130844382997 v1 Revised
+ما أنعمه! يعد الخوخ من ((فاكهة الأشجار)) في المطبخ. لم أر خوخا بهذا الحجم من قبل...
+
+key: items/food.fruit_peach.displayname -7873228329754501627 v1 Revised
+خوخ
+
+key: items/food.fruit_pear.description -4525196633072913686 v1 Revised
+الكمثرى مملة. لكنها لذيذة مع ذلك! تستعمل الكمثرى في الطبخ بوصفها من ((فاكهة الأشجار)) ((المتوسطة)).
+
+key: items/food.fruit_pear.displayname 939899262645408257 v1 Revised
+كمثرى
+
+key: items/food.fruit_raspberry.description 2912601308332484335 v1 Revised
+يمكنني أن آكل توت العليق طوال اليوم، كل يوم من حياتي.
+في الطبخ، يعد توت العليق من ((التوت)) ((الصغير))، لكن يمكن أكله طازجا.
+
+key: items/food.fruit_raspberry.displayname 4099592919994000724 v1 Revised
+توت العليق
+
+key: items/food.fruit_strawberry.description -3091939453536031880 v1 Revised
+أتذكر قطف الفراولة في الصيف. في الطبخ، تعد الفراولة من ((التوت)) ((الصغير))، لكنها لذيذة أيضا نيئة وطازجة.
+
+key: items/food.fruit_strawberry.displayname -7762340928848852180 v1 Revised
+فراولة
+
+key: items/food.fruitcandy.description -3779660569063813366 v1 Revised
+لا أظنها تعد فاكهة بعد الآن...
+
+key: items/food.fruitcandy.displayname 6389709916006800390 v1 Revised
+حلوى الفاكهة
+
+key: items/food.fruitsalad.displayname 1747895198485034523 v1 Revised
+سلطة فواكه
+
+key: items/food.garlicbread.description 8133785306559917421 v1 Revised
+خبز مطور ومحسن. لا تكلمي أصدقاءك من مسافة قريبة بعده.
+
+key: items/food.garlicbread.displayname -8540755561197360050 v1 Revised
+خبز الثوم
+
+key: items/food.glazedcarrots.description -42014240421683358 v1 Revised
+غني وشهي. طبق جانبي مترف ومشبع.
+
+key: items/food.glazedcarrots.displayname -3481381499154112378 v1 Revised
+جزر مكرمل
+
+key: items/food.greensalad.description -8852612293427363782 v1 Revised
+أبسط سلطة على الإطلاق. مثالية لحياة صحية.
+
+key: items/food.greensalad.displayname -2822343126070709314 v1 Revised
+سلطة خضراء
+
+key: items/food.grilledchicken.description 666686830568254673 v1 Revised
+أكثر أنواع اللحوم صحة للشواء.
+
+key: items/food.grilledchicken.displayname 3669781932837080606 v1 Revised
+دجاج مشوي
+
+key: items/food.grilledfish.description -1205495916327044332 v1 Revised
+طازج من المحيط ومباشرة إلى الفرن!
+
+key: items/food.grilledfish.displayname -7344780918983830246 v1 Revised
+سمك مشوي
+
+key: items/food.grilledmushrooms.description -4552342344625064793 v1 Revised
+لذيذ ولن يجعلك تكبرين في الحجم.
+
+key: items/food.grilledmushrooms.displayname -9206292231027308771 v1 Revised
+فطر مشوي
+
+key: items/food.grilledoctopus.description -8350923718801283223 v1 Revised
+من أطايب الشاطئ اللذيذة.
+
+key: items/food.grilledoctopus.displayname 8675934167645433744 v1 Revised
+أخطبوط مشوي
+
+key: items/food.grilledsteak.description 3909722983379811895 v1 Revised
+عندما تكونين شابة، يكون كل شيء شريحة فيليه.
+
+key: items/food.grilledsteak.displayname -5869846865685445145 v1 Revised
+شريحة لحم مشوية
+
+key: items/food.grilledveggie.description 5411823174279368063 v1 Revised
+لا أمانع بعض الاحتراق في خضاري.
+
+key: items/food.grilledveggie.displayname 7867691409552145801 v1 Revised
+خضار مشوي
+
+key: items/food.hardcandy.description 6241159905514947940 v1 Revised
+احذري أن تفقدي سنا بسببها!
+
+key: items/food.hardcandy.displayname -5364131383253426685 v1 Revised
+حلوى
+
+key: items/food.heattreatedcrab.description 7602069084875782086 v1 Revised
+سلطعون ثلج فاخر ولذيذ، طهي بأبسط أساليب الطهي.
+
+key: items/food.heattreatedcrab.displayname -3264743542718626745 v1 Revised
+سلطعون معالج بالحرارة
+
+key: items/food.honeyham.description -6431618267593271852 v1 Revised
+طبق كلاسيكي للأعياد من زمن مضى! يحمل الحنين لدى بعضهم.
+
+key: items/food.honeyham.displayname -1772871597460368076 v1 Revised
+لحم خنزير بالعسل
+
+key: items/food.honeysquares.displayname 1594881350495030421 v1 Revised
+مربعات العسل
+
+key: items/food.hotmilk.description -7015915803629997377 v1 Revised
+بسيط ومريح ومهدئ.
+
+key: items/food.hotmilk.displayname -1862959027426354514 v1 Revised
+حليب ساخن
+
+key: items/food.ingredient_coffeebeans.description 4475228412704581640 v1 Revised
+رائحتها طيبة حقا عند تحميصها. مكون غريب، فهو ليس من ((الخضار)) ولا من ((الحبوب)).
+
+key: items/food.ingredient_coffeebeans.displayname 5369348656724513833 v1 Revised
+حبوب القهوة
+
+key: items/food.ingredient_egg.description 1744559826054519919 v1 Revised
+قشرة صلبة. ولب طري. إنها ((بيضة)) بلا شك.
+
+key: items/food.ingredient_egg.displayname 7263899944211033709 v1 Revised
+بيضة
+
+key: items/food.ingredient_honey.description -1594889108147068774 v1 Revised
+فلنحم النحل لأنني لا أستطيع العيش من دون هذا ((المحلي)).
+
+key: items/food.ingredient_honey.displayname 5950697461642105494 v1 Revised
+عسل
+
+key: items/food.ingredient_maplesyrup.description 1128177529832472776 v1 Revised
+قد يكون هذا ((المحلي)) أشهى المحليات كلها.
+
+key: items/food.ingredient_maplesyrup.displayname 7468444922648900654 v1 Revised
+شراب القيقب
+
+key: items/food.ingredient_mushroom.description -2671460829803502769 v1 Revised
+فطر طيب المذاق يشبه الفاكهة ويليق مع أي شيء تقريبا. يعد من ((الخضار)) عند استعماله في المطبخ.
+
+key: items/food.ingredient_mushroom.displayname 7758799822338137364 v1 Revised
+فطر
+
+key: items/food.ingredient_oliveoil.description 1028425255024451953 v1 Revised
+((دهن)) أساسي مستخلص من الزيتون.
+
+key: items/food.ingredient_oliveoil.displayname 5090976629286535454 v1 Revised
+زيت الزيتون
+
+key: items/food.ingredient_sugar.description -244458689948330094 v1 Revised
+((محلي)) أساسي لكل من يطمح أن يصبح طاهي حلويات.
+
+key: items/food.ingredient_sugar.displayname 1532350891016715520 v1 Revised
+سكر
+
+key: items/food.ingredient_sugarcane.description -8982863897072706530 v1 Revised
+هذا القصب سيتحول حتما إلى حلوى! يعطي ((السكر)) إذا وضع في ((الكسارة)).
+
+key: items/food.ingredient_sugarcane.displayname -5014868715314690582 v1 Revised
+قصب السكر
+
+key: items/food.ingredient_sunfloweroil.description -7036361088391392681 v1 Revised
+مسكينة بذور عباد الشمس. من الذي يعصرك ليأخذ ((دهنك))؟
+
+key: items/food.ingredient_sunfloweroil.displayname -3763557886830598767 v1 Revised
+زيت عباد الشمس
+
+key: items/food.ingredient_tealeaves.description -4520064307608469538 v1 Revised
+لا تدعيها تنقع معا.
+
+key: items/food.ingredient_tealeaves.displayname 3167264469362103872 v1 Revised
+أوراق الشاي
+
+key: items/food.laksa.description 4431708120703677157 v1 Revised
+حساء نودلز حار ولذيذ يشفي من أي زكام.
+
+key: items/food.laksa.displayname -2226912458241573487 v1 Revised
+لاكسا
+
+key: items/food.latte.description -3173308524161571972 v1 Revised
+مزيج رائع بأفضل حرارة. هدف كل صانع قهوة.
+
+key: items/food.latte.displayname -2286742578595962936 v1 Revised
+لاتيه
+
+key: items/food.lobstergerminal.description -3762063893212583614 v1 Revised
+أسهل في الإعداد من كركند ثيرميدور، ولذيذ مثله تماما.
+
+key: items/food.lobstergerminal.displayname 4440024631961791223 v1 Revised
+كركند جيرمينال
+
+key: items/food.lobsterroll.description -932831568311397193 v1 Revised
+شائع جدا وفاخر جدا في آن واحد.
+
+key: items/food.lobsterroll.displayname 8083231047829598174 v1 Revised
+لفافة الكركند
+
+key: items/food.lokma.description -5139521634696661554 v1 Revised
+كرات دونات طرية كالوسائد، مغمورة بشراب عسل لذيذ.
+
+key: items/food.lokma.displayname 2264195060189224392 v1 Revised
+لقمة
+
+key: items/food.lollipop.description -602360931158942846 v1 Revised
+إنها مصاصة نحلة رعاة البقر. هل وصلت المزحة؟
+
+key: items/food.lollipop.displayname 4232000163716752351 v1 Revised
+مصاصة
+
+key: items/food.maplesalmon.description -2113592954302611336 v1 Revised
+يمكنك إضافة شراب القيقب إلى أي شيء!
+
+key: items/food.maplesalmon.displayname -2099894188355943291 v1 Revised
+سلمون بالقيقب
+
+key: items/food.meat_beef.description 5411206533801202463 v1 Revised
+هذه ليست غلطة في الشريحة. إنه النوع المناسب من ((اللحم)) بالنسبة لي.
+
+key: items/food.meat_beef.displayname 4209527408957556436 v1 Revised
+لحم بقري
+
+key: items/food.meat_chicken.description 1100136584431733390 v1 Revised
+هذا ((اللحم)) طعمه كطعم كل شيء. أم أن كل شيء طعمه كطعم الدجاج؟
+
+key: items/food.meat_chicken.displayname 3204673778355948739 v1 Revised
+دجاج
+
+key: items/food.meat_pork.description 3558038959712800413 v1 Revised
+لحم الخنزير ((لحم)) غني، مليء بالمرق الثمين.
+
+key: items/food.meat_pork.displayname 1454748824376827473 v1 Revised
+لحم خنزير
+
+key: items/food.meatpie.description 2424122661788504523 v1 Revised
+أسهل من بيف ويلينغتون، ولذيذة مثله. ومن المستحيل ألا تطبخي منها كمية زائدة.
+
+key: items/food.meatpie.displayname 5652824561409598173 v1 Revised
+فطيرة اللحم
+
+key: items/food.meatstew.description -7164187455680570929 v1 Revised
+يمكن طهيه ساعات وساعات، ومع ذلك يكون أطيب حين يعاد تسخينه.
+
+key: items/food.meatstew.displayname -4552135705076464142 v1 Revised
+يخنة اللحم
+
+key: items/food.milquetoast.description -7520123035282166227 v1 Revised
+إنه مجرد خبز مبلل.
+
+key: items/food.milquetoast.displayname 5752087642119971218 v1 Revised
+ميلكتوست
+
+key: items/food.mixedsalad.displayname 2107964981510829637 v1 Revised
+سلطة مشكلة
+
+key: items/food.mockgruel.description 7604062564886636005 v1 Revised
+قريب جدا من الأصلي.
+
+key: items/food.mockgruel.displayname -3650077994473251275 v1 Revised
+عصيدة مزيفة
+
+key: items/food.muesli.description -9188148804532917689 v1 Revised
+أفضل إفطار للحفاظ على الرشاقة. أو للتظاهر بذلك.
+
+key: items/food.muesli.displayname 8917356074169653264 v1 Revised
+موسلي
+
+key: items/food.mushroomsalad.description -8762637564461754209 v1 Revised
+سلطة الغابة.
+
+key: items/food.mushroomsalad.displayname -9209324899932953187 v1 Revised
+سلطة الفطر
+
+key: items/food.noodlesoup.description -598039841743431995 v1 Revised
+أطيب بكثير وهو طازج!
+
+key: items/food.noodlesoup.displayname 8065172753500620134 v1 Revised
+حساء النودلز
+
+key: items/food.omelette.description -2871664152137526066 v1 Revised
+يمكنك أن تضعي فيها حرفيا أي شيء تريدينه. لكن هذه لا تحتوي على أي منها.
+
+key: items/food.omelette.displayname 6488961139935931612 v1 Revised
+عجة
+
+key: items/food.onionrings.description -3763260209534524395 v1 Revised
+فقط واحدة أخرى.
+
+key: items/food.onionrings.displayname -5315878802279228894 v1 Revised
+حلقات البصل
+
+key: items/food.paella.description -5063829692041862089 v1 Revised
+شهي بقدر ما هو فاخر. ولونه الذهبي دائما مبهج.
+
+key: items/food.paella.displayname -6387587257756480669 v1 Revised
+بايلا
+
+key: items/food.pancakes.description 4373748195595307433 v1 Revised
+ليس فاخرا مثل الكريب، لكنه أكثر طراوة بكثير.
+
+key: items/food.pancakes.displayname -6182632729620624328 v1 Revised
+فطائر البان كيك
+
+key: items/food.peachcobbler.description -4930890932893738195 v1 Revised
+لا شيء يضاهي الخوخ مع القشدة.
+
+key: items/food.peachcobbler.displayname -6136507459750620278 v1 Revised
+كوبلر الخوخ
+
+key: items/food.peartartlet.description 8069478088215529950 v1 Revised
+ألطف فطيرة كمثرى صغيرة.
+
+key: items/food.peartartlet.displayname -5427413779232488725 v1 Revised
+تارت الكمثرى
+
+key: items/food.plainrice.description -2783008016829099589 v1 Revised
+وعاء عادي من الأرز المطبوخ.
+
+key: items/food.plainrice.displayname 4765386701342773718 v1 Revised
+أرز سادة
+
+key: items/food.poachedfruit.description -7984542536304445237 v1 Revised
+أكثر إشباعا قليلا من الفاكهة النيئة، وأسهل في المضغ. أبسط حلوى على الإطلاق.
+
+key: items/food.poachedfruit.displayname 3545870924089911554 v1 Revised
+فاكهة مسلوقة
+
+key: items/food.popcorn.description 7133047380331335301 v1 Revised
+فرقع! ذرة! فرقع! ذرة!
+
+key: items/food.popcorn.displayname -8650226764588450140 v1 Revised
+فشار
+
+key: items/food.porkchops.description 7233829779227075113 v1 Revised
+ادهني الشمع، امسحي الشمع.
+
+key: items/food.porkchops.displayname -5954791038871935446 v1 Revised
+قطع لحم الخنزير
+
+key: items/food.questionablemeal.description 7338917388635769938 v1 Revised
+أف.
+
+key: items/food.questionablemeal.displayname -2090552783878271258 v1 Revised
+وجبة مشكوك فيها
+
+key: items/food.ricepudding.description -840355653170851322 v1 Revised
+أرز، لكن على هيئة وحل.
+
+key: items/food.ricepudding.displayname -5840598049875811033 v1 Revised
+بودينغ الأرز
+
+key: items/food.sauerkraut.description -6841430624674644799 v1 Revised
+مذاقه غريب كرائحته.
+
+key: items/food.sauerkraut.displayname 7057616308927870806 v1 Revised
+ملفوف مخمر
+
+key: items/food.sauerkrautmeal.description -5375639336697862615 v1 Revised
+مزيج مثير للاهتمام. للجائعين أصحاب الأذواق الخاصة.
+
+key: items/food.sauerkrautmeal.displayname -390276681005044459 v1 Revised
+وجبة الملفوف المخمر
+
+key: items/food.schnitzel.description -7444430901945572543 v1 Revised
+شريحة من جنة اللحم المغطى بالبقسماط.
+
+key: items/food.schnitzel.displayname 9118371839929856524 v1 Revised
+شنيتزل
+
+key: items/food.scrambledeggs.description -7227743440430733353 v1 Revised
+اخفقي بقوة.
+
+key: items/food.scrambledeggs.displayname -1273442931223274417 v1 Revised
+بيض مخفوق
+
+key: items/food.seafoodmeal.description 4011531132907280413 v1 Revised
+السمك والحبوب هما دائما أدفأ رفيقين.
+
+key: items/food.seafoodmeal.displayname 5128544349224168290 v1 Revised
+وجبة المأكولات البحرية
+
+key: items/food.seafoodplatter.description 4720831471341901011 v1 Revised
+أرى الأشياء مضاعفة! ما أكثر الأسماك!
+
+key: items/food.seafoodplatter.displayname 1111894268502228890 v1 Revised
+طبق المأكولات البحرية
+
+key: items/food.shellfishstew.description 867070710557389602 v1 Revised
+تفوح منه رائحة غريبة أثناء الطهي، لكن مذاقه رائع.
+
+key: items/food.shellfishstew.displayname 4202122234503289468 v1 Revised
+يخنة ذوات الصدف
+
+key: items/food.shrimpcocktail.description 2625609275894373675 v1 Revised
+روبيان أنيق يسبح في بركة مليئة بصلصة فاخرة.
+
+key: items/food.shrimpcocktail.displayname -8382836800105409016 v1 Revised
+كوكتيل الروبيان
+
+key: items/food.shrimptempura.description 339142089468028240 v1 Revised
+أكثر روبيان مقرمش على الإطلاق.
+
+key: items/food.shrimptempura.displayname -8627682421261775934 v1 Revised
+روبيان التمبورا
+
+key: items/food.slop01.description 2690271754435612726 v1 Revised
+تخصص مقصف أوفربروك. لا ينصح به للأطفال.
+
+key: items/food.slop01.displayname 3080355812387391078 v1 Revised
+"عصيدة" مغذية
+
+key: items/food.slop02.description -8466558028470210733 v1 Revised
+مصنوعة من أطزج عصيدة الأمس. للاستعمال الخارجي فقط.
+
+key: items/food.slop02.displayname 1775174085967792969 v1 Revised
+"عصيدة" لذيذة
+
+key: items/food.slop03.description 1827912737386964372 v1 Revised
+تحتوي كل ما يحتاجه الجسد ليبقى حيا بالكاد. استشيري طبيبك قبل تناولها.
+
+key: items/food.slop03.displayname -5801669333320625871 v1 Revised
+"عصيدة" صحية
+
+key: items/food.southernboil.description -4252495159838871784 v1 Revised
+وليمة جراد جنوبية. متبلة على أكمل وجه.
+
+key: items/food.southernboil.displayname 7577741931215705717 v1 Revised
+مسلوقة الجنوب
+
+key: items/food.spaghetti.displayname -1847914435084770310 v1 Revised
+سباغيتي
+
+key: items/food.spicychips.description -6746581853111774122 v1 Revised
+بعد كيس من هؤلاء الأشقياء، لن تشعري بوجهك حتى.
+
+key: items/food.spicychips.displayname -9015487111230519089 v1 Revised
+فلامين فايربيردز
+
+key: items/food.squidskewer.description 2311659032554411052 v1 Revised
+بروشيت على طريقة الحبار. أفخم من معظم الأطباق البحرية.
+
+key: items/food.squidskewer.displayname 7147705947474669104 v1 Revised
+سيخ الحبار
+
+key: items/food.steamedcrayfish.description 6556973332525391991 v1 Obsolete
+إنه بمثابة ساونا للروبيان.
+
+key: items/food.steamedcrayfish.displayname 3627426695580748861 v1 Obsolete
+جراد البحر المطهو على البخار
+
+key: items/food.steamedshellfish.description 4927371775830545546 v1 Revised
+وجبة ذوات صدف بسيطة لكنها لذيذة، لأرقى الأذواق.
+
+key: items/food.steamedshellfish.displayname -6235737018868732620 v1 Revised
+ذوات الصدف المطهوة على البخار
+
+key: items/food.surfandturf.description 7808794777152154268 v1 Revised
+تسمية فاخرة للأرض والمحيط. لكنها بالتأكيد أفضل من "الطين والزبد".
+
+key: items/food.surfandturf.displayname 21514979101109034 v1 Revised
+بر وبحر
+
+key: items/food.surstromming.description 6660534692937858642 v1 Revised
+من أطايب الأعياد. لا أحد متأكد حقا من أنه صالح للأكل.
+
+key: items/food.surstromming.displayname 6511337131239998501 v1 Revised
+سورستروميغ
+
+key: items/food.sushi.description -5789615756736376314 v1 Revised
+الجميع يحبون السوشي.
+
+key: items/food.sushi.displayname -5801123587516208312 v1 Revised
+سوشي
+
+key: items/food.sweetcoffee.description -3826868183844651571 v1 Revised
+قهوة أدفأ وأريح لأصحاب القلوب الرقيقة.
+
+key: items/food.sweetcoffee.displayname 682121427474245844 v1 Revised
+قهوة حلوة
+
+key: items/food.sweettea.description 10616234454659749 v1 Revised
+ليس لعشاق النقاء التام، لكن مذاقه لذيذ مع ذلك.
+
+key: items/food.sweettea.displayname 3956041752457987877 v1 Revised
+شاي حلو
+
+key: items/food.sweetyoghurt.description 1947822372041649480 v1 Revised
+يقول بعضهم إن لديهم أفضل أنواع الزبادي! يمكن تعتيقه إلى ((جبن)) إذا وضع برفق في ((القبو)).
+
+key: items/food.sweetyoghurt.displayname -5907463686052160919 v1 Revised
+زبادي حلو
+
+key: items/food.toffee.description -6196196099833387241 v1 Revised
+حلوى بسيطة لكنها خالدة.
+
+key: items/food.toffee.displayname 2974938483407044517 v1 Revised
+توفي
+
+key: items/food.tomatopizza.description 340231832410955856 v1 Revised
+بيتزا بسيطة مخبوزة في الفرن بصلصة طماطم لذيذة.
+
+key: items/food.tomatopizza.displayname 4989331713724318396 v1 Revised
+بيتزا الطماطم
+
+key: items/food.tunatataki.description 7204963014146202465 v1 Revised
+طبق نادر ولذيذ يصعب تنفيذه كما ينبغي.
+
+key: items/food.tunatataki.displayname 5805434708483557729 v1 Revised
+تونة تاتاكي
+
+key: items/food.vegetablestirfry.description 500805303957035879 v1 Revised
+كرنفال خضار ملون لا يجلب إلا الفرح والرضا.
+
+key: items/food.vegetablestirfry.displayname -932175035607352388 v1 Revised
+خضار مقلية سريعا
+
+key: items/food.veggie_cabbage.description 6075785264238302436 v1 Revised
+الملفوف ((خضار ورقية)) مذهلة. ما أكثر طبقاته! يمكن أن يصبح ((ملفوفا مخمرا)) مكبوسا في ((القبو))
+
+key: items/food.veggie_cabbage.displayname 1180166227670122527 v1 Revised
+ملفوف
+
+key: items/food.veggie_carrot.description 1834948519651593408 v1 Revised
+الجزر من ((الخضار)) ((الجذرية)) الممتازة مقطعا ومطبوخا في حساء، من بين استعمالات كثيرة أخرى.
+
+key: items/food.veggie_carrot.displayname 3002830592988016980 v1 Revised
+جزر
+
+key: items/food.veggie_celery.description -1524877011803582358 v1 Revised
+بوصفه من ((الخضار الورقية))، يبرز الكرفس حقا من بين الحزمة.
+
+key: items/food.veggie_celery.displayname -2515256507246350450 v1 Revised
+كرفس
+
+key: items/food.veggie_fireglow.description 7933946045737480727 v1 Revised
+لا ينبغي أن آكل ((خضارا)) كهذا. يبدو خطيرا.
+
+key: items/food.veggie_fireglow.displayname -5105634731116167954 v1 Revised
+جمر الوهج
+
+key: items/food.veggie_garlic.description 379277957348378985 v1 Revised
+الثوم من ((الخضار المنكهة))، لا غنى عنه في كل وجبة تقريبا. ويحميك أيضا من مصاصي الدماء.
+
+key: items/food.veggie_garlic.displayname -6753616114902897154 v1 Revised
+ثوم
+
+key: items/food.veggie_leek.description 7833490806295627384 v1 Revised
+الكراث من ((الخضار الجذرية)) اللذيذة. تدوير الكراث من الكلاسيكيات، وقد يستمر ساعات.
+
+key: items/food.veggie_leek.displayname -8005039713707659513 v1 Revised
+كراث
+
+key: items/food.veggie_lettuce.description 8850918671106937812 v1 Revised
+قد يكون الخس من ((الخضار الورقية)) الشائعة، لكنه يضيف دائما قرمشة إضافية للوجبة.
+
+key: items/food.veggie_lettuce.displayname 8050350983361507666 v1 Revised
+خس
+
+key: items/food.veggie_olive.description 1000126684724369271 v1 Revised
+الزيتون ((خضار منكهة)) مذهلة. ضعي فلفلا في وسطه وستحصلين على حفلة. يمكن أن ينتج ((زيت الزيتون)) إذا وضع في ((الكسارة)).
+
+key: items/food.veggie_olive.displayname -5128460344189114073 v1 Revised
+زيتون
+
+key: items/food.veggie_onion.description -8526131133252480928 v1 Revised
+هذا النوع من ((الخضار المنكهة)) قد يبكيك. فليحذر أصحاب الطبع الحساس.
+
+key: items/food.veggie_onion.displayname -6311857128299351715 v1 Revised
+بصل
+
+key: items/food.veggie_potato.description 5968510987113333200 v1 Revised
+البطاطا إضافة كلاسيكية لكل مناسبة. ((خضار جذرية)) لا تحتاج إلى دعوة.
+
+key: items/food.veggie_potato.displayname -4607854037579355833 v1 Revised
+بطاطا
+
+key: items/food.veggie_tomato.description 5000081267846662153 v1 Revised
+قد تقول الطماطم إنها من ((الخضار المنكهة))، لكننا نعلم أنها مجرد فاكهة.
+
+key: items/food.veggie_tomato.displayname -3178438936835771390 v1 Revised
+طماطم
+
+key: items/food.veggie_turnip.description 4139427550481683005 v1 Revised
+اللفت أهم ((الخضار الجذرية)) في اليوم.
+
+key: items/food.veggie_turnip.displayname -1820205806765415324 v1 Revised
+لفت
+
+key: items/food.veggiepotpie.description 7225321813745265292 v1 Revised
+نوع الفطائر الذي يمكنك أن ترمي فيه كل شيء وأي شيء.
+
+key: items/food.veggiepotpie.displayname -2992899342339043111 v1 Revised
+فطيرة قدر الخضار
+
+key: items/food.vendingmachine_01.description -7681343906622491749 v1 Revised
+لوح الجرانولا الوحيد الذي يصرخ "صحي".
+
+key: items/food.vendingmachine_01.displayname -5605836217657305560 v1 Revised
+مكسرات الصحة
+
+key: items/food.vendingmachine_02.description -4037660642191393916 v1 Revised
+تبدو كأنها كيس توابل مشكلة.
+
+key: items/food.vendingmachine_02.displayname -86429091569644186 v1 Revised
+توابل سائبة
+
+key: items/food.vendingmachine_03.description -2988021480425440977 v1 Revised
+هذا البسكويت المخصص للحيوانات على شكل حيوانات. حيوانات تأكل حيوانات. يا للغرابة.
+
+key: items/food.vendingmachine_03.displayname 6889521987271773825 v1 Revised
+بسكويت للحيوانات
+
+key: items/food.vendingmachine_04.description -5969460905216182543 v1 Revised
+تحذير: قلب من الشوكولاتة السائلة عالية الضغط.
+
+key: items/food.vendingmachine_04.displayname 8324849418917686994 v1 Revised
+شوكوبلاسترز
+
+key: items/food.vendingmachine_05.description 6485477440080110026 v1 Revised
+لوح بروتين مليء بالقرمشة ببساطة.
+
+key: items/food.vendingmachine_05.displayname -7754118165743434165 v1 Revised
+رجال الخيش المقرمشون
+
+key: items/food.vendingmachine_06.description -3714784763366322810 v1 Revised
+"التوفي الوحيد فائق القوة الذي يقطع الزجاج" تقول العبوة الزاهية.
+
+key: items/food.vendingmachine_06.displayname 1919448114540717809 v1 Revised
+توفي موريل اللزج
+
+key: items/food.vendingmachine_07.description 4837491786716225203 v1 Revised
+جربي ألوان الكون على هيئة عصا.
+
+key: items/food.vendingmachine_07.displayname 7008120490195120173 v1 Revised
+عصي الفضاء
+
+key: items/food.wontonsoup.description -8149336890964520172 v1 Revised
+التقاط الونتون الزلق بعيدان الطعام تحد دائم.
+
+key: items/food.wontonsoup.displayname 3576844283527338758 v1 Revised
+حساء الونتون
+

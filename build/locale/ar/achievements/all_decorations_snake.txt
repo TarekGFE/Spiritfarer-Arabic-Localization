@@ -1,0 +1,6 @@
+key: achievements/all_decorations_snake.description -1995664034730708753 v1 Revised
+حسني ملاذ سمر بالكامل.
+
+key: achievements/all_decorations_snake.name -3478783374409565052 v1 Revised
+تحسين كامل: سمر
+

@@ -1,0 +1,175 @@
+key: hints.acquireability_bounce.message -5694324996668490490 v1 Revised
+اضغطي $JUMP$ لتقفزي أعلى على الأسطح النطاطة.
+
+key: hints.acquireability_bounce.title 3172111628004666582 v1 Revised
+ارتداد
+
+key: hints.acquireability_dash.message -8228152922982453908 v1 Revised
+اضغطي $DASH$ لإطلاق طاقة النور الأبدي والاندفاع إلى الأمام.
+
+key: hints.acquireability_dash.title 1103306112950547402 v1 Revised
+اندفاع
+
+key: hints.acquireability_doublejump.description 2359294598557301363 v1 Obsolete
+"قوة القفز عاليا جدا ممتعة للغاية" - إدوارد لودفيك
+
+key: hints.acquireability_doublejump.message -9108576666337613796 v1 Revised
+وأنت في الهواء، اضغطي $JUMP$ مرة أخرى لتقفزي قفزة مزدوجة!
+
+key: hints.acquireability_doublejump.title -4509950748026569574 v1 Revised
+قفزة مزدوجة
+
+key: hints.acquireability_fishplus.message -8383269769448317351 v1 Obsolete
+???? نص تحديث السمك+ مطلوب
+
+key: hints.acquireability_fishplus.title -7726754530197743789 v1 Obsolete
+السمك+
+
+key: hints.acquireability_glide.message 7443888113169538592 v1 Revised
+وأنت في الهواء، اضغطي مطولا على $JUMP$ لتحلقي.
+
+key: hints.acquireability_glide.title 4653079998888790442 v1 Revised
+تحليق
+
+key: hints.acquireability_lightburst.message -5154723113465695956 v1 Revised
+اضغطي $EXPAND_EVERLIGHT$ لإطلاق طاقة النور الأبدي في كل الاتجاهات من حولك.
+
+key: hints.acquireability_lightburst.message_mobile 6228546866009819488 v1 Revised
+المسي ستيلا لإطلاق طاقة النور الأبدي في كل الاتجاهات من حولك.
+
+key: hints.acquireability_lightburst.title -9142593254082381345 v1 Revised
+انفجار الضوء
+
+key: hints.acquireability_mineplus.message -616293915845901656 v1 Revised
+معزز من النور الأبدي يحسن التعدين والصيد معا.
+
+key: hints.acquireability_mineplus.title 3096536508095525937 v1 Revised
+أدوات محسنة
+
+key: hints.acquireability_woodplus.message -621384976230861367 v1 Obsolete
+???? نص تحديث الخشب+ مطلوب
+
+key: hints.acquireability_woodplus.title -7915030868340095470 v1 Obsolete
+الخشب+
+
+key: hints.acquireability_zipline.message -1849898702012853504 v1 Revised
+اضغطي مطولا على $VERTICAL|+$ للانزلاق على الحبال والأسلاك.
+
+key: hints.acquireability_zipline.title -1886207315325968364 v1 Revised
+الحبل المنزلق
+
+key: hints.boat_ring_bell.message 5148932314876176755 v1 Obsolete
+اقرعي الجرس لتشغيل القارب من جديد.
+
+key: hints.boat_stopped.message -728013281194559415 v1 Revised
+عندما تغادر ستيلا أو دافوديل القارب، يتوقف. وسيعاود الإبحار تلقائيا حالما يعود الجميع إلى متنه.
+
+key: hints.chicken_coop_full.message 7962860009579262853 v1 Revised
+قن الدجاج ممتلئ.
+
+key: hints.default.message 7797824792575295793 v1 Obsolete
+تلميح افتراضي
+
+key: hints.diving_treasure.message 7240756406299773267 v1 Revised
+اضغطي مطولا على $VERTICAL|-$ ثم اضغطي $JUMP$ للغوص.
+
+key: hints.fishing_bobber_missed.message -2304196949650982020 v1 Revised
+عندما يهتز العوام، اضغطي $INTERACT$ لتبدئي السحب!
+
+key: hints.fishing_bobber_missed.message_mobile -3111805790593568277 v1 Revised
+عندما يهتز العوام، المسي أي مكان على الشاشة لتبدئي السحب!
+
+key: hints.fishing_hold_input.message 7017965903751825021 v1 Revised
+اضغطي مطولا على $INTERACT$ للسحب.
+
+key: hints.fishing_hold_input.message_mobile 3330240605838335331 v1 Revised
+أبقي إصبعك على الشاشة للسحب.
+
+key: hints.fishing_line_broke.message -7249171646298801347 v1 Revised
+عندما يحمر الخيط، يكون على وشك الانقطاع. اتركي $INTERACT$ بسرعة.
+
+key: hints.fishing_line_broke.message_mobile -4463531171186104776 v1 Revised
+عندما يحمر الخيط، يكون على وشك الانقطاع. ارفعي إصبعك عن الشاشة بسرعة.
+
+key: hints.interact_prompt.message 8761352771455304295 v1 Revised
+اضغطي $INTERACT$ للتفاعل مع أي شيء له إطار متوهج.
+
+key: hints.interact_prompt_to_continue.message -796972931143290581 v1 Revised
+اضغطي $INTERACT$
+
+key: hints.jump_tutorial.message -8103842912241083467 v1 Revised
+اضغطي $JUMP$ للقفز.
+اضغطي مطولا على $JUMP$ لتقفزي أعلى.
+
+key: hints.lighthouses_lightburst.message 8362063706505713991 v1 Revised
+اضغطي $EXPAND_EVERLIGHT$ لإطلاق طاقة النور الأبدي في كل الاتجاهات من حولك.
+
+key: hints.loom_hold_input.message -3641404572990207871 v1 Revised
+اضغطي مطولا على $INTERACT$ لبدء النسج.
+
+key: hints.loom_hold_input.message_mobile 675635200735849708 v1 Revised
+أبقي إصبعك على الشاشة لبدء النسج.
+
+key: hints.mining_tutorial_long.message 3924139614949642507 v1 Revised
+للتعدين بكفاءة، اتركي $INTERACT$ في آخر لحظة ممكنة دون أن تفشلي.
+
+key: hints.mining_tutorial_long.message_mobile 1122451101684919427 v1 Revised
+للتعدين بكفاءة، ارفعي إصبعك عن الشاشة في آخر لحظة ممكنة دون أن تفشلي.
+
+key: hints.mining_tutorial_short.message -8361674015509389452 v1 Revised
+اضغطي مطولا على $INTERACT$ أطول مدة ممكنة لتكسري عقدة التعدين.
+
+key: hints.mining_tutorial_short.message_mobile -767067499064144490 v1 Revised
+أبقي إصبعك على الشاشة أطول مدة ممكنة لتكسري عقدة التعدين.
+
+key: hints.music_tutorial.message -7352765137924448635 v1 Revised
+اضغطي مطولا على $CONTEXTUAL_ACTION$ لتعزفي على الغيتار.
+
+key: hints.music_tutorial.message_mobile 169265404294929956 v1 Revised
+المسي $CONTEXTUAL_ACTION$ لتعزفي على الغيتار.
+
+key: hints.open_request_log.message -6394495609577920090 v1 Revised
+اضغطي $OPEN_REQUEST_LOG$ لمراجعة الطلبات الجارية.
+
+key: hints.passthrough_down_tutorial.message -8972414841326485307 v1 Revised
+اضغطي مطولا على $VERTICAL|-$ و$JUMP$ للنزول.
+
+key: hints.passthrough_tutorial.message -7867668505495339751 v1 Revised
+اضغطي مطولا على $VERTICAL|+$ أثناء القفز لتتسلقي عبر المنصات.
+
+key: hints.plant_dried_out.message -5946422778089002908 v1 Revised
+تذكري أن تسقي نباتاتك!
+
+key: hints.plant_tap_button.message 3010742870746184462 v1 Revised
+اضغطي مطولا على $INTERACT$ للسحب.
+
+key: hints.plant_tap_button.message_mobile -6743659935632933383 v1 Revised
+أبقي إصبعك على الشاشة للسحب.
+
+key: hints.projector_cabin.message -2031579185289053076 v1 Demo
+انظري داخل مقصورة ستيلا لتخططي لمغامرتك القادمة.
+
+key: hints.projector_cant_start.message -1168055859963670250 v1 Revised
+الظلام أشد من أن يسمح بالإبحار، وسيصبح ذلك ممكنا مجددا عند الفجر.
+
+key: hints.projector_destination.message 20782873179537761 v1 Demo
+اختاري على الخريطة وجهة تريدين زيارتها.
+
+key: hints.projector_projector.message -5096624777463779693 v1 Demo
+تفاعلي مع جهاز العرض داخل مقصورة ستيلا.
+
+key: hints.second_player_inactive.message 2488488081875289211 v1 Revised
+وضع اللعب التعاوني للاعبين اثنين مفعل، لكن اللاعب الثاني غير نشط. يرجى تعطيل اللاعب الثاني لمتابعة اللعب بلاعب واحد.
+
+key: hints.showfloor_interact_prompt.message -8226104077722730950 v1 Demo
+اضغطي $INTERACT$ للتفاعل مع الأشياء والركاب.
+
+key: hints.woodcutting_tutorial.message -6039010806837462215 v1 Revised
+حركي المنشار ذهابا وإيابا بالضغط على $HORIZONTAL|-$ و$HORIZONTAL|+$ لقطع الشجرة.
+
+key: hints.woodcutting_tutorial.message_mobile -7014411640001892781 v1 Revised
+مرري إصبعك من اليسار إلى اليمين لقطع الشجرة.
+
+key: hints.zoom_out_clock.message 8039419584747155431 v1 Revised
+اضغطي $SHOW_NAV_INFO$ لإظهار الساعة وعرض المسار أو إخفائهما
+

@@ -1,0 +1,12 @@
+key: quests/denizenadrift.adrift.flavortext -4335109092276034197 v1 Revised
+هذا الصديق التائه في البحر يحتاج إلى بعض المساعدة. علينا أن نبحث في ((فوروغاوا)) عمن يعين.
+
+key: quests/denizenadrift.adrift.name 8414357203135598721 v1 Revised
+الخشب الطافي
+
+key: quests/denizenadrift.sister.description -7865011763619402950 v1 Revised
+جدي أخته في ((فوروغاوا)).
+
+key: quests/denizenadrift.talktodenizen._descriptionloc 7056895940335726626 v1 Revised
+تحدثي إلى سيمون عند ((58, -11)).
+

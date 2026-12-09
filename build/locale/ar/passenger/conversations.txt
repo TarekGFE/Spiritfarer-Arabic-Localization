@@ -1,0 +1,208 @@
+key: passenger/conversations._snake-buildheaterfirstreminder._independenttextbubbleloc -4262898927866012818 v1 Revised
+أين سمر؟
+
+key: passenger/conversations._snake-buildheaterfirstreminder.loctext 7731707609210748168 v1 Revised
+هل رأيت سمر اليوم؟
+{|Expression_Pensive}أظنها لم تستيقظ هذا الصباح.
+{|Expression_Pensive}هذا غريب. فهي تستيقظ عادة مع أول خيوط الضوء.
+
+key: passenger/conversations._snake-buildheaterthirdreminder._independenttextbubbleloc 5495766614743626279 v1 Revised
+علينا أن نفعل شيئا...
+
+key: passenger/conversations._snake-buildheaterthirdreminder.loctext -1084485290238426755 v1 Revised
+{|Expression_Pensive}يبدو أن هناك خطبا ما في بيتها.
+{|Expression_Headnod}ربما يستطيع ((ألبرت صانع السفن)) مساعدتنا؟
+
+key: passenger/conversations.genericaccept-glue01.loctext -4930405607185447707 v1 Revised
+{Restless}لا أشعر أنني بخير.
+
+key: passenger/conversations.genericaccept-glue02.loctext -2387885202038683209 v1 Revised
+{Restless}رأسي يؤلمني.
+
+key: passenger/conversations.genericaccept-glue03.loctext -1169324613023258928 v1 Revised
+{Restless}لا أستطيع الرؤية.
+
+key: passenger/conversations.genericaccept-glue04.loctext -4401179012960990833 v1 Revised
+{Restless}من أنت مجددا؟
+
+key: passenger/conversations.genericrefuse.loctext 6369376080621419036 v1 Revised
+شكرا لك، لكنني لا أريد ذلك.
+
+key: passenger/conversations.hedgehog-movehousedownintroduction._independenttextbubbleloc -2337657262983086085 v1 Revised
+هل يمكنني التحدث إليك؟
+
+key: passenger/conversations.hedgehog-movehousedownintroduction.loctext -5308924042914301058 v1 Revised
+ربما لاحظت ذلك، لكن أليس، حسنا...
+{|Expression_Pensive}يبدو أنها تجد صعوبة في التنقل، أليس كذلك؟
+{|Expression_Pensive}لا أظنها تستطيع استخدام السلالم بعد الآن...
+
+key: passenger/conversations.passenger_startsnailsevent._independenttextbubbleloc 7815603158932961130 v1 Revised
+ماذا لدينا هنا؟
+
+key: passenger/conversations.passenger_startsnailsevent.loctext -4271535080911301859 v1 Revised
+[CancelTimer]ستيلا، لا أظن أن أليس في حال تسمح بهذا.
+هل ما زلت تريدين اللعب؟
+
+key: passenger/conversations.passenger_startsnailsevent_no.loctext -8987599772869007855 v1 Revised
+حسنا، هيا بنا!
+
+key: passenger/conversations.passenger_startsnailsevent_yes.loctext -5467017510913309997 v1 Revised
+حسنا، هيا بنا!
+
+key: passenger/conversations.passengerconversation-basilisk-morning._commenttext -2049377090928726183 v1 Revised
+صباح الخير.
+
+key: passenger/conversations.passengerconversation-bull-morning._commenttext 426067282968145825 v1 Revised
+صباح الخير يا صغيرة.
+
+key: passenger/conversations.passengerconversation-butterflies-morning._commenttext -4174829436730957119 v1 Revised
+صباح الخير.
+
+key: passenger/conversations.passengerconversation-deer-morning._commenttext 8961882563872175117 v1 Revised
+صباح الخير يا ستيلا.
+
+key: passenger/conversations.passengerconversation-dog-morning._commenttext -4989365178258679568 v1 Revised
+صباح الخير.
+
+key: passenger/conversations.passengerconversation-fallingstarsatmosphere01.loctext -4014142651693194781 v1 Revised
+لا يعجبني هذا.
+
+key: passenger/conversations.passengerconversation-fallingstarsatmosphere02.loctext 3086400146344775738 v1 Revised
+ما الذي يحدث؟
+
+key: passenger/conversations.passengerconversation-frog-morning._commenttext -8786626464233182889 v1 Revised
+صباح الخير يا برعمتي!
+
+key: passenger/conversations.passengerconversation-gwenismissingreminder01._commenttext -8086763540607243589 v1 Revised
+أين غوين؟
+
+key: passenger/conversations.passengerconversation-gwenismissingreminder01._independenttextbubbleloc -1958466869603989494 v1 Revised
+أين غوين؟
+
+key: passenger/conversations.passengerconversation-gwenismissingreminder01.loctext 4140023929401315087 v1 Revised
+لم أرها منذ فترة.
+{|Expression_Pensive}هل تظنين أنها هربت؟
+{|Expression_Pensive}ربما عادت إلى بيت والديها؟
+
+key: passenger/conversations.passengerconversation-gwenismissingreminder02._commenttext 2835617352776495542 v1 Revised
+غوين ليست هنا.
+
+key: passenger/conversations.passengerconversation-gwenismissingreminder02._independenttextbubbleloc -4433270033463234535 v1 Revised
+غوين رحلت.
+
+key: passenger/conversations.passengerconversation-gwenismissingreminder02.loctext -663188061739526512 v1 Revised
+ربما ذهبت إلى جزيرة ما.
+{|Expression_Pensive}أين... لا أعلم.
+{|Expression_Pensive}هل تعرف أي مكان في هذا العالم أصلا؟
+
+key: passenger/conversations.passengerconversation-gwenismissingreminder03._commenttext -1235232652099213351 v1 Revised
+غريب!
+
+key: passenger/conversations.passengerconversation-gwenismissingreminder03._independenttextbubbleloc 7883569814991486282 v1 Revised
+عجيب!
+
+key: passenger/conversations.passengerconversation-gwenismissingreminder03.loctext 2727987490846636994 v1 Revised
+أتساءل أين عساها تكون غوين.
+{|Expression_Pensive}ربما سافرت لتصفي ذهنها؟
+{|Expression_Pensive}عليك أن تبحثي عن صديقتك يا ستيلا.
+
+key: passenger/conversations.passengerconversation-hedgehog-morning._commenttext -7447745907539772244 v1 Revised
+صباح الخير.
+
+key: passenger/conversations.passengerconversation-hyena-morning._commenttext -1244411352137865284 v1 Revised
+صباح الخير.
+
+key: passenger/conversations.passengerconversation-jellyfisheventafterrelease._independenttextbubbleloc -790655821196313126 v1 Revised
+أوه!
+
+key: passenger/conversations.passengerconversation-jellyfisheventafterrelease.loctext -5610393110556057221 v1 Revised
+ربما رحلت صديقتك غوين، لكن قناديل البحر هذه لم ترحل.
+{|Expression_Pensive}ذلك الرمز على بابها يفعل شيئا ما.
+{|Expression_Pensive}قد يكون هو المفتاح لصد قناديل البحر هذه.
+{|Expression_Headnod}جربيه.
+
+key: passenger/conversations.passengerconversation-lion-morning._commenttext 529253727279527359 v1 Revised
+صباح الخير.
+
+key: passenger/conversations.passengerconversation-lynx-morning._commenttext 2938762685436517308 v1 Revised
+صباح الخير.
+
+key: passenger/conversations.passengerconversation-mushroom-morning._commenttext 1615877957299668040 v1 Revised
+صباح الخير.
+
+key: passenger/conversations.passengerconversation-owl-morning._commenttext -262952167634065378 v1 Revised
+صباح الخير.
+
+key: passenger/conversations.passengerconversation-rain01.loctext 6923117437139109868 v1 Revised
+أوه، هذا المطر!
+هل سيتوقف يوما ما؟
+
+key: passenger/conversations.passengerconversation-rain02.loctext 7120604087223384642 v1 Revised
+المطر يفسد اليوم حقا، أليس كذلك؟
+
+key: passenger/conversations.passengerconversation-rain03.loctext 3697227881423051624 v1 Revised
+لست من محبي هذا الطقس!
+
+key: passenger/conversations.passengerconversation-readyforplay01.loctext -6624152551382287499 v1 Revised
+لنر ما الذي تستطيعه هذه الصغيرة.
+
+key: passenger/conversations.passengerconversation-readyforplay02.loctext -2583002193036759753 v1 Revised
+حسنا، هيا بنا.
+
+key: passenger/conversations.passengerconversation-sheepeatfood._independenttextbubbleloc -8668161948169650569 v1 Revised
+أوه، لا!
+
+key: passenger/conversations.passengerconversation-sheepeatfood.loctext 4063729325985004409 v1 Revised
+ذلك الخروف يأكل محاصيلك!
+{|Expression_Surprise}آه، يا لحديقتك المسكينة.
+{|Expression_Headnod}عليك أن تضعيه في حظيرة في مكان ما.
+
+key: passenger/conversations.passengerconversation-sheepeatfoodfield._independenttextbubbleloc -3262305131069181768 v1 Revised
+رائع!
+
+key: passenger/conversations.passengerconversation-sheepeatfoodfield.loctext -2585648757240065023 v1 Revised
+هذه الخراف تأكل ما زرعته.
+{|Expression_Pensive}لن يعطي ذلك الحقل شيئا ما دامت الخراف تقضمه.
+{|Expression_Pensive}ألا توجد جزيرة فيها حظيرة في مكان ما؟
+
+key: passenger/conversations.passengerconversation-snake-morning._commenttext 6815465952533864412 v1 Revised
+صباح الخير يا نحلة العسل.
+
+key: passenger/conversations.passengerconversation-tinyowl-morning._commenttext 111922088169931886 v1 Revised
+صباح الخير.
+
+key: passenger/conversations.passenger-dragoncancel.loctext 5331216822416717260 v1 Revised
+إنه مخيف حقا، أليس كذلك؟
+
+key: passenger/conversations.passenger-dragonconfirm.loctext -153299909125419401 v1 Revised
+حسنا. لنستعد له.
+
+key: passenger/conversations.passenger-notreadyatportal01.loctext 8975503505322998725 v1 Revised
+لنخرج من هنا، رجاء.
+
+key: passenger/conversations.passenger-notreadyatportal02.loctext 4464499685815649456 v1 Revised
+لا أريد أن أكون هنا.
+
+key: passenger/conversations.passenger-notreadyatportal03.loctext 1687244260268073450 v1 Revised
+ماذا كنا نفعل هنا؟
+علينا أن نغادر.
+
+key: passenger/conversations.passenger-notreadyatportal04.loctext -2733811883230631339 v1 Revised
+لا أظن أنني على استعداد لأكون هنا.
+
+key: passenger/conversations.passenger-sleepingoustidechainconversation.loctext 1920025269826449422 v1 Revised
+عليك أن تضيفي ((بيت ضيافة)) إلى هذا القارب.
+
+key: passenger/conversations.snakeconversation-dragonintro-generic._independenttextbubbleloc -9188305940549282379 v0 Revised
+
+key: passenger/conversations.snakeconversation-dragonintro-generic.loctext 6072068408818162302 v1 Revised
+سمر نائمة، لكن التنين جاء مع ذلك.
+هل تريدين مساعدته؟
+
+key: passenger/conversations.snakeconversation-dragonoutro._independenttextbubbleloc 199788855439477683 v1 Revised
+يبدو أن ذلك ساعده.
+
+key: passenger/conversations.snakeconversation-dragonoutro.loctext 2467208935294128765 v1 Revised
+[start]يا له من عرض مذهل يا ستيلا!
+لا بد أن سمر كانت ستستحسن ذلك.
+

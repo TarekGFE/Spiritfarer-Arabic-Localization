@@ -1,0 +1,6 @@
+key: achievements/all_decorations_owl.description 6932874332327490037 v1 Revised
+حسني معرض غوستاف بالكامل.
+
+key: achievements/all_decorations_owl.name 1146247101785854593 v1 Revised
+تحسين كامل: غوستاف
+

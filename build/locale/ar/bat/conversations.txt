@@ -1,0 +1,503 @@
+key: bat/conversations.bat_lastvoyage_tendersequence_a.loctext 8659841057675845972 v1 Revised
+للهواء هنا... طابع خاص.
+نعم، فهمت الآن.
+كل أجزاء الذات التي ضاعت...
+لا بد أنها هنا.
+
+key: bat/conversations.bat_lastvoyage_tendersequence_b.loctext 548938083649449854 v1 Revised
+تبدين مكتئبة. لا داعي لذلك.
+كنت تعرفين منذ البداية يا ستيلا. لا بد أنك كنت تعرفين.
+أظننت أن الأمر لن ينتهي هنا؟
+لا، لا يمكن خداعي كما خدع الآخرون.
+قوانين هذا المحيط لا سلطان لها علي.
+
+key: bat/conversations.bat_lastvoyage_tendersequence_c.loctext -3784515504724024665 v1 Revised
+لقد سافرت معي يا ستيلا، وأنا ممتنة لك على ذلك.
+من بين الجميع، وحدك رأيت الجمال الكامن في الأعماق.
+العجائب التي أذهلتني وجعلتني غريبة عن نفسي.
+
+key: bat/conversations.bat_lastvoyage_tendersequence_d.loctext -927411701892736473 v1 Revised
+آمل أن تدركي الآن أن حالي لا تدعو إلى الشفقة.
+فبريق كهذا هبة لا تضاهيها هبة.
+ويسعدني أنك استطعت، معي، أن تلمحيه.
+
+key: bat/conversations.bat_lastvoyage_tendersequence_e.loctext -7314238387906008152 v1 Revised
+ترين الأمر الآن، أليس كذلك؟
+شفافيتي. خوائي من أي جوهر.
+أنا لا أتحسن.
+منذ العاصفة... وكل يوم تتساقط مني أشرطة في غياهب النسيان.
+لقد فقدت الكثير. صرت ناقصة نقصا لا يجبر.
+دون الكتلة الحرجة اللازمة لمواصلة الوجود.
+وأصداء الأصداء لا تدوم إلا إلى حين.
+
+key: bat/conversations.bat_lastvoyage_tendersequence_f.loctext -1544096738098601090 v1 Revised
+وداعا يا ستيلا.
+
+key: bat/conversations.bat_mindpalace_breakroom_1.loctext -2690150486795403650 v1 Revised
+{Expression_Oracle}بعد دهر من الانجراف، احتواني هذا المكان.
+{Expression_Oracle}ما كنت لتعرفيني حينها.
+{Expression_Oracle}محروقة بالشمس، متشققة. أكاد أتمزق من كل جانب.
+{Expression_Oracle}عقل منتفخ بأفكار موحلة عن الذات وعن الآخر.
+{Expression_Oracle}حطام لا نفع فيه، جلبته معي من الأعماق.
+
+key: bat/conversations.bat_mindpalace_breakroom_2.loctext 9152051628767151054 v1 Revised
+{Expression_Oracle}ربطوني هنا بحبال رسو خشنة.
+{Expression_Oracle}وحين زأرت، وتخبطت، وهذيت،
+{Expression_Oracle}لم يزيدوا على أن شدوا الوثاق.
+{Expression_Oracle}أساليب فظة.
+{Expression_Oracle}لكنها، كما أدركت لاحقا، أساليب ناجعة.
+{Expression_Oracle}فمع أنهم لم يروا المحيط الهائج،
+{Expression_Oracle}برياحه وأعاصيره،
+{Expression_Oracle}وأمواجه التي أرغمت على استنشاقها،
+{Expression_Oracle}فتركتني جريحة عليلة،
+{Expression_Oracle}فقد بدا أنهم فهموا أنه لا ينبغي أن يسمح لي بالغرق.
+{Expression_Oracle}كانت تلك رحلة ما كنت لأنجو منها.
+
+key: bat/conversations.bat_mindpalace_breakroom_3.loctext -5430961718839573070 v1 Revised
+{Expression_Oracle}تغيرت الأحوال الآن. القائمون الجدد على رعايتي...
+{Expression_Oracle}مختلفون.
+{Expression_Oracle}لا يصدر عنهم صوت.
+{Expression_Oracle}يتحركون برشاقة. يرتدون قفازات ناعمة، وأحذية من مخمل.
+{Expression_Oracle}ينشغلون من حولي خفية.
+{Expression_Oracle}جيش لا يرى من الأطياف والخدم الأشباح.
+{Expression_Oracle}يحرصون دائما على ألا ينقصني شيء.
+
+key: bat/conversations.bat_mindpalace_breakroom_4.loctext -3497160633895638024 v1 Revised
+{Expression_Oracle}ثم هناك أنت يا ستيلا.
+{Expression_Oracle}حبال رسو، لكن من نوع آخر.
+{Expression_Oracle}أنت الوحيدة التي تفهم البحر.
+{Expression_Oracle}تفهم أنه ليس شيئا يخشى،
+{Expression_Oracle}بل معجزة يحتفى بها.
+{Expression_Oracle}خزانة ذخائر من كنوز غريبة عجيبة.
+{Expression_Oracle}تغمر النفس بجمالها الذي ليس من هذا العالم.
+{Expression_Oracle}وحدك تستطيعين استكشاف هذا العالم الغريب معي،
+{Expression_Oracle}مرساة وعوامة وطوق نجاة، كلها في آن واحد.
+{Expression_Oracle}شكرا لك يا ستيلا.
+
+key: bat/conversations.bat_mindpalace_cafeteria_1.loctext 2669555878781364723 v1 Revised
+{Expression_Oracle}يرقد هذا الحطام مختبئا بين الشعاب والطين.
+{Expression_Oracle}لا يفضح وجوده سوى وهج خافت.
+{Expression_Oracle}يرقد على جانبه، مهجورا منسيا.
+{Expression_Oracle}لكن حين أقترب، تصدمني الضجة: أصوات سعيدة وحزينة، وطرق وقرقعة في لعب ومرح.
+{Expression_Oracle}في داخل السفينة يعيش جمع غفير من الأطياف بلا وجوه:
+{Expression_Oracle}أم وأب، وإخوة وأخوات مشاكسون.
+{Expression_Oracle}صخب مغر ومرعب في آن واحد.
+
+key: bat/conversations.bat_mindpalace_cafeteria_2.loctext -2083513578616070228 v1 Revised
+{Expression_Oracle}أحد الأطياف يفلت من إدراكي. متقلب الهيئة، بلا نغمة.
+{Expression_Oracle}لا جوهر له.
+{Expression_Oracle}فيه شيء شبحي لا أفهمه بسهولة، وكأنه يقاوم كل محاولة لتأمله.
+{Expression_Oracle}يلزمني بعض الإقناع لأقبله على حقيقته:
+{Expression_Oracle}صدى لذات سابقة. بقايا لم تلتهمها الأعماق. بل لا تدري بها أصلا.
+{Expression_Oracle}كنز لا تقدر قيمته. ألاقيه بفضول حذر.
+
+key: bat/conversations.bat_mindpalace_cafeteria_3.loctext -8989164440550681673 v1 Revised
+{Expression_Oracle}وفجأة، يغمرني الحزن.
+{Expression_Oracle}إذ أدرك، أو أتذكر، حقيقة جوهرية واحدة، ربما كنت أفضل ألا أتذكرها.
+{Expression_Oracle}المشهد أمامي يفيض بسعادة فوضوية.
+{Expression_Oracle}عائلة جمعت بينها الخلافات والضحكات.
+
+key: bat/conversations.bat_mindpalace_cafeteria_4.loctext 5686674260994644000 v1 Revised
+{Expression_Oracle}لو أن رساما جبارا قرر في أي لحظة أن يحكم على هذه اللوحة،
+{Expression_Oracle}فمحا منها ذلك الطيف الشبحي الوحيد،
+{Expression_Oracle}لما تأثر من التكوين شيء.
+{Expression_Oracle}لن يلحظ غيابه أحد، ولن يمس شيء.
+
+key: bat/conversations.bat_mindpalace_ruins_1.loctext 3683739301549903572 v1 Revised
+{Expression_Oracle}ثمة ذكرى محفورة في أعماقي لا يمكن أن أنساها أبدا.
+{Expression_Oracle}اليوم الذي بدأت فيه أسمع الصوت.
+{Expression_Oracle}خافتا في البداية، ثم أعلى، ثم أعلى فأعلى.
+{Expression_Oracle}طق.
+{Expression_Oracle}طب.
+{Expression_Oracle}قطرات ماء بعيدة لم يكن يسمعها أحد سواي.
+{Expression_Oracle}ربما رأيت فيها علامة.
+{Expression_Oracle}علامة على أنني لم أعد أتسع داخل حدود بيت العائلة الدافئ.
+{Expression_Oracle}فرحلت، أبحث عن مصدر الصوت.
+
+key: bat/conversations.bat_mindpalace_ruins_2.loctext 1965172263232038790 v1 Revised
+{Expression_Oracle}في بداية رحلتي، كانت الأرض رفيقة بي.
+{Expression_Oracle}أذكر العشب الطري والريح الناعمة.
+{Expression_Oracle}ظللت أتبع صوت القطرات.
+{Expression_Oracle}دون أن ألقي بالا للمياه التي ترتفع عند قدمي.
+{Expression_Oracle}وسرعان ما وجدتني أخوض في فيضان عكر مظلم.
+{Expression_Oracle}يحيط بي ضباب كثيف.
+{Expression_Oracle}وعواء، وزمجرة، وومضات.
+
+key: bat/conversations.bat_mindpalace_ruins_3.loctext -3447477400971507352 v1 Revised
+{Expression_Oracle}لم يبق من تلك الحقبة الكثير مما يذكر.
+{Expression_Oracle}تشرد دام دهرا.
+{Expression_Oracle}ولا غوص يمكنه أن يعيد هذه الذكريات.
+{Expression_Oracle}لقد محيت تماما.
+{Expression_Oracle}نهشت حتى العظم.
+{Expression_Oracle}كأنها لم توجد قط.
+{Expression_Oracle}كأنها سقطت من شقوق الزمن.
+{Expression_Oracle}ومع ذلك، كانت موجودة. والطين والخدوش شاهدة على ذلك.
+
+key: bat/conversations.bat_mindpalace_ruins_4.loctext -6097412251276844889 v1 Revised
+{Expression_Oracle}بلغت المياه الآن من العلو ما لا يخترقه شيء.
+{Expression_Oracle}محيط لا نهاية له. هادئ هدوءا لا يطاق.
+{Expression_Oracle}انقشع الكدر. وصار الماء أصفى مما كان في أي وقت مضى.
+{Expression_Oracle}توقف الطق والطب.
+{Expression_Oracle}وهكذا، إذ لم يبق لي من وجهة سوى الأسفل، أغوص.
+{Expression_Oracle}لكن علي أن أفعل ذلك بحذر ورقة.
+{Expression_Oracle}كي لا أثير الطمي الذي استقر عبر الدهور،
+{Expression_Oracle}فصار غطاء هادئا لكنه هش.
+
+key: bat/conversations.bat_mindpalace_tower_1.loctext -3694302346083944236 v1 Revised
+{Expression_Oracle}حين صعدت البرج أول مرة، لم تري إلا كائنا هشا يستحق العناية والتعاطف.
+{Expression_Oracle}لم تري القيود الفولاذية التي كبلني بها العملاق.
+{Expression_Oracle}ولا رأيت البحر المضطرب في الأسفل،
+{Expression_Oracle}وكيف كان يزداد هياجا وهياجا، تبعا لأمزجة العملاق المتقلبة.
+{Expression_Oracle}لا. رأيت الألم، وأغفلت الجرح.
+
+key: bat/conversations.bat_mindpalace_tower_2.loctext 2443564428398415189 v1 Revised
+{Expression_Oracle}فلا عجب إذن أنك لم تكوني مستعدة لتشنجات العملاق الأخيرة وهو يحتضر.
+{Expression_Oracle}ولمواجهته شياطينه الخاصة التي ستكسر إرادته.
+{Expression_Oracle}لا عجب في حيرتك، بل هي مفهومة.
+{Expression_Oracle}حين جرفني البحر الخفي الهائج،
+{Expression_Oracle}وحيث غرقت، بلا مرساة ومثقلة كما كنت، إلى أعمق الأعماق.
+
+key: bat/conversations.bat_mindpalace_tower_3.loctext -1628744282350940385 v1 Revised
+{Expression_Oracle}تلك الأعماق كنت أعرفها جيدا، وكنت أرجو ألا أزورها ثانية.
+{Expression_Oracle}كانت تجوب فيها شتى الوحوش الضارية: ذوات أسنان وأنياب وحراشف.
+{Expression_Oracle}جائعة على الدوام، إلى المعاناة والألم، إلى الشكوك والذكريات والعقول.
+{Expression_Oracle}إلى كل لقمة مهما صغرت.
+{Expression_Oracle}ولكي أنجو، تخبطت وتلويت،
+{Expression_Oracle}حتى إنني أفلحت في التخلص من قيودي، ومعها خيوط من ذاتي.
+{Expression_Oracle}والوحوش، كما كان متوقعا، التهمتها في الحال.
+
+key: bat/conversations.bat_mindpalace_tower_4.loctext -1715909319130664786 v1 Revised
+{Expression_Oracle}وقد خف وزني، طفوت عائدة إلى السطح، بعيدا عن الوحوش.
+{Expression_Oracle}وهناك انتشلتني أيد رقيقة من بحر أرق منها.
+{Expression_Oracle}وهناك، وأنا ممددة تحيط بي هيئات شفيفة، لا هي بالخيرة ولا بالشريرة،
+{Expression_Oracle}تأملت صورة ظلت محفورة في عقلي الخاوي.
+{Expression_Oracle}فعبر أوكار الوحوش، لفت نظري بريق غريب:
+{Expression_Oracle}بقايا وحطام من رحلات سابقة، تحوي كنوزا من ماض طواه النسيان.
+
+key: bat/conversations.bat_readytoleave_accept.loctext -2491573531437429814 v1 Revised
+إذن فلنرحل.
+
+key: bat/conversations.bat_readytoleave_question._independenttextbubbleloc 6114177066861202919 v1 Revised
+ستيلا...
+
+key: bat/conversations.bat_readytoleave_question.loctext 5107263811266965659 v1 Revised
+الهواء مختلف.
+لقد بلغناه، أليس كذلك؟
+
+key: bat/conversations.bat_readytoleave_refuse.loctext -2065906087926581619 v1 Revised
+ربما...
+ربما لاحقا إذن.
+
+key: bat/conversations.batconversation-findstaffvalidation._independenttextbubbleloc -7412182007093392879 v1 Revised
+ستيلا...
+
+key: bat/conversations.batconversation-findstaffvalidation.loctext 6033029999027555988 v1 Revised
+أنت هنا حقا.
+سألت عنك. سألت الحراس. لا، بل...
+الأوصياء؟
+...
+كانت هذه الغرفة تبدو كقفص.
+والآن... يقال لي إنني حرة...
+حرة؟ لست متيقنة.
+"قد تكون الحرية خدعة"، هكذا فكرت.
+غرق للنور. مرآة مشوهة. و...
+لا.
+أنت هنا. كأنه السحر.
+أنا...
+أنا...
+-=آخ.=-
+شكرا لمجيئك.
+أنا... لست كما كنت في لقائنا الأخير يا ستيلا.
+أترين، أنا تائهة على سطح محيط.
+محيط من صنعي.
+وقد أدركت أن...
+أن...
+...
+لا أستطيع أن أنطق الكلمات.
+أصرخ بها فوق امتداد الماء اللامتناهي،
+فتخبو حتى تصير همسات، وتموجات لا تذكر.
+و... و...
+أؤمن أنك ما زلت تستطيعين سماعها.
+أنت ممن يصغون. ممن يعرفون كيف يصغون.
+تستطيعين أن تنيري ليالي المحيط الخالية من النجوم.
+الآلة التي أهديتني إياها... و...
+-=آخ.=-
+تذكرين لحني، أليس كذلك؟
+أرجوك، اخرجي وعزفيه. سيرشدني.
+{|Expression_Headnod}أظنك ستفهمين.
+
+key: bat/conversations.batconversationhungry01.loctext 6272665933996304786 v1 Revised
+أشعر بالوهن.
+بعض الطعام، أرجوك.
+
+key: bat/conversations.batconversationhungry02.loctext 3559734400217674002 v1 Revised
+الجوع ينهشني يا ستيلا.
+
+key: bat/conversations.batconversation-itemgiftquestvalidation.loctext 1919385811969189675 v1 Revised
+أوه! أهذه...
+إنها...
+نعم! الآلة التي رأيتها في حلمي!
+ما أغرب ألفتها. وما أشد ما تبعثه من طمأنينة.
+أظن يا ستيلا أنني كنت أعرف العزف عليها يوما.
+ذكرياتي... ذكرياتي ضبابية.
+أو بالأحرى، ذكرياتي كثيرة أكثر مما ينبغي.
+وأنا أعقل من أن أثق بها.
+حيوات كثيرة، أكثر بكثير من أن تتسع لها حياتي الصغيرة هذه.
+لكن هذه الآلة... أعرفها، أنا واثقة من ذلك.
+[giveObol]شكرا لك على الهدية. إليك أجر خدماتك.
+{|Expression_Idle_Neutral}دعيني وحدي الآن. علي أن أتمرن.
+{|Expression_Idle_Neutral}وحين تعودين، ربما أعزف لك.
+
+key: bat/conversations.batconversation-meetbatinsecretvalidation._independenttextbubbleloc -5201886154131308280 v1 Revised
+زائر؟
+
+key: bat/conversations.batconversation-meetbatinsecretvalidation.loctext -714300541386728753 v1 Revised
+أعدت؟
+نعم، نعم، عدت؛ علي أن أتذكر، علي أن أثبت ذلك في ذهني.
+الدلائل والإشارات تفضحك.
+نعم، سأتذكر.
+ثقل موسيقاك.
+وكل ضجيجك.
+أدلة دامغة.
+...
+{|Expression_Idle_Neutral}لم تستطيعي الابتعاد، أليس كذلك يا ستيلا؟
+{|Expression_Idle_Neutral}أظن أن العملاق طلب منك أن تبقي بمنأى...
+{|Expression_Idle_Neutral}-=آخ.=-
+{|Expression_Idle_Neutral}طلب منك أن...
+{|Expression_Headnod}تبتعدي. هذا ما قاله، أليس كذلك؟
+{|Expression_Idle_Neutral}...
+{|Expression_Angry}بعد زيارتك الأخيرة، مزق اللحن.
+{|Expression_Angry}انتزعه عن الجدار انتزاعا.
+في الصباح التالي، كان معلقا مكانه من جديد.
+...
+{|Expression_Idle_Neutral}ألا ترينه؟
+{|Expression_Idle_Neutral}فهمت. يبدو أنه ما زال أمامي الكثير لأتعلمه.
+{|Expression_Idle_Neutral}أو لعل حالي تزداد سوءا.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}لقد فكرت في الأمر مليا.
+{|Expression_Idle_Neutral}مرساتك، قررت أنها ليست شيئا حادا.
+{|Expression_Idle_Neutral}إنها ثقيلة كليلة.
+{|Expression_Idle_Neutral}إنها...
+مطمئنة؟ إنها... لا...
+{|Expression_Idle_Neutral}رتيبة.
+{|Expression_Idle_Neutral}تعزفين على غيتارك المهترئ. بثقة راسخة.
+وتنادينني.
+فيهدأ المحيط.
+ال... أمم... الضجيج.
+الصرخات.
+تصير مكتومة. كما في ضباب كثيف.
+...
+{|Expression_Idle_Neutral}أنت مخطئة يا ستيلا.
+{|Expression_Idle_Neutral}أمضيت وقتا طويلا تخدرين الآخرين عن آلامهم...
+{|Expression_Idle_Neutral}حتى خدرت نفسك.
+{|Expression_Idle_Neutral}حين... حين تعزفين يا ستيلا.
+{|Expression_Idle_Neutral}لحني. حين تعزفينه، يصير مبسطا ساذجا.
+{|Expression_Idle_Neutral}كتلة صماء. عبارات مبتذلة ثقيلة. و...
+{|Expression_Idle_Neutral}لكن...
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}ليس ذنبك.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}أحلم أحيانا. نعم.
+{|Expression_Idle_Neutral}في ليالي الطويلة أحلم بصديق قديم. آلة موسيقية. غريبة ومألوفة في آن.
+سفينة شراعية رقيقة، صواريها من بلور وأشرعتها من فولاذ ملتو.
+وحين يداعبها نسيم الماء، تنوح بنعومة.
+موسيقى شجية لا تفارق الروح، ومع ذلك تبعث الطمأنينة.
+نعم... هذه هي الآلة التي كتب لحني من أجلها.
+بها، ربما أستطيع أن أبحر حرة.
+...
+{|Expression_Idle_Neutral}أنا متعبة الآن.
+{|Expression_Idle_Neutral}أرجوك...
+{|Expression_Idle_Neutral}أرجوك انصرفي.
+
+key: bat/conversations.batconversation-meetbatvalidation.loctext -7904951537849333510 v1 Revised
+أنت... إنه...
+أنا...
+هل أنت هنا؟
+أعني، هنا حقا؟
+إنه...
+بالطبع أنت هنا.
+فيك ذلك الطابع.
+غبار ناعم يلاحقك أينما ذهبت.
+أنت متسخة، أكثر من البقية.
+الأرض من حولك تتهاوى. إنها... إنها...
+لعلها الموسيقى؟
+تبدو كمنارة. نور يشق الضباب.
+لا.
+ليست كذلك.
+آسفة. لم أعد معتادة على الكلام.
+صوتي يخرج بصعوبة.
+نادرا ما يخرج.
+وفي أغلب الأحيان، يخرج صوتي شئت أم أبيت.
+ينبح أو يصفر. لا خيار لي.
+لكنه الآن لا يفعل.
+نعم، هذا صحيح. فهمت الآن.
+ستيلا، أليس كذلك؟
+التقينا منذ زمن بعيد.
+لم أكن هنا بعد.
+وكنت أنت أكبر سنا بكثير.
+...
+موسيقاك قاسية يا ستيلا.
+ليست منارة.
+إنها مرساة.
+ضخمة وثقيلة. تقصم الظهر.
+وقد تكون حادة كالشفرة أيضا.
+لم أحسم أمري بعد.
+لكي...
+سوف...
+أنا...
+
+key: bat/conversations.batconversation-mindpalace_towervalidation._independenttextbubbleloc 78209366972916370 v1 Revised
+الخاتمة.
+
+key: bat/conversations.batconversation-mindpalace_towervalidation.loctext -3658422207978023532 v1 Revised
+آمل أن تفهمي الآن.
+أشعر بخفة شديدة... أخف مما شعرت به منذ سنوات.
+كأن ثقل كل الألم والخوف قد رفع عني.
+هذه الغرفة... لم تعد قفصا.
+أنا حرة في أن أجول وأهيم.
+لكن هذه الخفة... تخيفني.
+أعرف بحري هذا.
+سطحه الهادئ يخفي طبعا متقلبا.
+وعلى حالي هذه، قد تجرفني أدنى نسمة.
+تائهة وخائفة، سأغرق مرة أخرى إلى الأعماق.
+والأهوال التي تسكنها...
+حسنا، لم يعد لدي ما أطعمها إياه، أليس كذلك؟
+...
+ستيلا، ستكونين منارتي.
+بغيتارك الكليل هذا، اعزفي موسيقاي.
+عندها فقط سأعرف أن المياه آمنة.
+وسأرحل، وألحق بك.
+وإن استطعت، تحت الطوفان، أن ألمح بريق ذلك الكنز من جديد...
+حسنا، أنا واثقة أننا معا نستطيع الغوص واستعادته.
+
+key: bat/conversations.batconversationstarving01.loctext 3442279292668176210 v1 Revised
+إنه يزمجر، ولا ينتهي.
+مؤلم.
+إنه الجوع.
+
+key: bat/conversations.batconversationstarving02.loctext -8969163340064371258 v1 Revised
+أذوي حتى العدم.
+جسدي يحتاج إلى قوت.
+
+key: bat/conversations.batconversation-talktobatvalidation._independenttextbubbleloc -2944490517371794218 v1 Revised
+لقد تم الأمر.
+
+key: bat/conversations.batconversation-talktobatvalidation.loctext -7127605681857057567 v1 Revised
+ستيلا، أنت...
+هنا.
+أشعر...
+أنا...
+كيف لك أن...
+أتعجبك لوحاتي؟
+أنا...
+...
+أحتاج إلى مساعدتك يا ستيلا.
+غوص آخر. بعيدا عن هنا.
+تفهمين ما أعنيه، أليس كذلك؟
+{|Expression_Empathy}الأطباء...
+{|Expression_Empathy}لن ينبسوا ببنت شفة.
+{|Expression_Empathy}ليس إن كنت سأذهب معك.
+{|Expression_Empathy}إنهم أعقل من أن يعترضوا.
+{|Expression_Empathy}يعرفون ما يعنيه كل هذا...
+{|Expression_Empathy}إنه...
+هيا بنا.
+
+key: bat/conversations.batconversation-talktoonionmonkeyvalidation._independenttextbubbleloc 2980019492236184593 v1 Revised
+بشائر سارة!
+
+key: bat/conversations.batconversation-talktoonionmonkeyvalidation.loctext 1512810572700986116 v1 Revised
+آنستي الصغيرة! كم أقدر زياراتك!
+دائما ثمة كنز ما للعجوز فرانسيس.
+ما الذي أحضرته لأعجب به اليوم؟
+أوه، لا شيء؟
+أنت... أنت تبحثين عن شيء؟ من مجموعتي؟
+يا للغرابة...
+حسنا إذن، هاتي ما عندك.
+آلة موسيقية؟ مجموعتي من الآلات الموسيقية هائلة يا عزيزتي. عليك أن تكوني أدق من ذلك.
+{|Expression_Pensive}"سفينة شراعية رقيقة"؟ "صواريها من بلور وأشرعتها من فولاذ ملتو"؟
+يا له من وصف شاعري! ومثير للفضول!
+حسنا، دعيني أفكر، دعيني أفكر...
++=ها ها!=+
+{|Expression_Surprise}نعم، لدي آلة كهذه بالفعل!
+{|Expression_Surprise}ومع أنني لا أعرف اسمها، فقد خمنت أنها نادرة جدا.
+ما كنت لأفرط في غنيمة ثمينة كهذه عادة، لكن...
+والحق يقال، صار نقلها معي من مكان إلى آخر مزعجا للغاية.
+قضبانها الزجاجية رقيقة وهشة. علي أن أفسح حولها مساحة واسعة، فقط لأضمن ألا تنكسر!
+تخيلي فحسب أي عجائب يمكنني رصها في المكان الذي تشغله الآن.
+نعم...
+حسنا، تقرر الأمر!
+{|Expression_Happy}سأعطيك الآلة!
+{|Expression_Unhappy}لكن ليس بالمجان! هذه الطوافة ليست جمعية خيرية!
+{|Expression_Unhappy}وكالعادة، راجعي ((المشاوير)) المتاحة لتعرفي أسعاري بالتحديد.
+
+key: bat/conversations.batfoodaccept.loctext -7030774440630258765 v1 Revised
+نعم. شكرا لك.
+
+key: bat/conversations.batfoodrefuse.loctext -4636394935781576554 v1 Revised
+لا. ليس جيدا.
+شيئا آخر.
+
+key: bat/conversations.batfoodsame.loctext 4853463639089693066 v1 Revised
+لا أريد أن آكل الشيء نفسه مرتين.
+
+key: bat/conversations.bathugaccept.loctext -8075985789627450197 v1 Revised
+يكفي.
+
+key: bat/conversations.bathughappy01.loctext 1744688525966220687 v1 Revised
+ناعم ووثير.
+رقيق.
+
+key: bat/conversations.bathughappy02.loctext -1263398722159614697 v1 Revised
+قبضة قوية.
+قلب دافئ.
+
+key: bat/conversations.bathugrefuse.loctext 3237411149477986720 v1 Revised
+لا. دعيني وشأني.
+أرجوك.
+
+key: bat/conversations.bathugrefuse01.loctext 690856837019285251 v1 Revised
+لا تلمسيني.
+أرجوك.
+
+key: bat/conversations.bathugrefuse02.loctext -4573414454724467473 v1 Revised
+أرجوك.
+ابتعدي.
+
+key: bat/conversations.foodaccept_like_fruit.loctext -7192955565520797539 v1 Revised
+طازجة. رقيقة. ريانة.
+((فاكهة)) لذيذة.
+شكرا لك.
+
+key: bat/conversations.foodaccept_love_apple.loctext 7306781010917887898 v1 Revised
+مقرمشة. لاذعة. حلوة.
+((تفاحة)).
+فاكهة لا تقدر بثمن.
+
+key: bat/conversations.foodrefuse.loctext 3663176569936453220 v1 Revised
+لا. لا مزيد.
+
+key: bat/conversations.foodrefuse_inedible.loctext -4988404786653608158 v1 Revised
+لا.
+أحتاج إلى شيء طازج.
+رقيق.
+
+key: bat/conversations.foodrefuse_same.loctext 9044107259990452878 v1 Revised
+لا أستطيع. يكفي.
+شيئا آخر.
+أرجوك.
+
+key: bat/conversations.pager_talktobat.loctext -3905908202586107035 v1 Revised
+()عزيزتي ستيلا، (1/7)
+[pause]-
+()[continue]طلبت داريا مؤخرا (2/7)
+[pause]-
+()[continue]أن تزوريها (3/7)
+[pause]-
+()[continue]في أقرب فرصة (4/7)
+[pause]-
+()[continue]تناسبك. (5/7)
+[pause]-
+()[continue]مع التحية، (6/7)
+[pause]-
+()[continue]قيم أوفربروك (7/7)
+

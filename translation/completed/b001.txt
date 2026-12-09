@@ -1,0 +1,819 @@
+## FILE basilisk/conversations.txt  — speaker: Buck (basilisk spirit)
+
+@@ basilisk/conversations.basilikconversation-welcomenewspirit01.loctext
+أصدقاء جدد!
+
+@@ basilisk/conversations.basilikconversation-welcomenewspirit02.loctext
+هيييه!
+
+@@ basilisk/conversations.basilikhug.loctext
+كنت في أمس الحاجة إلى شفاء روحي؛ فالمانا لدي كانت توشك على النفاد...
+
+@@ basilisk/conversations.basilikhugrefuse01.loctext
+{|Expression_Idle_Neutral}معذرة أيتها القائدة!
+{|Expression_Idle_Neutral}لست بحاجة إلى عناق منعش كهذا الآن.
+{|Expression_Idle_Neutral}المانا لدي ممتلئة عن آخرها.
+
+@@ basilisk/conversations.basilikhugrefuse02.loctext
+{|Expression_Idle_Neutral}معذرة أيتها القائدة، فقد نلت استراحتي القصيرة بالفعل.
+
+@@ basilisk/conversations.basilisk_favorite_frenchfries.loctext
+{Expression_Happy}لا يمكن أن يكون هذا....
+{Expression_Happy}بحق أقمار دور-أومين!
+{Expression_Happy}إنه...
+{Expression_Angry}+=القرص الأحمر للنعيم الذي لا يسبر غوره!=+
+أيتها القائدة... لقد عقد لساني...
+{Eat}لتبارك لمسة الجنية المشعة الرقيقة مساعيك إلى الأبد!
+{Eat}وليظل جلدك راسخا إلى الأبد كجلد روغار الشجاع!
+{Eat}هذا لذيذ!
+{Eat}...
+{Eat}-=آه، كم أحب ((بيتزا الطماطم))...=-
+
+@@ basilisk/conversations.basilisk_favorite_tomatopizza_fallback01.loctext
+{Expression_Happy}رؤيا! من دور-أومين نفسها!
+{Expression_Happy}+=شريحة من صلصة الدم!=+
+{Eat}-=أو كما يسميها البشر الفانون: ((بيتزا الطماطم)).=-
+
+@@ basilisk/conversations.basilisk_favorite_tomatopizza_fallback02.loctext
+{Expression_Happy}ألف شكر أيتها القائدة!
+{Expression_Happy}مرة أخرى يغمرني الفرح لمرأى هذا القرص الأحمر المجيد!
+{Eat}لذيذ!
+{Eat}-=يمكنني أكل ((بيتزا الطماطم)) طوال اليوم!=-
+
+@@ basilisk/conversations.basilisk_like_comfort.loctext
+{Expression_Happy}بحق نعم إمالدا السبع!
+{Expression_Happy}إن قدومك إلي بهدية من ((الطعام المريح)) لعلامة من هالور، أمير القدر!
+{Eat}شهيتي لا تقوى على مقاومة هذه الأطايب!
+{Eat}اختيار حكيم جدا أيتها القائدة؛ ولا عجب، فذكاؤك معروف!
+{Eat}-=أظن أن هالور لن يمانع لو زاد وزني بضعة أرطال في النهاية...=-
+
+@@ basilisk/conversations.basilisk_like_comfort_fallback01.loctext
+{Expression_Happy}الحمد لهالور!
+{Expression_Happy}هذه الأطايب ((المريحة)) تبعث الدموع في عيني!
+{Eat}-=والأرطال في بطني.=-
+
+@@ basilisk/conversations.basilisk_like_comfort_fallback02.loctext
+{Expression_Happy}يا للمجد!
+{Expression_Happy}خادمك المتواضع يقبل هديتك من ((الطعام المريح)) بكل إجلال أيتها القائدة!
+{Eat}وبقدر ما ألقت براعم تذوقه تعويذة إسالة اللعاب من فرط اللذة،
+{Eat}فقد خسرت معدته رمية المبادرة...
+{Eat}-=هذا لذيذ جدا...=-
+
+@@ basilisk/conversations.basilisk_like_oldfashioned.loctext
+{Expression_Happy}أوه!
+{Expression_Happy}تباركت النجوم!
+أحيي بصيرتك أيتها القائدة!
+لقد خمنت بدهاء أن قلبي سيفيض فرحا لمرأى وجبة طيبة على ((الطراز القديم))!
+{Eat}متعة موروثة عن الأجداد، ذات صدى ملحمي!
+{Eat}ألف شكر!
+{Eat}ليرافقك أسياد وا-إيرون في دربك!
+{Eat}...
+{Eat}-=أوبس، آسف، تطاير عليك قليل من لعابي.=-
+
+@@ basilisk/conversations.basilisk_like_oldfashioned_fallback01.loctext
+{Expression_Happy}تباركت النجوم!
+{Expression_Happy}طبق على ((الطراز القديم))!
+{Eat}مأدبة من جمال الأجداد!
+{Eat}-=إنها جميلة جدا.=-
+
+@@ basilisk/conversations.basilisk_like_oldfashioned_fallback02.loctext
+{Expression_Happy}بحق أسياد وا-إيرون!
+{Expression_Happy}لا شك أن الأم صدفة في صفي!
+{Eat}أيتها القائدة، هذه الوجبة على ((الطراز القديم)) لذيذة إلى حد لا يصدق!
+{Eat}لذيذة، أقولها وأكررها!
+
+@@ basilisk/conversations.basilisk_refuse_dairy.loctext
+{|Expression_Idle_Neutral}أعمق اعتذاراتي أيتها القائدة.
+{|Expression_Idle_Neutral}لا يسعني قبول عرضك السخي.
+{|Expression_Idle_Neutral}حين تقاطعت دروبنا، أصابني لاكترغروث النوبغوبلن بلعنة بدافع الغيرة.
+{|Expression_Idle_Neutral}عدم تحمل اللاكتوز الرهيب، من المستوى الثالث.
+{|Expression_Idle_Neutral}نعم، إنها لعنة من طقوس الاستحضار
+{|Expression_Idle_Neutral}-=ولن أتحدث عما يحدث إن ابتلعت أصغر جرعة من مشتقات الحليب...=-
+
+@@ basilisk/conversations.basilisk_refuse_dairy_fallback01.loctext
+{|Expression_Idle_Neutral}تذكري اللعنة التي حلت بي أيتها القائدة!
+{|Expression_Idle_Neutral}إلا إن كان بوسعك فعل شيء حيالها؟
+{|Expression_Idle_Neutral}لكن "إبطال اللعنة" تعويذة من المستوى 3، ولا أظنك قادرة على استخدامها بعد...
+{|Expression_Idle_Neutral}وإلى ذلك الحين، لا مشتقات حليب لخادمك المتواضع.
+
+@@ basilisk/conversations.basilisk_refuse_dairy_fallback02.loctext
+{|Expression_Idle_Neutral}اسمعي يا ستيلا، لا أستطيع هضم مشتقات الحليب، تذكرين؟
+{|Expression_Idle_Neutral}-=لا أستطيع... وحسب...=-
+
+@@ basilisk/conversations.basilisk_refuse_fruit.loctext
+{|Expression_Idle_Neutral}أوه...
+{|Expression_Idle_Neutral}مهلا...
+{|Expression_Idle_Neutral}هذا القوت يحتوي على ((فاكهة))، أليس كذلك؟
+{|Expression_Idle_Neutral}آسف أيتها القائدة، للأسف لا يسعني قبول عطيتك السخية.
+{|Expression_Idle_Neutral}إن ((الفاكهة)) مقدسة وفقا للكتب المقدسة لدور-أومين، وأنا من أتباعها المخلصين.
+{|Expression_Idle_Neutral}ومحرم تحريما قاطعا حتى أن تفكر في أحد يفكر في أكل واحدة منها.
+{|Expression_Idle_Neutral}لا يمكنني تناولها، بحكم العقيدة.
+{|Expression_Idle_Neutral}-=أجل، بحكم العقيدة...=-
+
+@@ basilisk/conversations.basilisk_refuse_fruit_fallback01.loctext
+{|Expression_Idle_Neutral}وفقا لتعاليم دور-أومين، فإن ((الفاكهة)) مصنوعة من الأرواح الضائعة للمحاربين الذين سقطوا في المعارك.
+{|Expression_Idle_Neutral}وأكل هذا القربان المبارك سيكون تدنيسا للمقدسات.
+
+@@ basilisk/conversations.basilisk_refuse_fruit_fallback02.loctext
+{|Expression_Idle_Neutral}الكتب المقدسة لدور-أومين، الآية 7، التعديل 84:
+{|Expression_Unhappy}لا تأكل ((الفاكهة)) ولا تلمسها ولا تشمها ولا تحملها أبدا.
+{|Expression_Unhappy}ولا تسأل أبدا لماذا، ولا كيف، ولا متى.
+{|Expression_Unhappy}هكذا قيل.
+
+@@ basilisk/conversations.basiliskcall.loctext
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-activeshrineafterreminder.loctext
+رائع حقا!
+أيتها القائدة، لقد حلقت كطائر نجمي سماوي!
+أجثو أمام عظمتك أيتها المختارة!
+أنت حاملة السحر الحقيقية.
+الوريثة الشرعية لتاج رومالدا المتلألئ!
+{Expression_Angry}عاشت ستيلا!
+{Expression_Angry}عشت أيتها القائدة!
+{Expression_Angry}يحيا أملنا!
+
+@@ basilisk/conversations.basiliskconversation-activeshrinereminder._commenttext
+من هنا!
+
+@@ basilisk/conversations.basiliskconversation-activeshrinereminder.loctext
+ها قد وصلنا أيتها القائدة.
+نادرا ما تهب رياح القدر بما تشتهي سفننا!
+لكن شجاعتك وجلدك أوصلانا إلى هذه الشطآن المحجوبة.
+لقد آن الأوان لتلقي سحرك الإلهي، وتوقظي هذا المزار من سباته العميق.
+خذي كل ما تحتاجينه من وقت، وسأشاهدك مأخوذا بالرهبة!
+
+@@ basilisk/conversations.basiliskconversation-activeshrinevalidation._independenttextbubbleloc
+سحري!
+
+@@ basilisk/conversations.basiliskconversation-activeshrinevalidation.loctext
+{Expression_Happy}تباركت النجوم الإحدى عشرة!
+{Expression_Happy}أنت المختارة بلا ريب!
+{Expression_Happy}حاملة النور!
+{Expression_Happy}جالبة الشمس!
+{|Expression_Idle_Neutral}من ستنير أرواحنا، وتحرر وعينا الغارق في الظلام!
+{|Expression_Idle_Neutral}تلك القوة التي منحك إياها نسيج هذا العالم ذاته ستكون سلاحنا!
+{|Expression_Idle_Neutral}سلاح تضاهي قوته رمح إيفلدور المطروق ثلاثا، أول الدالار!
+{|Expression_Idle_Neutral}وا أسفاه، لا بد لهذه الجماعة أن تفترق الآن.
+{|Expression_Idle_Neutral}لقد أدت الفرقة الفضية دورها كاملا، وحان الوقت ليعود أعضاؤها إلى ديارهم.
+{|Expression_Unhappy}-=كما أن هؤلاء الشباب تجاوزوا موعد عودتهم إلى البيت، ويجب أن يرجعوا.=-
+{|Expression_Idle_Neutral}فلنعد أدراجنا إلى السفينة الشراعية، حيث سأصف لك مهمتنا التالية بتفاصيل أسطورية مسهبة!
+{|Expression_Unhappy}-=كما أنني بحاجة إلى إلقاء نظرة أخرى على ملاحظاتي...=-
+
+@@ basilisk/conversations.basiliskconversation-askaboutfrogvalidation.loctext
+{|Expression_Pensive}أين صديقي المفضل الجديد؟
+{|Expression_Pensive}أقصد عمك.
+{|Expression_Pensive_to_Idle}لا أراه على سطح القارب.
+
+@@ basilisk/conversations.basiliskconversation-askaboutplayvalidation.loctext
+{|Expression_Idle_Neutral}كان ذلك...
+{|Expression_Unhappy}مملا بعض الشيء.
+{|Expression_Unhappy}لا سحرة، ولا تنانين، ولا فخاخ، ولا جان...
+{|Expression_Unhappy}ليس من نوعي المفضل، آسف.
+{|Expression_Idle_Neutral}لكن ذلك الطفل جريء وواسع الخيال!
+لا شك أنه سيصبح سيد زنزانات عظيما بعد بضع سنوات!
+
+@@ basilisk/conversations.basiliskconversation-backtoboatreminder01.loctext
+فلنسرع.
+لا أطيق صبرا لإطلاق كل هذا.
+
+@@ basilisk/conversations.basiliskconversation-bas-buildbasilisksbuildingvalidation._independenttextbubbleloc
+رائع!
+
+@@ basilisk/conversations.basiliskconversation-bas-buildbasilisksbuildingvalidation.loctext
+{Expression_Happy}أوه أيتها القائدة، لا يمكن لخادمك المتواضع أن يكون أكثر حماسة!
+{Expression_Happy}برج الساحر هذا يذكرني بقلاع ويثلوم الهانئة المجيدة!
+{Expression_Happy}أكاد أشعر بالسحر يتخلل جدرانه اللؤلؤية!
+{Expression_Happy|Expression_Idle_Neutral}-=حتى إن فيه رف كتب لهواة الجمع!=-
+{Expression_Happy}أجثو أمام عنايتك، وتنقطع أنفاسي إعجابا ببراعتك!
+والآن، وقد استدعي وكر العجائب الخرافي هذا إلى عالمنا هذا، حان وقت التطلع إلى الأمام!
+{Expression_Happy}ابتهجي!
+{Expression_Angry|Expression_Surprise}لقد آن للفرقة الفضية أن ترفع راية معركتها بفخر من جديد!
+سنعيد جمع أفضل فريق مغامرين وطئت أقدامهم هذا العالم:
+إلبيرين، الجوال النبيل!
+{|Expression_Idle_Neutral}()جوال من الجان الأعلى، صريح الكلام، ينحدر من سلالة ملكية بائدة (وقد أنقذته ذات مرة عيون طافية طيبة القلب)!
+{|Expression_Idle_Neutral}يقال إن قلعة عائلته كانت منخفضة السقف جدا، وإنه باع كل ما يملك ليدفع رسوم أكاديمية الأبطال.
+ووردريك، المنشد الداهية!
+{|Expression_Idle_Neutral}منشد بشري سليط اللسان من صحراء المرايا، لديه عقد عميقة مع أمه، ويتعلق بالناس بسهولة.
+{|Expression_Idle_Neutral}ويخاف كثيرا من الحواف الحادة أيضا.
+إمداريل، ال...
+{|Expression_Idle_Neutral}حسنا، الأمر معقد.
+{|Expression_Idle_Neutral}إمداريل قزم متعدد الفئات، مشعوذ وفارس مقدس وسباك، من زواج مفكك، شاهد عائلته كلها تلتهمها مكعبات هلامية.
+{|Expression_Unhappy}لا تشفقي عليه، فهو سريع في نسب الفضل لنفسه وإلقاء اللوم على غيره.
+{|Expression_Unhappy}-=وهوسه بتحسين الأرقام لا يطاق.=-
+أيتها القائدة، اسمحي لخادمك المتواضع بأن يخط على خريطتك آخر مساكنهم المعروفة.
+{|Expression_Headnod}إلى الأمام! القدر في انتظارنا!
+{|Expression_Idle_Neutral}-=ثم إن ذلك الوغد المخادع جيروم لم يعد إلي دليل الوحوش الخاص بي قط...=-
+
+@@ basilisk/conversations.basiliskconversation-bas-continuedndquestvalidation._independenttextbubbleloc
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-bas-gatherallfooditemsfordndparty_corndogintroduction._independenttextbubbleloc
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-bas-gatherallfooditemsfordndparty_corndogintroduction.loctext
+{Expression_Happy}هذا مذهل تماما!
+{Expression_Happy}لقد لبت الفرقة الفضية النداء مرة أخرى!
+{Expression_Happy}سنجوب قريبا من جديد حقول المغامرة الفردوسية!
+لتبارك النجوم الإحدى عشرة قلبك أيتها القائدة!
+لقد كنت حقا رسولة للشجاعة لا تقهر!
+والآن، ستقودنا خطوتنا التالية إلى حانة مريبة.
+{|Expression_Idle_Neutral}نزل الدب الخلد العاري، القابع في الضباب المتجمد لقرية ((نوردفايلر)) البيضاء.
+{|Expression_Idle_Neutral}لكن قبل ظهورنا في ذلك المكان الغامض، ثمة أمر صغير علينا إنجازه أيتها القائدة!
+{|Expression_Idle_Neutral}فأنا أقلب في ذهني بجدية فكرة القوت!
+{|Expression_Idle_Neutral}-=أجل، لا يمكننا الذهاب خاليي الوفاض...=-
+{|Expression_Idle_Neutral}-=لن تكون تلك فكرة جيدة...=-
+{|Expression_Idle_Neutral}حسنا، اسمعي.
+{|Expression_Idle_Neutral}يجب أن نحضر بعض المقرمشات، وإلا فسيكون الجميع تعساء.
+{|Expression_Idle_Neutral}لنقل...
+{|Expression_Idle_Neutral}بعض ((الفشار))؟
+{|Expression_Idle_Neutral}و((كورن دوغ)) سيكون لطيفا أيضا!
+{|Expression_Idle_Neutral}آه، وأجل، للتحلية، ((توفي))!
+{|Expression_Idle_Neutral}أجل، هذا يكفي.
+{|Expression_Idle_Neutral}-=حسنا، أين كنت؟=-
+{|Expression_Idle_Neutral}-=آه، صحيح...=-
+{|Expression_Unhappy}قد تكون هذه المهمة دون مستواك أيتها القائدة، لكنها ستكون استراحة مستحقة في سعينا نحو العدالة والمجد!
+{|Expression_Idle_Neutral}إلى الأمام!
+
+@@ basilisk/conversations.basiliskconversation-bas-gatherallfooditemsfordndpartymanualconversation_corndog.loctext
+رائع، بعض ((الكورن دوغ)) الأصيل!
+أنا وجيروم لا نتفق دائما، لكن صداقتنا توطدت بفضل حبنا المشترك لشطائر ((الكورن دوغ))!
+
+@@ basilisk/conversations.basiliskconversation-bas-gatherallfooditemsfordndpartymanualconversation_corndog_moreplease.loctext
+((كورن دوغ))!
+يا لها من متعة.
+بقي القليل فقط ونكون جاهزين!
+
+@@ basilisk/conversations.basiliskconversation-bas-gatherallfooditemsfordndpartymanualconversation_corndog-conditionalchainconversations_completedall3_conversation.loctext
+مرحى يا ستيلا!
+لقد جمعت كل شيء!
+أوه، تبا، آسف.
+{|Expression_Idle_Neutral}-=احم احم=-
+{|Expression_Idle_Neutral}بحق أسياد وا-إيرون!
+{|Expression_Idle_Neutral}لقد امتلأ مخزن رفقتنا حتى حافته بأشهى المؤن!
+{|Expression_Idle_Neutral}أيتها القائدة، لن يكون النصر قد انتزع في ساحة المعركة وحدها، بل في المطبخ أيضا!
+{|Expression_Idle_Neutral}والآن، لنحلق بسرعة وأناقة إلى قرية ((نوردفايلر)) المتواضعة!
+{|Expression_Idle_Neutral}الفرقة الفضية تكاد تنفجر من نفاد الصبر!
+{|Expression_Idle_Neutral}وستبقى ذكرى اجتماعنا منقوشة في حجارة جدران نزل الدب الخلد العاري إلى الأبد!
+{|Expression_Idle_Neutral}أصدري الأمر أيتها القائدة!
+{|Expression_Idle_Neutral}القدر في انتظارنا!
+
+@@ basilisk/conversations.basiliskconversation-bas-gatherallfooditemsfordndpartymanualconversation_popcorn.loctext
+مممم... رائحة ((الفشار)) هذا رائعة!!
+يا إلهي، براين لا يكف عن الحديث عنه...
+
+@@ basilisk/conversations.basiliskconversation-bas-gatherallfooditemsfordndpartymanualconversation_popcorn_moreplease.loctext
+ممتاز!
+كيس شهي من ((الفشار))!
+بقي القليل فقط وننطلق!
+
+@@ basilisk/conversations.basiliskconversation-bas-gatherallfooditemsfordndpartymanualconversation_toffee.loctext
+هذا ((التوفي)) مثالي!
+واو، يبدو شهيا جدا!
+سيفرح بوب كثيرا!
+عمل رائع!
+
+@@ basilisk/conversations.basiliskconversation-bas-gatherallfooditemsfordndpartymanualconversation_toffee_moreplease.loctext
+بعض ((التوفي)).
+عظيم!
+لكن الطلب لم يكتمل بعد!
+لقد أوشكت على الانتهاء رغم ذلك!
+
+@@ basilisk/conversations.basiliskconversation-bas-gatherallfooditemsfordndpartyvalidation._independenttextbubbleloc
+أحسنت!
+
+@@ basilisk/conversations.basiliskconversation-bas-gatherallfooditemsfordndpartyvalidation.loctext
+براعتك مذهلة أيتها القائدة!
+لقد جعلت ذلك الفرن يغرد كطيور الشمس البديعة في وا-إيرون!
+والآن، وقد امتلأت حقائبنا، فلنمض نحو نزل الدب الخلد العاري!
+لا بد أن الفرقة الفضية تنتظرنا هناك على أحر من الجمر!
+
+@@ basilisk/conversations.basiliskconversation-basiliskbigmealfoodintroduction.loctext
+{|Expression_Happy}تبدو فكرة ممتعة!
+{|Expression_Happy_to_Idle}سآخذ ((طاجنا)).
+
+@@ basilisk/conversations.basiliskconversation-bas-shadyraccoonblueprintintroduction._independenttextbubbleloc
+هنا!
+
+@@ basilisk/conversations.basiliskconversation-bas-shadyraccoonblueprintintroduction.loctext
+{Expression_Happy}الكلمات تعجز عن وصف عظمة فرحتي أيتها القائدة!
+{Expression_Happy}بفكرة وجودي المتواضع هنا، على سطح هذا القارب بالذات!
+{Expression_Happy}وأيضا وأنا أتأمل النجوم، وأنتظر بفارغ الصبر أن تتكشف مغامراتنا المقبلة!
+{|Expression_Idle_Neutral}أيتها القائدة، إن واجب المعرفة يثقل كاهلي الواهن.
+{|Expression_Idle_Neutral}علي أن أطلعك على مهمتك!
+{|Expression_Idle_Neutral}مهمتك التي رسمتها أمامنا تقلبات القدر الملتوية ذاتها بالغة الأهمية!
+{Expression_Angry|Expression_Surprise}بقوتك، يمكن أخيرا هزيمة الإله الليتش القاسي الرهيب غور-نيملوث!
+{|Expression_Surprise}ارمي النرد لاختبار الخوف!
+{|Expression_Surprise}(DiceRoll)15!
+{|Expression_Unhappy}تشعرين برعشة باردة تتسلل على طول عمودك الفقري!
+{|Expression_Unhappy}لكن شجاعتك تنتفض، ويبقى ذهنك صافيا هادئا لدى سماع هذا الاسم!
+{|Expression_Surprise}غور-نيملوث يريد غزو الشمس ذاتها!
+{|Expression_Surprise}إنه يتآمر لسرقة النور ذاته!
+{|Expression_Surprise}يجب أن تردعيه في الحال!
+{|Expression_Idle_Neutral}قواك وحدها قادرة على حماية العالم من هذه المؤامرة الآثمة!
+{|Expression_Idle_Neutral}وحصن النجوم سيعيد للسماء تمامها من جديد!
+{|Expression_Idle_Neutral}لكن!
+{|Expression_Idle_Neutral}قبل أن نتعمق أكثر في خطط الإله الليتش الغادرة، لا بد من بعض الاستعدادات.
+{|Expression_Idle_Neutral}فراويك المتواضع هنا يحتاج إلى شيء صغير قبل أن ننطلق في رحلتنا العظيمة.
+{|Expression_Pensive}في أزقة ((حارة إدجبورو)) المعتمة يقع متجر بالغ الأهمية.
+{|Expression_Pensive}سوق تحوي خزائنه المذهبة تحفا ذات قيمة ملحمية وندرة عظيمة.
+{|Expression_Idle_Neutral}صاحبه تاجر غريب الأطوار، رديء البضاعة بقدر ما هو عديم الذمة.
+{|Expression_Idle_Neutral}وبحوزة هذا الوغد لفافة فريدة أتوق إليها.
+{|Expression_Idle_Neutral}في هذه اللفافة السحرية شرح مفصل لكيفية تشييد برج ساحر مميز جدا.
+{|Expression_Idle_Neutral}وكر عجائب لا نهاية لها.
+{|Expression_Idle_Neutral}وحدها اللفافة ستمكنك من بنائه، كي أتخذ أنا، مؤرخك المتواضع، مسكني فيه!
+{|Expression_Idle_Neutral}إلى الأمام!
+{|Expression_Idle_Neutral}لننطلق نحو شطآن المدينة الزمردية البائسة!
+-=((حارة إدجبورو)) خضراء نوعا ما في النهاية=-
+
+@@ basilisk/conversations.basiliskconversation-bas-shadyraccoonblueprintvalidation._independenttextbubbleloc
+ممتاز!
+
+@@ basilisk/conversations.basiliskconversation-bas-shadyraccoonblueprintvalidation.loctext
+{Expression_Happy}نعم!
+{Expression_Happy}أشعر بسحرها العريق يتدفق عبر منخري!
+{Expression_Happy|Expression_Idle_Neutral}لعطرها نفحات مميزة من الليلك والبيلسان!
+{|Expression_Idle_Neutral}انظري إليها!
+{|Expression_Idle_Neutral}رموز غامضة، زخارف فضية...
+{|Expression_Idle_Neutral}لا يساورني أدنى شك، اللفافة مكتوبة بلغة نا-غادان القديمة!
+{|Expression_Idle_Neutral}ارمي النرد لاختبار المعرفة!
+{|Expression_Unhappy}(DiceRoll)18!
+{|Expression_Unhappy}رائع!
+{|Expression_Idle_Neutral}نجاحك يعني أنك تقرئين لغة نا-غادان القديمة بإتقان!
+{|Expression_Idle_Neutral}أيتها القائدة، دعي تعليماتها المسحورة ترشدك.
+{|Expression_Unhappy}-=ما إن يبنى البيت حتى أستطيع أخيرا قراءة بقية السيناريو...=-
+{|Expression_Idle_Neutral}ما إن يشيد الوكر حتى أرتاح أخيرا!
+{|Expression_Idle_Neutral}وستكون لي القدرة على اختراق الحجاب الأثيري، ومخاطبة قوى العناصر!
+{|Expression_Idle_Neutral}مصيري المتواضع بين يديك أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-commentaboutplay01.loctext
+أوه، لا!
+
+@@ basilisk/conversations.basiliskconversation-denizenadviceintroduction._independenttextbubbleloc
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-denizenadviceintroduction.loctext
+مغامرة جديدة في انتظارنا!
+في أعمق شقوق العالم السفلي وأضيقها، يزحف مخلوق خسيس شرير.
+عدو غادر يعرض سلامنا الذي نلناه حديثا للخطر!
+ملك السحالي!
+الملك المخلوع من سلالة سليزيراز.
+طويلا انتظر، متشحا بظلال كهوف كيرلومين.
+طويلا دبر عودته البشعة.
+لكن أيتها القائدة!
+لقد حذرتنا طيور السمنة الحارسة اليقظة أبدا من عودة ظهوره!
+وقد شوهد آخر مرة في ((حارة إدجبورو)).
+ما زال هناك أمل في أن نوقفه، ونرده إلى صوابه!
+إلى الأمام!
+
+@@ basilisk/conversations.basiliskconversation-denizenadvicereminder._commenttext
+أوه!
+
+@@ basilisk/conversations.basiliskconversation-denizenadvicereminder.loctext
+اعثري على ملك السحالي في ((حارة إدجبورو))!
+
+@@ basilisk/conversations.basiliskconversation-denizenadvicevalidation._independenttextbubbleloc
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-denizenadvicevalidation.loctext
+أوه، يا له من جهد باسل!
+ملك السحالي مقاتل شرس!
+وولعه بأكل ((الجزر)) أسطوري.
+كان علينا أن نخطط بدقة أكبر.
+لا خير يأتي أبدا من مساعدة الأشرار.
+لكن!
+المحارب الحق يحاول دائما!
+
+@@ basilisk/conversations.basiliskconversationfavouritefoodhint._independenttextbubbleloc
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversationfavouritefoodhint.loctext
+{Expression_Happy}أرى تفانيك في سعيك إلى الغذاء.
+{Expression_Happy}فكل مستكشف جدير باسمه يحتاج إلى القوت.
+{Expression_Happy}وجراب المغامر يجب أن يتسع للكثير!
+أما أنا، فدائما ما يكون محيط طماطم الموت الحمراء.
+في كل مناسبة، هو طعامي ((المفضل)) بلا منازع!
+-=أي ((بيتزا الطماطم))، إن لم تفهمي قصدي!=-
+
+@@ basilisk/conversations.basiliskconversationhungry01.loctext
+{|Expression_Idle_Neutral}أصدق اعتذاراتي لإزعاجك بمثل هذه المتطلبات الدنيوية أيتها القائدة...
+{|Expression_Idle_Neutral}لكن خادمك المتواضع يشعر بالحاجة إلى القوت.
+{|Expression_Idle_Neutral}وسأقبل بسرور أصغر الفتات من مهاراتك الرائعة في الطهي!
+
+@@ basilisk/conversations.basiliskconversationhungry02.loctext
+{|Expression_Idle_Neutral}أيتها القائدة!
+{|Expression_Idle_Neutral}آسف لأنني أطلب ولو جزءا يسيرا من وقتك الثمين.
+{|Expression_Idle_Neutral}لكنني سأقبل بسرور وجبة متواضعة!
+{|Expression_Idle_Neutral}فجوع خبيث يعذب أحشائي!
+
+@@ basilisk/conversations.basiliskconversationhungrymaster._commenttext
+جائع جدا...
+
+@@ basilisk/conversations.basiliskconversation-invitebasiliskintroduction.loctext
+{|Expression_Happy}تبدو ممتعة!
+{|Expression_Happy}أحب اللعب!
+
+@@ basilisk/conversations.basiliskconversation-islandnarrative_d2_default.loctext
+-=أهو مذبح للقرابين، أم لعله صرح قديم بناه كائنات فضائية؟=-
+
+@@ basilisk/conversations.basiliskconversation-islandnarrative_d2_main._commenttext
+جميل!
+
+@@ basilisk/conversations.basiliskconversation-islandnarrative_d2_main.loctext
+-=أوه، هذا عبقري ببساطة!=-
+-=انظري إلى هذا البناء.=-
+-=الحرفية! الأشكال! العلامات الحمراء!=-
+-=هذا... يروي قصة فعلا.=-
+-=يجب أن أرسمه ليكون مصدر إلهام للعبتي القادمة.=-
+-=ربما في أجواء رعب؟=-
+-=وحوش كونية!=-
+-=مكائد من عوالم لا توصف!=-
+-=أوه، أجل، هذا جيد.=-
+-=ترى من صنع هذا؟=-
+-=إنه مذهل حقا!=-
+
+@@ basilisk/conversations.basiliskconversation-lightthelighthousesintroduction._independenttextbubbleloc
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-lightthelighthousesintroduction.loctext
+{|Expression_Idle_Neutral}أيتها القائدة، علي للأسف أن أورثك معرفة قاتمة...
+{|Expression_Idle_Neutral}علي أن ألقي ضوءا موجعا على مهمتك الجوهرية.
+{|Expression_Idle_Neutral}لا يمكننا هزيمة القوى الشريرة الأزلية للإله الليتش غور-نيملوث وحدنا.
+{|Expression_Idle_Neutral}علينا أن نحشد لقضيتنا الشعوب الحرة في القارات الثلاث.
+{Expression_Angry} ستوقدين نيران توندور!
+{Expression_Angry} سنشق مياه البحر العظيم الغادرة وننير السماء، مرسلين رسالتنا البطولية!
+{|Expression_Idle_Neutral}لعلك تعرفين نيران توندور بالفعل:
+{|Expression_Idle_Neutral}مهد النور ذاته، برج الإشعاع، حيث التقيت بي، أنا راويك المتواضع!
+{|Expression_Idle_Neutral}ثم أبرز نيران توندور، القابعة في قلب رواق الخطايا!
+{|Expression_Idle_Neutral}وأخيرا، آخر نيران توندور مخبأة فوق مستدقة الجليد الأبدي، تحجب نورها الأبيض النقي!
+{|Expression_Idle_Neutral}لكن!
+{|Expression_Idle_Neutral}أيتها القائدة، يجب أن تعلمي أن دروبنا لن تكون آمنة على الإطلاق!
+{|Expression_Idle_Neutral}علي أن أحذرك من الخطر الداهم الذي يمثله أوركات عشيرة الفولاذ الظليل!
+{|Expression_Idle_Neutral}فسيدهم، زعيم الحرب أومغروثوغ "الأعور"، تابع لغور-نيملوث.
+{|Expression_Idle_Neutral}ولا ريب أن الأوركات سيناورون لنصب كمين لنا عند أدنى فرصة.
+{|Expression_Pensive}بل في الواقع...
+{|Expression_Surprise}بسرعة! ارمي نرد المبادرة!
+{|Expression_Unhappy}(DiceRoll)01! إخفاق ذريع!
+{|Expression_Unhappy}لقد أخذت على حين غرة تماما!
+{|Expression_Idle_Neutral}يقفز الأوركات من الظلال مطلقين زئيرا قبيحا!
+{|Expression_Surprise}+="ستلتهم عشيرة الفولاذ الظليل أحشاءك"=+ يصيح غومغوتا، زعيم الأوركات!
+{|Expression_Surprise}استعدي!
+{|Expression_Surprise}وأيتها القائدة!
+{|Expression_Surprise}بعض هؤلاء الأعداء محميون بسحر غور-نيملوث الخبيث!
+{|Expression_Surprise}وحدها قدرتك ((انفجار الضوء)) تستطيع تحطيم حمايتهم!
+{|Expression_Surprise}فلتبدأ المعركة!
+
+@@ basilisk/conversations.basiliskconversation-lightthelighthousesvalidation._independenttextbubbleloc
+لا يصدق!
+
+@@ basilisk/conversations.basiliskconversation-lightthelighthousesvalidation.loctext
+{|Expression_Pensive}عبر الضباب الكثيف الذي أعقب المعركة...
+{|Expression_Pensive}...
+{|Expression_Pensive}يكاد يتبين ظل وحيد على الخلفية المرعبة لمعركة هائلة...
+{|Expression_Pensive}...
+{|Expression_Pensive}كل الشعوب الحرة في العالم تحبس أنفاسها، وقلوبها تخفق بعنف في صدورها...
+{|Expression_Pensive}...
+{|Expression_Pensive}صمت مطبق يتسلل في جو ثقيل كالصخر...
+{|Expression_Pensive}...
+{Expression_Angry|Expression_Happy}النصر!!!!!!!
+{Expression_Angry|Expression_Happy}لقد انتصرت المختارة!!!!
+{Expression_Angry}لقد ظفرت حاملة النور!!!!
+في دوي مرعب كالرعد، يتوقف ظل غور-نيملوث فجأة عن زحفه فوق السماء المظلمة!
+لقد زال الإله الليتش!!!
+لتبارك الجنية المشعة أرواحنا!
+وليرع هالور دربك إلى الأبد!
+ولتنشد نعم إمالدا مدائحنا لدهور قادمة!
+لقد نجا العالم!
+والآن، منهكا لكن مبتهجا، ينهض البطل مرة أخرى.
+تتطلع إلى الأفق، فيمتلئ قلبها بالأمل، وعزيمتها أقوى من أي وقت مضى.
+ربما انتهى فصل من مغامراتها، لكن قصتها لم تنته بعد!
+ابتهجي أيتها الشعوب الحرة في العالم!
+فالمختارة ستعود!
+أما الآن، فستريح كتفيها المثقلتين.
+وتضع عنها حملها.
+وتتأمل النجوم مرة أخرى...
+...
+-=تبا، كم أنا متعب=-
+{Expression_Happy}مبارك!
+{Expression_Happy}لقد فعلتها يا ستيلا!
+حسنا، والآن إن لم تمانعي، أحتاج إلى استراحة...
+سآخذ بعض الوقت لأفكر في المغامرة العظيمة التالية التي يمكننا خوضها.
+أوبرا فضائية بأشعة ليزر وسفن فضاء؟ 
+حرب طرق في عالم ما بعد نهاية العالم؟ 
+أو ربما مغامرة مرعبة مع أهوال كونية لا توصف؟
+سنرى!
+
+@@ basilisk/conversations.basiliskconversation-monkeyquestintroduction._independenttextbubbleloc
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-monkeyquestintroduction.loctext
+لقد غنت لنا طيور السمنة رسالة بسيطة مرة أخرى.
+هل أنت مستعدة لمغامرة جانبية صغيرة؟
+هذه المغامرة تتعلق بالتاجر المتجول، فرانسيس.
+يحمل البضائع والحكايات، ولا يتردد في تكليف الجوالين المغامرين بالمهمات.
+عليك أن تؤدي له ((مهمة)).
+سأشرح لك كل شيء.
+
+@@ basilisk/conversations.basiliskconversation-monkeyquestvalidation._independenttextbubbleloc
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-monkeyquestvalidation.loctext
+أحسنت!
+لقد أنجزت مهمة مغامرة أخرى!
+سيتغنى المنشدون بمآثرك مرة أخرى!
+وستنقش نعم إمالدا اسمك مرة أخرى في لفائفها الذهبية!
+لقد أبليت بلاء رائعا!
+تهانينا!
+
+@@ basilisk/conversations.basiliskconversation-narrativemoment-fiveintroduction._commenttext
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-narrativemoment-fiveintroduction.loctext
+أقصد... ستيلا!
+{|Expression_Idle_Neutral}أنا...
+{|Expression_Idle_Neutral}أنا...
+{|Expression_Idle_Neutral}-=أنا... حسنا...=-
+{|Expression_Idle_Neutral}لا أصدق أن الحملة انتهت...
+{|Expression_Idle_Neutral}أعني، أجل، أنا متحمس جدا، لكن...
+{|Expression_Idle_Neutral}لا أدري..
+{|Expression_Idle_Neutral}أشعر بالفراغ الآن...
+{|Expression_Surprise}ها!
+{|Expression_Pensive}أتعرفين ماذا؟
+{|Expression_Headnod}سأعد لك شيئا صغيرا آخر!
+شيئا أبسط ربما، فقط لنلتقط أنفاسنا.
+سترين!
+
+@@ basilisk/conversations.basiliskconversation-narrativemoment-fourvalidation._commenttext
+مرحبا يا ستيلا!
+
+@@ basilisk/conversations.basiliskconversation-narrativemoment-fourvalidation.loctext
+واو، أنا معجب حقا!
+{Expression_Happy}أسلوب لعبك كان رائعا جدا حتى الآن!
+أعني، تعاويذك تحتاج إلى بعض التحسين، بلا شك...
+{Expression_Happy}لكن تقمصك للدور خرافي بحق!!
+حتى بوب أعجب بك!
+و...
+أجل...
+لم تجلس فتاة إلى طاولتنا من قبل قط...
+{Expression_Happy}نحن سعداء بوجودك هنا!
+{Expression_Happy}أنا سعيد جدا جدا!
+{Expression_Happy}سأحاول إنهاء الحملة بأفضل ما أستطيع!
+{Expression_Happy}المزيد من الشخصيات الثانوية!
+{Expression_Happy}المزيد من عناصر الخلفية!
+{Expression_Happy}المزيد من الأدوات السحرية!
+
+@@ basilisk/conversations.basiliskconversation-narrativemoment-oneintroduction._commenttext
+هل تسمحين؟
+
+@@ basilisk/conversations.basiliskconversation-narrativemoment-oneintroduction.loctext
+مرحبا أيتها القائدة!
+بصفتك بطلة... من...
+-=من...=-
+-=تبا، كان يجب أن أقرأ النص قبل ذلك...=-
+{|Expression_Idle_Neutral}أوه، لا بأس.
+{|Expression_Idle_Neutral}انسي الأمر.
+{|Expression_Idle_Neutral}...
+{|Expression_Surprise}أجل، سآخذ استراحة.
+{|Expression_Surprise}وعليك أن تفعلي ذلك أيضا!
+من الجيد دائما أن تتصفحي ورقة شخصيتك بين جلسات اللعب. 
+وربما تفكري فيما ستفعلينه بنقاط خبرتك!
+لكن لا تقلقي، سأكون جاهزا قريبا!
+{Expression_Happy|Expression_Idle_Neutral}ما رأيك في بداية قصة غور-نيملوث؟
+{Expression_Happy|Expression_Headnod}رائعة جدا، أليس كذلك؟
+اتخذت "زنزانة الدمار" أساسا، ونثرت هنا وهناك بعض العناصر من "أقنعة إمحوتب"،
+وأضفت أفضل أداة سحرية على الإطلاق من "الحملة الملكية".
+آه، و...
+{|Expression_Pensive}سأطلعك على سر صغير...
+{|Expression_Pensive}أتذكرين أومغروثوغ الأعور من "الأبراج الثلاثة"؟
+{|Expression_Headnod}أجل، أتذكرينه؟
+{Expression_Happy|Expression_Happy}لقد أضفته إلى الحملة!!!!
+{|Expression_Unhappy}وإن كان تحويل إحصائياته إلى الإصدار الجديد عذابا حقيقيا...
+{Expression_Happy}لكنني متحمس جداااااا!!!
+حسنا، حسنا، سأعود إلى ملاحظاتي.
+لا أطيق الانتظار حتى أجهز!
+إلى اللقاء!
+
+@@ basilisk/conversations.basiliskconversation-narrativemoment-sixintroduction._independenttextbubbleloc
+ستيلا!
+
+@@ basilisk/conversations.basiliskconversation-narrativemoment-sixintroduction.loctext
+اسمعي...
+{|Expression_Idle_Neutral}أنا...
+{|Expression_Idle_Neutral}لدي شيء أريد أن أخبرك به.
+{|Expression_Idle_Neutral}الآن وقد بقينا وحدنا هنا.
+{|Expression_Idle_Neutral}ربما خمنت ذلك بالفعل، لكن...
+{|Expression_Idle_Neutral}أجل، لا يمكنني حقا عبور ((الباب الأبدي)).
+{|Expression_Idle_Neutral}من الصعب جدا شرح الأمر.
+{|Expression_Idle_Neutral}أظن أنني... عبرته من قبل؟
+{|Expression_Idle_Neutral}بطريقة غريبة وعجيبة؟
+{|Expression_Idle_Neutral}أتفهمين ما أعنيه؟
+{|Expression_Idle_Neutral}آسف لأنني أنا من يخبرك بهذا، لكن...
+{|Expression_Idle_Neutral}لا أظن أن هناك ما هو أكثر من ذلك.
+{|Expression_Idle_Neutral}أنت. أنا. نحن. هذا العالم.
+{|Expression_Idle_Neutral}اسمعي، أنا حقا لا أريد أن أدفعك نحوه!
+{|Expression_Idle_Neutral}لا، أبدا، تبا!
+{|Expression_Idle_Neutral}لكن، كما تعلمين، أظن أن عليك...
+{|Expression_Idle_Neutral}أن تجربي تقبل مصيرك؟
+{|Expression_Idle_Neutral}لست حقا من يحق له أن يعطيك درسا، أبعد ما يكون عن ذلك...
+{|Expression_Idle_Neutral}والمضحك أنني لا أعرف حتى إن كنت أنا نفسي قد تقبلته.
+{|Expression_Idle_Neutral}ربما كان وجودي هنا يعطينا فكرة عن الجواب.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}ومع ذلك، إن بقيت، فسأحاول أن أسليك بأفضل ما أستطيع!
+{|Expression_Idle_Neutral}لكن ليس بوسعي فعل الكثير، كما تعلمين.
+{|Expression_Idle_Neutral}وكأنني... وكأنني محدود بشكل ما.
+{|Expression_Idle_Neutral}وكأن حاجزا خفيا موجود في داخلي أنا أيضا.
+{|Expression_Idle_Neutral}أشعر به نوعا ما، كما تعلمين.
+{|Expression_Idle_Neutral}آسف أيتها القائدة.
+{|Expression_Idle_Neutral}أنا آسف حقا.
+
+@@ basilisk/conversations.basiliskconversation-narrativemoment-threeintroduction._commenttext
+ستيلا!
+
+@@ basilisk/conversations.basiliskconversation-narrativemoment-threeintroduction.loctext
+{Expression_Happy|Expression_Surprise}ستيلا، ستيلا، ستيلا، ستيلا!!!
+{Expression_Happy|Expression_Surprise}خمني ماذا!!
+{Expression_Happy|Expression_Unhappy}لقد صححوا أخيرا الوحدة 2 من دليل الأسلحة!
+{Expression_Happy|Expression_Unhappy}أضافوا جداول الضربات الحاسمة لأسلحة البراعة، ووضحوا قواعد الاشتباك!
+{Expression_Happy|Expression_Unhappy}في اللحظة التي كنت فيها على وشك هجر لعبة "حروب وتنانين™" نهائيا!!
+{|Expression_Unhappy}أتعلمين، كنت قلقا بجد من أن تسلك طريق الإصدار 2.5.
+{|Expression_Unhappy}نعم، أعرف، أنا لا أنتقي كلماتي.
+{Expression_Happy|Expression_Unhappy}أتذكرين كيف عدلوا نظام إلقاء التعاويذ؟
+{Expression_Happy|Expression_Unhappy}ها ها، وكأن "حروب وتنانين" لعبة أطفال مثل "الشعوذة: لم الشمل™"!
+{Expression_Happy|Expression_Unhappy}يا إلهي، حتى بعد كل هذه السنين، ما زلت غاضبا جدا من ذلك...
+
+@@ basilisk/conversations.basiliskconversation-narrativemoment-twointroduction._commenttext
+أيتها القائدة!
+
+@@ basilisk/conversations.basiliskconversation-narrativemoment-twointroduction.loctext
+أيتها القائدة!
+خادمك المتواضع يحتاج إلى...
+-=أوه، ها ها، أوبس=-
+{|Expression_Idle_Neutral}أجل، آسف.
+{|Expression_Idle_Neutral}لكنه ممتع، كما تعلمين!
+أحب أن أكون خادمك المتواضع، وأن أروي القصص وأصنع الوحوش وأختبئ خلف شاشة سيد الزنزانات!
+{|Expression_Idle_Neutral}لكن ما لا يعجبني هو أنني الوحيد الذي يشتري كل الكتب...
+{|Expression_Idle_Neutral}وعادة ما أحضر كل شيء بنفسي...
+{|Expression_Idle_Neutral}لكن بوب وبراين وجيروم لطفاء بما يكفي.
+{|Expression_Idle_Neutral}أعني، أجل، كان بإمكانهم بذل بعض الجهد بلا شك.
+لكن براين هادئ ولطيف. 
+{|Expression_Idle_Neutral}ومع ذلك علي دائما أن أذكره بقواعد الالتفاف على الخصم.
+أنا أو جيروم على أي حال. 
+{|Expression_Idle_Neutral}أما ذاك فعلى النقيض تماما: لا يأبه مثقال ذرة بتقمص الأدوار. 
+{|Expression_Idle_Neutral}كل ما يريده هو رمي النرد والبحث عن ثغرات في القواعد.
+{|Expression_Idle_Neutral}أجل، هذا يثير جنوني.
+لكن، على الأقل، عادة ما يساندني بوب. 
+{|Expression_Idle_Neutral}حسنا، ربما يندمج بوب في شخصيته أكثر من اللاااازم؟
+{|Expression_Idle_Neutral}لكن، من أنا لأحكم؟
+
+@@ basilisk/conversations.basiliskconversation-peekabooafteralvalidation._independenttextbubbleloc
+مذهل!
+
+@@ basilisk/conversations.basiliskconversation-peekabooafteralvalidation.loctext
+{|Expression_Idle_Neutral}زاحفا بين الحطام، جريحا مهزوما، ينتزع غومغوتا نفسه من ساحة المعركة.
+{|Expression_Idle_Neutral}+="سأعود، أقوى وأشد قسوة!"=+
+{|Expression_Idle_Neutral}وبصرخة حادة، يختفي الأورك المدحور بين الأنقاض.
+{|Expression_Idle_Neutral}كان هذا مذهلا أيتها القائدة!
+{|Expression_Idle_Neutral}مهارتك القتالية استثنائية!
+{|Expression_Idle_Neutral}لكن لا وقت لنضيعه!
+{|Expression_Idle_Neutral}فأوركات عشيرة الفولاذ الظليل، المختبئون في أعماق كهوفهم، يعيدون رص صفوفهم ويخططون للانتقام.
+{|Expression_Idle_Neutral}بسرعة!
+{|Expression_Idle_Neutral}إلى نيران توندور!
+
+@@ basilisk/conversations.basiliskconversation-peekabooafterblintroduction._independenttextbubbleloc
+رائع!
+
+@@ basilisk/conversations.basiliskconversation-peekabooafterblintroduction.loctext
+{Expression_Happy}لقد فعلتها أيتها القائدة!
+{Expression_Happy}أوقدت النار الأولى، وها أنت تسمعين أناشيد الأمل من الشعوب الحرة من بعيد!
+{Expression_Happy|Expression_Idle_Neutral}قدرك أعظم من أقوى ذراع لروكثادور الفارس المقدس!
+{Expression_Happy|Expression_Idle_Neutral}وستتغنى طيور القمر في وا-إيرون قريبا بمآثرك بكل لغات رومالدا!
+{|Expression_Idle_Neutral}لكن أيتها القائدة!
+{|Expression_Idle_Neutral}مهما سطعت لحظة فرحتنا، علينا أن نبقى يقظين.
+{|Expression_Idle_Neutral}فغالبا ما سينتبه غومغوتا وأتباعه لمرأى هذه النار المجيدة.
+{|Expression_Idle_Neutral}و...
+{|Expression_Idle_Neutral}كامنين بين الأغصان...
+{|Expression_Surprise}ارمي نرد المبادرة!
+{|Expression_Surprise}(DiceRoll)15!
+عظيم!
+{|Expression_Idle_Neutral}وسط قذارة الأدغال الغريبة، تتبينين بوضوح جماعة من الأوركات والعفاريت تتقدم نحو معسكرك...
+{|Expression_Idle_Neutral}تقترب أكثر...
+{Expression_Angry|Expression_Surprise}ينقضون عليك من مخبئهم!
+{Expression_Angry|Expression_Surprise}قاتلي!!
+
+@@ basilisk/conversations.basiliskconversation-peekabooafterblvalidation._independenttextbubbleloc
+النصر!
+
+@@ basilisk/conversations.basiliskconversation-peekabooafterblvalidation.loctext
+{|Expression_Idle_Neutral}بالكاد يهدأ غبار ما كان معركة ملحمية.
+{|Expression_Idle_Neutral}طبقات فوق طبقات من جثث الأشرار تفترش أرض ساحة المعركة.
+{|Expression_Idle_Neutral}أنت منهكة، لكنك منتصرة مرة أخرى!
+{Expression_Angry|Expression_Idle_Neutral}ارمي النرد لاختبار الإدراك!
+{Expression_Angry|Expression_Idle_Neutral}(DiceRoll)14!
+{Expression_Angry|Expression_Idle_Neutral}نجاح!
+{|Expression_Idle_Neutral}وأنت تتأملين أعداءك المهزومين، لا يسعك إلا أن تتساءلي أين غومغوتا.
+{|Expression_Idle_Neutral}لا أثر له!
+{|Expression_Idle_Neutral}انسحابه المثير للشفقة لا يفاجئك.
+{|Expression_Idle_Neutral}فهو من أتباع غور-نيملوث في النهاية، وجبنه مشهود له.
+بسرعة، لنمتط جيادنا على عجل!
+النار التالية في انتظارنا!
+إلى الأمام!
+
+@@ basilisk/conversations.basiliskconversation-peekabooafterclintroduction._independenttextbubbleloc
+باهر!
+
+@@ basilisk/conversations.basiliskconversation-peekabooafterclintroduction.loctext
+ما إن توقد نار توندور الثانية حتى تتعالى صيحات الابتهاج في أرجاء المملكة الشاسعة!
+{Expression_Angry}+="لقد وصلت المختارة!"=+
+{Expression_Angry}+="حاملة النور ستنقذنا جميعا!"=+
+{Expression_Angry}+="المجد للقائدة!"=+
+{Expression_Angry}+="المجد لهالور!"=+
+وقد ارتفع قلبك بهذا الهتاف المهيب، تشع روحك سكينة!
+{|Expression_Idle_Neutral}لكن ذهنك يبقى يقظا متنبها!
+{|Expression_Idle_Neutral}فأنت تعلمين أن أوركات عشيرة الفولاذ الظليل، وقد هزهم اضطراب ينذر بقرب فنائهم، لا بد أنهم يقتربون من موقعك.
+{|Expression_Idle_Neutral}و...
+{|Expression_Idle_Neutral}ويا للعجب...
+{Expression_Angry}ارمي نرد المبادرة!
+{Expression_Angry|Expression_Surprise}(DiceRoll)20!
+{Expression_Angry|Expression_Surprise}ضربة حاسمة!
+دون لحظة تردد، تقفزين إلى قلب المعركة!
+وتباغتين كتيبة مقاتلي الأوركات المقتربة، متأهبة لحصدهم ببراعة وأناقة!
+قاتلي!!
+
+@@ basilisk/conversations.basiliskconversation-peekabooafterclvalidation._independenttextbubbleloc
+يا لها من معركة!
+
+@@ basilisk/conversations.basiliskconversation-peekabooafterclvalidation.loctext
+{Expression_Happy}لم تكن لديهم أدنى فرصة!
+{Expression_Happy}ما تبقى من دروعهم المظلمة المحطمة تذروه ريح الشمال السريعة في لمح البصر.
+{Expression_Happy}أيتها القائدة، لقد انتصرت مرة أخرى!
+{Expression_Happy}وهذه المرة، لم يستطع غومغوتا الصمود أمام قوتك، فلقي حتفه بطوليا!
+من الآن فصاعدا، سيرتعد أوركات عشيرة الفولاذ الظليل من بأسك أيتها القائدة!
+وسيحتاجون إلى دهاء كبير لمجرد محاولة العثور عليك.
+لكن لا نتباطأ ثانية أخرى!
+هدفك في متناول يدك أيتها القائدة!
+{Expression_Angry}لنبحر من جديد!
+{Expression_Angry}إلى نار توندور الأخيرة!!
+
+@@ basilisk/conversations.basiliskconversation-peekabooafterthirdlighthouseintroduction._independenttextbubbleloc
+عظيم!
+
+@@ basilisk/conversations.basiliskconversation-peekabooafterthirdlighthouseintroduction.loctext
+أخيرا!
+العالم ينفجر ابتهاجا!
+لقد أوقدت كل النيران!
+لقد نهضت توندور!
+الإله الليتش غور-نيملوث على وشك أن يهزم مرة أخرى!
+{|Expression_Pensive}لكن!
+{|Expression_Pensive}ما هذا؟
+{|Expression_Pensive}ما هذه الجلبة الرهيبة التي تسمعينها؟
+{|Expression_Pensive}ألف بوق حرب يدوي في آن واحد!
+{|Expression_Pensive}أيعقل هذا؟
+{|Expression_Idle_Neutral}للأسف، نعم!
+{|Expression_Surprise}الهجوم الأخير لعشيرة الفولاذ الظليل!
+{|Expression_Surprise}بقيادة أومغروثوغ الأعور بنفسه!
+متدثرا بدرع رونغمار الملعون، يصوب أومغروثوغ نصله البغيض نحوك
+{|Expression_Idle_Neutral}+=لن تفلتي مني هذه المرة أيتها الدودة البائسة!!=+
+{|Expression_Idle_Neutral}+=سأدمرك وأدمر آمال هذا العالم!!=+
+{|Expression_Idle_Neutral}ترتجفين خوفا وتوجسا، لكنك تستجمعين قوتك الداخلية لمواجهة العدو.
+{Expression_Angry|Expression_Idle_Neutral}ارمي النرد لاختبار الشجاعة!
+{Expression_Angry|Expression_Idle_Neutral}(DiceRoll)18!
+{Expression_Angry|Expression_Idle_Neutral}نجاح!
+{|Expression_Idle_Neutral}الأورك لن يخيفك!
+{Expression_Angry|Expression_Idle_Neutral}فأنت +=حاملة النور!=+
+{Expression_Angry|Expression_Idle_Neutral}+=المختارة!=+
+والآن، حان الوقت لتريهم من أي معدن أنت!
+قاتلي!!!
+
+@@ basilisk/conversations.basiliskconversation-readlettervalidation._independenttextbubbleloc
+أوه، واو!
+
+@@ basilisk/conversations.basiliskconversation-readlettervalidation.loctext
+{Expression_Happy}يا لها من مغامرة!
+{Expression_Happy}وانظري إلى هذا، لقد حصلت على ((خريطة ملاحية)).
+-=وهي في الأساس مجرد خريطة كنز جميلة المظهر.=-
+ستساعدك على العثور على الكنز بسهولة أكبر.
+إنها خريطة قديمة، لذا قد لا يكون الأمر بتلك السهولة.
+يمكنك استخدامها مع جهاز العرض في ((غرفة الأرشيف ب-2522)).
+هيا جربيها!
+
+@@ basilisk/conversations.basiliskconversation-sleepingoutside.loctext
+-=أكره النوم في الخارج.=-
+
+@@ basilisk/conversations.basiliskconversationstarving01.loctext
+{|Expression_Idle_Neutral}أصدق اعتذاراتي لإزعاجك بمثل هذه المتطلبات الدنيوية أيتها القائدة...
+{|Expression_Idle_Neutral}لكن خادمك المتواضع يشعر بالحاجة إلى القوت.
+{|Expression_Idle_Neutral}وسأقبل بسرور أصغر الفتات من مهاراتك الرائعة في الطهي!
+{|Expression_Idle_Neutral}-=أي شيء، حقا...=-
+
+@@ basilisk/conversations.basiliskconversationstarving02.loctext
+{|Expression_Idle_Neutral}أيتها القائدة!
+{|Expression_Idle_Neutral}لقد آن الأوان لتلقي تعويذة "الولائم الوفيرة" من المستوى 3!
+{|Expression_Idle_Neutral}فأنا، للأسف، أتضور جوعا...
+{|Expression_Idle_Neutral}-=يعني، جائع +=جدا جدا=+...=-
+
+@@ basilisk/conversations.basiliskconversationstarvingmaster._commenttext
+أوه، تلك الرائحة...
+
+@@ basilisk/conversations.basiliskconversationstarvingmaster1._commenttext
+جائع جدا...
+

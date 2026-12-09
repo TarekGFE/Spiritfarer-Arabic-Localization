@@ -1,0 +1,135 @@
+key: quests/tinyowl.archive._flavortextloc -1436432726541635415 v1 Revised
+((غرفة الأرشيف ب-2522))؟ لأي غرض؟ أظن أن بيفرلي تريد وسيلة مرئية تستعين بها لتحكي لي قصة.
+
+key: quests/tinyowl.archive._namekeyloc -2767776346902650538 v1 Revised
+البداية والنهاية
+
+key: quests/tinyowl.buildarchiveroom._descriptionloc -8706520401260083107 v1 Revised
+((ابني)) ((غرفة الأرشيف ب-2522)).
+
+key: quests/tinyowl.buildhyenahouse._descriptionloc -2316847870727724962 v1 Revised
+((ابني)) ((بيت بيفرلي الريفي)).
+
+key: quests/tinyowl.buyarchiveroomblueprint._descriptionloc -2570229994130403347 v1 Revised
+((اشتري)) مخطط ((غرفة الأرشيف ب-2522)) في ((حارة إدجبورو)).
+
+key: quests/tinyowl.cookfavouritefood._descriptionloc 2771533311934050227 v1 Revised
+((اطبخي)) ((لاكسا)) لبيفرلي.
+
+key: quests/tinyowl.cookfavouritefood._flavortextloc -528303865741227242 v1 Revised
+تريد بيفرلي طعامها ((المفضل)). قالت شيئا عن "((جمر الوهج)) و... ذلك المسحوق اللذيذ المصنوع من الحبوب." ما عساه يكون؟
+
+key: quests/tinyowl.cookfood._flavortextloc 697284458658539169 v1 Revised
+أذكر أن بيفرلي تحب الطعام الحار، لكن هذا خرج عن السيطرة. لا أظن أن معدتي تتحمله.
+
+key: quests/tinyowl.cookfood._namekeyloc -1010752100686659190 v1 Revised
+الطبخ بالنار
+
+key: quests/tinyowl.findacetatethree._descriptionloc -3985001150458245055 v1 Revised
+اعثري على ((شريحة شفافة)) في ((نوردفايلر)).
+
+key: quests/tinyowl.findacetatetwo._descriptionloc -2674629221073126784 v1 Revised
+اعثري على ((شريحة شفافة)) في ((الحي المركزي القديم)).
+
+key: quests/tinyowl.findhyenablueprint._descriptionloc 6400580786640763478 v1 Revised
+اعثري على شخص يرتدي الأسود في ((هامينغبرغ)).
+
+key: quests/tinyowl.firefliesevent._descriptionloc -7576685787813705836 v1 Revised
+اعثري على ((بذور جمر الوهج)) طازجة داخل سرب من اليراعات.
+
+key: quests/tinyowl.givefavouritefood._descriptionloc -9163852398692370983 v1 Revised
+((أطعمي)) بيفرلي ((لاكسا)).
+
+key: quests/tinyowl.gotob1._descriptionloc 5421183228429298186 v1 Revised
+توجهي إلى ((هامينغبرغ)).
+
+key: quests/tinyowl.gotoc1._descriptionloc -1051366493335399204 v1 Revised
+توجهي إلى ((أوكسبري)).
+
+key: quests/tinyowl.gotoc3._descriptionloc -5211813886175183664 v1 Revised
+توجهي إلى ((حارة إدجبورو)).
+
+key: quests/tinyowl.gotoc3._flavortextloc 5243847355275798730 v1 Revised
+قالت بيفرلي شيئا عن الحصول على دفتر التوفير الخارق في ((حديقة أمبرتاون)) لشراء ((غرفة الأرشيف ب-2522))! ربما ينبغي أن أتحقق من الأمر.
+
+key: quests/tinyowl.itemcraftingquest._descriptionloc 1469731110307755085 v1 Revised
+((ازرعي)) ((بذرة جمر الوهج)) في ((الحديقة)).
+
+key: quests/tinyowl.moremorestories._flavortextloc 7642494123563976830 v1 Revised
+لدى بيفرلي قصة مثيرة أخرى لي. لنكتشف ما الذي تخطط له.
+
+key: quests/tinyowl.moremorestories._namekeyloc -7965122740431980267 v1 Revised
+الابن سر أبيه
+
+key: quests/tinyowl.morestories._flavortextloc -307911869250642108 v1 Revised
+تريد بيفرلي أن تشاركني المزيد. حياتها مليئة بالقصص المثيرة.
+
+key: quests/tinyowl.morestories._namekeyloc -9110914440179847706 v1 Revised
+رحلة عائلية
+
+key: quests/tinyowl.multispiritprogressquest._descriptionloc -3309609992001962873 v1 Revised
+تحدثي إلى بقية الركاب على متن القارب
+
+key: quests/tinyowl.multispiritprogressquest._flavortextloc -7322185892860923061 v1 Revised
+تعتقد بيفرلي أن جميع الركاب يتحدثون عنها من وراء ظهرها، ويقولون أشياء بغيضة. لنصل إلى حقيقة الأمر.
+
+key: quests/tinyowl.multispiritprogressquest._namekeyloc -8095747641404409843 v1 Revised
+نشر الغسيل
+
+key: quests/tinyowl.openedprojector._descriptionloc -864863210315764122 v1 Revised
+جربي جهاز العرض في ((غرفة الأرشيف ب-2522)).
+
+key: quests/tinyowl.releasetinyowl._descriptionloc 149641677186943898 v1 Revised
+اصحبي بيفرلي إلى ((الباب الأبدي)).
+
+key: quests/tinyowl.releasetinyowl._flavortextloc 2750264636383084407 v1 Revised
+أرى وأشعر أن بيفرلي تتألم. بالكاد تستطيع الكلام. لا أعرف ماذا أفعل. ربما يكون ((الباب الأبدي)) هو الجواب الوحيد.
+
+key: quests/tinyowl.releasetinyowl._namekeyloc -8878743322801538459 v1 Revised
+نفض الغبار عن الأشباح القديمة
+
+key: quests/tinyowl.returntooxbury._descriptionloc -8318992419959359090 v1 Revised
+توجهي إلى ((أوكسبري)) مع بيفرلي.
+
+key: quests/tinyowl.rewelcometinyowl._descriptionloc 6891806414603883863 v1 Revised
+رحبي ببيفرلي مجددا على القارب.
+
+key: quests/tinyowl.talktinyowl._descriptionloc -8859853473700050542 v1 Revised
+تحدثي إلى بيفرلي في ((أوكسبري)).
+
+key: quests/tinyowl.talktotinyowlagain._descriptionloc 1643615972827188481 v1 Revised
+تحدثي إلى بيفرلي في ((أوكسبري)).
+
+key: quests/tinyowl.tinyowl._talktodescription 6148910533145142290 v1 Revised
+تحدثي إلى بيفرلي.
+
+key: quests/tinyowl.tinyowlcomplains._descriptionloc -3719743125313484884 v1 Revised
+تحدثي إلى بيفرلي.
+
+key: quests/tinyowl.tinyowlstoryone._descriptionloc 5724338552354073785 v1 Revised
+تحدثي إلى بيفرلي.
+
+key: quests/tinyowl.tinyowlstorythree._descriptionloc -8725205979225151306 v1 Revised
+تحدثي إلى بيفرلي.
+
+key: quests/tinyowl.tinyowlstorytwo._descriptionloc -5555664833875428512 v1 Revised
+تحدثي إلى بيفرلي.
+
+key: quests/tinyowl.viewacetateone._descriptionloc 4008252339300098709 v1 Revised
+((اعرضي)) ((شريحة رياضيات 116 - ملاحظات المحاضرة)) في ((غرفة الأرشيف ب-2522)).
+
+key: quests/tinyowl.viewacetatethree._descriptionloc -2459451705958034561 v1 Revised
+((اعرضي)) ((شريحة ستراسبورغ، 1944)) في ((غرفة الأرشيف ب-2522)).
+
+key: quests/tinyowl.viewacetatetwo._descriptionloc 3173077338986105570 v1 Revised
+((اعرضي)) ((شريحة هنري، عمره 8 سنوات)) في ((غرفة الأرشيف ب-2522)).
+
+key: quests/tinyowl.welcome._flavortextloc -8541167940815925424 v1 Revised
+يبدو هذا الشخص مألوفا على نحو غريب. لا أستطيع تحديد السبب. لنر إلى أين سيقودنا هذا.
+
+key: quests/tinyowl.welcome._namekeyloc -3088572859809586467 v1 Revised
+ساكنة الطابق السفلي
+
+key: quests/tinyowl.welcometinyowl._descriptionloc -5069519726231666240 v1 Revised
+رحبي براكبتك الجديدة على القارب.
+

@@ -1,0 +1,6 @@
+key: achievements/any_spirit_ecstatic.description -1181949469310317516 v1 Revised
+اجعلي روحا واحدة تبلغ مزاج النشوة مرة واحدة على الأقل.
+
+key: achievements/any_spirit_ecstatic.name -3920448956664098546 v1 Revised
+على الأقل أحدهم سعيد
+

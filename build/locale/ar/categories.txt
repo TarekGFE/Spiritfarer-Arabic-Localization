@@ -1,0 +1,66 @@
+key: categories.blueprintcategory.displaynameloc 1978366105650178771 v1 Revised
+مخططات
+
+key: categories.clothcategory.displaynameloc 3132252953898431982 v1 Revised
+أقمشة
+
+key: categories.defaultcategory.displaynameloc 518809841925276903 v1 Revised
+غير مصنف
+
+key: categories.dishescollection._displayname 2308126902668756248 v1 Revised
+أطباق بسيطة
+
+key: categories.documentcategory.displaynameloc -6044690524689812141 v1 Revised
+وثائق
+
+key: categories.elaboratedishescategory.displaynameloc 7322361375158485858 v1 Revised
+أطباق متقنة
+
+key: categories.figurinescategory.displaynameloc 8515724629656846851 v1 Revised
+تماثيل صغيرة
+
+key: categories.fishcategory.displaynameloc -2905540938941058612 v1 Revised
+الصيد
+
+key: categories.fruitsandveggiecategory.displaynameloc -4474090542304593826 v1 Revised
+فواكه وخضار
+
+key: categories.gemcategory.displaynameloc 6817210525401773451 v1 Revised
+جواهر
+
+key: categories.glasscategory.displaynameloc 347658884133089344 v1 Revised
+زجاج
+
+key: categories.graincategory.displaynameloc -5424855022587808759 v1 Revised
+حبوب
+
+key: categories.ingredientscategory.displaynameloc 9048149078627796843 v1 Revised
+مكونات
+
+key: categories.metalcategory.displaynameloc 2481771863220760850 v1 Revised
+معادن
+
+key: categories.other.displaynameloc -6274462692442991073 v1 Revised
+تحف صغيرة
+
+key: categories.questcategory.displaynameloc 7537937604056209906 v1 Revised
+خاصة
+
+key: categories.resourcestations.displaynameloc 4812140498525567078 v1 Revised
+محطات الموارد
+
+key: categories.rockcategory.displaynameloc -167146888657647639 v1 Revised
+صخور
+
+key: categories.seedscategory.displaynameloc 4041483453894176787 v1 Revised
+بذور
+
+key: categories.simpledishescategory.displaynameloc -1378286114762069121 v1 Revised
+أطباق
+
+key: categories.spirithomes.displaynameloc 4525925752016087475 v1 Revised
+بيوت الأرواح
+
+key: categories.woodcategory.displaynameloc 75181213344993340 v1 Revised
+خشب
+

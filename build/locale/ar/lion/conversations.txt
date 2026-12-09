@@ -1,0 +1,1019 @@
+key: lion/conversations.butterfliesfoodsame.loctext 7764282675721395926 v1 Obsolete
+أنا في طريقي إلى وجبة خفيفة.
+
+key: lion/conversations.foodaccept.loctext 6298341564410306083 v1 Revised
+ها!
+{Call}شكرا لك يا بامبينا!
+كنت جائعا كالأسد!
+{Eat}شكرا على هذا الطعام!
+{Eat|Expression_Unhappy}-=هاها، جائع كالأسد.=-
+{Eat|Expression_Unhappy}-=كانت هذه نكتة موفقة.=-
+{Eat|Expression_Unhappy}-=كم أنا ظريف!=-
+
+key: lion/conversations.foodaccept_dislike.loctext 909505225154994781 v1 Obsolete
+{Eat}هذا الطعام سيئ.
+
+key: lion/conversations.foodaccept_like.loctext -1213129437626256150 v1 Obsolete
+{Eat}يا له من طعام لذيذ!
+
+key: lion/conversations.foodaccept_love.loctext -3512123884196145847 v1 Obsolete
+{Eat}هذا طعامي المفضل! شكرا لك!
+
+key: lion/conversations.foodrefuse.loctext -9175189386883723466 v1 Revised
+{|Expression_Idle_Neutral}لا، شكرا، أنا بخير.
+{|Expression_Idle_Neutral}لست جائعا، ولا عطشانا، ولا حتى ضجرا.
+{|Expression_Idle_Neutral}أنا على ما يرام.
+
+key: lion/conversations.foodrefuse_inedible.loctext 544323532684329822 v1 Revised
+أوه يا بامبينا، لا أستطيع أكل هذا.
+
+key: lion/conversations.foodrefuse_same.loctext 8648820958451731632 v1 Revised
+{|Expression_Idle_Neutral}اسمعي يا بامبينا...
+{|Expression_Idle_Neutral}لست صعب الإرضاء.
+{|Expression_Idle_Neutral}أنت تعرفينني، أليس كذلك!
+{|Expression_Idle_Neutral}لكنني أكلت +=الشيء نفسه بالضبط=+ قبل... دقيقة تقريبا؟
+{|Expression_Idle_Neutral}أليس لديك شيء مختلف قليلا لصديقك القديم جيوفاني؟
+{|Expression_Idle_Neutral}ألف شكر!
+
+key: lion/conversations.foodrefuse_same_fallback01.loctext 1388915569314702118 v1 Revised
+{|Expression_Idle_Neutral}لا أتخيل نفسي آكل الطعام نفسه مرتين متتاليتين.
+{|Expression_Idle_Neutral}لا يمكنني أن أكبت براعم التذوق لدي!
+{|Expression_Idle_Neutral}يجب أن تبقى حرة طليقة!
+
+key: lion/conversations.foodrefuse_same_fallback02.loctext 1971821397161068056 v1 Revised
+{|Expression_Idle_Neutral}المرء يحتاج إلى تشكيلة متنوعة من الأطعمة.
+{|Expression_Idle_Neutral}يحتاج إلى التنويع.
+{|Expression_Idle_Neutral}-=ببساطة لا أريد أكل ذلك مجددا يا بامبينا=-
+
+key: lion/conversations.lion_favorite_beeffondue.loctext -388649534148808266 v1 Revised
+بامبينا!
+{Expression_Happy}لا بد أنك تمزحين!
+{Expression_Happy}طبقي ((المفضل))!
+{Expression_Happy}على الإطلاق!
+{Call}لاذع، حلو، مالح...
+{Eat}لا شيء يضاهي ((فوندو اللحم البقري)).
+{Eat}كانت ماما تعده لي بعد كل سهرة!
+{Eat}ما زال طعمه طعم البيت...
+{Eat}مممم...
+
+key: lion/conversations.lion_favorite_beeffondue_fallback01.loctext -3925875288471117129 v1 Revised
+{Expression_Happy}أتعلمين يا بامبينا، سيبقى طعم ((فوندو اللحم البقري)) دائما طعم البيت.
+{Expression_Happy}إنه ببساطة طبقي ((المفضل)).
+{Eat}شكرا لك، حقا.
+
+key: lion/conversations.lion_favorite_beeffondue_fallback02.loctext -5476496459976065785 v1 Revised
+{Expression_Happy}((فوندو اللحم البقري))!!
+{Expression_Happy}بامبينا!!
+{Eat}كم تعرفينني جيدا!
+{Eat}كم تعرفينني جيدا...
+
+key: lion/conversations.lion_lastvoyage_fallback1.loctext -8599096763417273639 v1 Revised
+علينا أن نذهب.
+
+key: lion/conversations.lion_lastvoyage_fallback2.loctext 9016890483252516795 v1 Revised
+لا داعي للانتظار أكثر.
+
+key: lion/conversations.lion_lastvoyage_tendersequence_a.loctext 1442940213887644808 v1 Revised
+أتعلمين يا فستقتي؟
+منذ اللحظة الأولى التي رأيتك فيها عرفت أنك شخص مميز!
+شخص سيبقى دائما حاضرا، مهما حدث، وسيفعل الصواب.
+كنت أرى ذلك في الناس.
+أرى الشقوق فيهم.
+الأمر سهل، فالنور يتسلل منها.
+أظن أن هذا ما جعلني أقع في حب أستريد.
+
+key: lion/conversations.lion_lastvoyage_tendersequence_b.loctext 7586893226449315757 v1 Revised
+ها، أستريد.
+كانت أصلب من أي جوزة يمكنك تخيلها.
+لكن نورا شديدا كان يشع من داخلها، دفئا ونارا أيضا...
+كانت ضحكتها تهز الجبال.
+وكان الجميع سعداء حين تكون بينهم.
+وكنت أنا سعيدا.
+لطالما أمضيت وقتا طويلا أحرص على أن يستمتع الآخرون.
+أطلق النكات وألعب دور الظريف.
+لكنهم في الحقيقة كانوا يأتون من أجلها هي.
+من أجل روحها المهيبة، الجامحة، المتألقة.
+
+key: lion/conversations.lion_lastvoyage_tendersequence_c.loctext -5666124167369626907 v1 Revised
+لكن أنت يا بامبينا، أنت تملكين تلك النظرة في عينيك...
+تلك الهالة الناعمة الفتاكة...
+رأيت فيك الكثير مني!
+شجاعتك، وروح الدعابة لديك، وشغفك بالحياة!
+أعلم أن ما تفعلينه صعب...
+أن ترافقي الناس نحو نهايتهم.
+أمر كهذا يتطلب أكثر من الجرأة.
+يتطلب روحا من فولاذ!
+لكن اسمعي، لدي خبر سار!
+أنت تملكينها.
+أنت تملكينها يا بامبينا.
+حتى لو ساورك الشك، حتى لو لم تثقي بنفسك.
+أنا أثق بك كثيرا.
+أثق كثيرا بقوتك.
+
+key: lion/conversations.lion_lastvoyage_tendersequence_d.loctext 6282560360420287585 v1 Revised
+أنا أؤمن بك يا فستقتي.
+الآن وإلى الأبد.
+واسمعي، إن احتجت إلى أي شيء، فلن أكون بعيدا!
+سأكون هناك، واقفا إلى جانبك تماما.
+سأكون هناك دائما.
+دائما.
+
+key: lion/conversations.lion_lastvoyage_tendersequence_e.loctext 8433279569994635720 v1 Revised
+أعلم أنه ما كان ينبغي أن أرحل بهذه السرعة.
+صدقيني، تمنيت لو بقيت مدة أطول.
+هنا، معك يا فستقتي.
+عديني أن تعتني بأستريد بعد رحيلي، اتفقنا؟
+ولا تشتاقي إلي كثيرا، حسنا؟
+لم أكن أستحقك على أي حال...
+لكنني أحببتك، ولن يتوقف ذلك حتى لو لم أعد هنا.
+من يحبونك حقا لا يرحلون عنك أبدا، أتعلمين.
+
+key: lion/conversations.lion_lastvoyage_tendersequence_f.loctext 5090311071040273518 v1 Revised
+الحياة مدهشة، أليس كذلك؟
+زوبعة، رعشة، شعلة تتراقص!
+حاولت جاهدا أن أعيشها حتى آخر قطرة.
+لست نادما على شيء.
+لا شيء سوى ترك أستريد.
+لا شيء سوى تركك أنت يا ستيلا.
+تمنيت لو رأيتك تكبرين أكثر، لكن هذا ما آل إليه الأمر.
+حسنا، اسكبي لنفسك كأسا من أجلي، اتفقنا؟
+تشاو يا بيلا.
+
+key: lion/conversations.lion_like_finedining.loctext -8333592308516802336 v1 Revised
+{Expression_Happy}آه +=ها=+!
+{Call}+=هذا=+ ما أسميه شيئا مميزا!
+تجربة ((طعام فاخر)) بحق يا بامبينا!
+{Call|Expression_Unhappy}أنا، جيوفاني ليوني فورميدابيلي، مخلوق ذو ذوق رفيع، وتعقيد بديع!
+و+=هذا=+...
+{Eat}هذا بالضبط ما كنت أشتهيه.
+{Eat}لذيذ!
+{Eat}غراتسيه ميله للطاهية.
+{Eat}-=نعم، أعرف أنك أنت=-
+
+key: lion/conversations.lion_like_finedining_fallback01.loctext -4083234627155094869 v1 Revised
+{Call}تحياتي للطاهية يا بامبينا!
+لا أظن أنني ذقت أفضل من هذا.
+{Eat}هذا هو ((الطعام الفاخر)) بحق.
+
+key: lion/conversations.lion_like_finedining_fallback02.loctext 8522704373368237135 v1 Revised
+{Expression_Happy}وليمة أخرى مجيدة من ((الطعام الفاخر))!
+{Eat}أتعلمين يا بامبينا، هذا يذكرني بتلك...
+{Eat}...مهلا، أين كانت تلك التراتوريا؟
+{Eat}حسنا، لا يهم، طعامك أفضل من طعامهم.
+
+key: lion/conversations.lion_like_stimulant.loctext -7664252111021987758 v1 Revised
+{Expression_Happy}يا للروعة!
+هاها!
+{Call}يا لها من ركلة قوية!
+{Eat}إنني أرتجف!
+{Eat}عاشت ((المنبهات)) يا بامبينا!
+{Eat}لذيذة وتوقظك فعلا!
+
+key: lion/conversations.lion_like_stimulant_fallback01.loctext 2493638502686141077 v1 Revised
+{Expression_Happy}هذه هي الهزة التي كنت أحتاجها!
+{Call}هذا ما تفعله ((المنبهات)).
+{Eat}تجعل الدم يجري في العروق!
+
+key: lion/conversations.lion_like_stimulant_fallback02.loctext 8559943966205940650 v1 Revised
+{Call}ها ها!!!
+{Eat}هذا ما أسميه جرعة نشاط حقيقية!
+{Eat}لم أعد أشعر بوجهي يا بامبينا!!!
+{Eat}ممتاز تماما!
+
+key: lion/conversations.lion_readytoleave_accept.loctext -2257015128947734072 v1 Revised
+[Start]{|Expression_Idle_Neutral}نعم، أظنه أفضل قرار.
+{|Expression_Idle_Neutral}حسنا، لننطلق.
+
+key: lion/conversations.lion_readytoleave_question._independenttextbubbleloc -5651695913670437340 v1 Revised
+حسنا...
+
+key: lion/conversations.lion_readytoleave_question.loctext -628918729193071318 v1 Revised
+[Particles]{|Expression_Idle_Neutral}ها قد وصلنا يا بامبينا.
+{Expression_Depressed|Expression_Idle_Neutral}تعلمين أنني لست متحمسا تماما، لكن...
+{Expression_Depressed|Expression_Idle_Neutral}علي أن أرحل.
+{Expression_Depressed|Expression_Idle_Neutral}أأنت مستعدة لتأخذيني إلى هناك؟
+
+key: lion/conversations.lion_readytoleave_refuse.loctext -4996221944505336517 v1 Revised
+{Expression_Depressed|Expression_Idle_Neutral}حسنا، القرار لك.
+{|Expression_Headnod}أظن أن بوسعي الانتظار قليلا بعد، أليس كذلك؟
+
+key: lion/conversations.lion_refuse_carbs.loctext 7736167807820834321 v1 Revised
+{Expression_Depressed|Expression_Idle_Neutral}إيييه، آسف يا بامبينا...
+{Expression_Depressed|Expression_Idle_Neutral}هذا الشيء محشو بالنشويات حتى آخره...
+{Expression_Depressed|Expression_Idle_Neutral}لا أستطيع تناول النشويات يا عزيزتي.
+{|Expression_Idle_Neutral}مهلا، قولي عني مغرورا كما تشائين.
+{Call|Expression_Idle_Neutral}علي أن أعتني جيدا بهذا الجسد!
+{|Expression_Idle_Neutral}وإلا فكيف سيلمع شعري ويقاوم كرشي الجاذبية، ها؟
+{Call|Expression_Idle_Neutral}لا أستطيع أكل أشياء كهذه.
+{|Expression_Unhappy}ستذهب مباشرة إلى مؤخرتي.
+{|Expression_Unhappy}ولا نريد ذلك، أليس كذلك؟
+
+key: lion/conversations.lion_refuse_carbs_fallback01.loctext -300749523445747498 v1 Revised
+{Expression_Depressed|Expression_Idle_Neutral}أوه يا بامبينا، أنا لا آكل النشويات.
+{Call|Expression_Idle_Neutral}قلت لك، إنها مضرة بقوامي المجيد!
+
+key: lion/conversations.lion_refuse_carbs_fallback02.loctext 4796685679032194448 v1 Revised
+{|Expression_Idle_Neutral}أوه، بربك، النشويات مجددا؟
+{Call|Expression_Idle_Neutral}لا أستطيع، ولن أفعل!
+
+key: lion/conversations.lion_refuse_eggs.loctext 7057556848023885748 v1 Revised
+{|Expression_Idle_Neutral}أوووه...
+{|Expression_Idle_Neutral}كيف أقول هذا يا بامبينا...
+{|Expression_Idle_Neutral}في هذا ((بيض))، صحيح؟
+{|Expression_Idle_Neutral}نعم...
+{|Expression_Idle_Neutral}اسمعي، أنا أحب الكتاكيت الصغيرة.
+{|Expression_Idle_Neutral}إنها لطيفة جدا بمناقيرها الصغيرة وريشها الناعم الدقيق!
+{|Expression_Idle_Neutral}لا مانع لدي من أكل الدجاج.
+{|Expression_Idle_Neutral}إنه لحم، مفهوم؟
+{|Expression_Idle_Neutral}اللحم لا بأس به.
+{|Expression_Idle_Neutral}لكن ((البيض))؟
+{|Expression_Idle_Neutral}لم أكن يوما من محبي ((البيض)).
+
+key: lion/conversations.lion_refuse_eggs_fallback01.loctext 2716923752454565 v1 Revised
+{|Expression_Idle_Neutral}مهلا، انتظري...
+{|Expression_Idle_Neutral}أنا في صف الكتاكيت الصغيرة هنا.
+{|Expression_Idle_Neutral}آسف مجددا، لا ((بيض)) لي يا بامبينا.
+
+key: lion/conversations.lion_refuse_eggs_fallback02.loctext 2900159021631967655 v1 Revised
+{|Expression_Idle_Neutral}تعرفين رأيي في ((البيض))!
+{|Expression_Idle_Neutral}قد تكون كتاكيت صغيرة!
+{|Expression_Unhappy}-=وبيني وبينك، طعمه فظيع...=-
+{|Expression_Idle_Neutral}لا ((بيض)) لي يا بامبينا!
+
+key: lion/conversations.lioncall.loctext -4012914659986547125 v1 Revised
+فستقتي!
+
+key: lion/conversations.lionconversation-askaboutfrogvalidation.loctext 6831362440486429371 v1 Revised
+{|Expression_Idle_Neutral}اسمعي يا بامبينا...
+{|Expression_Idle_Neutral}كنت أتساءل...
+{|Expression_Idle_Neutral}أليس أتول... قد رحل؟
+{|Expression_Idle_Neutral}ها؟
+{|Expression_Idle_Neutral}الأمر يشبه طنينا، كما تعلمين، ضجيجا خافتا...
+{|Expression_Idle_Neutral}بعد مدة لا تعودين تنتبهين إليه، تعتادين عليه.
+{|Expression_Idle_Neutral}وحين يختفي، تلاحظين غيابه على الفور...
+{|Expression_Idle_Neutral}آه، حسنا.
+
+key: lion/conversations.lionconversation-askaboutplayvalidation.loctext 6978556228013394103 v1 Revised
+{|Expression_Idle_Neutral}فيوووه!
+{Expression_Sad|Expression_Unhappy}يا فستقتي، كان ذلك +=فظيعا=+!
+{Expression_Depressed|Expression_Unhappy}لقد نمت خلال مشاجرات صاخبة أمتع من هذا!
+{|Expression_Idle_Neutral}ومع ذلك، إنه مجرد طفل.
+{|Expression_Idle_Neutral}ماذا تتوقعين؟
+{|Expression_Idle_Neutral}هذه الأشياء تكون دائما لطيفة جدا ومملة جدا في آن واحد.
+{|Expression_Idle_Neutral}لكن ستان بامبينو ظريف.
+{|Expression_Idle_Neutral}لا تخبريه أنني كرهتها!
+
+key: lion/conversations.lionconversation-buildloungeintro._independenttextbubbleloc -1536381659304403633 v1 Revised
+بامبينا!
+
+key: lion/conversations.lionconversation-buildloungeintro.loctext -2495817791327555188 v1 Revised
+مرحباااا يا فستقتي...
+لا بد أنك لاحظت ذلك الآن...
+{Expression_Depressed|Expression_Idle_Neutral}لكنني لم أعد مرحبا بي تماااااما في بيت أستريد...
+{Expression_Sad|Expression_Idle_Neutral}ماذا عساي أقول!؟
+{Expression_Happy|Expression_Unhappy}ليس ذنبي أن سحري لا يقاوم!
+{Call|Expression_Unhappy}هكذا خلقت!
+{|Expression_Unhappy}السيدات معجبات بي، فماذا أفعل؟
+{|Expression_Unhappy}أتجاهلهن؟
+{Expression_Sad|Expression_Unhappy}سيكون ذلك وقاحة فظيعة مني!
+{Expression_Depressed|Expression_Idle_Neutral}آه، حسنا، حسنا...
+{Expression_Sad|Expression_Idle_Neutral}لا داعي لأن ترمقيني +=بتلك=+ النظرة...
+{Expression_Depressed|Expression_Idle_Neutral}أفهم الأمر، صدقيني.
+{Expression_Depressed|Expression_Idle_Neutral}ربما كنت سأفعل الشيء نفسه...
+{|Expression_Idle_Neutral}حسنا، ربما ليس الشيء نفسه +=بالضبط=+...
+{Expression_Depressed|Expression_Idle_Neutral}لكن... نعم...
+{Expression_Sad|Expression_Idle_Neutral}أعرف!
+{Expression_Depressed|Expression_Idle_Neutral}+=أعرف...=+
+{Expression_Depressed|Expression_Idle_Neutral}...
+{|Expression_Pensive}أتعلمين ماذا؟
+{|Expression_Unhappy}هي الخاسرة!
+{Call|Expression_Unhappy}لن أعود إليها زاحفا!
+{Call|Expression_Unhappy}أنا أرفع من هذه التصرفات!
+{|Expression_Idle_Neutral}...
+{Expression_Depressed|Expression_Idle_Neutral}-=ومع ذلك...=-
+{Expression_Depressed|Expression_Idle_Neutral}-=السطح بارد قليلا في الليل...=-
+{Expression_Depressed|Expression_Idle_Neutral}-=وأفتقد وجود أريكة على الأقل أستريح عليها...=-
+{Expression_Depressed|Expression_Idle_Neutral}-=ما العمل؟=-
+{Expression_Depressed|Expression_Unhappy}-=فكر يا جيوفاني، فكر...=-
+{Expression_Depressed|Expression_Unhappy}-=...=-
+{Expression_Depressed|Expression_Unhappy}-=هممم... ربما...=-
+{|Expression_Pensive}اسمعي يا بامبينا...
+{|Expression_Pensive}هل لي أن أطلب منك معروفا؟
+{|Expression_Pensive}شيئا صغيرا صغيرا جدا من أجل جيوفاني المفضل لديك؟
+{|Expression_Pensive}أحتاج إلى مكان أستريح فيه الآن!
+{Expression_Happy}أوه!
+أتعلمين ماذا؟
+{Expression_Happy}((صالة)) أنيقة ستكون رائعة!!
+{Expression_Happy}نعم، ((صالة))!
+مكان مرح يجمع بين الحانة والمخبأ الدافئ!
+مكان نسترخي فيه جميعا ونقضي وقتا ممتعا، كما تعلمين...
+-=وقد أنام فيه أيضا!=-
+هيا، افعليها من أجلي، اتفقنا؟
+{Expression_Happy}المشروبات على حسابي!
+{Expression_Happy}شكرا لك يا بامبينا!
+{Expression_Happy}شكرا لك!!
+
+key: lion/conversations.lionconversation-buildloungereminder._commenttext 1846658460750640446 v1 Revised
+حسنا، حسنا...
+
+key: lion/conversations.lionconversation-buildloungereminder.loctext -7806287680427823245 v1 Revised
+{|Expression_Idle_Neutral}اسمعي يا بامبينا، لا أقصد الإزعاج حقا، لكن...
+{|Expression_Idle_Neutral}لم تنسي أمر ((الصالة))، أليس كذلك؟
+{|Expression_Unhappy}-=أحتاج حقا إلى مكان أقيم فيه=-
+{|Expression_Unhappy}سيحبها الجميع كثيرا!
+
+key: lion/conversations.lionconversation-buildloungeskipconversation._independenttextbubbleloc -8353629987328711824 v1 Revised
+أوه، واو!
+
+key: lion/conversations.lionconversation-buildloungeskipconversation.loctext 407558330943423793 v1 Revised
+{Expression_Happy}انظري إلى هذا!
+{Expression_Happy}مانيفيكو يا بامبينا!
+
+key: lion/conversations.lionconversation-buildloungevalidation._independenttextbubbleloc 7137022351763942391 v1 Revised
+بامبينا!
+
+key: lion/conversations.lionconversation-buildloungevalidation.loctext -1390227682628961632 v1 Revised
+هذا...
+إنه...
+{Expression_Happy}+=مثالي!!=+
+{Expression_Happy}ما كنت لأحلم حتى بصالون فاخر كهذا!
+{|Expression_Idle_Neutral}-=لا أطيق صبرا حتى أريح قدمي على الأريكة=-
+اسمعي يا فستقتي!
+{|Expression_Surprise}أتريدين أن أعد لك مشروبا؟
+{|Expression_Unhappy}هيااا، تعرفين أنك تريدين واحدا!
+{|Expression_Unhappy}مع رشة صغيرة من الفودكا!
+{|Expression_Unhappy}كوكتيل سيزر بلا كحول إذن؟
+{|Expression_Unhappy}حقا؟
+{|Expression_Idle_Neutral}لا شيء؟
+{|Expression_Idle_Neutral}باه، حسنا، كما تشائين.
+{|Expression_Idle_Neutral}والآن، إن لم تمانعي، سأسكب لنفسي كأسا صغيرة تنعش المزاج، اتفقنا؟
+{Call|Expression_Unhappy}فهمت قصدي؟
+{Expression_Depressed|Expression_Unhappy}-=صحيح، لست أمام الجمهور المناسب...=-
+{Call|Expression_Unhappy}تشاو تشاو!
+
+key: lion/conversations.lionconversation-buymeatintro._independenttextbubbleloc -6647577032032120356 v1 Revised
+حسنا!
+
+key: lion/conversations.lionconversation-buymeatintro.loctext 1604972153042425401 v1 Revised
+{|Expression_Headnod}يفترض أنها هناك في الحديقة.
+{|Expression_Surprise}تنمو في الزاوية.
+{|Expression_Surprise}لا يمكن أن تفوتك، إنها فاتنة يا بامبينا!
+{|Expression_Unhappy}البستاني هنا يعتني بالأزهار عناية +=فاااائقة=+؛ وهذا في صالحنا!
+{|Expression_Idle_Neutral}ماذا؟!
+{|Expression_Idle_Neutral}ماذا تقصدين بأنه لا ينبغي لنا ذلك؟
+{Expression_Sad|Expression_Idle_Neutral}+=تخريب؟!؟=+
+{Expression_Sad|Expression_Idle_Neutral}+=ماذا تقصدين بالتخريب؟!؟=+
+{Expression_Sad|Expression_Idle_Neutral}بامبينا!!!
+{Expression_Sad|Expression_Idle_Neutral}عم +=تتحدثين=+؟؟
+{Expression_Sad|Expression_Unhappy}((الورود)) وجدت لكي تقطف!
+{Call|Expression_Unhappy}وتهدى إلى الأميرات الساحرات!
+{|Expression_Idle_Neutral}ألا تظنين أنها تستحق ذلك؟
+{|Expression_Unhappy}ألا تظنين؟
+{|Expression_Idle_Neutral}حسنا، كفانا هراء، اذهبي إلى تلك الحديقة واقطفي ((الورود)).
+{|Expression_Idle_Neutral}اسمعي، نحتاج فقط إلى ما يكفي لباقة رومانسية...
+{|Expression_Idle_Neutral}ويمكنك أن تكوني رقيقة قدر ما تشائين وأنت تقطفينها!
+{|Expression_Idle_Neutral}حسنا، اذهبي الآن!
+{|Expression_Idle_Neutral}هيا!
+
+key: lion/conversations.lionconversation-buymeatreminder._commenttext -6941262678214284300 v1 Revised
+ستيلا!
+
+key: lion/conversations.lionconversation-buymeatreminder.loctext -4946411319166761640 v1 Revised
+ماذا تفعلين؟
+تلك ((الورود)) تنمو في الحديقة هناك!
+
+key: lion/conversations.lionconversation-buymeatvalidation._independenttextbubbleloc 6348972602027841056 v1 Revised
+رائع!
+
+key: lion/conversations.lionconversation-buymeatvalidation.loctext 1306776258446190088 v1 Revised
+{Expression_Happy}ها ها، هذا مثالي يا بامبينا!!
+{Expression_Happy}يا لها من باقة جميلة!
+يدك خضراء في الزراعة، خضراء كقبعتك، كما قال أحدهم ذات مرة!
+{Expression_Depressed|Expression_Idle_Neutral}وكما ترين، لم يهتم أحد!
+{Expression_Depressed|Expression_Idle_Neutral}لم يلاحظ أحد!
+{|Expression_Unhappy}لم يكن هناك داع لكل هذه الضجة، أليس كذلك؟
+{|Expression_Unhappy}والآن، لو ((تعطينني)) إياها فحسب.
+سأعتني بها جيدا.
+
+key: lion/conversations.lionconversation-buyteaintro._independenttextbubbleloc -3202403522468124284 v1 Revised
+حسنا!
+
+key: lion/conversations.lionconversation-buyteaintro.loctext 9151730434320197440 v1 Revised
+اذهبي، اذهبي وألقي نظرة!
+يفترض أنها متوفرة هنا.
+اختاري أفخم ((علبة شوكولاتة)) ترينها!
+لا أريد البضاعة الرخيصة!
+
+key: lion/conversations.lionconversation-buyteareminder._commenttext 915486445342209195 v1 Revised
+مهلا!
+
+key: lion/conversations.lionconversation-buyteareminder.loctext -7555853755591177358 v1 Revised
+لا تنسي شراء ((علبة شوكولاتة)) فاخرة من المتجر.
+
+key: lion/conversations.lionconversation-buyteavalidation._independenttextbubbleloc 2268579538891635916 v1 Revised
+رائع يا بامبينا!
+
+key: lion/conversations.lionconversation-buyteavalidation.loctext -2315982253617599462 v1 Revised
+{Expression_Happy}هاها، كنت أعلم أنني أستطيع الاعتماد عليك!
+{Expression_Happy}أنت مذهلة يا بامبينا، أتعلمين ذلك؟
+{Expression_Happy}رائعة، استثنائية، جديرة بالإعجاب!
+نحن لا نستحقك.
+أبدا.
+لا أحد يستحقك.
+{Call}+=هيا يا رفاق، لنحزم أمتعتنا، فنحن لا نستحق ستيلا بتاتا=+!
+يا فستقتي الصغيرة الرائعة!
+حسنا، والآن ((أعطيني)) إياها من فضلك...
+
+key: lion/conversations.lionconversation-chickfriendintroduction._independenttextbubbleloc -2827686476570545547 v1 Revised
+أوه!
+
+key: lion/conversations.lionconversation-chickfriendintroduction.loctext 6141806283959095398 v1 Revised
+{Expression_Happy}انظري إليه!
+{Expression_Happy}انظري إليه فقط يا بامبينا!!
+{Expression_Happy}إنه +=لطيف جدا=+!
+كانت لدينا كتاكيت مثله في مزرعة والدي، أتعلمين.
+كنت أعطي كلا منها اسما.
+ها، لكن بعد يوم أو يومين، كنت أنساها كلها...
+لذا سميت هذا ببساطة دينيس.
+{Call}مرحبا يا دينيس!
+{Call}كن أشقى شقي صغير في الدنيا!
+
+key: lion/conversations.lionconversation-commentaboutplay01.loctext -6674385206894605664 v1 Revised
+أحسنت!
+
+key: lion/conversations.lionconversation-explorea1validation._independenttextbubbleloc 5691647752001855541 v1 Revised
+حسنا.
+
+key: lion/conversations.lionconversation-explorea1validation.loctext 646814950781328260 v1 Revised
+لنذهب للتسوق يا فستقتي!
+آمل أن تكون ((علبة الشوكولاتة)) التي نبحث عنها ما زالت في المتجر!
+
+key: lion/conversations.lionconversation-exploreblvalidation._independenttextbubbleloc 3237168471747917320 v1 Revised
+ها قد وصلنا!!
+
+key: lion/conversations.lionconversation-exploreblvalidation.loctext -2551928388464447445 v1 Revised
+لنذهب ونلق نظرة.
+آمل أن تكون تلك ((الورود)) ما زالت هناك!
+{|Expression_Idle_Neutral}لكنني أحذرك: قد يرمقك بعض الناس بنظرات غريبة...
+{|Expression_Pensive}لا تقلقي، سأكون بجانبك!
+
+key: lion/conversations.lionconversationfavouritefoodhint._independenttextbubbleloc 853788090897914180 v1 Revised
+بامبينا!
+
+key: lion/conversations.lionconversationfavouritefoodhint.loctext 6326960819337063200 v1 Revised
+{Expression_Depressed}لست على ما يرام مؤخرا.
+{Expression_Depressed}يراودني حلم واضح جدا.
+أنا في البيت من جديد.
+عمري خمس سنوات.
+{Expression_Happy}وماما تعد لي وجبتي ((المفضلة)).
+{Expression_Happy}ثم...
+{Expression_Depressed}أستيقظ.
+وما زلت أتذوق طعم ((فوندو اللحم البقري)).
+ممممم...
+لا أطيق صبرا حتى أعود إلى النوم!
+لنأخذ قيلولة أخرى!
+
+key: lion/conversations.lionconversation-givemeatvalidation._independenttextbubbleloc -4157501201147761065 v1 Revised
+رائع.
+
+key: lion/conversations.lionconversation-givemeatvalidation.loctext -4194684148076419716 v1 Revised
+{Expression_Happy}شكرا جزيلا لك يا فستقتي!
+سأحتفظ بهذه الباقة!
+
+key: lion/conversations.lionconversation-givemeatvalidation-conditionalchainconversations_notonboat_conversation.loctext -5076046967255776471 v1 Revised
+حسنا، لنعد إلى القارب.
+
+key: lion/conversations.lionconversation-giveteareminder._commenttext 82533256399227244 v1 Revised
+هنا تماما!
+
+key: lion/conversations.lionconversation-giveteareminder.loctext -870542844664228067 v1 Revised
+حسنا، والآن ((أعطيني)) ((علبة الشوكولاتة)) تلك، من فضلك!
+لا أريدها أن تعرف أننا نتآمر من وراء ظهرها...
+
+key: lion/conversations.lionconversation-giveteavalidation.loctext -3168408386885390436 v1 Revised
+شكرا لك!
+{Expression_Happy}هاها، نعم، ستحبها كثيرا!
+سأحتفظ بها.
+
+key: lion/conversations.lionconversation-giveteavalidation-conditionalchainconversations_notonboat_conversation.loctext 3368670583416706383 v1 Revised
+لنعد إلى القارب يا بامبينا.
+
+key: lion/conversations.lionconversationhungry01.loctext -8902456572217410307 v1 Revised
+{|Expression_Idle_Neutral}يا فستقتي، أليس لديك وجبة خفيفة أو شيء ما؟
+
+key: lion/conversations.lionconversationhungry02.loctext -4315518622398579495 v1 Revised
+{|Expression_Idle_Neutral}أنا جائع حقا، أتعلمين؟
+{|Expression_Idle_Neutral}ألا تخبئين بعض الطعام في مكان ما؟
+
+key: lion/conversations.lionconversationhungrymaster._commenttext -821013233637817716 v1 Revised
+أتعلمين...
+
+key: lion/conversations.lionconversationhungrymaster._independenttextbubbleloc -3757338301231023906 v1 Revised
+فستقتي...
+
+key: lion/conversations.lionconversation-idletalk01.loctext -2986981181989940371 v1 Revised
+صحيح.
+
+key: lion/conversations.lionconversation-idletalk02.loctext 520768373094155217 v1 Revised
+تبدو فكرة رائعة يا عزيزتي.
+
+key: lion/conversations.lionconversation-idletalk03.loctext 9123613185699376099 v1 Revised
+يمكننا فعل ذلك.
+
+key: lion/conversations.lionconversation-idletalk04.loctext -3249238208683543113 v1 Revised
+أوه، يعجبني هذا.
+
+key: lion/conversations.lionconversation-invitelionintroduction.loctext -3446390892451248859 v1 Revised
+{|Expression_Headnod}مسرحية، تقولين يا بامبينا؟
+{|Expression_Headnod}ستانلي أعد كل شيء، تقولين؟
+حسنا، حسنا، سأحضر.
+{Expression_Depressed|Expression_Unhappy}-=يا إلهي، ستكون كارثة...=-
+{|Expression_Idle_Neutral}ماذا؟
+{Call|Expression_Unhappy}أوه، لا شيء.
+{Call|Expression_Idle_Neutral}لا أطيق صبرا حتى أشاهدها!
+{Call}إلى اللقاء يا فستقتي!
+
+key: lion/conversations.lionconversation-islandnarrative_c3_default.loctext -5495715024646974476 v1 Revised
+-=والآن، أين هي؟=-
+أوه، مرحبا يا فستقتي!
+
+key: lion/conversations.lionconversation-islandnarrative_c3_main._commenttext 1899353299895544022 v1 Revised
+ستيلا!!!
+
+key: lion/conversations.lionconversation-islandnarrative_c3_main.loctext 111884514698175998 v1 Revised
+{|Expression_Surprise}بامبينا، لقد أفزعتني!
+{|Expression_Surprise}تمارسين الحيل على صديقك القديم جيوفاني!
+هاها، هذه هي الروح المطلوبة!
+لكن... ماذا تفعلين هنا؟
+{|Expression_Pensive}أوه.
+حسنا، كما تشائين.
+...
+إذن؟
+عفوا، ماذا؟
+{|Expression_Pensive}أنا؟
+{|Expression_Pensive}أنا... إممم...
+{|Expression_Pensive}أنا... +=أتسوق.=+
+{|Expression_Pensive}نعم، أتسوق!
+{|Expression_Pensive}أحتاج إلى...
+{|Expression_Pensive}إلى شراء... +=دواء.=+
+{|Expression_Pensive}نعم، دواء!
+{|Expression_Pensive}من أجل... ظهري، كما تعلمين.
+{Expression_Sad|Expression_Pensive}إنه يؤلمني بشدة. آه، يا للمأساة!
+نعم، أعرف أن هذا المكان يبدو مريبا بعض الشيء.
+تتوقعين أن تجدي فيه مجوهرات مستعملة بيعت بثمن بخس.
+أو أجهزة تلفاز فاخرة في صناديق مجعدة سقطت على نحو مريب من شاحنة الشحن.
+{|Expression_Headnod}لكن لا تحكمي على الكلب أبدا من نظافة فروه!
+فليس كل شيء يمكن أن يكون متألقا مثلي!
+حسنا، علي أن أذهب الآن.
+أراك لاحقا!
+
+key: lion/conversations.lionconversation-keptsecretvalidation._independenttextbubbleloc 2738944275797067881 v1 Revised
+فستقتي!
+
+key: lion/conversations.lionconversation-keptsecretvalidation.loctext 8685087658824076750 v1 Revised
+اسمعي...
+أنا...
+{Expression_Depressed}شكرا لك.
+{Expression_Depressed|Expression_Idle_Neutral}أعلم أن ما فعلته ليس شريفا تماما.
+{Expression_Depressed|Expression_Idle_Neutral}وأعلم أنه كان بإمكانك أن تشي بي لأستريد حين سنحت لك الفرصة.
+{Expression_Depressed}شكرا لأنك حفظت سري.
+{Expression_Depressed|Expression_Idle_Neutral}وإن كان في هذا عزاء لك، فلا أدري لماذا، لكنني لا أشعر بالارتياح هذه المرة.
+{Expression_Depressed|Expression_Idle_Neutral}ربما كانت هذه زلة أكثر مما ينبغي...
+{|Expression_Idle_Neutral}ما زلت أحب أستريد، وسأظل أحبها إلى الأبد.
+{Expression_Depressed|Expression_Idle_Neutral}يبدو أنني ببساطة لا أستطيع أن أكون محترما.
+{|Expression_Idle_Neutral}سأتغير، أعدك.
+{|Expression_Idle_Neutral}وهذه المرة أعني ما أقول.
+
+key: lion/conversations.lionconversation-kickedoutvalidation._independenttextbubbleloc -1036501766820458171 v1 Revised
+بامبينا...
+
+key: lion/conversations.lionconversation-kickedoutvalidation.loctext -4472028368268782802 v1 Revised
+{Expression_Depressed|Expression_Idle_Neutral}أنا...
+{Expression_Depressed|Expression_Idle_Neutral}أوه...
+{Expression_Depressed|Expression_Idle_Neutral}لا أفهم...
+{Expression_Sad|Expression_Unhappy}كانت الأمور تسير على أحسن حال!!!
+{Expression_Sad|Expression_Unhappy}أنا +=لا=+ أستحق أن أعامل بهذه الطريقة!
+{|Expression_Unhappy}صديقتك أستريد، ما أسوأ طباعها!
+{|Expression_Idle_Neutral}ماذا سأفعل الآن؟
+{|Expression_Idle_Neutral}سأرحل، على ما أظن.
+{Expression_Depressed|Expression_Idle_Neutral}-=لكن إلى أين؟=-
+{|Expression_Idle_Neutral}إلى هناك، قرب ورشة أتول؟
+{Expression_Depressed|Expression_Idle_Neutral}-=لا، الجو بارد جدا.=-
+{|Expression_Idle_Neutral}إلى كوخ أليس في الأعلى ربما؟
+{Expression_Depressed|Expression_Idle_Neutral}-=لا، لن ينفع هذا.=-
+{|Expression_Idle_Neutral}حسنا، سأفكر في الأمر.
+{|Expression_Idle_Neutral}أراك لاحقا يا بامبينا...
+
+key: lion/conversations.lionconversation-lionbigmealfoodintroduction.loctext 9005868350083491615 v1 Revised
+{|Expression_Idle_Neutral}ربما بعض ((البويابيس)) على العشاء.
+{|Expression_Idle_Neutral}شيء يهدئ أعصابي!
+
+key: lion/conversations.lionconversation-meetingloverreminder._commenttext -714868150684084033 v1 Revised
+فستقتي؟؟
+
+key: lion/conversations.lionconversation-meetingloverreminder.loctext 2486580367651602196 v1 Revised
+{Expression_Sad|Expression_Surprise}ما...
+{Expression_Sad|Expression_Surprise}ماذا تفعلين هنا؟؟
+{Expression_Depressed|Expression_Surprise}أنا...
+{Expression_Depressed|Expression_Surprise}آه، حسنا.
+{|Expression_Surprise}لقد كشفتني +=أنت=+.
+{|Expression_Unhappy}لن أضحك عليك بالترهات.
+{|Expression_Unhappy}أنت كبيرة وذكية بما يكفي.
+{|Expression_Idle_Neutral}نعم.
+{|Expression_Idle_Neutral}أنوي أن أحظى بموعد رومانسي مع تلك السيدة الفاتنة هناك.
+{|Expression_Idle_Neutral}ماذا عساي أقول؟
+{|Expression_Unhappy}أهو ذنبي أنا إن كان سحري لا يقاوم؟
+{|Expression_Unhappy}أهو ذنبي أنا إن كانت السيدات يحتجن إلى وجودي؟
+{|Expression_Idle_Neutral}ونعم، إنها تستحق أن تغمر بالهدايا!
+{|Expression_Unhappy}لم يقدم لها أحد الأزهار منذ أن رحل خارون!
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}اسمعي، من حقك تماما أن تغضبي مني.
+{|Expression_Idle_Neutral}سأكفر عن خطئي لاحقا، اتفقنا؟
+{|Expression_Idle_Neutral}ولا يهمني حتى ما ستقولينه لأستريد.
+{|Expression_Idle_Neutral}لا مانع لدي من أن تعرف.
+{|Expression_Idle_Neutral}حسنا، سوف...
+{|Expression_Unhappy}قد يكون الأمر أريح قليلا لو لم تعرف بهذا...
+{|Expression_Idle_Neutral}لكن لا بأس!
+{|Expression_Idle_Neutral}لن أتدخل بينك وبين صدقك!
+{|Expression_Idle_Neutral}افعلي ما ترينه صوابا.
+{|Expression_Idle_Neutral}لن أحكم عليك.
+{Call|Expression_Unhappy}والآن، اسمحي لي، فهناك من ينتظرني.
+{Call|Expression_Unhappy}أراك لاحقا يا بامبينا!
+
+key: lion/conversations.lionconversation-meetingloverreminderdefault._commenttext 8711542894730178787 v1 Revised
+حسنا...
+
+key: lion/conversations.lionconversation-meetingloverreminderdefault.loctext -7023994116877706945 v1 Revised
+تصبحين على خير يا فستقتي.
+
+key: lion/conversations.lionconversation-meteorno.loctext 7642025320167605285 v1 Revised
+كما تشائين يا فستقتي.
+
+key: lion/conversations.lionconversation-meteorsobligated._independenttextbubbleloc -6036860663485964496 v1 Revised
+مذهل!
+
+key: lion/conversations.lionconversation-meteorsobligated.loctext -6059013860701444060 v1 Revised
+[CancelTimer]{Expression_Happy}لا أصدق ذلك!
+{Expression_Happy}هذا رائع!
+{Expression_Happy}افتحي عينيك جيدا يا فستقتي!
+{Expression_Happy}إنه وابل من المذنبات!
+{Expression_Happy}أليس منظره خلابا تماما؟
+{Expression_Happy|Expression_Idle_Neutral}وهو خطير بعض الشيء فقط!
+{Expression_Depressed|Expression_Unhappy}نعم، بالطبع، قد تخسرين طرفا أو اثنين.
+{Expression_Happy|Expression_Unhappy}لكن ما قيمة جرح أمام كل هذا البهاء؟!
+{Expression_Happy|Expression_Unhappy}وما قيمة الألم الجسدي حين تعيشين أعظم إثارة في حياتك؟
+{|Expression_Surprise}وفوق ذلك، قد تحصلين على بعض ((صخور المذنب)) أيضا!
+أليست هذه معجزة؟
+{|Expression_Pensive}إذن ما رأيك يا بامبينا؟
+{|Expression_Idle_Neutral}لا تقلقي، سأراقبك من مسافة أبعد قليلا.
+{Call|Expression_Unhappy}الحذر واجب، أليس كذلك؟
+{|Expression_Headnod}ها ها، استمتعي!
+
+key: lion/conversations.lionconversation-meteorstutorial02._independenttextbubbleloc -7222026578312948782 v1 Revised
+وابل من المذنبات!
+
+key: lion/conversations.lionconversation-meteorstutorial02.loctext 6095957966587792350 v1 Revised
+[CancelTimer]كيف وجدت التجربة في المرة الماضية؟
+أمستعدة للمزيد؟
+ما رأيك؟
+
+key: lion/conversations.lionconversation-meteorsvalidation._independenttextbubbleloc -6783069873183810304 v1 Revised
+حسنا، حسنا!
+
+key: lion/conversations.lionconversation-meteorsvalidation.loctext -7491742276163165649 v1 Revised
+{|Expression_Happy}أبليت بلاء +=رائعا=+ يا فستقتي!
+أعلم أن هذا يبدو سخيفا، لكنني لطالما أحببت المواقف العصيبة!
+{|Expression_Happy}الأضواء، الأصوات، الإثارة!
+عليك أن تعترفي، الأمر رائع جدا، أليس كذلك؟
+{|Expression_Idle_Neutral}أن تركضي هنا وهناك، دون أن تعرفي إن كنت ستظلين تتنفسين في الدقيقة التالية؟
+{Call}ها ها، هذه هي الروح يا بامبينا!
+{Call}كنت أعلم أنك قادرة على ذلك!
+{Call}إنها موهبة فطرية لديك!
+{Call}أحبك كثيرا لدرجة أنني قد ألتهمك!
+والآن انطلقي أيتها الشقية الصغيرة!
+ها ها!
+
+key: lion/conversations.lionconversation-meteoryes.loctext -3350635305063443882 v1 Revised
+على مسؤوليتك، والجنازة جنازتك.
+
+key: lion/conversations.lionconversation-narrativemoment-oneintroduction._commenttext 830651027309274138 v1 Revised
+مرحبا يا بامبينا!
+
+key: lion/conversations.lionconversation-narrativemoment-oneintroduction.loctext 4145212241197628841 v1 Revised
+{Call}تعلمين أنك مميزة، أليس كذلك؟
+{Call}أوه، بلى، تعلمين!
+وإن كنت لا تعلمين، فعار عليك!
+انظري إلى نفسك فقط، تركضين هنا وهناك، تعتنين بهم، وتعتنين بي!
+آمل أن يكونوا جميعا ممتنين لك!
+دليني على واحد منهم ليس كذلك، وسأجري معه حديثا صغيرا!!
+لا، بجدية يا فستقتي، عليك أن تفخري بنفسك وبما تفعلينه هنا.
+{Expression_Happy|Expression_Idle_Neutral}أداؤك قاتل!
+{|Expression_Unhappy}-=يا إلهي، هذه مضحكة=-
+
+key: lion/conversations.lionconversation-narrativemoment-threeintroduction._commenttext 3699603791061640099 v1 Revised
+بامبينا!
+
+key: lion/conversations.lionconversation-narrativemoment-threeintroduction.loctext 7007546764146669079 v1 Revised
+اسمعي، هل حدثتك عن تلك المرة التي كنت فيها على الساحل قبيل نهاية الحرب؟
+{|Expression_Idle_Neutral}أنا وبقية الشبان، كنا ننتظر قافلة إجلاء، بعد ليلة طويلة من المناوشات.
+{|Expression_Idle_Neutral}كنا نتقدم ببطء لكن بثبات عبر القرى المحتلة في الجبال السفلى، والعدو يتراجع.
+{|Expression_Idle_Neutral}كنت قد انضممت إلى فيلق "نظامي" أكثر، إذ صار بإمكان معظم مقاتلي المقاومة الخروج إلى العلن.
+{|Expression_Idle_Neutral}وهكذا كنا هناك، نحو 20 شابا تتراوح أعمارهم بين 17 و25 عاما، متعبين جميعا لكن سعداء في الوقت نفسه.
+{|Expression_Idle_Neutral}كنا ننتصر، أتعلمين!
+{|Expression_Idle_Neutral}قررنا أن نبيت ليلتنا في قرية صغيرة تطل على الساحل.
+في الليل، تأتينا إحدى أمهات القرية بقدر عملاقة، مليئة بالمعكرونة بصلصة الطماطم!
+معظمنا لم ير صلصة الطماطم منذ سنوات!
+{Call}وفي اللحظة نفسها، نسمع ماريوس، أصغر مقاتلينا، يهرع نحونا صائحا: "اتركوا لي شيئا يا رفاق! رائحتها شهية جدا!"
+كان في مهمة استطلاع تلك الليلة ليتأكد من أنه لا شيء مريب يجري.
+{|Expression_Surprise}وبينما يركض نحونا، على بعد 40 مترا تقريبا من مكاننا، نسمع انفجارا مدويا ونرى سحابة كبيرة من الدخان.
+{|Expression_Surprise}لغم أرضي.
+{|Expression_Surprise}لم تكن الألغام شائعة إلى هذا الحد، لكنها كانت تنفجر رغم ذلك.
+{|Expression_Idle_Neutral}ركض معظمنا نحوه، لكنني كنت أول من وصل.
+{|Expression_Idle_Neutral}سأوفر عليك التفاصيل، لكن كان واضحا أنه لن ينجو.
+{|Expression_Idle_Neutral}وبينما أحمله بين ذراعي، مغطى بالدماء، يفتح فمه بوهن ويقول لي:
+{|Expression_Idle_Neutral}"تبا يا جيوفاني، لا أصدق أنني لن آكل من هذا... لا يأخذ أحد حصتي، اتفقنا؟"
+{|Expression_Idle_NeutralExpression_Depressed}وكانت تلك كلماته الأخيرة.
+{|Expression_Idle_Neutral}تلك اللحظة ستبقى محفورة في ذاكرتي إلى الأبد.
+{|Expression_Idle_Neutral}وستذكرني دائما بأن الحياة يجب أن تعاش من أجل أبسط الأشياء.
+{|Expression_Idle_Neutral}طبق شهي، منظر جميل، سيدة فاتنة...
+نعم! من أجل هذا نعيش الحياة!
+
+key: lion/conversations.lionconversation-narrativemoment-twointroduction._commenttext -8155036665589523940 v1 Revised
+فستقتي!
+
+key: lion/conversations.lionconversation-narrativemoment-twointroduction.loctext 9068879952183279572 v1 Revised
+هل أخبرتك أنني افتتحت حانة بعد الحرب؟
+{|Expression_Pensive}لم يكن العمل في المبيعات يناسبني، وقالت والدة أستريد إنها تريد مساعدتنا، فقلت لنفسي: "ولم لا؟"
+{|Expression_Pensive}كانت مؤسسة محترمة، مكانا راقيا!
+{Expression_Depressed}لا خمارة يأتيها الناس لينسوا حياتهم البائسة...
+وذات يوم، يدخل زبون.
+{|Expression_Idle_Neutral}أشعث، مضطرب بوضوح، يتلفت خلفه كأن كلاب الجحيم تطارده.
+{|Expression_Idle_Neutral}يركض إلى المشرب، ويمسكني من ياقتي، ويقول لي مذعورا:
+{|Expression_Idle_Neutral}"12 كأسا من أفخر مشروب لديك!"
+{|Expression_Idle_Neutral}وقبل أن أجد الوقت حتى لأعود إليه بالفاتورة، كان قد شرب نصفها تقريبا.
+{|Expression_Idle_Neutral}فسألته: "يا أخي، ما بك؟ لماذا تشرب بهذه السرعة؟"
+{|Expression_Idle_Neutral}فأجابني: "لو كان لديك ما لدي، لشربت بهذه السرعة أنت أيضا!"
+{|Expression_Idle_Neutral}فسألته بصراحة، مندهشا وخائفا بعض الشيء: "وما الذي لديك بحق السماء؟"
+{|Expression_Idle_Neutral}فينهض على الفور ويقول لي:
+{|Expression_Surprise}"خمسون سنتا فقط!" ثم ينطلق مسرعا عبر الباب...
+{Call|Expression_Unhappy}حسنا يا فستقتي، مرت 40 سنة وما زلت أضحك على هذه الحكاية...
+
+key: lion/conversations.lionconversation-pickadestinationvalidation._independenttextbubbleloc -8262401078399185042 v1 Revised
+فستقتي!
+
+key: lion/conversations.lionconversation-pickadestinationvalidation.loctext -3731101650495746448 v1 Revised
+{|Expression_Pensive}كنت أفكر، وأتعلمين ماذا؟
+{Expression_Depressed|Expression_Pensive}((علبة شوكولاتة)) وحدها لا تكفي أبدا لسيدة من هذا المقام...
+{|Expression_Pensive}لكن!
+{|Expression_Pensive}أعرف +=بالضبط=+ ما الذي سيكمل هذه الهدية!
+{Expression_Happy|Expression_Surprise}باقة أزهار جميلة!
+{Expression_Happy}((ورود)) نضرة زاهية!
+
+key: lion/conversations.lionconversation-pickadestinationvalidation-conditionalchainconversations_hasroses_conversation.loctext -5693136587622267744 v1 Revised
+لحظة واحدة!
+لديك بعض ((الورود)) بالفعل؟
+{Expression_Happy}رائع!
+
+key: lion/conversations.lionconversation-pickadestinationvalidation-conditionalchainconversations_noroses_conversation.loctext 3184455639420163216 v1 Revised
+وأعرف تماما أين نقطفها!
+((حديقة أمبرتاون))!!
+لا تقلقي، سأريك المكان حين نصل.
+{|Expression_Headnod}إنها فكرة رائعة، صحيح؟
+{|Expression_Idle_Neutral}-=إنها فكرة رائعة بلا شك...=-
+{|Expression_Idle_Neutral}وأكررها!
+{|Expression_Idle_Neutral}ولا كلمة!
+{|Expression_Headnod}ستفاجأ تماما!
+
+key: lion/conversations.lionconversation-rabbitsno.loctext 5714595412983986121 v1 Obsolete
+هذا النص لم يترجم بعد
+
+key: lion/conversations.lionconversation-rabbitsvalidation._independenttextbubbleloc -3281870901452577994 v1 Obsolete
+يسعدني أن الأمر انتهى.
+
+key: lion/conversations.lionconversation-rabbitsvalidation.loctext -2116699698723831703 v1 Obsolete
+محادثة الأسد - تأكيد الأرانب
+
+key: lion/conversations.lionconversation-rabbitsyes.loctext -546776643428568890 v1 Obsolete
+على مسؤوليتك، والجنازة جنازتك.
+
+key: lion/conversations.lionconversation-recruitintroduction._commenttext -149412963793083552 v1 Revised
+أوه...
+
+key: lion/conversations.lionconversation-recruitintroduction._independenttextbubbleloc 2353676314073657205 v1 Revised
+مرحبا بك!
+
+key: lion/conversations.lionconversation-recruitintroduction.loctext -646728786215823528 v1 Revised
+{|Expression_Surprise}يا إلهي!
+{|Expression_Idle_Neutral}يا لك من قطعة حلوى يا بامبينا!
+{|Expression_Idle_Neutral}سأدعوك... فستقة!
+{|Expression_Idle_Neutral}كحلوى فستق صغيرة لطيفة!
+ماذا؟
+{|Expression_Headnod}تبحثين عن شخص اسمه جيوفاني؟
+{|Expression_Idle_Neutral}ها، لكن هذا يا بامبينا لا يفاجئني على الإطلاق.
+{|Expression_Pensive}أعني، من ذا الذي لا يبحث عني!
+{|Expression_Happy}أنا جيوفاني!
+{|Expression_Happy}ليوني فورميدابيلي!
+{|Expression_Unhappy}يؤسفني أن أخبرك، لكن... أنت صغيرة بعض الشيء علي...
+{|Expression_Idle_Neutral}ماذا؟!؟
+{|Expression_Headnod}أستريد، تقولين؟
+{|Expression_Headnod}إنها معك على قاربك الجميل؟
+لا تقولي المزيد!
+ها أنا قادم!
+
+key: lion/conversations.lionconversation-recruitnotrightnowreminder.loctext -3006425661232734645 v1 Revised
+أنا بانتظار أحدهم.
+لا تزعجيني.
+
+key: lion/conversations.lionconversation-releasevalidation._independenttextbubbleloc -2432519342865495968 v1 Revised
+بامبينا!
+
+key: lion/conversations.lionconversation-releasevalidation.loctext -1962643754068335630 v1 Revised
+اسمعي يا فستقتي...
+{Expression_Depressed|Expression_Surprise}أظن أنني أطلت إقامتي على هذه السفينة أكثر مما ينبغي.
+{|Expression_Happy}أعلم، أعلم، لم أنضم إليكم إلا منذ وقت قصير!
+{|Expression_Happy}لكن...
+{|Expression_Happy}ليس لي رأي في هذا الأمر حقا، كما تعلمين.
+{|Expression_Happy}ليته كان لي!
+{|Expression_Headnod}لا تقلقي، لقد قضيت وقتا ممتعا للغاية.
+{|Expression_Idle_Neutral}لا ندم.
+{Expression_Depressed|Expression_Idle_Neutral}لقد أحببت تلك ((الصالة)) حقا!
+{|Expression_Unhappy}ربما أكثر من اللازم بقليل؟
+{Expression_Depressed|Expression_Unhappy}أظن أنك قد تحتاجين إلى إعادة ملء المخزون...
+{|Expression_Idle_Neutral}حسنا، لننطلق.
+{|Expression_Idle_Neutral}أنت تعرفين الطريق يا بامبينا.
+
+key: lion/conversations.lionconversation-seetheworldintro._independenttextbubbleloc -5668326517845880390 v1 Revised
+مرحبا يا فستقتي!
+
+key: lion/conversations.lionconversation-seetheworldintro.loctext 5475452204134161963 v1 Revised
+أرى أنك اخترت مكانا على الخريطة!
+{Expression_Happy}يا لها من مبادرة رائعة يا بامبينا!
+{Call}أن تري العالم، وتجوبي الأماكن، وتلتقي وجوها جديدة...
+{Expression_Happy}كم هذا مثير!
+لكن قبل أن نذهب إلى مكان مذهل...
+هل يمكنك أن تفعلي شيئا من أجلي؟
+{Call|Expression_Surprise}لنذهب إلى مكان آخر فحسب!
+{|Expression_Pensive}حسنا، سأطلعك على سر صغير.
+{|Expression_Happy}أريد أن أجعل أحدهم سعيدا +=جداااا=+!
+{|Expression_Idle_Neutral}شششش، لا تقوليها بصوت عال!
+{|Expression_Headnod}قلت لك إنه سر!
+{|Expression_Happy}ونعم، حزرت، إنها سيدة مميزة جدا!
+{|Expression_Headnod}أريد أن أريها كم هي مهمة بالنسبة إلي.
+{Expression_Happy}ها! كنت أعلم أنك ستنضمين إلي!
+{Call}حسنا، علينا الذهاب إلى ((شركة بوتوم لاين)) للتسوق.
+سمعت أن المتجر هناك تلقى للتو دفعة جديدة من ((علب الشوكولاتة)) الفاخرة!
+{Call}وهي تعشق الشوكولاتة!
+{Call}النوع الداكن الباهظ الثمن!
+{|Expression_Headnod}إنها الهدية المثالية، ألا تظنين؟
+{|Expression_Headnod}رائع يا بامبينا، لنتوجه إلى هناك إذن!
+
+key: lion/conversations.lionconversation-seetheworldvalidation.loctext 4471934797624169185 v1 Revised
+{Expression_Happy}هاها!
+{Expression_Happy}شكرا جزيلا يا بامبينا!
+والآن، صار لدي بالتأكيد ما يكفي لأعد مفاجأة صغيرة...
+{Expression_Happy}أوووه، ستقفز حبيبتي من الفرح!
+{Expression_Happy}شكرا لك!
+{Expression_Happy}شكرا جزيلا لك!
+{|Expression_Idle_Neutral}أنت فتاكة، تعلمين ذلك، صحيح؟
+{|Expression_Unhappy}-=لا أقصد التورية.=-
+كل ما علي الآن هو انتظار اللحظة المناسبة، ووضع العطر المناسب...
+وفوالا!
+سيكون هذا +=رائعا!=+
+{|Expression_Pensive}أوه!
+{|Expression_Pensive}لكن!
+{|Expression_Pensive}بامبينا!
+{|Expression_Pensive}هذا يذكرني...
+{|Expression_Surprise}لدي هذا الشيء اللامع!
+{|Expression_Surprise}كان علي أن أعطيك إياه قبل الآن، لكنني كنت غارقا في أفكاري!
+{|Expression_Idle_Neutral}وأيضا، كنت قد نسيته نوعا ما.
+{|Expression_Headnod}خذيه!
+أنت تستحقينه بالتأكيد!
+{|Expression_Idle_Neutral}-=ولا أملك أدنى فكرة عما يفعله...=-
+
+key: lion/conversations.lionconversation-sleepingoutside.loctext -27197700796082680 v1 Revised
+اسمعي يا بامبينا... أنا من عشاق السهر، لكنني أستمتع حقا بالنوم في سرير.
+
+key: lion/conversations.lionconversationstarving01.loctext -6668929721035207118 v1 Revised
+قصة طريفة: سمعت للتو صوتا مريعا!
+فقلت لنفسي: أوه، لا! المحرك سينفجر!
+{|Expression_Idle_Neutral}لكن، لا!
+{Expression_Sad|Expression_Unhappy}ذلك الزئير الهائل الرهيب كان +=معدتي=+!!
+{|Expression_Unhappy}هيا يا فستقتي!
+{|Expression_Unhappy}أنا أتضور جوعا!
+
+key: lion/conversations.lionconversationstarving02.loctext 2776389877690987226 v1 Revised
+{|Expression_Idle_Neutral}هل أنت غاضبة مني يا فستقتي؟
+{|Expression_Idle_Neutral}هل فعلت ما أساء إليك؟
+{|Expression_Idle_Neutral}لا؟
+{|Expression_Idle_Neutral}جيد.
+{Expression_Sad|Expression_Unhappy}+=أطعميني إذن!=+
+{Call|Expression_Idle_Neutral}أرجوك، أرجوك يا بامبينا!
+{|Expression_Idle_Neutral}أنا أتضور جوعا!
+
+key: lion/conversations.lionconversationstarvingmaster._commenttext 4888942918633798654 v1 Revised
+ستيلا!
+
+key: lion/conversations.lionconversation-talktolionabouttinyowlintroduction.loctext 6442600424273419092 v1 Revised
+بامبينا!!!
++=أنا مصدوم!=+
+{|Expression_Pensive}ما كنت لأهين أبدا امرأة جميلة مثل بيفرلي.
+مجرد التفكير في ذلك يثير غثياني!
+
+key: lion/conversations.lionconversation-toast.loctext -8681990834022061519 v1 Revised
+وجبة رائعة!!
+
+key: lion/conversations.lionconversation-toastreminder.loctext -5626591676539918663 v1 Revised
+أنا دائما من عشاق أكل طعام الآخرين!
+
+key: lion/conversations.lionconversation-welcomenewspirit01.loctext -8510326612907549745 v1 Obsolete
+واو!
+
+key: lion/conversations.lionconversation-welcomenewspirit02.loctext -5129626951164411052 v1 Obsolete
+رائع!
+
+key: lion/conversations.lionconversation-welcomereminder01.loctext -1371442742672734014 v1 Revised
+لننطلق.
+
+key: lion/conversations.lionconversation-welcomereminder02.loctext 1672532329849984675 v1 Revised
+هذا يستغرق وقتا أطول قليلا مما توقعت.
+
+key: lion/conversations.lion-flirty._commenttext 1363270664375988537 v1 Revised
+مرحبا يا جميلة.
+
+key: lion/conversations.lionfoodaccept.loctext 4032970717529583374 v1 Revised
+ها!
+شكرا لك يا بامبينا!
+كنت جائعا بعض الشيء!
+
+key: lion/conversations.lionfoodrefuse.loctext -2866218152552998130 v1 Obsolete
+<spirit>رفض الطعام
+
+key: lion/conversations.lionfoodsame.loctext 4366866013105783365 v1 Revised
+{|Expression_Idle_Neutral}اسمعي...
+{|Expression_Idle_Neutral}-=كيف أصيغ هذا...=-
+{|Expression_Idle_Neutral}لست صعب الإرضاء.
+{|Expression_Idle_Neutral}هذا صحيح! لست كذلك!
+{|Expression_Idle_Neutral}حسنا، ليس عادة...
+{|Expression_Idle_Neutral}لكنك تعطينني الطعام نفسه مرة، ومرة، ومرة أخرى...
+{|Expression_Idle_Neutral}أليس لديك شيء آخر يا بامبينا؟
+
+key: lion/conversations.lion-givejewels._commenttext -2292835001146618709 v1 Revised
+تعالي إلى هنا!
+
+key: lion/conversations.lion-givejewels.loctext -118108504959425927 v1 Revised
+فستقتي!
+انظري إلى هذه المجوهرات!
+إنها لك يا بامبينا!
+لا، لا، لا، لا، لا...
+لا داعي لأن أشرح من أين.
+شششش.
+خذيها فحسب.
+إنها هدية.
+
+key: lion/conversations.lion-giveradiantspring.loctext 3513140743013298837 v1 Revised
+التقطت لك بعض ((صخور المذنب))!
+كان بعضها عالقا في هيكل القارب منذ المرة الماضية.
+على الرحب والسعة يا فستقتي!
+
+key: lion/conversations.lionhugaccept.loctext 8459662661392094647 v1 Revised
+ألم يكن ذلك مذهلا؟
+
+key: lion/conversations.lionhughappy01.loctext 4153552341097477777 v1 Revised
+تفضلي.
+أرجو أن تشعري بتحسن الآن!
+
+key: lion/conversations.lionhughappy02.loctext -1057198188743967038 v1 Revised
+هذا هو المطلوب.
+أنت تجيدين حقا حل الأمور بعناق.
+
+key: lion/conversations.lionhugrefuse.loctext 4491389671856253664 v1 Revised
+{|Expression_Idle_Neutral}لا!
+{|Expression_Idle_Neutral}أنا بخير أصلا يا فستقتي!
+
+key: lion/conversations.lionhugrefuse01.loctext -3436685920862065484 v1 Revised
+{|Expression_Idle_Neutral}آسف، ليس الآن يا بامبينا.
+{|Expression_Idle_Neutral}في المرة القادمة!
+
+key: lion/conversations.lionhugrefuse02.loctext 5364552672637562513 v1 Revised
+{|Expression_Idle_Neutral}أنا بخير!
+{|Expression_Idle_Neutral}شكرا لك يا فستقتي!
+
+key: lion/conversations.lion-lieonsofa.loctext 5486905648835708658 v1 Revised
+لست على ما يرام اليوم.
+سأسترخي هنا فحسب.
+
+key: lion/conversations.lionmedecineaccept.loctext -3052380397927507919 v1 Obsolete
+<spirit>قبول الدواء
+
+key: lion/conversations.lionmedecinebad.loctext 2256985822665263671 v1 Obsolete
+<spirit>دواء سيئ
+
+key: lion/conversations.lionmedecinerefuse.loctext 1817223583320841281 v1 Obsolete
+<spirit>رفض الدواء
+
+key: lion/conversations.lionwelcome.loctext 8541741500416975488 v1 Obsolete
+<spirit>أهلا بك
+
+key: lion/conversations.lionwelcomeend.loctext 1940115759857665290 v1 Obsolete
+<spirit>نهاية الترحيب
+

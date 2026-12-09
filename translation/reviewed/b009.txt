@@ -1,0 +1,684 @@
+## FILE deer/conversations.txt  — speaker: Gwen (deer spirit)
+
+@@ deer/conversations.deerconversation-invitedeerintroduction.loctext
+ستانلي سيقدم مسرحية.
+سأكون هناك.
+
+@@ deer/conversations.deerconversation-islandnarrative_al_default.loctext
+هممم...
+شهيق. زفير.
+
+@@ deer/conversations.deerconversation-islandnarrative_al_main._commenttext
+أهلا يا ستيلا.
+
+@@ deer/conversations.deerconversation-islandnarrative_al_main.loctext
+أنا آخذ استراحة فحسب.
+أصفي ذهني قليلا.
+همم.
+{|Expression_Headnod}هذا المكان رائع، ألا تظنين ذلك؟
+نسيم عليل، وهدوء، وسكينة تامة.
+أتعلمين، شكرا لأنك بجانبي.
+هذا يعني لي الكثير دائما.
+
+@@ deer/conversations.deerconversation-jellyfisheventskipconversation._independenttextbubbleloc
+ممتاز.
+
+@@ deer/conversations.deerconversation-jellyfisheventskipconversation.loctext
+أنجزت الأمر بسرعة.
+
+@@ deer/conversations.deerconversation-jellyfisheventvalidation._independenttextbubbleloc
+رائع!
+
+@@ deer/conversations.deerconversation-jellyfisheventvalidation.loctext
+حسنا.
+لقد أبهرتني حقا.
+{|Expression_Happy}كنت مذهلة هناك.
+{|Expression_Happy}تتقلبين وتغوصين كأنك شهاب.
+{|Expression_Happy}ودون أدنى خوف أو تردد، فوق ذلك كله.
+{|Expression_Happy}من الواضح أنك لم تفقدي لمستك يا ستيلا.
+بل وجمعت ما يكفي من ((هلام لامع)) لبناء ((مطبخ)) يليق بنا
+هيا، انطلقي.
+{|Expression_Idle_Neutral}سأنتظر بصبر.
+{|Expression_Unhappy}بينما تهضم معدتي نفسها ببطء.
+
+@@ deer/conversations.deerconversation-jellyfishvalidation._independenttextbubbleloc
+غير مأسوف عليها!
+
+@@ deer/conversations.deerconversation-jellyfishvalidation.loctext
+{|Expression_Empathy}أكره حين تظهر قناديل البحر بهذه الطريقة.
+{|Expression_Empathy}دون دعوة.
+أشعر بتحسن كبير الآن.
+{|Expression_Headnod}أحسنت.
+
+@@ deer/conversations.deerconversation-loominreminder._commenttext
+ستيلا!
+
+@@ deer/conversations.deerconversation-loominreminder.loctext
+{|Expression_Idle_Neutral}عليك أن تتمرني على النول أكثر قليلا.
+
+@@ deer/conversations.deerconversation-loominvalidation._independenttextbubbleloc
+انظري إلى هذا!
+
+@@ deer/conversations.deerconversation-loominvalidation.loctext
+{|Expression_Happy}أنت موهوبة بالفطرة!
+{|Expression_Happy}ولست مستغربة على الإطلاق.
+لقد بلغت مستوى المحترفين، ولم يعد لدي ما أعلمك إياه في هذا الشأن.
+ومع ذلك، إن لم تمانعي، فسأجربه بنفسي.
+سيساعدني ذلك حتما على الاسترخاء قليلا.
+
+@@ deer/conversations.deerconversation-loommaterialsreminder.loctext
+{|Expression_Idle_Neutral}تنقصك بعض المواد لتتمكني فعلا من بناء ذلك النول.
+{|Expression_Idle_Neutral}سمعت سمر تتحدث عن تنين.
+{|Expression_Idle_Neutral}أيكون هذا هو المقصود؟
+
+@@ deer/conversations.deerconversation-loommaterialsvalidation._independenttextbubbleloc
+أترين هذا؟
+
+@@ deer/conversations.deerconversation-loommaterialsvalidation.loctext
+{|Expression_Idle_Neutral}أنت جاهزة لشراء مخطط ((النول)).
+{|Expression_Idle_Neutral}توجهي فقط إلى ((حوض ألبرت لبناء السفن)).
+
+@@ deer/conversations.deerconversation-mansionhug._independenttextbubbleloc
+هذا أفضل بكثير!
+
+@@ deer/conversations.deerconversation-mansionhug.loctext
+شكرا جزيلا لك.
+
+@@ deer/conversations.deerconversation-morespiritsreminder._commenttext
+من هنا...
+
+@@ deer/conversations.deerconversation-morespiritsreminder.loctext
+سعيدة لأنك جئت للتحدث معي.
+كما قلت سابقا، نحتاج إلى مزيد من الناس على هذا القارب.
+ركاب جدد.
+لا بد أن هناك بعض الناس في الجوار.
+{|Expression_Idle_Neutral}تائهين كما كنت.
+{|Expression_Idle_Neutral}حسنا، ربما ليس تماما مثلي.
+{|Expression_Idle_Neutral}فأنا أدرك أمورا قد تفوت معظم الناس.
+{|Expression_Idle_Neutral}ولعل هذا سبب ارتياب أبي الدائم مني، وسبب تضييق أمي علي بسببه.
+
+@@ deer/conversations.deerconversation-morespiritsvalidation._commenttext
+حسنا، حسنا...
+
+@@ deer/conversations.deerconversation-morespiritsvalidation._independenttextbubbleloc
+ستيلا.
+
+@@ deer/conversations.deerconversation-morespiritsvalidation.loctext
+أحسنت صنعا!
+صار لدينا الآن قارب حقيقي.
+وعليك من الآن أن تعتني بهؤلاء الركاب الجدد.
+هم من سيختبرون صبرك بعد اليوم، لا أنا.
+لكن قبل كل ذلك، لدي ما أطلبه منك.
+{|Expression_Idle_Neutral}ربما لاحظت ذلك الآن، لكن النوم في ((بيت الضيافة)) ليس الخيار الأمثل لأي منا.
+{|Expression_Idle_Neutral}لا سيما أن المكان بدأ يزدحم.
+{|Expression_Idle_Neutral}اسمعي، لست أتذمر كما تعلمين.
+لقد كنت رائعة حتى الآن، وسيكون من قلة الذوق الفادحة أن ألومك على أي شيء.
+{|Expression_Pensive}لكنني أظن أن الوقت قد حان لأحظى بمكان خاص بي.
+{|Expression_Blueprint}بيت صغير لطيف، متواضع لكنه أنيق، يبعث على الدفء والألفة.
+{|Expression_Blueprint}مكان أقرأ فيه وأسترخي، بعيدا عن صخب سطح القارب.
+{|Expression_Blueprint}والغريب أنني أتخيله بلمسة من طراز جبال الألب.
+أرأيت؟ حتى أنا يغمرني الحنين أحيانا.
+مرة أخرى، لن ألح عليك في هذا، لكن سيسعدني كثيرا أن تبنيه لي.
+
+@@ deer/conversations.deerconversation-narrativemoment_one_2introduction._commenttext
+حسنا، كما ترين...
+
+@@ deer/conversations.deerconversation-narrativemoment_one_2introduction.loctext
+{|Expression_Idle_Neutral}لا تسأليني كيف، لكنني التقيت ألبرت بالفعل.
+{|Expression_Idle_Neutral}إنه قرش جشع بلا أدنى شك.
+{|Expression_Idle_Neutral}لكن شغفه بكل ما يتعلق بالبحر سيكون مفيدا.
+{|Expression_Idle_Neutral}مثل تطويرات القارب التي يبيعها بأسعار باهظة إلى حد فاضح.
+{|Expression_Idle_Neutral}بفضلها، ستتمكنين من عبور الحواجز المناخية المشؤومة في هذا العالم.
+{|Expression_Idle_Neutral}تبدو مرة أخرى كتحديات أسطورية تقليدية.
+{|Expression_Idle_Neutral}مبتذلة بعض الشيء إن سألتني.
+
+@@ deer/conversations.deerconversation-narrativemoment_three_2introduction._commenttext
+ستيلا
+
+@@ deer/conversations.deerconversation-narrativemoment_three_2introduction.loctext
+{|Expression_Idle_Neutral}أتعلمين، حين قبلت تلك الترقية في شركة غلوبال، كنت أظن بصدق أنني سأنجح.
+{|Expression_Idle_Neutral}وكدت أنجح فعلا.
+{|Expression_Idle_Neutral}لولا مرضي، لكنت أحدثت فرقا.
+{|Expression_Idle_Neutral}حين انتقلت إلى شمال الولاية، اضطررت إلى نقل البيانو وآلة الخياطة معي.
+{|Expression_Idle_Neutral}فبقيت هناك بعدها، تجنبا للمتاعب.
+{|Expression_Idle_Neutral}أينما ذهبت، كنت أصادف آل ماكميلان.
+{|Expression_Idle_Neutral}كان تشاد يلح علي دائما لأخرج معه ومع أصدقائه.
+{|Expression_Idle_Neutral}لكنني لم أثق بهم يوما.
+{|Expression_Idle_Neutral}إنهم حثالة
+{|Expression_Unhappy}...
+{|Expression_Unhappy}حسنا، أنا لا أستخدم هذه الكلمة باستخفاف.
+
+@@ deer/conversations.deerconversation-narrativemoment_threeintroduction._commenttext
+للمرة الأخيرة...
+
+@@ deer/conversations.deerconversation-narrativemoment_threeintroduction.loctext
+{|Expression_Idle_Neutral}اسمعي، علي أن أخبرك عن دوغ.
+{|Expression_Surprise}لقد اتصل بي في الليلة التي مات فيها أبي.
+{|Expression_Idle_Neutral}كانت أمي لا تزال على متن الطائرة، ولم يكن بوسعه التحدث إلى أحد غيري.
+{|Expression_Idle_Neutral}كان مهذبا، فصيح العبارة جدا.
+{|Expression_Idle_Neutral}تحدثنا ساعة أو نحوها، ولم يبك إلا مرتين.
+{|Expression_Idle_Neutral}لم يلفت ذلك انتباهي حينها، لكنه كان في حانة.
+{|Expression_Idle_Neutral}وهذا غريب بالنسبة إلى محاسب.
+{|Expression_Idle_Neutral}أخبرني أن آخر كلمات أبي كانت أنه يحبني.
+{|Expression_Idle_Neutral}…
+{|Expression_Idle_Neutral}لم نتحدث بعدها أبدا.
+
+@@ deer/conversations.deerconversation-narrativemoment_two_2introduction._commenttext
+ستيلا...
+
+@@ deer/conversations.deerconversation-narrativemoment_two_2introduction.loctext
+{|Expression_Idle_Neutral}كنت أفكر في أبي مؤخرا.
+{|Expression_Idle_Neutral}حين رحل مع دوغ، لم أشعر بشيء.
+{|Expression_Idle_Neutral}لا حزن.
+{|Expression_Idle_Neutral}لا كره.
+{|Expression_Idle_Neutral}لا ارتياح.
+{|Expression_Idle_Neutral}لا شيء.
+{|Expression_Idle_Neutral}لم يكن الأمر يعني لي شيئا حقا.
+{|Expression_Idle_Neutral}لكنه كان يعني لك الكثير؛ قضيت 3 أيام تبكين في غرفة العمة بيتونيا.
+{|Expression_Idle_Neutral}اشتريت لك "الأخوات الثلاث"، وأعطيتك تلك الكنزة الفضفاضة اللعينة التي حكتها قبل ذلك بشهر.
+{|Expression_Idle_Neutral}فزعت أمي، لكنك شعرت بتحسن.
+{|Expression_Idle_Neutral}طالما تساءلت لماذا كنت حزينة إلى ذلك الحد.
+{|Expression_Idle_Neutral}وأفضل ما توصلت إليه هو أنك كنت حزينة نيابة عني.
+{|Expression_Idle_Neutral}تشعرين بما عجزت أنا عن الشعور به.
+
+@@ deer/conversations.deerconversation-narrativemoment_twointroduction._commenttext
+ستيلا!
+
+@@ deer/conversations.deerconversation-narrativemoment_twointroduction.loctext
+أتعلمين، يسعدني كثيرا أنك هنا معي.
+{|Expression_Pensive}لكنني لست متفاجئة البتة.
+{|Expression_Pensive}فالأمر منطقي تماما.
+{|Expression_Empathy}أنت هنا، تعتنين بي في ساعاتي الأخيرة.
+{|Expression_Empathy}...
+{|Expression_Idle_Neutral}لطالما اهتممت بالآخرين أكثر مما ينبغي بكثير.
+{|Expression_Idle_Neutral}ودائما ما حميت من رأيتهم ضعفاء.
+{|Expression_Idle_Neutral}حتى المتحذلقين المتعالين أمثالي.
+{|Expression_Headnod}أتذكرين يوم صرخ أبي في وجه القط؟
+كنا قد خرجنا للتو من المدرسة الابتدائية.
+{|Expression_Headnod}كنت ترتدين ذلك الحذاء الرياضي الأزرق ذا الشرائط اللامعة.
+{|Expression_Idle_Neutral}وإذا بك تصرخين في وجه أبي كأنك في مهمة مصيرية.
+{|Expression_Idle_Neutral}…
+{|Expression_Idle_Neutral}احمر وجه أبي وحطم مزهرية ديلانو البنفسجية.
+كان مشهدا خرافيا.
+
+@@ deer/conversations.deerconversation-narrativemoment-oneintroduction._commenttext
+ستيلا!
+
+@@ deer/conversations.deerconversation-narrativemoment-oneintroduction._independenttextbubbleloc
+ستيلا!
+
+@@ deer/conversations.deerconversation-narrativemoment-oneintroduction.loctext
+{|Expression_Idle_Neutral}على حد فهمي، هذه السفينة تعمل بطاقة نورك الأبدي.
+{|Expression_Pensive}هكذا تجوب المحيط وتكشف الأرواح الشاردة.
+{|Expression_Pensive}وهذا يفسر أيضا عجزي عن فعل أي شيء بمفردي.
+{|Expression_Pensive}عليك أن تعترفي، الأمر مثير للاهتمام حقا.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}اسمعي، أعلم أنك تشعرين بأن كل هذا يفوق طاقتك.
+{|Expression_Idle_Neutral}خارون، والباب الأبدي، وناقلو الأرواح، وهذا المكان، وهذا القارب، ووجودي هنا...
+{|Expression_Idle_Neutral}الأمر ليس هينا.
+{|Expression_Pensive}لا بد أنك تتساءلين عما يجري.
+{|Expression_Idle_Neutral}وإن أردت الصراحة، فأنا أيضا لا أعرف حقا.
+لكنني هنا من أجلك.
+{|Expression_Headnod}سأبذل قصارى جهدي لمساعدتك ولمحاولة فهم كل هذا.
+{|Expression_Pensive}كما قلت سابقا، أردت الرحيل وحدي، لكنني لسبب ما لم أستطع.
+{|Expression_Idle_Neutral}والآن بعد أن رأيتك، أظنني أعرف السبب.
+سأترك لك بعض المساحة الآن، فلا تترددي في استكشاف هذه السفينة.
+بل يمكنك أن تجربي صنارة الصيد تلك.
+العالم بين يديك.
+
+@@ deer/conversations.deerconversation-nightstopboattutorialintroduction._independenttextbubbleloc
+ستيلا!
+
+@@ deer/conversations.deerconversation-nightstopboattutorialintroduction.loctext
+{|Expression_Pensive}آه.
+{|Expression_Pensive}صحيح.
+{|Expression_Pensive}نسيت أن أخبرك بهذا.
+{|Expression_Idle_Neutral}كما ترين، هذا القارب يتوقف ليلا.
+{|Expression_Unhappy}أعتقد أنه أثر جانبي لكون نورك الأبدي، حسنا، مجرد نور.
+{|Expression_Unhappy}أو لسبب تقني آخر.
+{|Expression_Pensive}ومع ذلك، سيتيح هذا للجميع أن يناموا دون إزعاج.
+أما أنت، فيمكنك في هذه الأثناء أن تفعلي ما تشائين، أن تنهي أعمالا معلقة أو تسترخي على السطح تحت النجوم.
+أقترح أن تنامي أنت أيضا، في تلك الغرفة الصغيرة الدافئة فوق مقصورتك.
+ستستيقظين منتعشة ومستعدة للانطلاق، وستعاود هذه السفينة الإبحار في الصباح.
+{|Expression_Idle_Neutral}أوه، وبالحديث عن ذلك.
+{|Expression_Idle_Neutral}أنت تعرفينني، لم يكن الاستيقاظ في الموعد من نقاط قوتي يوما.
+{|Expression_Idle_Neutral}يمكنك قرع ذلك الجرس الكبير هناك لإيقاظ الجميع.
+{|Expression_Idle_Neutral}تذكري!
+{|Expression_Idle_Neutral}لا تفعلي ذلك إلا في الوقت المناسب.
+{|Expression_Idle_Neutral}الصباح الباكر سيفي بالغرض.
+{|Expression_Headnod}بالمناسبة، حان وقت قيلولتي.
+{|Expression_Headnod}أراك غدا يا ستيلا.
+{|Expression_Headnod}تصبحين على خير.
+
+@@ deer/conversations.deerconversation-plantinfieldintroduction._independenttextbubbleloc
+يبدو رائعا.
+
+@@ deer/conversations.deerconversation-plantinfieldintroduction.loctext
+{|Expression_Happy}يمكنك الآن زراعة البذور فيه.
+جربي ذلك!
+
+@@ deer/conversations.deerconversation-plantinfieldskipconversation._independenttextbubbleloc
+يبدو رائعا.
+
+@@ deer/conversations.deerconversation-plantinfieldskipconversation.loctext
+سبقتني بأشواط يا ستيلا.
+
+@@ deer/conversations.deerconversation-plantinfieldskipvalidation._independenttextbubbleloc
+رائع.
+
+@@ deer/conversations.deerconversation-plantinfieldskipvalidation.loctext
+{|Expression_Idle_Neutral}وهذا يذكرني...
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}أعتقد أن الوقت قد حان لتجدي أناسا جددا.
+{|Expression_Idle_Neutral}لا يعني هذا أنني لا أحب فكرة أن نجوب المحيطات وحدنا، نحن الاثنتين.
+{|Expression_Idle_Neutral}لكنك ناقلة الأرواح.
+{|Expression_Idle_Neutral}وناقلو الأرواح يجدون الأرواح.
+{|Expression_Idle_Neutral}ونعم، يساعدونها على تحقيق أمنياتها الأخيرة، مهما كانت عادية...
+{|Expression_Idle_Neutral}سمعت عن مكان ليس بعيدا من هنا، قد يكون فيه من يحتاج إلى مساعدتك.
+{|Expression_Headnod}وأراهن أنه سيعجبك، إن كان هو من أظن.
+{|Expression_Idle_Neutral}هيا.
+{|Expression_Idle_Neutral}لنبحر.
+
+@@ deer/conversations.deerconversation-plantinfieldvalidation._independenttextbubbleloc
+رائع.
+
+@@ deer/conversations.deerconversation-plantinfieldvalidation.loctext
+{|Expression_Happy}لك يد خضراء في الزراعة، خضراء كقبعتك تماما.
+{|Expression_Headnod}سيصبح هذا القارب قريبا مزرعة عائمة دافئة.
+{|Expression_Idle_Neutral}لا تنسي أنك ستضطرين على الأرجح إلى سقي النباتات بين حين وآخر.
+{|Expression_Pensive}لكن لا تعتمدي على كلامي في ذلك.
+{|Expression_Idle_Neutral}فمعرفتي بالبستنة محدودة كتعاطف أبي.
+{|Expression_Idle_Neutral}عليك أن تجدي معلمين أفضل مني.
+
+@@ deer/conversations.deerconversation-purchasedeerhousevalidation._independenttextbubbleloc
+أحببته.
+
+@@ deer/conversations.deerconversation-purchasedeerhousevalidation.loctext
+{|Expression_Happy}هذا الكوخ مذهل.
+{|Expression_Happy}لا شيء يضاهي أن يكون لك مكانك الخاص.
+ألا يذكرك بشقتي القديمة في شارع ويفرلي؟
+ربما المكان الوحيد الذي نعمت فيه ببعض السكينة والهدوء.
+شكرا لك يا صديقة العمر.
+
+@@ deer/conversations.deerconversation-raccoonlookintro._independenttextbubbleloc
+جيد.
+
+@@ deer/conversations.deerconversation-raccoonlookintro.loctext
+{|Expression_Idle_Neutral}ها هو ثيودور.
+{|Expression_Idle_Neutral}هيا، ألقي نظرة على ما يبيعه.
+
+@@ deer/conversations.deerconversation-raccoonlookreminder._commenttext
+اذهبي.
+
+@@ deer/conversations.deerconversation-raccoonlookreminder.loctext
+{|Expression_Idle_Neutral}ألقي نظرة سريعة فقط على ما يبيعه ذلك المتجر.
+
+@@ deer/conversations.deerconversation-raccoonshopintro._independenttextbubbleloc
+ما هذا؟
+
+@@ deer/conversations.deerconversation-raccoonshopintro.loctext
+{|Expression_Unhappy}هذه الأسعار جنونية.
+{|Expression_Idle_Neutral}لن أدعه يفلت بفعلته.
+هل أنت مستعدة لرؤيتي أسحق هذا التاجر سحقا؟
+
+@@ deer/conversations.deerconversation-raccoonshopreminder.loctext
+إذن، هل أنت مستعدة الآن؟
+
+@@ deer/conversations.deerconversation-showloomreminder._commenttext
+مهلا!
+
+@@ deer/conversations.deerconversation-showloomreminder.loctext
+لنجرب هذا ((النول)) الرائع.
+
+@@ deer/conversations.deerconversation-showloomvalidation._independenttextbubbleloc
+أحسنت!
+
+@@ deer/conversations.deerconversation-showloomvalidation.loctext
+أرأيت؟ ليس الأمر بتلك الصعوبة.
+الآلة تقوم بكل العمل؛ ما عليك إلا أن تنسابي معها.
+وهذا ما يجعله مريحا للأعصاب إلى هذا الحد.
+الإيقاع، والأصوات، والملمس.
+متعة خالصة.
+ربما أجربه بنفسي حين لا تحتاجين إليه.
+لكن لا تقلقي بشأن المواد، سأتدبر أمري.
+
+@@ deer/conversations.deerconversation-shrineintro._independenttextbubbleloc
+أوه...
+
+@@ deer/conversations.deerconversation-shrineintro.loctext
+{|Expression_Surprise}تأملي هذا المزار جيدا يا ستيلا.
+{|Expression_Surprise}إنه مذهل ببساطة.
+{|Expression_Surprise}بعض الأشياء في هذا العالم وجدت لتتناغم مع ناقلة الأرواح والنور الأبدي.
+{|Expression_Pensive}سمعت أن لهذا النصب القدرة على تعزيز قدرات النور الأبدي.
+
+@@ deer/conversations.deerconversation-shrineintro-conditionalchainconversations_conversation.loctext
+{|Expression_Pensive}ينبغي ملء الفتحتين اللتين عليه.
+{|Expression_Pensive}أنا شبه متأكدة أنه يمكنك استخدام الأوبولات لتفعيله.
+{|Expression_Pensive}لكن للحصول على ((أوبولات))، عليك أن تستقبلي مزيدا من الأرواح على سفينتك.
+{|Expression_Pensive}أنا واثقة أنك ستجدين قريبا مزيدا من الأرواح التائهة مثلي...
+
+@@ deer/conversations.deerconversation-shrinereminder.loctext
+يبدو ذلك المزار مثيرا للاهتمام.
+
+@@ deer/conversations.deerconversation-startboatreminder._commenttext
+ستيلا.
+
+@@ deer/conversations.deerconversation-startboatreminder.loctext
+يمكننا الانتظار هنا.
+أو يمكننا الذهاب إلى ((حوض ألبرت لبناء السفن)).
+لست في عجلة من أمري.
+
+@@ deer/conversations.deerconversationstarving01.loctext
+لا أستطيع التفكير في شيء سوى الطعام الآن.
+
+@@ deer/conversations.deerconversationstarving02.loctext
+لم أستطع تفسير الأمر في البداية.
+ثم أدركت فجأة: أنا أتضور جوعا.
+
+@@ deer/conversations.deerconversationstarving03.loctext
+ليس هناك حريق حقا.
+لكنني لن أمانع طبقا ساخنا شهيا يدفئني.
+
+@@ deer/conversations.deerconversationstarvingmaster._commenttext
+بسرعة!
+
+@@ deer/conversations.deerconversation-talktodenizendeerintroduction._commenttext
+هنا بالضبط!
+
+@@ deer/conversations.deerconversation-talktodenizendeerintroduction.loctext
+[start]{|Expression_Idle_Neutral}ستيلا!
+{|Expression_Pensive}إنها أنت حقا.
+{|Expression_Idle_Neutral}قفي باستقامة ودعيني ألقي عليك نظرة.
+{|Expression_Idle_Neutral}...
+تبدين بحال جيدة!
+{|Expression_Idle_Neutral}ودافوديل هنا أيضا كما أرى.
+{|Expression_Idle_Neutral}سنحتاج إذن إلى العثور على أسطوانة لإزالة الوبر.
+{|Expression_Pensive}...
+{|Expression_Pensive}آه، ربما ليس الأمر واضحا كما ظننت.
+{|Expression_Pensive}إنها أنا.
+{|Expression_Surprise}غوين.
+{|Expression_Happy}من حسن الحظ أنك وجدتني.
+{|Expression_Idle_Neutral}لكن إن كنت هنا فهذا يعني...
+{|Expression_Idle_Neutral}أوه.
+{|Expression_Surprise}أنت بالذات ناقلة الأرواح الجديدة.
+{|Expression_Surprise}أنت بالذات من ستحل محل خارون.
+{|Expression_Idle_Neutral}كنت أحاول التخلص منه، فانتهى بي المطاف هنا بالصدفة.
+{|Expression_Idle_Neutral}أنا عالقة على هذه الجزيرة المقرفة منذ أسبوع تقريبا، أقتات على السردين والسجائر.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}من المضحك أنني كنت من يخرجك من المتاعب في الماضي.
+{|Expression_Idle_Neutral}أرى أن لديك نورا أبديا الآن.
+{|Expression_Idle_Neutral}بالطبع.
+{|Expression_Pensive}أترين ذلك القارب هناك؟
+
+@@ deer/conversations.deerconversation-talktodenizendeerreminder._commenttext
+اسمعي!
+
+@@ deer/conversations.deerconversation-talktodenizendeerreminder._independenttextbubbleloc
+اسمعي!
+
+@@ deer/conversations.deerconversation-talktodenizendeerreminder.loctext
+كما كنت أقول...
+
+@@ deer/conversations.deerconversation-talktodenizendeervalidation._independenttextbubbleloc
+هذا هو.
+
+@@ deer/conversations.deerconversation-talktodenizendeervalidation.loctext
+{|Expression_Pensive}من الواضح أنه متهالك بعض الشيء، لكن لنستول عليه.
+{|Expression_Pensive}أراهن أنه سيعمل، فأنت ناقلة الأرواح.
+حسنا، لنلتق على سطحه هناك.
+سأشرح لك كل شيء.
+
+@@ deer/conversations.deerconversation-terraceconfessionintro._independenttextbubbleloc
+ستيلا.
+
+@@ deer/conversations.deerconversation-terraceconfessionintro.loctext
+{|Expression_Surprise}ستيلا!
+{Expression_Gloom|Expression_Empathy}أنا...
+{Expression_Gloom|Expression_Empathy}أنا آسفة.
+{Expression_Gloom|Expression_Empathy}...
+{Expression_Gloom|Expression_Empathy}آسفة لأنني فكرت في فعل هذا أصلا.
+{Expression_Gloom|Expression_Empathy}ثم إن إنهاء المرء أيامه في بيت عائلته أمر مبتذل للغاية...
+{Expression_Gloom|Expression_Empathy}...
+{Expression_Gloom|Expression_Empathy}لا أستطيع أن أفسر ما فعلته أيضا.
+{Expression_Gloom|Expression_Empathy}أردت فقط أن أنهي الأمر، كما تعلمين.
+{Expression_Gloom|Expression_Empathy}أن أقرر بنفسي كيف أرحل.
+{Expression_Gloom|Expression_Empathy}وألا أترك نفسي تؤخذ عنوة...
+{Expression_Gloom|Expression_Empathy}كنت ضعيفة، أنا آسفة.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}يا للمفارقة.
+{|Expression_Idle_Neutral}تبا، أشعر بأنانية شديدة الآن.
+{|Expression_Idle_Neutral}أحيانا أتمنى لو كنت مثلك.
+{|Expression_Surprise}لكن نادرا.
+{Expression_Laugh|Expression_Unhappy}...
+{|Expression_Idle_Neutral}آه، تبا.
+{|Expression_Surprise}عانقيني الآن.
+
+@@ deer/conversations.deerconversation-toastreminder.loctext
+لا أطيق صبرا حتى آكل.
+
+@@ deer/conversations.deerconversation-upgradetheboat_introduction._independenttextbubbleloc
+ستيلا!
+
+@@ deer/conversations.deerconversation-upgradetheboat_introduction.loctext
+أنا فخورة بك، أتعلمين.
+لقد أتقنت الأمر.
+هذه السفينة تسير حتما في الاتجاه الصحيح.
+{|Expression_Unhappy}ونعم، بالمعنى الحرفي أيضا.
+{|Expression_Idle_Neutral}العيب أن المكان صار ضيقا الآن.
+ألم يخبرك ألبرت أن بإمكانك توسيع هذا القارب؟
+{|Expression_Headnod}يمكنك بالتأكيد أن تتفقدي الأمر في ((حوض ألبرت لبناء السفن)).
+{|Expression_Idle_Neutral}لن يكون رخيصا هذه المرة على الأرجح.
+{|Expression_Idle_Neutral}فاستعدي لدفع الكثير من ((اللمعات)).
+
+@@ deer/conversations.deerconversation-upgradetheboat_reminder._commenttext
+لا تنسي...
+
+@@ deer/conversations.deerconversation-upgradetheboat_reminder.loctext
+لتوسيع قاربك، لا تنسي زيارة ألبرت في ((حوض ألبرت لبناء السفن)).
+
+@@ deer/conversations.deerconversation-upgradeyoureverlightintroduction._independenttextbubbleloc
+انظري إلى هذا!
+
+@@ deer/conversations.deerconversation-upgradeyoureverlightintroduction.loctext
+{|Expression_Idle_Neutral}لديك ((أوبولان)) اثنان.
+{|Expression_Headnod}أتذكرين ذلك المزار في ((هامينغبرغ))؟
+{|Expression_Headnod}لو كنت مكانك لحاولت وضعهما هناك.
+إن حالفنا الحظ، فقد يحدث شيء مذهل.
+{|Expression_Idle_Neutral}وإن لم يحدث، فستكونين قد أضعت وقتك.
+عليك أن تذهبي لتري.
+
+@@ deer/conversations.deerconversation-usetheblueprintstationintroduction._independenttextbubbleloc
+أخيرا!
+
+@@ deer/conversations.deerconversation-usetheblueprintstationintroduction.loctext
+جيد.
+{|Expression_Headnod}ألبرت أعطاك إياه مجانا؟
+{|Expression_Idle_Neutral}وقال إنه "أعارك" السفينة؟
+{|Expression_Unhappy}هذا ينذر بالسوء.
+{|Expression_Unhappy}يصعب معرفة ما يدور في رأسه، لكن الأمر لا يبعث على الاطمئنان.
+{|Expression_Idle_Neutral}على أي حال، لنركز على المهمة التي بين أيدينا الآن.
+{|Expression_Headnod}تنظيف هذا السطح.
+{|Expression_Pensive}يمكنك الذهاب إلى ((طاولة المخططات)) الجديدة فوق مقصورتك واختيار خيار ((النقل)).
+{|Expression_Idle_Neutral}ومن خلاله، يمكنك إزالة أي مبنى واسترجاع موارده.
+هيا، سأنتظر هنا في الأسفل.
+
+@@ deer/conversations.deerconversation-usingblueprintstationreminder._commenttext
+إنها هناك في الأعلى.
+
+@@ deer/conversations.deerconversation-usingblueprintstationreminder.loctext
+طاولة المخططات الخاصة بك هناك في الأعلى.
+
+@@ deer/conversations.deerconversation-visitparentshouseintroduction._independenttextbubbleloc
+ستيلا!
+
+@@ deer/conversations.deerconversation-visitparentshouseintroduction.loctext
+ستيلا، يجب أن أخبرك بشيء.
+{|Expression_Pensive}ثمة أمر عثرت عليه مصادفة منذ مدة، ولم يبد لي مهما حتى الآن.
+{|Expression_Pensive}استعدي.
+{|Expression_Pensive}أتذكرين قصر والدي المطل على البحيرة؟
+{|Expression_Surprise}مهما بدا هذا غريبا، فهو ليس بعيدا من هنا.
+{|Expression_Surprise}...
+{|Expression_Surprise}نعم، أعرف.
+{|Expression_Idle_Neutral}هذا يجعلني أتساءل عن هذا العالم أنا أيضا.
+{|Expression_Idle_Neutral}علي أن أعترف، كنت أحاول تجنبه عمدا.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}على أي حال، صار من الصعب تجاهله.
+{|Expression_Idle_Neutral}وبما أنني قضيت معك هنا وقتا طويلا، أظنني مستعدة لمواجهة هذا التحدي.
+{|Expression_Idle_Neutral}لن أجد هناك على الأرجح سوى الندم والأحزان، لكن الأمر يستحق المحاولة.
+{|Expression_Idle_Neutral}أضفت الموقع إلى خريطتك.
+سأكون جاهزة متى كنت جاهزة.
+
+@@ deer/conversations.deerconversation-visitparentshousereminder.loctext
+{|Expression_Idle_Neutral}أتساءل حقا كيف يبدو البيت الآن.
+{|Expression_Idle_Neutral}لا بد أن الأعشاب قد اجتاحت الحديقة تماما.
+
+@@ deer/conversations.deerconversation-waituntitgwenisneutralintroduction._independenttextbubbleloc
+ستيلا.
+
+@@ deer/conversations.deerconversation-waituntitgwenisneutralintroduction.loctext
+{|Expression_Idle_Neutral}اسمعي يا ستيلا، أنا...
+{|Expression_Idle_Neutral}آسفة، أظنني أحتاج فقط إلى بعض المساحة.
+{|Expression_Empathy}بعض الوقت وحدي لا أكثر.
+{|Expression_Empathy}كنت أعلم أن العودة إلى الفيلا فكرة سيئة.
+{|Expression_Idle_Neutral}آسفة، لا علاقة لك بهذا.
+{|Expression_Idle_Neutral}لم تكوني إلا رائعة منذ أن وجدتني على تلك الجزيرة.
+{|Expression_Idle_Neutral}أحتاج فقط إلى أن أبقى وحدي لبعض الوقت.
+
+@@ deer/conversations.deerconversation-waituntitgwenisneutralreminder.loctext
+{|Expression_Idle_Neutral}آسفة يا ستيلا.
+{|Expression_Empathy}أنا...
+{|Expression_Empathy}أحتاج فقط إلى بعض الوقت.
+{|Expression_Idle_Neutral}لا تقلقي، سأتحسن قريبا.
+
+@@ deer/conversations.deerconversation-welcome.loctext
+{|Expression_Surprise}حسنا، ها نحن أولاء.
+{|Expression_Surprise}أرجو ألا يتضرر معطفي الفرو كثيرا.
+
+@@ deer/conversations.deerconversation-welcomedeerreminder01.loctext
+حان وقت العودة إلى سفينتك.
+
+@@ deer/conversations.deerconversation-welcomedeerreminder02.loctext
+حان وقت العودة إلى سفينتك.
+
+@@ deer/conversations.deerconversation-welcomeend.loctext
+{|Expression_Happy}رائع.
+{|Expression_Happy}لست ممن يقفزون فرحا، لكن هذا شعور جميل!
+{|Expression_Happy}أفضل بكثير مما توقعت
+{|Expression_Idle_Neutral}إذن.
+{|Expression_Pensive}كما أرى الأمر، هذا القارب صار لك الآن.
+{|Expression_Pensive}ألا تظنين ذلك؟
+{|Expression_Headnod}جيد.
+{|Expression_Headnod}وبما أنك ناقلة الأرواح، فاستقبال الأرواح الشاردة هو عملك الجديد.
+{|Expression_Idle_Neutral}وما إن تصعد على متنه حتى تتخذ هيئاتها الحقيقية.
+{|Expression_Idle_Neutral}حسنا، هذه نظريتي على أي حال.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}لماذا تنظرين إلي هكذا؟
+{|Expression_Idle_Neutral}تعالي إلى هنا وامنحيني ((عناقا)).
+
+@@ deer/conversations.deerconversation-welcomeendcontinue._independenttextbubbleloc
+هذا أفضل بكثير!
+
+@@ deer/conversations.deerconversation-welcomeendcontinue.loctext
+هذا أفضل بكثير.
+
+@@ deer/conversations.deerconversation-welcomeendcontinueskip._independenttextbubbleloc
+أهلا.
+
+@@ deer/conversations.deerconversation-welcomenewspirit01.loctext
+مثير للاهتمام.
+
+@@ deer/conversations.deerconversation-welcomenewspirit02.loctext
+هممم...
+
+@@ deer/conversations.deerfoodsamefood.loctext
+أرجوك... لا يمكنني أكل الشيء نفسه مرتين.
+لا أكره نفسي إلى هذا الحد.
+
+@@ deer/conversations.deerfoodsamefood_fallback01.loctext
+أحب أن أجرب قائمة الطعام كلها.
+لا أن أكرر الأطباق نفسها.
+هكذا تعرف جودة المطعم.
+
+@@ deer/conversations.deerfoodsamefood_fallback02.loctext
+قليل من التنويع، أرجوك!
+
+@@ deer/conversations.deerhug.loctext
+شكرا لك. كنت بحاجة إلى ذلك.
+
+@@ deer/conversations.deerhughappy.loctext
+أشعر بتحسن كبير.
+
+@@ deer/conversations.deerhughappy1.loctext
+شكرا لك.
+
+@@ deer/conversations.deerhugrefuse.loctext
+{|Expression_Idle_Neutral}آسفة، أنا بخير الآن.
+
+@@ deer/conversations.deerhugrefuse1.loctext
+{|Expression_Idle_Neutral}شكرا، لكن لا داعي لذلك.
+
+@@ deer/conversations.deerhugrefuse2.loctext
+{|Expression_Idle_Neutral}أنا بخير، شكرا لك.
+
+@@ deer/conversations.deerrefusedefault.loctext
+شكرا، لكن لا.
+
+@@ deer/conversations.deerrefusedefault1.loctext
+حسنا، كلا.
+
+@@ deer/conversations.deerrefusedefault2.loctext
+أنا في غنى عن هذا.
+
+@@ deer/conversations.deershowfloorconversation-cerealfieldskipconversation._independenttextbubbleloc
+حسنا، حسنا..
+
+@@ deer/conversations.deershowfloorconversation-cerealfieldskipconversation.loctext
+يبدو أنك لم تحتاجي إلى مساعدتي في النهاية!
+
+@@ deer/conversations.fibershopper.loctext
+أبحث عن بعض الألياف.
+
+@@ deer/conversations.foodaccept.loctext
+{Eat}شكرا. أحببته.
+
+@@ deer/conversations.foodaccept1.loctext
+{Eat}واو. هذا مثالي ببساطة.
+
+@@ deer/conversations.foodaccepthappy.loctext
+{Eat}لذيذ. لذيذ حقا. قد ألتهمه في لقمة واحدة.
+
+@@ deer/conversations.foodaccepthappy1.loctext
+{Eat}هذا لذيذ جدا. يذكرني بذلك المطعم الصغير في شارع كلارك.
+
+@@ deer/conversations.fooddislikes.loctext
+لو أردت طعام المقاصف، لعدت إلى المدرسة الثانوية.
+
+@@ deer/conversations.fooddislikes1.loctext
+ستيلا. هذا فظيع.
+
+@@ deer/conversations.fooddislikes2.loctext
+حسنا. طعمه مقرف.
+
+@@ deer/conversations.foodrefuse.loctext
+لا، شكرا لك يا ستيلا. لست جائعة الآن.
+
+@@ deer/conversations.foodrefuse_inedible.loctext
+لا يمكن أن يكون هذا طعاما.
+
+@@ deer/conversations.foodrefuse1.loctext
+كلا. لست جائعة بعد.
+
+@@ deer/conversations.giveallfabrics._commenttext
+لدي هدية لك يا ستيلا!
+
+@@ deer/conversations.giveallfabrics.loctext
+نسجت لك بعض الأقمشة.
+
+@@ deer/conversations.giveallthreads._commenttext
+خيوط؟
+
+@@ deer/conversations.threadshopper.loctext
+أبحث عن بعض الخيوط لأشتريها.
+
+@@ deer/conversations.verysadconversation.loctext
+{Expression_Gloom|Expression_Empathy}أنا حزينة جدا.

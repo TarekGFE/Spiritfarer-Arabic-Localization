@@ -1,0 +1,1238 @@
+## FILE quests/mushroom.txt
+
+@@ quests/mushroom.buildshelf._descriptionloc
+((ابني)) ((القبو)).
+
+@@ quests/mushroom.cookpaper._descriptionloc
+((اطبخي)) ((نشارة الخشب)) مع ((الغراء)) معا
+
+@@ quests/mushroom.crusherexperiment._descriptionloc
+استخدمي ((الكسارة)) للتجربة.
+
+@@ quests/mushroom.drawing._flavortextloc
+ستانلي يريد بعض الورق. يبدو أن علي أن أتذكر حصة الأشغال اليدوية في المدرسة الابتدائية. هذا الصغير ينضح بالطاقة.
+
+@@ quests/mushroom.drawing._namekeyloc
+مصمم معماري صغير
+
+@@ quests/mushroom.egg._descriptionloc
+((أعطي)) ستانلي ((فاكينهاج)).
+
+@@ quests/mushroom.egg._flavortextloc
+ستانلي يقول إنها مستديرة وبيضاء وتناسب الخبز المحمص. ما عساها تكون؟
+
+@@ quests/mushroom.fabricplease._descriptionloc
+((أعطي)) ستانلي بعض ((قماش الكتان)).
+
+@@ quests/mushroom.fabricplease._flavortextloc
+ستانلي يريد شيئا ناعما لبيت ضيافتنا المتحول.
+
+@@ quests/mushroom.fabricplease._namekeyloc
+غرفة الولد الكبير
+
+@@ quests/mushroom.givepaper._descriptionloc
+((أعطي)) ستانلي ((ورق صنع يدويا)).
+
+@@ quests/mushroom.gotoportal._descriptionloc
+اصحبي ستانلي إلى ((الباب الأبدي)).
+
+@@ quests/mushroom.gotoportal._flavortextloc
+يبدو ستانلي مجروحا، وصوته كذلك، من ردود الفعل على مسرحيته. الرفض ليس ممتعا أبدا.
+
+@@ quests/mushroom.gotoportal._namekeyloc
+العطلة الأخيرة
+
+@@ quests/mushroom.invitepassengerstoplay._descriptionloc
+ادعي أصدقاءك المفضلين إلى مسرحية ستانلي.
+
+@@ quests/mushroom.kidsplay._flavortextloc
+ستانلي يريد تقديم مسرحية. سيكون يوما طويلا.
+
+@@ quests/mushroom.kidsplay._namekeyloc
+مسرحية من فصل واحد
+
+@@ quests/mushroom.lastvoyageplay._descriptionloc
+شاهدي مسرحية ستانلي
+
+@@ quests/mushroom.loomexperiment._descriptionloc
+استخدمي ((النول)) إلى أقصى حد.
+
+@@ quests/mushroom.mushroom._talktodescription
+تحدثي إلى ستانلي.
+
+@@ quests/mushroom.needglue._descriptionloc
+ابحثي عن شيء لزج.
+
+@@ quests/mushroom.needsawdust._descriptionloc
+ابحثي عن شيء خشن ومثير للحكة.
+
+@@ quests/mushroom.playreaction._flavortextloc
+ستانلي يريد أن يعرف إن كانت مسرحيته قد أعجبت الناس. لنر...
+
+@@ quests/mushroom.playreaction._namekeyloc
+وصلت التقييمات!
+
+@@ quests/mushroom.shelf._flavortextloc
+ستانلي يريد تجربة التخمير. لندعه يتعفن في ((القبو)).
+
+@@ quests/mushroom.shelf._namekeyloc
+إنه حي!
+
+@@ quests/mushroom.smelterexperiment._descriptionloc
+استخدمي ((المسبك)) للتسلية.
+
+@@ quests/mushroom.smelterexperiment_glue._descriptionloc
+((اصهري)) ((حذاء قديما)).
+
+@@ quests/mushroom.smelterexperiment_glue._flavortextloc
+يريدني أن ((أصهر)) ((حذاء قديما)). يا للهدر! الأفضل أن أبدأ الصيد أو أن أشتري واحدا من فرانسيس.
+
+@@ quests/mushroom.spiritprogressquest_1_1_1_1_1_1_1_1._descriptionloc
+اسألي بيفرلي عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_1_1_1_1_2_1._descriptionloc
+اسألي سمر عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_1_1_1_2_1_1._descriptionloc
+اسألي بروس وميكي عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_1_1_1_3_1._descriptionloc
+اسألي جاكي عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_1_1_2_1_1_1._descriptionloc
+اسألي تشو عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_1_1_2_2_1._descriptionloc
+اسألي جيوفاني عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_1_2_1_1_1._descriptionloc
+اسألي أتول عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_1_2_2_1_1._descriptionloc
+اسألي باك عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_1_2_3_1._descriptionloc
+اسألي إيلينا عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_2_1_1_1_1._descriptionloc
+اسألي غوستاف عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_2_1_2_1_1._descriptionloc
+اسألي داريا عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_2_1_3_1._descriptionloc
+اسألي أليس عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_3_1_1_1_1._descriptionloc
+اسألي غوين عن مسرحية ستانلي.
+
+@@ quests/mushroom.spiritprogressquest_1_3_1_2_1._descriptionloc
+اسألي أستريد عن مسرحية ستانلي.
+
+@@ quests/mushroom.stanexperiments._flavortextloc
+لدى ستانلي أفكار مثيرة لوضع أشياء داخل محطاتي التي تعبت في الحصول عليها. هذا الصغير وظيفة بدوام جزئي!
+
+@@ quests/mushroom.stanexperiments._namekeyloc
+تجارب الدكتور سبلاش الغريبة
+
+@@ quests/mushroom.talkaftercooking._descriptionloc
+تحدثي إلى ستانلي.
+
+@@ quests/mushroom.tchotchkeplease._descriptionloc
+((أعطي)) ستانلي ((تحفة صغيرة)) قديمة.
+
+@@ quests/mushroom.tchotchkeplease._flavortextloc
+ستانلي يريد شيئا قديما. هل سيتزوج هناك في الداخل؟
+
+@@ quests/mushroom.tchotchkeplease._namekeyloc
+غرفة الولد الكبير
+
+@@ quests/mushroom.useshelf._descriptionloc
+((خمري)) شيئا في ((القبو)).
+
+@@ quests/mushroom.vistc1._descriptionloc
+توجهي إلى ((أوكسبري)).
+
+@@ quests/mushroom.what._flavortextloc
+عم يتحدث؟ وما هو ((الفاكينهاج))؟
+
+@@ quests/mushroom.what._namekeyloc
+كلمة غامضة
+
+@@ quests/mushroom.wonder._descriptionloc
+((أعطي)) ستانلي ((فاكينهاج)).
+
+@@ quests/mushroom.wonder._flavortextloc
+عم يتحدث؟ ما هو الفاكينهاج؟ طعام إفطار؟
+
+## FILE quests/onionmonkey.txt
+
+@@ quests/onionmonkey.compositequest._descriptionloc
+فرانسيس يريدك أن تجدي بعض الكنوز.
+
+@@ quests/onionmonkey.compositequest._flavortextloc
+خريطة! كنز مفقود! هذه مغامرة قراصنة حقيقية.
+
+@@ quests/onionmonkey.compositequest._namekeyloc
+الغنيمة المفقودة
+
+@@ quests/onionmonkey.documentsopenedquest._descriptionloc
+انظري داخل الزجاجة.
+
+@@ quests/onionmonkey.knowledgequest._descriptionloc
+اعثري على موقع الغنيمة المفقودة.
+
+@@ quests/onionmonkey.monkeyquest._descriptionloc
+أنجزي أول مشوار لك.
+
+@@ quests/onionmonkey.monkeyquest._flavortextloc
+هذا الشخص الغريب يريدني أن أجمع موارد مقابل موارد أخرى! لا أفهم ذلك.
+
+@@ quests/onionmonkey.monkeyquest._namekeyloc
+الجميع يحب المشاوير
+
+@@ quests/onionmonkey.onionmonkey._talktodescription
+تحدثي إلى فرانسيس.
+
+@@ quests/onionmonkey.rumors.description
+استكشفي الموقع الذي حدده فرانسيس.
+
+@@ quests/onionmonkey.rumors.name
+تم الإعلان عن موسم الصيف
+
+## FILE quests/owl.txt
+
+@@ quests/owl.builddesk._descriptionloc
+((حسني)) معرض غوستاف بإضافة ((مكتب حداثي عتيق)).
+
+@@ quests/owl.buildforge._descriptionloc
+((ابني)) ((حدادة)).
+
+@@ quests/owl.buildforge._flavortextloc
+اقترح غوستاف إضافة ((حدادة)) إلى القارب، ملمحا إلى أننا قد نحتاج إليها لاحقا.
+
+@@ quests/owl.buildforge._namekeyloc
+الحداد البارع
+
+@@ quests/owl.buildloom._descriptionloc
+((ابني)) ((نولا)).
+
+@@ quests/owl.buildmailbox._descriptionloc
+((طوري)) القارب بإضافة ((صندوق بريد)).
+
+@@ quests/owl.buildoffice._descriptionloc
+((ابني)) ((معرض غوستاف)).
+
+@@ quests/owl.buildoffice._flavortextloc
+ما هي المنطقة متعددة الأغراض؟ ولماذا يحتاج غوستاف إلى واحدة؟ يبدو هذا عملا كبيرا لشخص واحد! آمل حقا أن تبعث المرح في أجواء القارب.
+
+@@ quests/owl.buildoffice._namekeyloc
+بيت باو
+
+@@ quests/owl.buildowlsbuilding.description
+((ابني)) ((الصالة)).
+
+@@ quests/owl.buildsawmill._descriptionloc
+((ابني)) ((منشرة)).
+
+@@ quests/owl.buildsmelter._descriptionloc
+((ابني)) ((مسبكا)).
+
+@@ quests/owl.clock._descriptionloc
+((حسني)) معرض غوستاف بإضافة ((ساعة التقشف المفرط)).
+
+@@ quests/owl.compositequest._flavortextloc
+بعد أن انتهى معرضه، يقول غوستاف إنه مستعد للرحيل، وطلب مني أن أصحبه إلى ((الباب الأبدي)).
+
+@@ quests/owl.compositequest._namekeyloc
+عازف الكمان العجوز
+
+@@ quests/owl.deskquest._flavortextloc
+يحتاج غوستاف إلى مكتب في مكتبه. سمع عن نجار ماهر يعيش في ((أوكسبري))، لكنه لم يستطع التواصل معه. ربما تستطيع شريكته، التي تعمل في مقهى هناك، أن تساعدنا؟
+
+@@ quests/owl.deskquest._namekeyloc
+البحث عن إريش ديسكمان
+
+@@ quests/owl.equiptheboat._flavortextloc
+كلفني غوستاف بتهيئة الأساس لمعرضه الذي يخطط له. ولهذه الغاية، يحتاج مني أن أجهز القارب بمجموعة متنوعة من المحطات.
+
+@@ quests/owl.equiptheboat._namekeyloc
+جاهزون للانطلاق
+
+@@ quests/owl.feedaveragefood._descriptionloc
+اجلبي ((طاجنا)) إلى النجار.
+
+@@ quests/owl.feedbadfood._descriptionloc
+اجلبي ((سمكا مشويا)) إلى النجار.
+
+@@ quests/owl.feedgoodfood._descriptionloc
+اجلبي ((مشاوي البر والبحر)) إلى النجار.
+
+@@ quests/owl.fireplace._descriptionloc
+((حسني)) معرض غوستاف بإضافة ((مدفأة نوردية كلاسيكية جديدة)).
+
+@@ quests/owl.flagquest._descriptionloc
+((طوري)) القارب بإضافة ((تمثال مقدمة)).
+
+@@ quests/owl.flagquest._flavortextloc
+عندما انضم غوستاف إلى الطاقم، علق على "كآبة" مقدمة القارب. وسيسره تمثال مقدمة كثيرا.
+
+@@ quests/owl.flagquest._namekeyloc
+منحوت من الذهب الخالص
+
+@@ quests/owl.flagquest_1._descriptionloc
+سافري إلى ((الباب الأبدي)).
+
+@@ quests/owl.fullyfurnishhouse._flavortextloc
+بعد أن أصبح معرض غوستاف يعمل بالكامل، صار غوستاف مستعدا لبدء ملئه بالقطع. ومع أنه قادر على فعل كل شيء بنفسه، طلب مني أن أبقى متأهبة لأي من القطع الكبيرة التي قد يلزم صنعها في المكان.
+
+@@ quests/owl.fullyfurnishhouse._namekeyloc
+مكتمل التجهيز
+
+@@ quests/owl.gotocollectorsisland._descriptionloc
+سافري إلى ((متحف سوزان)) عند الإحداثيات <nobr>((-150، 150))</nobr>.
+
+@@ quests/owl.hoursaboardquest_2._descriptionloc
+انتظري حتى يعطيك غوستاف المزيد من التصاميم للمعرض.
+
+@@ quests/owl.hoursaboardquest_3._descriptionloc
+انتظري حتى يعطيك غوستاف المزيد من التصاميم للمعرض.
+
+@@ quests/owl.maininventoryquest._descriptionloc
+احصلي على ((المطبوعة الخشبية)) المفقودة من الجامعة للتحف.
+
+@@ quests/owl.owl._talktodescription
+تحدثي إلى غوستاف.
+
+@@ quests/owl.paywoodworker._descriptionloc
+ادفعي للنجار أجره البالغ 450,000 ((لمعة)).
+
+@@ quests/owl.recruitowl._flavortextloc
+شخص ما في ((فوروغاوا)) طلب مساعدتي بحماس لإكمال مجموعة من المطبوعات الخشبية التقليدية. لم أتعرف عليه، لكن يبدو أنه يعرفني جيدا.
+
+@@ quests/owl.recruitowl._namekeyloc
+خمس لوحات لجبل فوروغاوا
+
+@@ quests/owl.spiritprogressquest._descriptionloc
+اصحبي غوستاف إلى ((الباب الأبدي)).
+
+@@ quests/owl.talktogirlfriend._descriptionloc
+اعثري على شريكة النجار في مقهى في ((أوكسبري)).
+
+@@ quests/owl.talktogirlfriendagain._descriptionloc
+لا تخبري شريكة النجار في ((أوكسبري)).
+
+@@ quests/owl.talktoowldenizen2._descriptionloc
+أبلغي جامع الأعمال الفنية بما حدث.
+
+@@ quests/owl.talktoowldenizen3._descriptionloc
+((أعطي)) ((المطبوعة الخشبية)) إلى جامع الأعمال الفنية في ((فوروغاوا)).
+
+@@ quests/owl.talktoshopkeeper._descriptionloc
+اسألي صاحب المتجر عن المطبوعة المفقودة.
+
+@@ quests/owl.talktowoodworker._descriptionloc
+اعثري على النجار الذي يتسكع في ((حديقة أمبرتاون)).
+
+@@ quests/owl.talktowoodworkeragain._descriptionloc
+أخبري النجار أن شريكته ستقبل عودته.
+
+@@ quests/owl.useforge._descriptionloc
+استخدمي ((الحدادة)).
+
+## FILE quests/questtest.txt
+
+@@ quests/questtest.buildingquest.name
+مهمة بناء
+
+@@ quests/questtest.flagquest.name
+مهمة العلم
+
+## FILE quests/seal.txt
+
+@@ quests/seal.gameeventquest._descriptionloc
+جربي ((الخط السريع)) لأليكس.
+
+@@ quests/seal.gameeventquest._flavortextloc
+سائق الحافلة هذا يريدني حقا أن أستكشف العالم معه.
+
+@@ quests/seal.gameeventquest._namekeyloc
+سائق الحافلة
+
+## FILE quests/shark.txt
+
+@@ quests/shark.building101.flavortext
+إن استمر الحال هكذا، فسأصبح مهندسة معمارية في وقت قصير.
+
+@@ quests/shark.building101.name
+البناء 101
+
+@@ quests/shark.buildmailbox._flavortextloc
+ينبغي أن تكون هناك رسائل في انتظاري في صندوق بريدي الجديد.
+
+@@ quests/shark.buildmailbox._namekeyloc
+وصلك بريد!
+
+@@ quests/shark.buildnewtemphouse._descriptionloc
+((ابني)) ((بيت ضيافة)) جديدا.
+
+@@ quests/shark.buildnewtemphouse._flavortextloc
+ألبرت محق! ينبغي أن يكون لدي ((بيت ضيافة)) لركابي الجدد الذين ليس لهم بيت بعد.
+
+@@ quests/shark.buildnewtemphouse._namekeyloc
+بدايات جديدة
+
+@@ quests/shark.maininventoryquest._descriptionloc
+تفقدي صندوق بريدك الذي بنيته حديثا.
+
+@@ quests/shark.readsharkletter._descriptionloc
+اقرئي أول رسالة لك.
+
+@@ quests/shark.shark._talktodescription
+تحدثي إلى ألبرت.
+
+@@ quests/shark.upgradeblueprintstation._descriptionloc
+((طوري)) محطة المخططات.
+
+@@ quests/shark.upgradenow.name
+إكس إل
+
+## FILE quests/snake.txt
+
+@@ quests/snake.basequest._descriptionloc
+تحدثي مع سمر على الرصيف.
+
+@@ quests/snake.buildfield.description
+((ابني)) ((حقلا)).
+
+@@ quests/snake.buildgarden.description
+((ابني)) ((حديقة)).
+
+@@ quests/snake.buildgarden.flavortext
+سألتني سمر إن كان بإمكاني إضافة حديقة إلى القارب. تريد استخدامها صفا دراسيا لتعلمني البستنة.
+
+@@ quests/snake.buildgarden.name
+درس الطبيعة
+
+@@ quests/snake.buildheater.description
+((حسني)) ((ملاذ سمر)) بنظام التدفئة والتكييف.
+
+@@ quests/snake.buildheatercompositequest._flavortextloc
+غفت سمر منذ عدة أيام، ولا تبدو عليها أي علامة على أنها ستستيقظ قريبا. علي أن أجد طريقة لإعادتها إلينا.
+
+@@ quests/snake.buildheatercompositequest._namekeyloc
+سبات بارد بلا أحلام
+
+@@ quests/snake.buildhousecomposite._flavortextloc
+كلفتني سمر ببناء بيت لها. ينبغي أن أسأل حولي عن شخص يستطيع تصميمه.
+
+@@ quests/snake.buildhousecomposite._namekeyloc
+الاستقرار عند خط الطاقة
+
+@@ quests/snake.buildsummershouse.description
+((ابني)) ((ملاذ سمر)).
+
+@@ quests/snake.completegreendragon._descriptionloc
+قابلي ((تنين الألمنيوم)).
+
+@@ quests/snake.dragoncompositequest._flavortextloc
+رأت سمر رؤيا لأفعى عظيمة في وسط البحر. جعلها ذلك قلقة جدا. ينبغي أن أزور المكان الذي حددته على خريطتي في أقرب وقت ممكن.
+
+@@ quests/snake.dragoncompositequest._namekeyloc
+معرفة قديمة
+
+@@ quests/snake.giftcrystals.flavortext
+طلبت مني سمر أن أجمع تشكيلة من الأحجار الكريمة والبلورات تستعين بها لاستعادة صحتها. ليست انتقائية، وتحتاج فقط إلى ثلاثة أنواع مختلفة.
+
+@@ quests/snake.giftcrystals.name
+الخزانة المتشظية
+
+@@ quests/snake.giftcrystals_amethyst.description
+((جمشت))
+
+@@ quests/snake.giftcrystals_amethyst_done._descriptionloc
+<s>((جمشت))</s>
+
+@@ quests/snake.giftcrystals_diamond.description
+((ألماس))
+
+@@ quests/snake.giftcrystals_diamond_done._descriptionloc
+<s>((ألماس))</s>
+
+@@ quests/snake.giftcrystals_hematite.description
+((هيماتيت))
+
+@@ quests/snake.giftcrystals_hematite_done._descriptionloc
+<s>((هيماتيت))</s>
+
+@@ quests/snake.giftcrystals_master._descriptionloc
+((أعطي)) سمر ثلاثة أحجار كريمة.
+
+@@ quests/snake.giftcrystals_opal.description
+((عقيق أبيض))
+
+@@ quests/snake.giftcrystals_opal_done._descriptionloc
+<s>((عقيق أبيض))</s>
+
+@@ quests/snake.giftcrystals_quartz.description
+((سترين))
+
+@@ quests/snake.giftcrystals_quartz_done._descriptionloc
+<s>((سترين))</s>
+
+@@ quests/snake.growgardenproduce.description
+اعزفي موسيقى لأي نبتة تنبت في ((الحديقة)).
+
+@@ quests/snake.growgardenproduce.flavortext
+اكتشفت سمر لحنا يسرع نمو النباتات إلى حد كبير. ينبغي أن أجرب عزفه في حديقة.
+
+@@ quests/snake.growgardenproduce.name
+الكراث الراقص
+
+@@ quests/snake.hoursaboardquest_3._descriptionloc
+انتظري حتى تلملم سمر أفكارها.
+
+@@ quests/snake.learntomeditate.description
+اذهبي إلى ((جبل تورواياما)).
+
+@@ quests/snake.learntomeditatecompositequest._flavortextloc
+لدى سمر درس خاص تريد أن تعلمني إياه. تريدني أن ألتقي بها على الجرف في ((جبل تورواياما)).
+
+@@ quests/snake.learntomeditatecompositequest._namekeyloc
+الوحدة والكمال
+
+@@ quests/snake.meditatewithsummer._descriptionloc
+اجلسي بجانب الصخرة الكبيرة قرب سمر.
+
+@@ quests/snake.snake._talktodescription
+تحدثي إلى سمر.
+
+@@ quests/snake.spiritprogressquest._descriptionloc
+اصحبي سمر إلى ((الباب الأبدي)).
+
+@@ quests/snake.startgreendragon._descriptionloc
+قابلي ((تنين الألمنيوم)).
+
+@@ quests/snake.summerisasleep_1._descriptionloc
+اكتشفي ما الذي أصاب سمر. قد يستطيع ((ألبرت صانع السفن)) المساعدة.
+
+@@ quests/snake.talkonpier._descriptionloc
+تحدثي إلى سمر على الرصيف.
+
+@@ quests/snake.talkonthecliffside._descriptionloc
+تحدثي مع سمر على حافة الجرف.
+
+@@ quests/snake.talktosummer._descriptionloc
+((تحدثي)) إلى سمر حين تستيقظ.
+
+@@ quests/snake.visitdragon._descriptionloc
+زوري المكان الذي حددته سمر على الخريطة.
+
+@@ quests/snake.visitgreendragon._flavortextloc
+رأت سمر رؤيا جديدة لتنين آخر أكثر تهديدا. ينبغي أن أزوره في أقرب وقت ممكن.
+
+@@ quests/snake.visitgreendragon._namekeyloc
+الحلقة المتفشية
+
+## FILE quests/snakeshowfloor.txt
+
+@@ quests/snakeshowfloor.bringbacktreasure.description
+((أعطي)) سمر قلادتها
+
+@@ quests/snakeshowfloor.canaltreasure._descriptionloc
+اعثري على إرث عائلة سمر المفقود.
+
+@@ quests/snakeshowfloor.composite.buildhouse.description
+سمر تريدك أن تبني لها بيتا جديدا
+
+@@ quests/snakeshowfloor.composite.buildhouse.flavortext
+لا تشعر سمر بأنها على ما يرام. ينبغي أن أتوجه إلى ((حوض بناء السفن)) وأبني لها بيتا جديدا جميلا.
+
+@@ quests/snakeshowfloor.composite.buildhouse.name
+البيت حيث القلب
+
+@@ quests/snakeshowfloor.composite.lostheirloom.description
+أعيدي إرث سمر المفقود
+
+@@ quests/snakeshowfloor.composite.lostheirloom.flavortext
+فقدت سمر إرثا عائليا في ((هامينغبرغ)) منذ زمن بعيد. ينبغي أن أساعدها على استعادته.
+
+@@ quests/snakeshowfloor.composite.lostheirloom.name
+قلادة الأمل
+
+@@ quests/snakeshowfloor.explorecanalvillage.description
+تفقدي معالم ((هامينغبرغ)): النافورة، والمتاجر، والناس!
+
+@@ quests/snakeshowfloor.explorecanalvillage.flavortext
+قدمت لي سمر توصيات مثيرة للاهتمام عن ((هامينغبرغ)). أنا واثقة أنني أستطيع السؤال إن تهت!
+
+@@ quests/snakeshowfloor.explorecanalvillage.name
+أستطيع الارتفاع ضعف هذا!
+
+@@ quests/snakeshowfloor.gobacktoboatcanal.description
+تحدثي إلى سمر على متن قاربك
+
+@@ quests/snakeshowfloor.gobacktoboatshipyard.description
+قابلي سمر مجددا على قاربك
+
+@@ quests/snakeshowfloor.gotocanalvillage.description
+توجهي إلى ((هامينغبرغ))
+
+@@ quests/snakeshowfloor.intro.name
+مهمة العلم
+
+@@ quests/snakeshowfloor.mistguardian.description
+شغلي قاربك من مقصورة ستيلا
+
+@@ quests/snakeshowfloor.mistguardiancall.description
+بلغي وجهتك الأخيرة
+
+@@ quests/snakeshowfloor.queststatusquest.name
+مهمة حالة المهام
+
+@@ quests/snakeshowfloor.snakeshowfloorconversation-canaltreasureskipconversation._independenttextbubbleloc
+رائع!
+
+@@ quests/snakeshowfloor.snakeshowfloorconversation-canaltreasureskipconversation.loctext
+لقد وجدت قلادتي بالفعل.
+
+@@ quests/snakeshowfloor.startboat.description
+شغلي قاربك من مقصورة ستيلا
+
+@@ quests/snakeshowfloor.summershouse.description
+ابني بيت سمر
+
+@@ quests/snakeshowfloor.themistguardian.description
+شيء ما هناك ينتظر...
+
+@@ quests/snakeshowfloor.themistguardian.flavortext
+قوة غامضة في قلادة سمر تدعونا إلى وسط البحر. لنذهب ونستعيدها.
+
+@@ quests/snakeshowfloor.themistguardian.name
+حارس الضباب
+
+@@ quests/snakeshowfloor.visitshipyard.description
+اذهبي لزيارة ألبرت في ((حوض بناء السفن))
+
+## FILE quests/stella.txt
+
+@@ quests/stella.stellareleased._descriptionloc
+اصحبي ستيلا ودافوديل إلى ((الباب الأبدي)).
+
+@@ quests/stella.stellareleased._flavortextloc
+حان وقتي. لم أعد وحدي. ليلي وأمي معي، تمسكان بيدي، في مكان ما هناك.
+
+@@ quests/stella.stellareleased._namekeyloc
+رحلة ستيلا الأخيرة
+
+## FILE quests/testquestline.txt
+
+@@ quests/testquestline.composite.description
+مهمة مركبة ثانية
+
+@@ quests/testquestline.composite.name
+مهمة مركبة
+
+@@ quests/testquestline.compositequest.description
+مهمة مركبة
+
+@@ quests/testquestline.compositequest.name
+مهمة مركبة
+
+@@ quests/testquestline.daysaboardquest.description
+ابقي 1 يوم على متن القارب
+
+@@ quests/testquestline.daysaboardquest.name
+مهمة الأيام على المتن
+
+@@ quests/testquestline.daysaboardquest_1.description
+ابقي 1 يوم على متن القارب
+
+@@ quests/testquestline.daysaboardquest_1.name
+مهمة الأيام على المتن
+
+@@ quests/testquestline.flagquest_1.description
+يتم هذا تلقائيا
+
+@@ quests/testquestline.flagquest_1.name
+مهمة العلم
+
+@@ quests/testquestline.intro.description
+هذه هي المقدمة
+
+@@ quests/testquestline.intro.name
+مهمة كسب العملة
+
+@@ quests/testquestline.queststatusquest.description
+أنجزي مهمة المقدمة
+
+@@ quests/testquestline.queststatusquest.name
+مهمة حالة المهام
+
+@@ quests/testquestline.traveldistancequest.description
+سافري 1 وحدة
+
+@@ quests/testquestline.traveldistancequest.name
+مهمة مسافة السفر
+
+## FILE quests/tinyowl.txt
+
+@@ quests/tinyowl.archive._flavortextloc
+((غرفة الأرشيف ب-2522))؟ لأي غرض؟ أظن أن بيفرلي تريد دعما مرئيا لتحكي لي قصة.
+
+@@ quests/tinyowl.archive._namekeyloc
+البداية والنهاية
+
+@@ quests/tinyowl.buildarchiveroom._descriptionloc
+((ابني)) ((غرفة الأرشيف ب-2522)).
+
+@@ quests/tinyowl.buildhyenahouse._descriptionloc
+((ابني)) ((بيت بيفرلي الريفي)).
+
+@@ quests/tinyowl.buyarchiveroomblueprint._descriptionloc
+((اشتري)) مخطط ((غرفة الأرشيف ب-2522)) في ((حارة إدجبورو)).
+
+@@ quests/tinyowl.cookfavouritefood._descriptionloc
+((اطبخي)) ((لاكسا)) لبيفرلي.
+
+@@ quests/tinyowl.cookfavouritefood._flavortextloc
+تريد بيفرلي طعامها ((المفضل)). قالت شيئا عن "((وهج النار)) و... ذلك المسحوق اللذيذ المصنوع من الحبوب." ما عساه يكون؟
+
+@@ quests/tinyowl.cookfood._flavortextloc
+أذكر أن بيفرلي تحب الطعام الحار، لكن هذا خرج عن السيطرة. لا أظن أن معدتي تتحمله.
+
+@@ quests/tinyowl.cookfood._namekeyloc
+الطبخ بالنار
+
+@@ quests/tinyowl.findacetatethree._descriptionloc
+اعثري على ((أسطوانة)) في ((نوردفايلر)).
+
+@@ quests/tinyowl.findacetatetwo._descriptionloc
+اعثري على ((أسطوانة)) في ((الحي المركزي القديم)).
+
+@@ quests/tinyowl.findhyenablueprint._descriptionloc
+اعثري على شخص يرتدي الأسود في ((هامينغبرغ)).
+
+@@ quests/tinyowl.firefliesevent._descriptionloc
+اعثري على ((بذور وهج النار)) طازجة داخل سرب من اليراعات.
+
+@@ quests/tinyowl.givefavouritefood._descriptionloc
+((أطعمي)) بيفرلي ((لاكسا)).
+
+@@ quests/tinyowl.gotob1._descriptionloc
+توجهي إلى ((هامينغبرغ)).
+
+@@ quests/tinyowl.gotoc1._descriptionloc
+توجهي إلى ((أوكسبري)).
+
+@@ quests/tinyowl.gotoc3._descriptionloc
+توجهي إلى ((حارة إدجبورو)).
+
+@@ quests/tinyowl.gotoc3._flavortextloc
+قالت بيفرلي شيئا عن الحصول على كتيب الخصومات الكبرى في ((حديقة أمبرتاون)) لشراء ((غرفة الأرشيف ب-2522))! ربما ينبغي أن أتحقق من الأمر.
+
+@@ quests/tinyowl.itemcraftingquest._descriptionloc
+((ازرعي)) ((بذرة وهج النار)) في ((الحديقة)).
+
+@@ quests/tinyowl.moremorestories._flavortextloc
+لدى بيفرلي قصة مثيرة أخرى لي. لنكتشف ما الذي تخطط له.
+
+@@ quests/tinyowl.moremorestories._namekeyloc
+الابن سر أبيه
+
+@@ quests/tinyowl.morestories._flavortextloc
+تريد بيفرلي أن تشاركني المزيد. حياتها مليئة بالقصص المثيرة.
+
+@@ quests/tinyowl.morestories._namekeyloc
+رحلة عائلية
+
+@@ quests/tinyowl.multispiritprogressquest._descriptionloc
+تحدثي إلى بقية الركاب على متن القارب
+
+@@ quests/tinyowl.multispiritprogressquest._flavortextloc
+تعتقد بيفرلي أن جميع الركاب يتحدثون عنها من وراء ظهرها، ويقولون أشياء بغيضة. لنصل إلى حقيقة الأمر.
+
+@@ quests/tinyowl.multispiritprogressquest._namekeyloc
+نشر الغسيل
+
+@@ quests/tinyowl.openedprojector._descriptionloc
+جربي جهاز العرض في ((غرفة الأرشيف ب-2522)).
+
+@@ quests/tinyowl.releasetinyowl._descriptionloc
+اصحبي بيفرلي إلى ((الباب الأبدي)).
+
+@@ quests/tinyowl.releasetinyowl._flavortextloc
+أرى وأشعر أن بيفرلي تتألم. بالكاد تستطيع الكلام. لا أعرف ماذا أفعل. ربما يكون ((الباب الأبدي)) هو الجواب الوحيد.
+
+@@ quests/tinyowl.releasetinyowl._namekeyloc
+نفض الغبار عن الأشباح القديمة
+
+@@ quests/tinyowl.returntooxbury._descriptionloc
+توجهي إلى ((أوكسبري)) مع بيفرلي.
+
+@@ quests/tinyowl.rewelcometinyowl._descriptionloc
+رحبي ببيفرلي مجددا على القارب.
+
+@@ quests/tinyowl.talktinyowl._descriptionloc
+تحدثي إلى بيفرلي في ((أوكسبري)).
+
+@@ quests/tinyowl.talktotinyowlagain._descriptionloc
+تحدثي إلى بيفرلي في ((أوكسبري)).
+
+@@ quests/tinyowl.tinyowl._talktodescription
+تحدثي إلى بيفرلي.
+
+@@ quests/tinyowl.tinyowlcomplains._descriptionloc
+تحدثي إلى بيفرلي.
+
+@@ quests/tinyowl.tinyowlstoryone._descriptionloc
+تحدثي إلى بيفرلي.
+
+@@ quests/tinyowl.tinyowlstorythree._descriptionloc
+تحدثي إلى بيفرلي.
+
+@@ quests/tinyowl.tinyowlstorytwo._descriptionloc
+تحدثي إلى بيفرلي.
+
+@@ quests/tinyowl.viewacetateone._descriptionloc
+((اعرضي)) ((أسطوانة رياضيات 116 - ملاحظات المحاضرة)) في ((غرفة الأرشيف ب-2522)).
+
+@@ quests/tinyowl.viewacetatethree._descriptionloc
+((اعرضي)) ((أسطوانة ستراسبورغ، 1944)) في ((غرفة الأرشيف ب-2522)).
+
+@@ quests/tinyowl.viewacetatetwo._descriptionloc
+((اعرضي)) ((أسطوانة هنري، عمره 8 سنوات)) في ((غرفة الأرشيف ب-2522)).
+
+@@ quests/tinyowl.welcome._flavortextloc
+يبدو هذا الشخص مألوفا على نحو غريب. لا أستطيع تحديد السبب. لنر إلى أين سيقودنا هذا.
+
+@@ quests/tinyowl.welcome._namekeyloc
+ساكنة الطابق السفلي
+
+@@ quests/tinyowl.welcometinyowl._descriptionloc
+رحبي براكبتك الجديدة على القارب.
+
+## FILE quests/upgradequests.txt
+
+@@ quests/upgradequests.boatsizequest._descriptionloc
+تحدثي إلى ألبرت صانع السفن.
+
+@@ quests/upgradequests.boatsizequest._flavortextloc
+هل... هل هذا... شريط لاصق؟
+
+@@ quests/upgradequests.boatsizequesthuge._flavortextloc
+هذا أفضل بكثير! ربما سيتسع المكان حتى لحوض استحمام ساخن.
+
+@@ quests/upgradequests.boatsizequesthuger._flavortextloc
+كيف يمكن لقارب بهذا الحجم أن يطفو أصلا؟ ألبرت بارع حقا في عمله!
+
+@@ quests/upgradequests.boatsizequesthuger_01._flavortextloc
+لم أظن أن هذه الأشياء قد تكبر أكثر من ذلك.
+
+@@ quests/upgradequests.boatsizequesthuger_02._flavortextloc
+حسنا، لقد أثبت لي خطئي. قارب أكبر.
+
+@@ quests/upgradequests.boatsizequesthuger_03._flavortextloc
+عند هذا الحد، أصبح الأمر سخيفا. المساحة هائلة.
+
+@@ quests/upgradequests.boatsizequesthuger_04._flavortextloc
+أرجوك. لنوقف هذا الجنون. ألبرت لا يستطيع مقاومة رغبته في البناء.
+
+@@ quests/upgradequests.boatsizequestlarge._flavortextloc
+سيكون هذا تحسنا كبيرا عن... وضعي الحالي.
+
+@@ quests/upgradequests.boatupgradefigurehead01._descriptionloc
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) وأضيفي هذا لتبحري أسرع.
+
+@@ quests/upgradequests.boatupgradefigurehead01._flavortextloc
+صولجان جميل تلتف حوله أفاع تدندن.
+
+@@ quests/upgradequests.boatupgradefigurehead02._flavortextloc
+باقة أزهار تغني للبحر.
+
+@@ quests/upgradequests.boatupgradefigurehead03._flavortextloc
+قليل من العزف الارتجالي ليعينك على عبور البحر.
+
+@@ quests/upgradequests.boatupgradefigurehead04._descriptionloc
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) وأضيفي هذا لتبحري بأقصى سرعة.
+
+@@ quests/upgradequests.boatupgradefigurehead04._flavortextloc
+أنشودة آسرة تشق الأمواج.
+
+@@ quests/upgradequests.boatupgradefoglifter._flavortextloc
+طوره لاعب كمال أجسام أحبطه أنه لا يستطيع رفع الضباب بنفسه.
+
+@@ quests/upgradequests.boatupgradefoglifter._namekeyloc
+رافع الضباب
+
+@@ quests/upgradequests.boatupgradeheatmaster._flavortextloc
+أذكر أننا احتجنا إلى واحد منها كلما حاولت غوين الطبخ...
+
+@@ quests/upgradequests.boatupgradeheatmaster._namekeyloc
+سيد الحرارة
+
+@@ quests/upgradequests.boatupgradeicebreaker._descriptionloc
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) وأضيفي هذا لتعبري الجليد.
+
+@@ quests/upgradequests.boatupgradeicebreaker._flavortextloc
+كان ينبغي أن يلقب "مفتاح الحديث" لأنه كاسر جليد بحق!
+
+@@ quests/upgradequests.boatupgradeicebreaker_1._descriptionloc
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) وأضيفي رافع الضباب هذا إلى قاربك.
+
+@@ quests/upgradequests.boatupgradeicebreaker_1._namekeyloc
+رافع الضباب
+
+@@ quests/upgradequests.boatupgradeicebreaker_1_1._descriptionloc
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) وأضيفي هذا لتعبري الصخور.
+
+@@ quests/upgradequests.boatupgradeicebreaker_1_1._namekeyloc
+سيد الحرارة
+
+@@ quests/upgradequests.boatupgradeicebreaker_1_1_1._namekeyloc
+الناقل الفوري
+
+@@ quests/upgradequests.boatupgrademailbox._descriptionloc
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) وأضيفي صندوق البريد الرائع هذا إلى قاربك.
+
+@@ quests/upgradequests.boatupgrademailbox._flavortextloc
+رسالة كل يوم تبعد الوحدة.
+
+@@ quests/upgradequests.generic_boat_size
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) للحصول على قارب أكبر.
+
+@@ quests/upgradequests.generic_description
+اجمعي الموارد، ثم عودي إلى ((حوض ألبرت لبناء السفن)) لتطوير ((محطة المخططات))
+
+@@ quests/upgradequests.generic_flavor
+أحتاج إلى تطوير ((محطة المخططات)) حتى أستطيع بناء مبان أكثر!
+
+## FILE radiomusic.txt
+
+@@ radiomusic.alice
+لحن أليس
+
+@@ radiomusic.astrid
+لحن أستريد
+
+@@ radiomusic.atul
+لحن أتول
+
+@@ radiomusic.atulsad
+الشراغف البعيدة
+
+@@ radiomusic.beverly
+لحن بيفرلي
+
+@@ radiomusic.brucemickey
+لحن بروس وميكي
+
+@@ radiomusic.buck
+لحن باك
+
+@@ radiomusic.butterflies
+لحن ليلي
+
+@@ radiomusic.collector
+متحف سوزان
+
+@@ radiomusic.crowsend
+كروز إند
+
+@@ radiomusic.daria
+لحن داريا
+
+@@ radiomusic.elena
+لحن إيلينا
+
+@@ radiomusic.fasttravel
+تشو تشو!
+
+@@ radiomusic.fishing
+الصيد الثمين
+
+@@ radiomusic.furogawa
+فوروغاوا
+
+@@ radiomusic.furogawaisland
+حقول غورينو
+
+@@ radiomusic.giovanni
+لحن جيوفاني
+
+@@ radiomusic.gustav
+لحن غوستاف
+
+@@ radiomusic.gwen
+لحن غوين
+
+@@ radiomusic.hummingberg
+هامينغبرغ
+
+@@ radiomusic.hummingbergisland
+جدول باركنزهايم
+
+@@ radiomusic.industrial
+شركة بوتوم لاين
+
+@@ radiomusic.jackie
+لحن جاكي
+
+@@ radiomusic.jackie_anxious
+إجازة المترونوم الليلية
+
+@@ radiomusic.lounge
+بوسا نوفا الموجة الأحدث
+
+@@ radiomusic.meditation
+التخلص من قيد الفناء
+
+@@ radiomusic.mines
+في أعماق المناجم
+
+@@ radiomusic.oxbury
+أوكسبري
+
+@@ radiomusic.shipyard
+أحواض بناء السفن
+
+@@ radiomusic.stan
+لحن ستانلي
+
+@@ radiomusic.summer
+لحن سمر
+
+@@ radiomusic.wintervillage
+قرية الشتاء
+
+## FILE regions.txt
+
+@@ regions.00_deathportal.name
+ما بين العوالم
+
+@@ regions.a01_furogawa.name
+منطقة فوروغاوا
+
+@@ regions.b02_hummingberg.name
+منطقة هامينغبرغ
+
+@@ regions.c03_oxbury.name
+منطقة أوكسبري
+
+@@ regions.d04_crowsend.name
+منطقة كروز إند
+
+## FILE seal/conversations.txt  — speaker: Alex the Bus Driver
+
+@@ seal/conversations.seaconversation-always.loctext
+إلى أين تريدين الذهاب هذه المرة؟
+
+@@ seal/conversations.seaconversation-default.loctext
+اسمي أليكس وأنا سائق حافلتك!
+إلى أين تريدين الذهاب؟
+
+@@ seal/conversations.sealconversation-firsttravelintroduction._independenttextbubbleloc
+مسافرة!
+
+@@ seal/conversations.sealconversation-firsttravelintroduction.loctext
+[start]أهلا بك في إحدى محطات حافلاتي الشهيرة!
+{|Expression_Surprise}لقد وجدتهم، إنهم لي.
+{|Expression_Surprise}كلهم لي!
+اسمي أليكس.
+{|Expression_Headnod}إنه اسم جميل.
+أفضل اسم!
+{|Expression_Surprise}لكن +=إياك=+ أن تناديني ألكسندر.
+تفو!
+إنه اسم قمامة.
+{|Expression_Unhappy}اسم قمامة، لأناس قمامة.
+{|Expression_Unhappy}...
+أين كنت؟
+أوه! أجل!
+أنا أليكس، وسأكون سائق حافلتك.
+لم أكن سائق حافلة دائما.
+{|Expression_Pensive}كنت محاسبا في السابق.
+{|Expression_Pensive}كانت الأرقام مصدر عاري،
+وإيصالك إلى وجهتك هو مضماري!
+{|Expression_Surprise}تشو! تشو!
+...
+لحظة، هذا قطار.
+هذه محطة حافلات وأنا سائقها.
+{|Expression_Happy}هل تريدين الذهاب إلى مكان ما؟
+
+@@ seal/conversations.sealconversation-togglemusicoff.loctext
+[TurnOffMusic]أنت.. أنت لا تحبين موسيقاي؟ حقا؟
+هل تريدين حقا أن أوقف موسيقاي الرائعة؟
+
+@@ seal/conversations.sealconversation-togglemusicoff-noanswer_conversation.loctext
+هل...
+هل يعني هذا...
+[TurnOnMusic]ها!
++=كانت مجرد مزحة!=+
++=مقلب رائع!=+
+
+@@ seal/conversations.sealconversation-togglemusicoff-yesanswer_conversation.loctext
++=أووووووووه...=+
+-=أوووووه...=-
+-=اهدأ يا أليكس=-
+-=اذهب إلى مكانك السعيد.=-
+-=تذكر ما قالته لك ماما عن المتنمرين.=-
+حسنا. سأضع سماعات الرأس الخفية هذه.
+وعندها لن تستطيع كلماتك أن تؤذيني بعد الآن.
+
+@@ seal/conversations.sealconversation-togglemusicon.loctext
+حسنا، حسنا، حسنا.
++=حسنا، حسنا.=+
++=حسنا.=+
+لقد غيرت رأيك، أليس كذلك؟
+تعودين زاحفة على ركبتيك، تستجدين أليكس المسكين قطعة صغيرة من الموسيقى؟
+هل أنهكتك رتابة الصمت؟
+هل تشعرين به يا ستيلا؟ يتصاعد، ويتصاعد، ويتصاعد.
+كنهر يفيض خلف سد؟
+هذا الطنين الذي لا يغرقه إلا أقوى السوناتات!
+حسنا، من حسن حظك يا ستيلا أنني كريم النفس.
+ما عليك إلا أن تطلبي وسأعطيك:
+هل تريدين سماع موسيقاي الخلابة مرة أخرى؟
+
+@@ seal/conversations.sealconversation-togglemusicon-noanswer_conversation.loctext
++=ماذا؟=+
++=آسف، لا أسمعك.=+
++=السماعات الخفية، تذكرين؟=+
++=حسنا، وداعا.=+
+
+@@ seal/conversations.sealconversation-togglemusicon-yesanswer_conversation.loctext
+رائع!
+مذهل!
+إذن لنكف عن الكلام.
+لأنه...
++=حان=+
++=وقت=+
+[TurnOnMusic]+=الحفلة!=+
+
+## FILE shipupgrade.txt
+
+@@ shipupgrade.category.blueprint
+محطة المخططات
+
+@@ shipupgrade.category.improvements
+تحسينات القارب
+
+@@ shipupgrade.category.size
+حجم القارب
+
+@@ shipupgrade.category.title
+التطويرات
+
+## FILE test.txt
+
+@@ test.testkey
+بعض المحتوى التجريبي هنا
+
+## FILE turtle/conversations.txt  — speaker: Olga / Irina / Masha (turtle sisters)
+
+@@ turtle/conversations.turtlecall.loctext
+من هنا!
+
+@@ turtle/conversations.turtleconversation-endeventquestion.loctext
+هل انتهيت بهذه السرعة؟
+
+@@ turtle/conversations.turtleconversation-endeventquestioncall._independenttextbubbleloc
+ستيلا!
+
+@@ turtle/conversations.turtleconversation-endeventquestioncall.loctext
+هل أنهيت كل شيء؟
+
+@@ turtle/conversations.turtleconversation-endeventquestion-noanswer_conversation.loctext
+إذن سأنتظر هنا قليلا بعد حتى تنتهي.
+
+@@ turtle/conversations.turtleconversation-endeventquestion-yesanswer_conversation.loctext
+حسنا.
+إلى اللقاء إذن!
+
+@@ turtle/conversations.turtleconversation-irina-endeventquestion.loctext
+هل انتهيت بهذه السرعة؟
+
+@@ turtle/conversations.turtleconversation-irina-endeventquestioncall._independenttextbubbleloc
+ستيلا!
+
+@@ turtle/conversations.turtleconversation-irina-endeventquestioncall.loctext
+هل أنهيت كل شيء؟
+
+@@ turtle/conversations.turtleconversation-masha-endeventquestion.loctext
+هذا كل شيء؟
+
+@@ turtle/conversations.turtleconversation-masha-endeventquestioncall._independenttextbubbleloc
+ستيلا!
+
+@@ turtle/conversations.turtleconversation-masha-endeventquestioncall.loctext
+لقد أخذت وقتك كاملا، أليس كذلك!
+هل انتهيت؟
+
+@@ turtle/conversations.turtleconversation-olga-endeventquestion.loctext
+هل انتهيت بهذه السرعة يا حلوتي؟
+
+@@ turtle/conversations.turtleconversation-olga-endeventquestioncall._independenttextbubbleloc
+ستيلا!
+
+@@ turtle/conversations.turtleconversation-olga-endeventquestioncall.loctext
+هل أنهيت كل شيء هناك؟
+
+@@ turtle/conversations.turtleconversation-sisterone-donetrading.loctext
+هل انتهيت؟
+
+@@ turtle/conversations.turtleconversation-sisterone-donetradingcall._independenttextbubbleloc
+ستيلا!
+
+@@ turtle/conversations.turtleconversation-sisterone-donetradingcall.loctext
+هل انتهيت؟
+
+@@ turtle/conversations.turtleconversation-sisterone-donetrading-noanswer_conversation.loctext
+خذي كل الوقت الذي تحتاجينه!
+
+@@ turtle/conversations.turtleconversation-sisterone-donetrading-yesanswer_conversation.loctext
+رائع!
+سأعود تحت الماء لبعض الوقت.
+لا تقلقي!
+سأظهر من جديد ما إن يصبح ما زرعته جاهزا للحصاد الكامل!
+وفي هذه الأثناء، اعتني بنفسك وبركابك يا ستيلا.
+وداعا الآن، نلتقي قريبا!
+
+@@ turtle/conversations.turtleconversation-sisterone-greeting01._independenttextbubbleloc
+يا صديقة.
+
+@@ turtle/conversations.turtleconversation-sisterone-greeting01.loctext
+أنا وأخواتي نجوب البحر منذ زمن طويل.
+أهل المحيط بأمس الحاجة إلى العون المالي.
+هل تعلمين أن الناس لا يدخرون شيئا؟
+إن انحزت إلينا فستربحين حتما أكثر مما يستطيع خيالك أن يتصور!
+نحن نتاجر في سوق الجذوع والخام.
+وفي وقت قصير سيتضاعف استثمارك، بل سيتضاعف ثلاث مرات.
+فقط اقفزي على ظهري.
+استثمري في مشروعنا البحري.
+
+@@ turtle/conversations.turtleconversation-sisterthree-greeting01.loctext
+اسمي ماشا.
+إن عملت بجد، نلت مكافأتك.
+وإن تكاسلت، فلن تنالي شيئا!
+بسيطة.
+لن أجمل لك الكلام!
+هيا الآن.
+أنت تعرفين ما عليك فعله يا عزيزتي.
+وقت الاستثمار هو الآن دائما.
+
+@@ turtle/conversations.turtleconversation-sistertwo-talkintro._independenttextbubbleloc
+مهلا...
+
+@@ turtle/conversations.turtleconversation-sistertwo-talkintro.loctext
+حسنا، حسنا...
+تبدين منهكة يا عزيزتي.
+هل رأيت إحدى أخواتي في الخارج؟
+يظنان أنهما ناضجتان جدا.
+سنريهما!
+أنا واثقة أنهما أذاقتاك الأمرين.
+حسنا، أنا إيرينا.
+ولا داعي للقلق، فأنا لا أعض.
+يمكنك الاستثمار معي بسلام.
+فقط اصعدي على ظهري.
+يمكنك أن تتركي معادن أو جذوعا.
+أعرف الصديقة حين أراها.
+سأعتني بك جيدا.

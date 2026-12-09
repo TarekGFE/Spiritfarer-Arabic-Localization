@@ -1,0 +1,244 @@
+## FILE onionmonkey/conversations.txt  — speaker: Francis the Hoarder
+
+@@ onionmonkey/conversations.monkeyquest_acetate_souvenir03._displayname
+صوف كثيف، وغضب أكثف!
+
+@@ onionmonkey/conversations.monkeyquest_basilisk1._displayname
+رؤى الزيت
+
+@@ onionmonkey/conversations.monkeyquest_bat._displayname
+قابل للكسر، احمليه بعناية
+
+@@ onionmonkey/conversations.monkeyquest_cereals_t1._displayname
+كوب شاي يا سيدي المحترم؟
+
+@@ onionmonkey/conversations.monkeyquest_cereals_t2._displayname
+بصق بذور عباد الشمس
+
+@@ onionmonkey/conversations.monkeyquest_cereals_t3._displayname
+فورة السكر المشؤومة
+
+@@ onionmonkey/conversations.monkeyquest_cereals_t4._displayname
+أنفاس الثوم
+
+@@ onionmonkey/conversations.monkeyquest_cereals_t5._displayname
+مصدر اللمعات هو الطماطم
+
+@@ onionmonkey/conversations.monkeyquest_dog1._displayname
+درس إيلينا
+
+@@ onionmonkey/conversations.monkeyquest_dog2._displayname
+مطلب إيلينا
+
+@@ onionmonkey/conversations.monkeyquest_dog3._displayname
+شرط إيلينا
+
+@@ onionmonkey/conversations.monkeyquest_eventtogem_t1._displayname
+تحويل العناصر
+
+@@ onionmonkey/conversations.monkeyquest_eventtogem_t2._displayname
+بريق لا ينطفئ
+
+@@ onionmonkey/conversations.monkeyquest_eventtogem_t3._displayname
+علم العقيقيات المتحجرة
+
+@@ onionmonkey/conversations.monkeyquest_eventtogem_t4._displayname
+ما هو إلا خدش جمشتي
+
+@@ onionmonkey/conversations.monkeyquest_eventtogem_t5._displayname
+الألماس صديق الجميع المفضل
+
+@@ onionmonkey/conversations.monkeyquest_fish_to_honey._displayname
+يا عسل، لقد قلصت الأسماك
+
+@@ onionmonkey/conversations.monkeyquest_fish_to_maplesyrup._displayname
+متعة كوخ السكر
+
+@@ onionmonkey/conversations.monkeyquest_fruits_to_peach._displayname
+خوخ وقشدة
+
+@@ onionmonkey/conversations.monkeyquest_h1map._displayname
+قائمة تسوق ليلة السبت
+
+@@ onionmonkey/conversations.monkeyquest_smeltermap._displayname
+قليل من الشمس
+
+@@ onionmonkey/conversations.monkeyquest_unique_takeout_t1._displayname
+قائمة طعام صحية
+
+@@ onionmonkey/conversations.monkeyquest_unique_takeout_t2._displayname
+أصناف أكثر من اللازم في القائمة
+
+@@ onionmonkey/conversations.monkeyquest_unique_takeout_t3._displayname
+كوليسترول جيد! كوليسترول سيئ!
+
+@@ onionmonkey/conversations.monkeyquest_unique_takeout_t4._displayname
+مطعم الملعقة الدسمة
+
+@@ onionmonkey/conversations.monkeyquest_unique_takeout_t5._displayname
+مطعم الملوك
+
+@@ onionmonkey/conversations.monkeyquest_veggies_t1._displayname
+لنرفع حرارة الشواء
+
+@@ onionmonkey/conversations.monkeyquest_veggies_t2._displayname
+نمل على جذع
+
+@@ onionmonkey/conversations.monkeyquest_veggies_t3._displayname
+صحيح بطاطسيا!
+
+@@ onionmonkey/conversations.monkeyquest_veggies_t4._displayname
+يا بصلاه... ليس هذا!
+
+@@ onionmonkey/conversations.monkeyquest_veggies_t5._displayname
+سعرات أقل، لمعات أكثر!
+
+@@ onionmonkey/conversations.monkeyquest_ziplinematerial._displayname
+انزلقي وانطلقي
+
+@@ onionmonkey/conversations.onionmonkeyconversation-allabilitiesacquired_h1validation._independenttextbubbleloc
+آه!
+
+@@ onionmonkey/conversations.onionmonkeyconversation-allabilitiesacquired_h1validation.loctext
+{|Expression_Surprise}لدي معروف أطلبه منك.
+نعم، نعم.
+أنا من يطلب معروفا!
+{|Expression_Pensive}لا بد أن هذا غريب عليك.
+لا أظن أحدا يطلب منك معروفا على ذلك القارب العملاق.
+اسمعي!
+بصفتي تاجرا متجولا، أبحث دائما عن الزبون التالي.
+{|Expression_Idle_Neutral}لا أستطيع حقا أن أنعم بأبسط أمور الحياة.
+{|Expression_Idle_Neutral}علي أن أبقى مستعدا على الدوام.
+والآن...
+لدي ((مشوار)) مهم لك.
+أحتاج...
+{|Expression_Surprise}-=أحتاج أن تشتري لي حاجيات البقالة.=-
+أعرف، أعرف.
+لكنني لا أستطيع العيش على السمك والنوارس إلى الأبد.
+هيا، ألقي نظرة.
+{|Expression_Pensive}قد تبدو لك قائمة مشترياتي غريبة.
+{|Expression_Pensive}لكنني أؤكد لك أنها مألوفة جدا في موطني.
+
+@@ onionmonkey/conversations.onionmonkeyconversation-basiliskerrandintroduction._independenttextbubbleloc
+آه، نعم...
+
+@@ onionmonkey/conversations.onionmonkeyconversation-basiliskerrandintroduction.loctext
+أوه!
+ها ها، مغامرة مرحة!
+أوه! هذا صحيح!
+{|Expression_Idle_Neutral}علي أن أتقمص الشخصية، وأنفض الغبار عن أسلوبي القديم في التمثيل المنهجي.
+{|Expression_Idle_Neutral}امنحيني دقيقة.
+{|Expression_Unhappy}-=هممم...=-، -=هممم...=-
+{|Expression_Unhappy}+=لا لا لا لا!!!=+
+{|Expression_Unhappy}-=غرغر، غرغر، غرغر...=-
+{|Expression_Idle_Neutral}أهلا يا عزيزتي.
+{|Expression_Idle_Neutral}مرحبا بك على متن مركبي المتواضع!
+{|Expression_Idle_Neutral}أنا فيليس!
+{|Expression_Idle_Neutral}أنهب القرى وأسرق من جثة اليوم!
+{|Expression_Idle_Neutral}أغراضهم كلها عندي!
+{|Expression_Idle_Neutral}أغراض... الموتى!
+{|Expression_Idle_Neutral}-=باك، هل أنت متأكد من هذا؟=-
+{|Expression_Idle_Neutral}-=يبدو الأمر كئيبا بعض الشيء...=-
+{|Expression_Idle_Neutral}إن وجدت لي المزيد من هذه الأغراض، فسأكافئك!
+{|Expression_Idle_Neutral}وسأغمرك بكنوز لا توصف!
+{|Expression_Idle_Neutral}-=أوف، كان ذلك أصعب مما ظننت.=-
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}كيف كان أدائي؟
+{|Expression_Idle_Neutral}جيد، أليس كذلك؟
+{|Expression_Unhappy}أظنني أتقنته تماما.
+{|Expression_Unhappy}أراد باك نبرة قاتمة.
+{|Expression_Unhappy}وأظنها وصلت بوضوح!
+
+@@ onionmonkey/conversations.onionmonkeyconversation-monkeyquestintroduction._independenttextbubbleloc
+هنا.
+
+@@ onionmonkey/conversations.onionmonkeyconversation-monkeyquestintroduction.loctext
+{|Expression_Pensive}إن تكدست لديك أي خردة، فأنا مهتم بها دائما.
+{|Expression_Happy}بل ربما نتبادل.
+{|Expression_Headnod}تعطينني أغراضك التي لا نفع لها، وأعطيك أغراضي.
+مجرد التفكير في تحف جديدة يصيبني بالدوار.
+لقد رتبت بضاعتي بعناية في ((مشاوير)).
+{|Expression_Headnod}ألقي نظرة بنفسك.
+
+@@ onionmonkey/conversations.onionmonkeyconversation-monkeyquestskipconversation._independenttextbubbleloc
+أحسنت صنعا!
+
+@@ onionmonkey/conversations.onionmonkeyconversation-monkeyquestskipconversation.loctext
+تتعلمين بسرعة يا رفيقة البحر.
+
+@@ onionmonkey/conversations.onionmonkeyconversation-monkeyquestvalidation._independenttextbubbleloc
+أحسنت!
+
+@@ onionmonkey/conversations.onionmonkeyconversation-monkeyquestvalidation.loctext
+لقد أنجزت أول مشوار لك.
+يا لها من غنيمة رائعة.
+هناك الكثير غيره، إن رغبت في ذلك يوما.
+{|Expression_Headnod}سأكون موجودا دائما.
+
+@@ onionmonkey/conversations.onionmonkeyconversation-rumorsreminder.loctext
+اذهبي إلى ذلك المكان الذي أريتك إياه.
+
+@@ onionmonkey/conversations.onionmonkeyconversation-sundeckintroduction._independenttextbubbleloc
+آه!
+
+@@ onionmonkey/conversations.onionmonkeyconversation-sundeckintroduction.loctext
+لقد عثرت على أول خريطة كنز لك.
+قد تقودك إلى شيء مثير للاهتمام.
+{|Expression_Happy}انظري داخلها، وستجدين إحداثيات كنز ما.
+
+@@ onionmonkey/conversations.onionmonkeyrumor_intro._independenttextbubbleloc
+انتظري!
+
+@@ onionmonkey/conversations.onionmonkeyrumor_intro.loctext
+سفينتك خاوية ومتقشفة إلى حد بعيد.
+{|Expression_Pensive}ليس لديك شيء.
+{|Expression_Pensive}تحتاجين إلى لوحات، ونباتات خضراء، وثريات، وموسيقى!
+{|Expression_Pensive}تحتاجين إلى أصدقاء وأعداء ينعمون بفوضاك الجميلة!
+{|Expression_Pensive}لا أطيق رؤية قارب بهذا الفراغ.
+دعيني أمد لك يد العون.
+عليك أن تخرجي وتتعرفي إلى أناس جدد.
+{|Expression_Happy}لقد رأيت بعضهم يتسكعون هناك.
+
+@@ onionmonkey/conversations.onionmonkeytalk-default._independenttextbubbleloc
+هنا!
+
+@@ onionmonkey/conversations.onionmonkeytalk-default.loctext
+يغمرني السرور أيما غمر وأنا أرى شابة مفعمة بالحيوية تعمل بهذا الجد!
+{|Expression_Idle_Neutral}لا أقول إن خارون لم يكن محترفا حقيقيا، لكن طباعه كانت...
+{|Expression_Idle_Neutral}حسنا، كانت بعض الشيء...
+{|Expression_Idle_Neutral}باردة، إن كنت تفهمين قصدي.
+{|Expression_Unhappy}وكان يحتفظ بكل ما يجده لنفسه!
+{|Expression_Unhappy}يا للأسف.
+لكنك هنا الآن!
+مرحى، إن جاز لي القول!
+آه، ولا تقلقي يا ابنة البحر الواعدة!
+إن احتجت إليه يوما، فلن يكون فرانسيس العجوز بعيدا أبدا!
+{|Expression_Idle_Neutral}لكن لا تدعيني أقف عائقا أمام شغفك بالمغامرة!
+{|Expression_Idle_Neutral}هيا، ارفعي الأشرعة يا بحارتي الصغيرة!
+
+@@ onionmonkey/conversations.onionmonkeytalk-introduction._independenttextbubbleloc
+اقفزي إلى الأسفل!
+
+@@ onionmonkey/conversations.onionmonkeytalk-introduction.loctext
+{|Expression_Surprise}مرحبا أيتها الشابة!
+{|Expression_Headnod}لا بد أنك ناقلة الأرواح الجديدة!
+يسعدني التعرف إليك.
+{|Expression_Headnod}أنا فرانسيس!
+{|Expression_Pensive}يمكنك القول إنني تاجر متجول من نوع ما!
+{|Expression_Pensive}أتعلمين... أنا أعشق "الأشياء" عشقا جما!
+{|Expression_Pensive}الأغراض، والطرائف، والتحف الصغيرة...
+{|Expression_Surprise}أنا أشتري كل شيء ببساطة!
+{|Expression_Idle_Neutral}باختصار، سأشتري أي شيء لم تعودي تريدينه.
+{|Expression_Idle_Neutral}أنا واثق أنك صادفت بعض الكنوز الثمينة بالفعل!
+{|Expression_Idle_Neutral}فأخبريني، ما الذي تودين التخلي عنه؟
+
+@@ onionmonkey/conversations.onionmonkeytalk-newerrand._independenttextbubbleloc
+شيء جديد!
+
+@@ onionmonkey/conversations.onionmonkeytalk-newerrand.loctext
+يقول فرانسيس...
+إنه يوم حظك!
+يا لك من محظوظة.
+{|Expression_Happy}لدي ((مشوار)) جديد خصيصا لك.
+خرج للتو من المطبعة!
+هيا، ألقي نظرة سريعة.

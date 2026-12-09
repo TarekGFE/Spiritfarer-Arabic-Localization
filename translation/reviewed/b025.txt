@@ -1,0 +1,948 @@
+## FILE lynx/conversations.txt  — speaker: Astrid (lynx spirit)
+
+@@ lynx/conversations._lynxbigmealfoodintro.loctext
+أتول يريدني على العشاء؟
+همم... بالتأكيد!
+أظن أن علي الحضور...
+{|Expression_Idle_Neutral}لا أدري...
+{|Expression_Idle_Neutral}لست متأكدة إن كنت...
+على أي حال، إن ذهبت، فعلي أن آكل بعض ((حساء النودلز)).
+سيكون الحديث مع الجميع ممتعا على الأرجح...
+{|Expression_Idle_Neutral}...أو لا.
+أراك هناك يا صغيرتي!
+
+@@ lynx/conversations.askgiveallore.loctext
+استخرجت هذا الخام حين كنت معك على الجزيرة قبل قليل.
+{|Expression_Happy}فكرت في صهره لأجلك يا صغيرتي، لكن بوسعي أن أعطيك إياه بدلا من ذلك إن أردت.
+ما رأيك؟
+
+@@ lynx/conversations.askgiveallore-noanswer_conversation.loctext
+حسنا، سأقوم بصهره لاحقا إذن.
+نعم، "صهر" كلمة تقنية.
+
+@@ lynx/conversations.askgiveallore-yesanswer_conversation.loctext
+تفضلي يا صغيرتي!
+
+@@ lynx/conversations.askstopsmelter.loctext
+هل أتوقف؟
+
+@@ lynx/conversations.askstopsmelter-noanswer_conversation.loctext
+سأتابع إذن!
+
+@@ lynx/conversations.askstopsmelter-yesanswer_conversation.loctext
+حسنا، سأتوقف.
+
+@@ lynx/conversations.data.loctext
+شكرا لك!
+
+@@ lynx/conversations.denizenconversation-talktoboss1validation._commenttext
+ابتعدي!
+
+@@ lynx/conversations.denizenconversation-talktoboss1validation.loctext
+{|Expression_Idle_Neutral}ماذا تريدين؟
+{|Expression_Idle_Neutral}ابتعدي من هنا!
+{|Expression_Idle_Neutral}لم أرتكب أي خطأ!
+{|Expression_Idle_Neutral}أنا من يتعرض للتهديد هنا!
+{|Expression_Surprise}وكأن نقصان ثلاثة أيام من الإجازة السنوية مصيبة كبرى بالنسبة إليهم.
+{|Expression_Unhappy}أعني، كان عليهم أن يفكروا مرتين قبل أن يؤسسوا عائلات، أليس كذلك؟
+{|Expression_Unhappy}لست مسؤولا عن خياراتهم البائسة في الحياة!
+{|Expression_Unhappy}ولا عن افتقارهم إلى المؤهلات العليا!
+{|Expression_Unhappy}ثم إن عليهم أن يحمدوا الله أنني لم أنقل الإنتاج إلى الخارج.
+{|Expression_Idle_Neutral}ماذا سيطلبون مني بعد ذلك؟
+{|Expression_Unhappy}أن أدفع لهم التأمين الصحي أيضا؟
+{|Expression_Unhappy}ولماذا أدفع لهم إن كانوا لا يعملون؟
+{|Expression_Unhappy}لا فرق عندي بين ذراع مكسورة وسعال ديكي.
+{|Expression_Unhappy}في الحالتين، لا يعملون حين يغيبون!
+
+@@ lynx/conversations.denizenconversation-talktoboss2validation._commenttext
+ماذا تريدين!
+
+@@ lynx/conversations.denizenconversation-talktoboss2validation._independenttextbubbleloc
+إذن؟
+
+@@ lynx/conversations.denizenconversation-talktoboss2validation.loctext
+{|Expression_Headnod}يريدون التفاوض فحسب، تقولين؟
+{|Expression_Idle_Neutral}اسمعي، الجو يزداد حرا هنا...
+{|Expression_Idle_Neutral}وبدأت أجوع أيضا...
+{|Expression_Idle_Neutral}...
+حسنا، أخبريهم أنني سأتراجع عن قراري بشأن الإجازات.
+{|Expression_Headnod}سأنتظرك هنا.
+
+@@ lynx/conversations.denizenconversation-talktoboss3validation._commenttext
+ماذا قالت؟
+
+@@ lynx/conversations.denizenconversation-talktoboss3validation.loctext
+{|Expression_Idle_Neutral}لكن، لكن...
+{|Expression_Idle_Neutral}تبا، أكاد أنفجر من الحاجة إلى الحمام...
+{|Expression_Idle_Neutral}حسنا، حسنا.
+{|Expression_Idle_Neutral}ليكن ما يريدون!
+{|Expression_Idle_Neutral}أخبريهم أنهم سينالون كل ما يريدون، كل شيء!
+{|Expression_Unhappy}لكن عليهم أن يكفوا عن مناداتي "السيد كيس النقود"، مفهوم؟!
+{|Expression_Idle_Neutral}حسنا، اذهبي الآن، علي أن أجد مفتاح هذا الباب...
+
+@@ lynx/conversations.foodaccept.loctext
+{Eat}شكرا لك يا صغيرتي.
+
+@@ lynx/conversations.foodaccept_dislike.loctext
+{Eat}هذا فظيع، لكن ما باليد حيلة.
+
+@@ lynx/conversations.foodaccept_like.loctext
+{Eat}إن واصلت على هذا المنوال فلن أجوع أبدا.
+
+@@ lynx/conversations.foodaccept_love.loctext
+{Eat}أوه، واو... أتقنته تماما كما ينبغي.
+
+@@ lynx/conversations.foodrefuse.loctext
+لن آكل هذا.
+
+@@ lynx/conversations.foodrefuse_inedible.loctext
+يبدو هذا مقززا.
+
+@@ lynx/conversations.foodrefuse_same.loctext
+همم، يا صغيرتي...
+{|Expression_Idle_Neutral}ألم تعطيني هذا مؤخرا؟
+{|Expression_Idle_Neutral}لا أقصد أن أبدو متطلبة، لكن...
+{|Expression_Idle_Neutral}أليس لديك شيء آخر في متناول يدك؟
+
+@@ lynx/conversations.foodrefuse_same_fallback01.loctext
+{|Expression_Idle_Neutral}أنا واثقة أن لديك طعاما آخر هناك.
+{|Expression_Idle_Neutral}أشعر وكأنني أكلت هذا للتو.
+
+@@ lynx/conversations.foodrefuse_same_fallback02.loctext
+{|Expression_Idle_Neutral}قد أبدأ بالطبخ بنفسي...
+{|Expression_Idle_Neutral}إن كنت ستعطينني الأشياء نفسها دائما.
+
+@@ lynx/conversations.giveallfish.loctext
+لا تغضبي مني يا صغيرتي، لكنني اصطدت بعض السمك حين كنت تنظرين إلى مكان آخر.
+
+@@ lynx/conversations.giveallingots._commenttext
+يا صغيرتي!
+
+@@ lynx/conversations.giveallingots.loctext
+{|Expression_Happy}تفضلي، صنعت هذه من أجلك يا صغيرتي!
+
+@@ lynx/conversations.gossipmean1._commenttext
+لا أحبك.
+
+@@ lynx/conversations.lynx_favorite_omelette.loctext
+اسمعي يا ستيلا، لن تسمعيني أقول هذا كثيرا.
+{Expression_Happy}لكنك صنعت شيئا مذهلا هنا!
+{Expression_Happy}لا يصدق ببساطة!
+أنا فخورة بك جدا!
+بل إنني أتساءل إن كان قد بقي لدي ما أعلمك إياه!
+{Eat}هذا ((حساء النودلز)) هو طبقي ((المفضل)) بلا منازع.
+تهانينا!
+
+@@ lynx/conversations.lynx_favorite_omelette_fallback01.loctext
+{Expression_Happy}هكذا يصنع ((حساء النودلز)) يا صغيرتي.
+{Eat}صنعت طبقي ((المفضل)) مجددا، يا لك من لطيفة!
+
+@@ lynx/conversations.lynx_favorite_omelette_fallback02.loctext
+{Expression_Happy}هذا المرق! إنه ((المفضل)) لدي!
+{Eat}ما كنت لأطلب ((حساء نودلز)) أفضل من هذا يا صغيرتي.
+
+@@ lynx/conversations.lynx_lastvoyage_fallback1.loctext
+علينا أن نذهب.
+
+@@ lynx/conversations.lynx_lastvoyage_fallback2.loctext
+لا داعي للانتظار أكثر.
+
+@@ lynx/conversations.lynx_lastvoyage_tendersequence_a.loctext
+لا أظن أن من الحكمة أن يعيش المرء كل هذا العمر يا صغيرتي.
+من حسن الحظ أنني لم أكن حكيمة قط.
+لكن، يا إلهي، كم أنا عجوز.
+والشيخوخة إلى هذا الحد مخيبة للآمال.
+ينتهي بك الأمر قبيحا من الخارج.
+ومتعفنا من الداخل.
+وكم يؤلم ذلك!
+الحياة معاناة.
+إنها قاسية!
+والعالم ملعون.
+ومع ذلك، تجد دائما أسبابا لتواصل العيش.
+
+@@ lynx/conversations.lynx_lastvoyage_tendersequence_b.loctext
+لست نادمة على شيء، أتعلمين.
+لست نادمة على الكفاح.
+ولا على المشقات.
+ولا على الألم.
+ولا على الحزن.
+وقد رأيت منه الكثير!
+ومع ذلك.
+لست نادمة على ما فعلت، ولا على الطريقة التي عشت بها حياتي.
+كل ما أتمناه لو كان العالم مكانا أفضل.
+مكانا أفضل لهم، ولنا...
+لكن، قبل كل شيء، مكانا أفضل لك يا عزيزتي.
+
+@@ lynx/conversations.lynx_lastvoyage_tendersequence_c.loctext
+أشعر كأنني سفينة عظيمة، فيها غرف وحجرات كثيرة يعلوها الغبار...
+عندي الكثير منها...
+الكثير من الذكريات...
+بعضها رحل، لكن بعضها...
+بعضها سيبقى حيا إلى الأبد.
+فيك، وفي الآخرين.
+
+@@ lynx/conversations.lynx_lastvoyage_tendersequence_d.loctext
+أتذكر وجوههم وهي ترتجف من الخوف...
+أتذكر بيوتهم والحفلات التي كانوا يقيمونها...
+أتذكر أغانيهم وحبهم...
+أتذكر لمساتهم، ودفئهم...
+كل شيء يتلاشى الآن يا صغيرتي...
+يتلاشى...
+كل شيء رمادي، أبيض، ضبابي...
+
+@@ lynx/conversations.lynx_lastvoyage_tendersequence_e.loctext
+هل رحل كل شيء بالفعل؟
+لم أعد أرى الكثير...
+ما زلت هنا معي، أليس كذلك؟
+ما زلت هنا يا ستيلا؟
+لا تنسيني، أرجوك.
+لا يهمني أحد سواك!
+أما أنت، فلا تنسيني، أقولها لك بوضوح!
+وإلا عدت لأطاردك شبحا!
+
+@@ lynx/conversations.lynx_lastvoyage_tendersequence_f.loctext
+أشعر به يقترب.
+وداعا يا ستيلا.
+اتبعي قلبك فحسب، وابقي مبتسمة.
+
+@@ lynx/conversations.lynx_like_plain.loctext
+هذا لذيذ حقا يا صغيرتي.
+أتعلمين، أنا امرأة بسيطة.
+والبسطاء يحبون الأطباق ((البسيطة)).
+طعام متواضع، بلا تكلف.
+{Eat}وهذا بالضبط ما أعنيه.
+شكرا لك!
+
+@@ lynx/conversations.lynx_like_plain_fallback01.loctext
+أقولها دائما: "الأطباق ((البسيطة)) أشهى الأطباق".
+{Eat}يمكنك أن تنقلي عني هذه المقولة!
+
+@@ lynx/conversations.lynx_like_plain_fallback02.loctext
+لا متاعب مع الطعام ((البسيط)).
+{Eat}لا عناء ولا فوضى.
+
+@@ lynx/conversations.lynx_like_soup.loctext
+أوه!
+لطالما أحببت ((الحساء))!
+كيف عرفت؟
+{eat}ممم، لذيذ جدا.
+شكرا يا صغيرتي!
+
+@@ lynx/conversations.lynx_like_soup_fallback01.loctext
+{Eat}أعشق هذا ((الحساء)) ببساطة.
+لا بد أن وراءه سرا!
+
+@@ lynx/conversations.lynx_like_soup_fallback02.loctext
+أوه، يا صغيرتي!
+{Eat}لا يمكن أن أمل من ((الحساء)) أبدا.
+
+@@ lynx/conversations.lynx_readytoleave_accept.loctext
+[Start]{|Expression_Idle_Neutral}حسنا.
+{|Expression_Idle_Neutral}لنفعلها، لم أعد أحتمل أكثر.
+
+@@ lynx/conversations.lynx_readytoleave_question._independenttextbubbleloc
+ستيلا...
+
+@@ lynx/conversations.lynx_readytoleave_question.loctext
+[Particles]{|Expression_Idle_Neutral}آه، وصلنا أخيرا.
+{|Expression_Idle_Neutral}أشعر بضعف شديد...
+{|Expression_Idle_Neutral}هل يمكننا أن نذهب الآن؟
+
+@@ lynx/conversations.lynx_readytoleave_refuse.loctext
+{|Expression_Idle_Neutral}حسنا.
+{|Expression_Idle_Neutral}لكنك لن تجعليني أنتظر طويلا، أليس كذلك؟
+
+@@ lynx/conversations.lynx_refuse_finedining.loctext
+{|Expression_Idle_Neutral}آسفة، لا أستطيع قبول هذا.
+{|Expression_Idle_Neutral}إنه فاخر أكثر مما ينبغي بالنسبة إلي.
+{|Expression_Idle_Neutral}((الطعام الفاخر)) فكرة لا أستطيع تقبلها.
+{|Expression_Idle_Neutral}عليك أن تتقبلي ذلك.
+
+@@ lynx/conversations.lynx_refuse_finedining_fallback01.loctext
+
+{|Expression_Idle_Neutral}لا، شكرا يا صغيرتي.
+{|Expression_Idle_Neutral}لطالما كان ((الطعام الفاخر)) فوق قدرتي المادية.
+
+@@ lynx/conversations.lynx_refuse_finedining_fallback02.loctext
+{Expression_Angry|Expression_Idle_Neutral}تعلمين أنني لا أحب ((الطعام الفاخر)) يا صغيرتي.
+{Expression_Angry|Expression_Unhappy}ومحاولاتك المتكررة لن تغير رأيي، آسفة.
+
+@@ lynx/conversations.lynx_refuse_sweet.loctext
+{|Expression_Idle_Neutral}آه.
+{|Expression_Idle_Neutral}هذا حلو أكثر مما أحتمل.
+{|Expression_Idle_Neutral}لا أريد حقا أي شيء ((حلو)) كهذا.
+{Expression_Angry|Expression_Unhappy}لم أعد طفلة يا ستيلا.
+{Expression_Angry|Expression_Unhappy}لن آخذ هذا، آسفة.
+
+@@ lynx/conversations.lynx_refuse_sweet_fallback01.loctext
+{Expression_Angry|Expression_Unhappy}هل أفرغت كيسا كاملا من السكر في هذا؟
+{Expression_Angry|Expression_Unhappy}لم أكن يوما من محبي الطعام ((الحلو))!
+
+@@ lynx/conversations.lynx_refuse_sweet_fallback02.loctext
+{Expression_Angry|Expression_Unhappy}كل ما هو ((حلو)) لا يناسبني.
+{Expression_Angry|Expression_Unhappy}لست مولعة بالحلويات.
+
+@@ lynx/conversations.lynxconversation-askaboutfrogvalidation.loctext
+{|Expression_Idle_Neutral}أتول؟
+{|Expression_Idle_Neutral}فعلا، أتساءل أين يمكن أن يكون.
+{|Expression_Idle_Neutral}لا أدري لماذا يا صغيرتي، لكن يساورني شعور بأنه لن يعود.
+{|Expression_Idle_Neutral}وهذا يحزنني...
+{|Expression_Idle_Neutral}لطالما كان مفعما بالبهجة!
+{|Expression_Idle_Neutral}وظريفا!
+{|Expression_Unhappy}أوه، لكنني لن أشتاق إلى شخيره، هذا مؤكد...
+{|Expression_Idle_Neutral}آسفة لأنني لم أستطع مساعدتك أكثر يا ستيلا...
+
+@@ lynx/conversations.lynxconversation-askaboutplayvalidation.loctext
+أوه، ستان لطيف جدا، أليس كذلك؟
+بوجنتيه الصغيرتين اللطيفتين وتصرفاته المضحكة؟
+أحب الأطفال!
+بيني وبينهم انسجام كبير.
+يمكنك أن تخبريه أنه كان رائعا!
+{|Expression_Idle_Neutral}مع أنه ما زال يتكلم بسرعة كبيرة.
+{|Expression_Idle_Neutral}عليه أن يحسن نطقه.
+لكنه كان رائعا!
+
+@@ lynx/conversations.lynxconversation-buildastridshousevalidation._independenttextbubbleloc
+ممتاز!
+
+@@ lynx/conversations.lynxconversation-buildastridshousevalidation.loctext
+ستيلا!
+لا بد أنك تمزحين!
+{Expression_Happy}هذا البيت رائع ببساطة!
+أتعلمين، أنا أحب الأشياء البسيطة.
+الأشياء البسيطة التي تشعرني بالراحة والدفء في داخلي.
+ماذا عساي أقول، لا أحب ما هو معقد أو مترف أكثر من اللازم!
+لا أحبه وحسب، هكذا أنا!
+{|Expression_Pensive}كنت هكذا دائما، على قدر ما أذكر.
+{|Expression_Pensive}حين كنت شابة، كان كثير من أصدقائي أثرياء ومشاهير.
+{|Expression_Pensive}أتعلمين، فنانون وفلاسفة ورياضيون...
+{|Expression_Unhappy}لطالما جذبت إلي أرقى الناس، ماذا عساي أقول؟
+لكن ذلك لم يكن يعني لي شيئا آنذاك، ولا يعني لي شيئا حتى اليوم.
+{|Expression_Idle_Neutral}ولعل هذا سبب زواجي من جيوفاني في النهاية.
+{|Expression_Pensive}كان بسيطا جدا، ومع ذلك أنيقا جدا!
+{|Expression_Pensive}صادقا، ومرحا أيضا، وبلا تكلف!
+{|Expression_Idle_Neutral}ولم يكن يملك قرشا واحدا.
+{|Expression_Idle_Neutral}وما زال لا يملك، على ما أظن.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}حسنا، يجب أن أعترف، أظنني أشتاق إليه.
+{Expression_Angry|Expression_Idle_Neutral}أعلم أنه لا ينبغي لي ذلك!
+{Expression_Angry|Expression_Idle_Neutral}أعلم أنه صعلوك لا يساوي شيئا!
+{Expression_Angry|Expression_Idle_Neutral}أعلم أنه على الأرجح لا يكترث بي مطلقا الآن، تبا!
+{|Expression_Empathy}لكن...
+{|Expression_Empathy}لكنني لا أستطيع أن أنساه.
+{|Expression_Idle_Neutral}اسمعي يا صغيرتي، هل يمكنك أن تتفقدي البريد؟
+{|Expression_Headnod}لعل أولغا كتبت إلينا عنه، كما وعدت...
+{Expression_Happy}سأكون ممتنة جدا لو فعلت!
+شكرا جزيلا يا ستيلا.
+{Expression_Happy|Expression_Headnod}لن أنسى لك هذا.
+
+@@ lynx/conversations.lynxconversation-buildlynxshousereminder._commenttext
+مرحبا يا صغيرتي!
+
+@@ lynx/conversations.lynxconversation-buildlynxshousereminder.loctext
+{|Expression_Idle_Neutral}أوه يا صغيرتي، لا أطيق صبرا حتى تجهز مقصورتي!
+{Expression_Happy}ستكون جميلة جدا!
+لا تسيئي فهمي، بيت الضيافة مريح حقا.
+{|Expression_Idle_Neutral}لكنه... صغير بعض الشيء.
+{|Expression_Idle_Neutral}ومزدحم.
+{|Expression_Unhappy}ورائحته كريهة.
+{|Expression_Unhappy}بعضنا بحاجة إلى حمام، على ما أظن...
+{|Expression_Unhappy}لكنني لا أحكم على أحد!
+
+@@ lynx/conversations.lynxconversation-buildmailboxintroduction._independenttextbubbleloc
+-PH- نداء روح!
+
+@@ lynx/conversations.lynxconversation-buildsmelterskipconversation._independenttextbubbleloc
+انظري إلى هذا!
+
+@@ lynx/conversations.lynxconversation-buildsmelterskipconversation.loctext
+هذا ما أسميه ((مسبكا)) حقيقيا!
+
+@@ lynx/conversations.lynxconversation-buildsmeltervalidation._independenttextbubbleloc
+جميل ببساطة.
+
+@@ lynx/conversations.lynxconversation-buildsmeltervalidation.loctext
+{Expression_Happy}هل تشعرين بهذه الحرارة يا صغيرتي؟
+{Expression_Happy}هل تشمين عبير المعادن المنصهرة والآلات الثقيلة؟
+{Expression_Happy}هنا يحدث السحر!
+{Expression_Happy}سنصنع أشياء جميلة هنا!
+لندخل حتى أشرح لك كيف يعمل.
+
+@@ lynx/conversations.lynxconversation-call.loctext
+ماذا تنتظرين؟
+
+@@ lynx/conversations.lynxconversation-checkiftier2unlockedintroduction._commenttext
+همم...
+
+@@ lynx/conversations.lynxconversation-checkiftier2unlockedintroduction._independenttextbubbleloc
+يا صغيرتي!
+
+@@ lynx/conversations.lynxconversation-checkiftier2unlockedintroduction.loctext
+يا له من قارب رائع لديك يا صغيرتي!
+{|Expression_Unhappy}ما كنت لأظن أبدا أن بوسعك بناء شيء بهذا الجمال.
+لكنك فعلت! تهانينا!
+{|Expression_Idle_Neutral}ومع ذلك، ما زال هناك بطبيعة الحال مجال للتحسين.
+{|Expression_Idle_Neutral}أشياء صغيرة هنا وهناك.
+{|Expression_Idle_Neutral}لا شيء جوهري!
+{|Expression_Pensive}أتعلمين على ماذا يجب أن تركزي؟
+على تطوير طاولة المخططات.
+{|Expression_Idle_Neutral}اسمعي، أنا لا أفقه شيئا في السفن والإبحار.
+{|Expression_Idle_Neutral}لكنني أمضيت حياتي كلها في المصانع وبين الآلات الثقيلة.
+{|Expression_Idle_Neutral}ويساورني شعور بأن الأمر يستحق العناء.
+{|Expression_Idle_Neutral}لكن لا فكرة لدي عمن يستطيع فعل ذلك لك!
+{|Expression_Happy}...
+ماذا؟
+{|Expression_Headnod}قرش، تقولين؟
+{|Expression_Headnod}هو من أعارك القارب؟
+{Expression_Angry|Expression_Unhappy}نعم، لا أحبه.
+لكن لا بأس، سأثق بك في هذا.
+
+@@ lynx/conversations.lynxconversation-commentaboutplay01.loctext
+ماذا!
+
+@@ lynx/conversations.lynxconversation-commentonlionvalidation._independenttextbubbleloc
+همم...
+
+@@ lynx/conversations.lynxconversation-commentonlionvalidation.loctext
+{|Expression_Idle_Neutral}أنا...
+{|Expression_Idle_Neutral}لا أعرف بماذا أشعر.
+{|Expression_Idle_Neutral}هل ينبغي أن أحزن؟
+{|Expression_Idle_Neutral}هل ينبغي أن أفرح؟
+{|Expression_Idle_Neutral}أن أغضب؟
+{|Expression_Idle_Neutral}أشعر بغيابه.
+{|Expression_Idle_Neutral}لكن في الوقت نفسه، كأن شيئا ما قد تحقق.
+{|Expression_Idle_Neutral}اكتمل.
+{|Expression_Idle_Neutral}أتفهمين ما أعنيه يا صغيرتي؟
+{|Expression_Idle_Neutral}هل أنا إنسانة سيئة؟
+{|Expression_Idle_Neutral}هل يحق للمرء أن يشعر بالتحرر في ظروف كهذه؟
+{|Expression_Idle_Neutral}آسفة يا ستيلا، لا أريد أن أبدو جاحدة.
+{|Expression_Idle_Neutral}ما زلت مضطربة قليلا.
+{|Expression_Idle_Neutral}لكنني لست تائهة.
+{|Expression_Idle_Neutral}على الأقل أنت هنا معي.
+{|Expression_Idle_Neutral}وهذا أهم ما في الأمر.
+{|Expression_Idle_Neutral}قلبي أقوى لأنك فيه.
+
+@@ lynx/conversations.lynxconversation-craftbarsintro._independenttextbubbleloc
+يا لها من آلة!
+
+@@ lynx/conversations.lynxconversation-craftbarsintro.loctext
+يا إلهي!
+{Expression_Happy|Expression_Surprise}ستيلا، هذا ((مسبك)) من الطراز الأول!
+{Expression_Happy}حتى أنا ما كنت لأصنع أفضل منه!
+{Expression_Happy}مذهل ببساطة!
+{|Expression_Headnod}دعيني أشرح لك الأساسيات.
+{|Expression_Pensive}هذه آلة معقدة، وعليك أن تكوني حذرة في التعامل معها.
+{|Expression_Pensive}أولا، عليك أن تضعي ((الخام)) في الفرن.
+{|Expression_Pensive}ثم عليك أن تلقي ((الفحم)) في الموقد لتشغيله.
+{|Expression_Pensive}بعدها ستبلغ الآلة درجة حرارة التشغيل.
+{|Expression_Pensive}ثم سينصهر أي ((خام)) وضعته في الفرن ويتحول إلى ((سبائك)).
+{|Expression_Pensive}المنافيخ على جانبي الفرن سترفع الحرارة.
+{|Expression_Pensive}كل معدن يتصرف بطريقة مختلفة، لكن ما إن تبلغ الحرارة الدرجة المناسبة حتى يبدأ الصهر.
+{|Expression_Pensive}عليك أن تحرصي على بقاء الحرارة عند المستوى المناسب.
+{|Expression_Pensive}إن انخفضت عنه توقفت العملية ببساطة، وإن ارتفعت فوقه، حسنا...
+{|Expression_Idle_Neutral}لا تريدين أن تري ذلك يحدث يا صغيرتي.
+وهذا كل شيء، أخبرتك بكل ما تحتاجين إلى معرفته.
+{|Expression_Headnod}هيا، ابدئي!
+
+@@ lynx/conversations.lynxconversation-craftbarsvalidation._independenttextbubbleloc
+عمل رائع!
+
+@@ lynx/conversations.lynxconversation-craftbarsvalidation.loctext
+{Expression_Happy}أوه يا ستيلا، كم تمنيت لو كان كل عمال المعادن الذين عرفتهم موهوبين مثلك!
+{Expression_Happy|Expression_Unhappy}تبدين صغيرة وضعيفة جدا، لكنك رقصت حول المسبك كأنك معلمة حدادة مخضرمة!
+{Expression_Happy}أنا فخورة بك جدا!
+إنها آلة رائعة، وأنا واثقة أنك ستحسنين استخدامها.
+{|Expression_Headnod}بل سأدلل نفسي وأستعملها من حين لآخر، إن لم يكن لديك مانع.
+
+@@ lynx/conversations.lynxconversation-denizenar2intro._independenttextbubbleloc
+حسنا يا صغيرتي!
+
+@@ lynx/conversations.lynxconversation-denizenar2intro.loctext
+قالت أولغا في رسالتها إن جيوفاني ربما مر من هنا.
+{|Expression_Idle_Neutral}وبما أنني أعرفه جيدا، فلدي شكوكي.
+{|Expression_Idle_Neutral}ما كان ليبقى طويلا في مكان كهذا.
+{|Expression_Idle_Neutral}لكن، من يدري؟
+{|Expression_Idle_Neutral}ربما إن سألت هنا وهناك، نعثر على دليل أو اثنين؟
+{|Expression_Idle_Neutral}سأدع الأمر لك، لا أريد الابتعاد كثيرا.
+{|Expression_Idle_Neutral}الرطوبة هنا تقتلني.
+{|Expression_Idle_Neutral}هيا، هيا، أنا واثقة أنك ستجدين أشياء مثيرة للاهتمام.
+
+@@ lynx/conversations.lynxconversation-denizenar2validation._independenttextbubbleloc
+يا للخيبة.
+
+@@ lynx/conversations.lynxconversation-denizenar2validation.loctext
+{|Expression_Headnod}كان هنا، تقولين؟
+{|Expression_Headnod}و... التقى بأحدهم؟
+{Expression_Angry|Expression_Idle_Neutral}لا.
+{Expression_Angry|Expression_Idle_Neutral}لا تخبريني.
+{Expression_Angry|Expression_Idle_Neutral}لا أريد أن أعرف.
+{Expression_Angry|Expression_Idle_Neutral}...
+{Expression_Angry|Expression_Unhappy}حسنا، ربما أريد.
+{|Expression_Unhappy}لكن قليلا فقط!
+{|Expression_Idle_Neutral}فقط إلى أين ذهب.
+{|Expression_Headnod}((فوروغاوا))، تقولين؟
+{|Expression_Pensive}أظنني أعرف أين تقع.
+{|Expression_Pensive}سمعت أنها مكان جميل.
+{|Expression_Pensive}أو على الأقل هذا ما قالته الكتيبات السياحية.
+{Expression_Happy}لطالما أحببت تلك المنشورات الملونة!
+{Expression_Happy}تأخذك في رحلة دون أن تغادر مقعدك!
+{|Expression_Headnod}حسنا يا صغيرتي، لنذهب ونلق نظرة!
+
+@@ lynx/conversations.lynxconversation-denizenb3intro._independenttextbubbleloc
+لنلق نظرة حولنا.
+
+@@ lynx/conversations.lynxconversation-denizenb3intro.loctext
+{|Expression_Pensive}ممم، هذا غريب.
+{|Expression_Pensive}أهذا عطره ما أشمه؟
+{|Expression_Pensive}ذلك المزيج الغريب من المسك واللامبالاة؟
+{|Expression_Idle_Neutral}لا بد أنه كان هنا مؤخرا!
+{|Expression_Headnod}بسرعة يا صغيرتي، لنسأل هنا وهناك!
+
+@@ lynx/conversations.lynxconversation-denizenb3validation._independenttextbubbleloc
+يا له من فشل.
+
+@@ lynx/conversations.lynxconversation-denizenb3validation.loctext
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}آسفة يا ستيلا، أنا...
+{Expression_Angry|Expression_Surprise}أوه، تبا!
+{Expression_Angry|Expression_Surprise}طفح الكيل!
+{Expression_Angry|Expression_Idle_Neutral}لن أضيع وقتي بعد الآن!
+{Expression_Angry|Expression_Idle_Neutral}لن أبحث عن ذلك الوغد بعد اليوم!
+{Expression_Angry|Expression_Idle_Neutral}لا أحتاج إليه لأكون سعيدة!
+{Expression_Angry|Expression_Idle_Neutral}لا أحتاج إلى سماع نكاته السخيفة وثرثرته التي لا تنقطع.
+{Expression_Angry|Expression_Idle_Neutral}لا أحتاج إلى أن أختنق بعطره الزهري.
+{Expression_Angry|Expression_Idle_Neutral}لا أحتاج إلى أن يغمرني بالمديح طوال الوقت.
+{Expression_Angry|Expression_Idle_Neutral}لا أحتاج إلى رؤية لبدته المتباهية...
+{|Expression_Idle_Neutral}لا أحتاج...
+{|Expression_Empathy}...
+{|Expression_Empathy}أنا...
+{|Expression_Headnod}لنعد إلى القارب يا صغيرتي.
+
+@@ lynx/conversations.lynxconversation-denizenc1intro._independenttextbubbleloc
+ستيلا!
+
+@@ lynx/conversations.lynxconversation-denizenc1intro.loctext
+{|Expression_Idle_Neutral}لقد كان هنا...
+{|Expression_Idle_Neutral}أستطيع أن أشعر بذلك.
+{|Expression_Idle_Neutral}لن أتوسل.
+{|Expression_Idle_Neutral}لكن، إن استطعت...
+{|Expression_Idle_Neutral}أوه، هيا، تعرفين ما عليك فعله!
+
+@@ lynx/conversations.lynxconversation-denizenc1validation._independenttextbubbleloc
+هو... ماذا؟
+
+@@ lynx/conversations.lynxconversation-denizenc1validation.loctext
+هكذا ببساطة!
+بلا أي ضجة؟
+حقا؟
+لا بد أنه يائس فعلا.
+لنعد.
+
+@@ lynx/conversations.lynxconversation-doubtsintroduction._independenttextbubbleloc
+يا صغيرتي!
+
+@@ lynx/conversations.lynxconversation-doubtsintroduction.loctext
+{|Expression_Pensive}هناك شيء...
+{|Expression_Surprise}هناك شيء ليس على ما يرام.
+{|Expression_Idle_Neutral}أشعر به في عظامي.
+{|Expression_Idle_Neutral}اسمعي، فقط للتأكد:
+{|Expression_Idle_Neutral}هل يمكنك أن تبحثي عن زوجي في أرجاء القارب؟
+{|Expression_Idle_Neutral}خاصة في الليل؟
+{|Expression_Headnod}أقدر لك ذلك.
+{|Expression_Headnod}شكرا يا ستيلا!
+
+@@ lynx/conversations.lynxconversation-doubtsvalidation._independenttextbubbleloc
+ما هذا؟
+
+@@ lynx/conversations.lynxconversation-doubtsvalidation.loctext
+{|Expression_Idle_Neutral}أين كان؟
+{|Expression_Idle_Neutral}أين كان ذلك الحقير الليلة الماضية؟
+{|Expression_Surprise}من الواضح أنه لم ينم في سريره!
+{|Expression_Surprise}ستيلا، هذا بالضبط ما كنت أخشاه.
+{Expression_Angry|Expression_Idle_Neutral}كنت أعرف أن الأمر لم يكن مجرد أوهام في رأسي!
+{Expression_Angry|Expression_Idle_Neutral}كان هناك فعلا شيء ليس على ما يرام...
+{|Expression_Idle_Neutral}ثم إن رسالة وصلت باسمه.
+{|Expression_Idle_Neutral}لم أرد أن أفتحها.
+{|Expression_Idle_Neutral}خذي.
+{|Expression_Idle_Neutral}اقرئيها أنت.
+{|Expression_Idle_Neutral}أرجوك... اذهبي...
+{|Expression_Idle_Neutral}اذهبي وتحري أمره لأجلي...
+{|Expression_Idle_Neutral}تعقبيه أينما ذهب...
+{|Expression_Idle_Neutral}شكرا جزيلا يا ستيلا...
+
+@@ lynx/conversations.lynxconversation-encounter2-no.loctext
+سأبقى هنا وأنتظر.
+
+@@ lynx/conversations.lynxconversation-encounter2-yes.loctext
+ممتاز.
+
+@@ lynx/conversations.lynxconversation-encounter-no.loctext
+سأبقى هنا وأنتظر.
+
+@@ lynx/conversations.lynxconversation-encounter-yes.loctext
+ممتاز.
+
+@@ lynx/conversations.lynxconversationfavouritefoodhint._independenttextbubbleloc
+أوه، يا صغيرتي.
+
+@@ lynx/conversations.lynxconversationfavouritefoodhint.loctext
+أظن أن بيننا أمرا لم ننته منه بعد.
+أتوق إلى شيء دافئ يبعث على الراحة.
+{Expression_Happy}أكاد أموت شوقا إلى كوب من ((حساء النودلز)).
+{Expression_Happy}أعلم، أعلم.
+{Expression_Happy}إنه بالفعل ((المفضل)) لدي في الدنيا بأسرها.
+{Expression_Happy}مجرد فكرة يا عزيزتي.
+
+@@ lynx/conversations.lynxconversation-fedlynxmanualconversation.loctext
+{|Expression_Idle_Neutral}حسنا...
+{|Expression_Surprise}إنه... مطهو أكثر من اللازم بعض الشيء، أليس كذلك؟
+{|Expression_Unhappy}وبلا طعم... نوعا ما؟
+{|Expression_Idle_Neutral}باه، لا يهم.
+{|Expression_Idle_Neutral}سيفي بالغرض.
+{Expression_Happy}شكرا لك يا صغيرتي!
+{Expression_Happy}يا لك من لطيفة.
+{|Expression_Idle_Neutral}كنت منقطعة عن الأخبار على تلك الجزيرة.
+{|Expression_Pensive}يفقد المرء حس الوقت حين يناضل من أجل حقوق العمال!
+{|Expression_Pensive}علينا أن نلحق بآخر الأقاويل، ألا تظنين؟
+أوه، لكن لا تسيئي فهمي، أنا لا أحب القيل والقال حقا.
+{|Expression_Pensive}لكن علينا أن نبقى على اطلاع!
+تحسبا لوقوع أمور مهمة!
+وأعرف الشخص المناسب تماما!
+{|Expression_Pensive}صديقة قديمة لي تجوب البحار.
+{|Expression_Pensive}يمكنها على الأرجح أن تخبرنا بما يجري.
+{|Expression_Headnod}هل أنت مستعدة لمغامرة صغيرة؟
+{|Expression_Idle_Neutral}حسنا، ليس وكأن لديك خيارا.
+لا بد أنها في الجوار.
+{|Expression_Unhappy}لقد زاد وزنها قليلا مؤخرا، لكن لا تخبريها بذلك!
+{|Expression_Unhappy}فهي تثير ضجة كلما أتى أحد على ذكر مظهرها.
+لنذهب للقائها.
+{|Expression_Idle_Neutral}أسرعي الآن!
+
+@@ lynx/conversations.lynxconversation-fedlynxreminder._commenttext
+مهلا!
+
+@@ lynx/conversations.lynxconversation-fedlynxreminder.loctext
+إياك أن تنسي إطعامي شيئا!
+
+@@ lynx/conversations.lynxconversation-giovanniintroduction._independenttextbubbleloc
+-PH- نداء روح!
+
+@@ lynx/conversations.lynxconversation-giovanniintroduction.loctext
+محادثة الوشق - تقديم جيوفاني
+
+@@ lynx/conversations.lynxconversation-goldintroduction._independenttextbubbleloc
+ستيلا!
+
+@@ lynx/conversations.lynxconversation-goldintroduction.loctext
+{|Expression_Idle_Neutral}جيد، أرى أن ذلك القرش لم يسلبك الكثير بأسعاره الجنونية.
+{Expression_Angry|Expression_Idle_Neutral}أعرف هذا الصنف من الناس: يحاولون دائما الاحتيال عليك لسلب مالك.
+{Expression_Angry|Expression_Idle_Neutral}وإياك أن تظهري ضعفا أمامهم؛ سيشمون رائحته في الحال.
+{Expression_Angry|Expression_Idle_Neutral}فهم كالكلاب المسعورة.
+على أي حال، بما أنك طورت ((طاولة المخططات))، أرى أن بإمكانك ((بناء)) ((مسبك))!
+يمكنني أن أعلمك شيئا أو اثنين، أتعلمين...
+فأنا أنحدر من سلالة طويلة من عمال المعادن، وبقدر ما تعلمت النضال من أجل حقوق العمال في المصانع،
+تعلمت أيضا كيف أشغل مثل هذه الآلات الثقيلة.
+{Expression_Happy}ودعيني أخبرك، إنه أمر رائع للغاية!
+{|Expression_Idle_Neutral}صحيح أنه لا يبدو كذلك، وهو أكثر قذارة مما تتوقعين...
+{Expression_Happy}لكن الاهتزازات، والأصوات، والحرارة!
+{|Expression_Headnod}أتعلمين؟ كوني لطيفة، وابني لنا واحدا!
+سينفعك في رحلاتك، وسيكون لدي ما أشغل به يدي!
+
+@@ lynx/conversations.lynxconversation-happyonboatvalidation._independenttextbubbleloc
+ستيلا...
+
+@@ lynx/conversations.lynxconversation-happyonboatvalidation.loctext
+{|Expression_Idle_Neutral}يا صغيرتي...
+{|Expression_Idle_Neutral}أنا...
+{|Expression_Empathy}أنا متعبة جدا...
+{|Expression_Empathy}وعجوز جدا...
+{|Expression_Empathy}لا أستطيع...
+{|Expression_Empathy}لم أعد أقوى على ذلك.
+{|Expression_Empathy}لا أستطيع المضي أبعد من هذا.
+{|Expression_Empathy}هلا أسديت إلي معروفا؟
+{|Expression_Empathy}أرجوك خذيني إلى هناك يا عزيزتي.
+{|Expression_Empathy}خذيني إلى حيث ينتهي كل شيء.
+
+@@ lynx/conversations.lynxconversationhungry01.loctext
+أتعلمين ما الذي سيكون لطيفا؟
+{|Expression_Idle_Neutral}شيء يؤكل.
+
+@@ lynx/conversations.lynxconversationhungry02.loctext
+أليس معك شيء صغير يؤكل، بالمصادفة؟
+
+@@ lynx/conversations.lynxconversationhungrymaster._commenttext
+كوني لطيفة...
+
+@@ lynx/conversations.lynxconversationhungrymaster._independenttextbubbleloc
+يا صغيرتي...
+
+@@ lynx/conversations.lynxconversation-idletalk01.loctext
+ماذا عن ذلك الكتاب الذي نصحتك به؟
+
+@@ lynx/conversations.lynxconversation-idletalk02.loctext
+ربما علينا أن نتمشى مسافة أطول؟
+
+@@ lynx/conversations.lynxconversation-idletalk03.loctext
+النسيم منعش جدا...
+
+@@ lynx/conversations.lynxconversation-idletalk04.loctext
+كأس لطيفة من النبيذ الأبيض...
+
+@@ lynx/conversations.lynxconversation-invitelynxintroduction.loctext
+{|Expression_Happy}يبدو هذا رائعا.
+{|Expression_Happy_to_Idle}إنه مكان لن يحب زوجي الذهاب إليه أبدا.
+
+@@ lynx/conversations.lynxconversation-islandnarrative_c1_default.loctext
+-=أتظنين أنها سمعتني؟=-
+
+@@ lynx/conversations.lynxconversation-islandnarrative_c1_main._commenttext
+اسمعي...
+
+@@ lynx/conversations.lynxconversation-islandnarrative_c1_main.loctext
+حسنا، لا أعرف رأيك يا صغيرتي...
+{Expression_Angry|Expression_Surprise}+=لكن هذا المكان مكب قمامة!=+
+إن كانت تريد ذلك الصعلوك التافه، فلتأخذه.
+{Expression_Angry|Expression_Surprise}+=لن أذرف عليه دمعة واحدة!=+
+لدي ما هو أهم من ذلك!
+{|Expression_Surprise}+=ولن أقبل بعودته أيضا!=+
+{Expression_Angry|Expression_Surprise}+=ستعلقين أنت بمشاكله، لا أنا!=+
+كل شيء لهو ومرح الآن!
+لكنك ستبكين حتى تجف عيناك الصغيرتان عما قريب.
+{Expression_Angry|Expression_Surprise}+=يا لعوب!=+
+
+@@ lynx/conversations.lynxconversation-kickedoutintro._independenttextbubbleloc
+كفى!
+
+@@ lynx/conversations.lynxconversation-kickedoutintro.loctext
+{Expression_Angry|Expression_Idle_Neutral}طفح الكيل!
+{Expression_Angry|Expression_Idle_Neutral}ظننت أنني أقوى من ذلك، لكن من الواضح أنني كنت مخطئة، مخطئة تماما.
+{Expression_Angry|Expression_Idle_Neutral}لم أعد أحتمل هذا أكثر!
+{Expression_Angry|Expression_Idle_Neutral}إنه يفقدني صوابي!
+{Expression_Angry|Expression_Idle_Neutral}يلاحقني أينما ذهبت!
+{Expression_Angry|Expression_Idle_Neutral}يتكلم ويتكلم ويتكلم...
+{Expression_Angry|Expression_Idle_Neutral}وأنا أعلم يقينا أنه يكذب!
+{Expression_Angry|Expression_Idle_Neutral}طوال الوقت!
+{Expression_Angry|Expression_Idle_Neutral}كل كلمة يقولها كذبة صارخة!
+{Expression_Angry|Expression_Idle_Neutral}ماذا اكتشفت هناك؟
+{Expression_Angry|Expression_Idle_Neutral}هل كان يخونني؟
+{Expression_Angry|Expression_Idle_Neutral}أخبريني!
+
+@@ lynx/conversations.lynxconversation-kickedoutintro-noanswer.loctext
+{|Expression_Idle_Neutral}حسنا، أصدقك.
+{Expression_Angry|Expression_Idle_Neutral}لكن هذا لا يهم.
+{Expression_Angry|Expression_Idle_Neutral}عليك أن تتخلصي منه يا ستيلا.
+{|Expression_Idle_Neutral}أرجوك.
+{|Expression_Idle_Neutral}من أجل سلامة عقلي.
+{Expression_Angry|Expression_Idle_Neutral}إن اضطررت إلى سماع قصة أخرى من قصصه، فسوف...
+{Expression_Angry|Expression_Unhappy}سوف أرميه من على هذا القارب...
+
+@@ lynx/conversations.lynxconversation-kickedoutintro-yesanswer.loctext
+{|Expression_Idle_Neutral}كنت أعرف...
+{Expression_Angry|Expression_Idle_Neutral}كنت أعرف ذلك تماما...
+{|Expression_Idle_Neutral}شكرا لأنك أخبرتني بالحقيقة يا صغيرتي.
+{|Expression_Idle_Neutral}كنت أعلم أنني أستطيع الاعتماد عليك.
+{|Expression_Idle_Neutral}يدفئ قلبي أن أعرف أن هناك من أستطيع الوثوق به.
+{|Expression_Idle_Neutral}والآن، أرجوك.
+{|Expression_Idle_Neutral}تعرفين ما عليك فعله.
+{Expression_Angry|Expression_Idle_Neutral}لا أريد أن أرى وجهه بعد الآن...
+{Expression_Angry|Expression_Idle_Neutral}إنه مطرود!
+{Expression_Angry|Expression_Idle_Neutral}فليخرج من بيتي!
+{Expression_Angry|Expression_Idle_Neutral}وليغرب عن وجهي!!!
+
+@@ lynx/conversations.lynxconversation-kickedoutvalidation._independenttextbubbleloc
+آه...
+
+@@ lynx/conversations.lynxconversation-kickedoutvalidation.loctext
+لا أدري لماذا، لكن...
+{|Expression_Empathy}رحيله يؤلمني.
+{|Expression_Empathy}لم أظن أنه سيؤلمني، لكن...
+{|Expression_Empathy}ها نحن ذا.
+{|Expression_Idle_Neutral}على أي حال، كان ذلك هو الصواب.
+{|Expression_Idle_Neutral}شكرا على مساعدتك يا ستيلا.
+{|Expression_Empathy}والآن أنا...
+{|Expression_Empathy}أحتاج إلى بعض الوقت.
+{|Expression_Empathy}أحتاج إلى أن أبقى وحدي مع نفسي قليلا، على ما أظن...
+{|Expression_Empathy}شكرا لك يا صغيرتي.
+{|Expression_Empathy}شكرا لأنك هنا، إلى جانبي...
+
+@@ lynx/conversations.lynxconversation-lettersintro._independenttextbubbleloc
+لقد أتيت!
+
+@@ lynx/conversations.lynxconversation-lettersintro.loctext
+كتبت وكتبت!
+لم أظن قط أنك ستأتين إلى هنا فعلا.
+هيا بنا يا فتاتي المرحة.
+خذيني بعيدا عن هذا المكان.
+
+@@ lynx/conversations.lynxconversation-narrativemoment_threeintroduction._commenttext
+يا صغيرتي!
+
+@@ lynx/conversations.lynxconversation-narrativemoment_threeintroduction.loctext
+لا أدري لماذا، لكنني أفكر في الماضي كثيرا هذه الأيام.
+{|Expression_Idle_Neutral}كل تلك الصور تعود إلي، وتوقظني في الليل.
+{|Expression_Idle_Neutral}أفكر في كل الأهوال التي شهدناها أثناء الحرب.
+{|Expression_Idle_Neutral}في كل أصدقائي الذين ماتوا.
+{|Expression_Idle_Neutral}في الفرحة يوم التحرير!
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}وبالطبع، أفكر في كل أولئك الأطفال الذين خبأناهم في قبو المصنع، أنا والجدة سو...
+{|Expression_Idle_Neutral}كنت صغيرة جدا، لا أكبرهم إلا ببضع سنوات.
+{|Expression_Idle_Neutral}16؟ 17 ربما؟
+{|Expression_Idle_Neutral}لم أكن أدرك ما كنت أفعله.
+{|Expression_Idle_Neutral}ولا كل عواقبه.
+{|Expression_Idle_Neutral}ولا كل مخاطره.
+{|Expression_Idle_Neutral}لكنني كنت صغيرة، ولم أر أي خيار آخر.
+{|Expression_Idle_Neutral}لم أستطع أن أترك أولئك الصغار في الخارج.
+{|Expression_Idle_Neutral}كانوا خائفين جدا.
+{|Expression_Idle_Neutral}وصغارا جدا.
+{|Expression_Idle_Neutral}وكنا نعرف معظم آبائهم.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}لم يعد أحد منهم.
+
+@@ lynx/conversations.lynxconversation-narrativemoment_twointroduction._commenttext
+اقتربي!
+
+@@ lynx/conversations.lynxconversation-narrativemoment_twointroduction.loctext
+{|Expression_Idle_Neutral}لا تخافي!
+ما أجملك يا صغيرتي!
+تذكرينني كثيرا بما كنت عليه في شبابي.
+كنت أضع شريطة حمراء في شعري، تماما كما في المجلات.
+وكان الشبان يلاحظونني دائما، أتعلمين.
+{|Expression_Idle_Neutral}كان بإمكاني أن أحظى بتوني، ابن الحلاق.
+{|Expression_Idle_Neutral}كان ثريا جدا ويملك سيارة حمراء مكشوفة!
+{|Expression_Idle_Neutral}أو حتى آل، بطل التزلج.
+{|Expression_Unhappy}أوه، آل، كانت لديه أجمل مؤخرة!
+{|Expression_Idle_Neutral}لكن جيوفاني!
+{Expression_Happy}آه، جيوفاني.
+{Expression_Happy}…
+{Expression_Happy}مهما فعلت، ومهما حدث، كان دائما يرسم البسمة على وجهي.
+{Expression_Happy}كانت عيناه كالشهب، وشعره يفوح بعبير ندى الصباح.
+لكن كفى من هذا.
+{Expression_Angry}أحلام اليقظة لن توصلنا إلى أي مكان.
+لنفعل شيئا مفيدا!
+{|Expression_Unhappy}أليست محاصيلك بحاجة إلى الري؟
+
+@@ lynx/conversations.lynxconversation-narrativemoment-oneintroduction._commenttext
+ستيلا، تعالي إلى هنا!
+
+@@ lynx/conversations.lynxconversation-narrativemoment-oneintroduction.loctext
+أنا سعيدة لأنك وجدتني يا صغيرتي، وسعيدة لأننا استطعنا مساعدة تلك الأرواح المسكينة في المصنع!
+{|Expression_Idle_Neutral}العمال يستحقون ما هو أفضل، والطبقة الحاكمة لن تتغير أبدا.
+{Expression_Angry|Expression_Idle_Neutral}حفنة من الخنازير، هذا ما هم عليه.
+{|Expression_Idle_Neutral}إنهم مثلنا تماما، أتعلمين.
+{|Expression_Idle_Neutral}يتظاهرون بالتفوق فقط لأن محافظهم ممتلئة وبيوتهم كبيرة.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}نعم، أعلم أن الأثرياء لا يستحقون كلهم الموت.
+{Expression_Angry|Expression_Idle_Neutral}لكنني لم أتقبل يوما الطريقة التي يعامل بها العمال.
+{|Expression_Idle_Neutral}مستغلون.
+{|Expression_Idle_Neutral}مهمشون.
+{|Expression_Idle_Neutral}لا لشيء إلا بسبب ولادتهم.
+{Expression_Angry|Expression_Idle_Neutral}إنه ظلم وجور.
+{Expression_Angry|Expression_Idle_Neutral}وسأناضل من أجلهم حتى آخر نفس في حياتي.
+
+@@ lynx/conversations.lynxconversation-protestreminder01._commenttext
+تعالي إلى هنا، أنت!
+
+@@ lynx/conversations.lynxconversation-protestreminder01.loctext
+عملنا هنا لم ينته بعد!
+
+@@ lynx/conversations.lynxconversation-protestreminder02._commenttext
+عودي إلى هنا!
+
+@@ lynx/conversations.lynxconversation-protestreminder02.loctext
+هذا وقت النضال.
+
+@@ lynx/conversations.lynxconversation-read2ndturtlelettervalidation._independenttextbubbleloc
+ستيلا!
+
+@@ lynx/conversations.lynxconversation-read2ndturtlelettervalidation.loctext
+سمعت أننا تلقينا رسالة أخرى من أولغا.
+...
+{|Expression_Headnod}ماشا، تقولين؟
+{|Expression_Pensive}إنها أختها.
+{|Expression_Headnod}وربما تعرف شيئا عن مكان جيوفاني؟
+{|Expression_Pensive}هه، حسنا...
+{|Expression_Surprise}جيد!
+{|Expression_Headnod}لنذهب ونتحدث إليها إذن!
+{|Expression_Pensive}إنها...
+{|Expression_Pensive}كيف أقولها...
+{|Expression_Pensive}مميزة.
+{|Expression_Pensive}أنا وهي...
+{|Expression_Idle_Neutral}لنقل إننا لم نكن صديقتين قط.
+{|Expression_Surprise}وأمر آخر يا ستيلا؟
+{Expression_Happy}شكرا لأنك قمت بدور ساعية البريد.
+{Expression_Happy}أنت رائعة.
+
+@@ lynx/conversations.lynxconversation-readlettervalidation._independenttextbubbleloc
+ما الأمر يا صغيرتي؟
+
+@@ lynx/conversations.lynxconversation-readlettervalidation.loctext
+رسالة، تقولين؟
+{|Expression_Headnod}من أولغا؟
+{Expression_Happy}يا للطفها!
+{|Expression_Idle_Neutral}...
+{|Expression_Headnod}لدى أولغا أخبار عن مكان جيوفاني؟
+{|Expression_Headnod}((ريف إيواشيما))، تقولين؟
+{|Expression_Idle_Neutral}أوه...
+{|Expression_Idle_Neutral}حسنا...
+علينا على الأرجح أن نذهب ونلقي نظرة.
+{|Expression_Surprise}وماذا أيضا؟
+{|Expression_Headnod}فكرة لبيت؟
+{|Expression_Headnod}لي أنا؟
+{Expression_Happy}يا لها من لفتة كريمة!
+لا يمكن إنكار ذلك، أولغا تعرفني جيدا!
+نعم، حقا، سأكون سعيدة جدا بعرين جميل كهذا أعيش فيه!
+{|Expression_Idle_Neutral}ومن اللطيف دائما أن تعرف أن أحدا يفكر فيك.
+{|Expression_Unhappy}أعني، كان بإمكانك أنت أن تفكري في هذا بنفسك، بالطبع.
+{Expression_Happy|Expression_Unhappy}لكن لا تقلقي، أعلم أنك مشغولة جدا يا صغيرتي!
+{|Expression_Idle_Neutral}فأنت ناقلة الأرواح وما إلى ذلك.
+{|Expression_Idle_Neutral}لا بأس، لن أحمل لك ضغينة.
+{|Expression_Idle_Neutral}وأنا أعرفك، ستبنين هذه المقصورة الجميلة على متن القارب في أقرب فرصة!
+{Expression_Happy}فأنت واسعة الحيلة في النهاية.
+شكرا جزيلا يا ستيلا، لا أطيق صبرا!
+
+@@ lynx/conversations.lynxconversation-recruit.loctext
+لنعد إلى قاربك.
+
+@@ lynx/conversations.lynxconversation-secondactrandomtalk01._independenttextbubbleloc
+إنها هنا!
+
+@@ lynx/conversations.lynxconversation-secondactrandomtalk01.loctext
+يا له من يوم عظيم!
+
+@@ lynx/conversations.lynxconversation-secondactrandomtalk02._independenttextbubbleloc
+إنها هنا.
+
+@@ lynx/conversations.lynxconversation-secondactrandomtalk02.loctext
+أليس الهواء الطلق رائعا؟
+
+@@ lynx/conversations.lynxconversation-secondactrandomtalk03._independenttextbubbleloc
+إنها هنا.
+
+@@ lynx/conversations.lynxconversation-secondactrandomtalk03.loctext
+لطالما كان في العيش وحيدا شيء رائع على نحو خاص.
+
+@@ lynx/conversations.lynxconversation-secondactrandomtalk04._independenttextbubbleloc
+إنها هنا.
+
+@@ lynx/conversations.lynxconversation-secondactrandomtalk04.loctext
+هذا اليوم سيكون كما أصنعه أنا!
+
+@@ lynx/conversations.lynxconversation-sleepingoutside.loctext
+همم، يا صغيرتي... أين يفترض بي أن أنام؟
+
+@@ lynx/conversations.lynxconversationstarving01.loctext
+{|Expression_Idle_Neutral}ستيلا!
+{|Expression_Idle_Neutral}ماذا علي أن أفعل كي أحصل على طعام؟
+{|Expression_Idle_Neutral}أأرسل إليك رسالة؟
+
+@@ lynx/conversations.lynxconversationstarving02.loctext
+{|Expression_Idle_Neutral}لماذا تبخلين علي يا صغيرتي؟
+{|Expression_Idle_Neutral}قد أكون عجوزا، لكن ما زالت لدي معدة!
+
+@@ lynx/conversations.lynxconversationstarving03.loctext
+{|Expression_Idle_Neutral}أوه، هيا يا صغيرتي...
+{|Expression_Idle_Neutral}أتضور جوعا!
+{|Expression_Idle_Neutral}افعلي شيئا!
+
+@@ lynx/conversations.lynxconversationstarvingmaster._commenttext
+كلمة...

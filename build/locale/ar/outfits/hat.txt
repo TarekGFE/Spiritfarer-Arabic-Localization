@@ -1,0 +1,30 @@
+key: outfits/hat.dark._name -6044891019996151990 v1 Revised
+قبعة داكنة
+
+key: outfits/hat.default._name -3816694438542443520 v1 Revised
+قبعة بحافة ذهبية
+
+key: outfits/hat.eshe._name 6034784492653965679 v1 Revised
+هتايتاغ
+
+key: outfits/hat.pastel._name 7523344005447713352 v1 Revised
+قبعة الأحد
+
+key: outfits/hat.periwinkle._name -2629855139762042985 v1 Revised
+قبعة ليلكية
+
+key: outfits/hat.purple._name 6195342989372963058 v1 Revised
+قبعة التوت
+
+key: outfits/hat.red._name -6669136093347592794 v1 Revised
+قبعة حمراء
+
+key: outfits/hat.specialalicehat._name 3005613033697321234 v1 Revised
+قبعة الشاطئ
+
+key: outfits/hat.thora._name -2881313147872587988 v1 Revised
+قبعة أودين
+
+key: outfits/hat.yellow._name 6897830496598514162 v1 Revised
+قبعة فيروزية
+

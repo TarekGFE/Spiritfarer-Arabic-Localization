@@ -1,0 +1,522 @@
+key: cinematics/conversations.basiliskconversationmanualconversation.loctext 7315437454420966445 v1 Revised
+{Expression_Happy|Expression_Idle_Neutral}بحق النجوم الإحدى عشرة!
+{Expression_Happy|Expression_Idle_Neutral}كنت أعلم أنك ستأتين!
+{Expression_Happy|Expression_Idle_Neutral}المختارة!
+{Expression_Happy|Expression_Idle_Neutral}ناقلة الأرواح!
+{Expression_Happy|Expression_Idle_Neutral}لمحة واحدة من شراعك الأبيض في الأفق، يتلألأ بالأمل والفضيلة، كانت كافية لتضيء روحي!
+{Expression_Happy|Expression_Idle_Neutral}نظرة عابرة إلى سفينتك المجيدة جعلت قلبي يخفق رهبة وإجلالا!
+الحمد والثناء لهالور!
+ها أنت هنا أيتها القائدة!
+لا يملك المرء إلا أن ينحني أمام حضرتك اللامعة!
+أنا باك، خادمك المتواضع وراوي حكايتك!
+سيهدي وجودي المتواضع على متن سفينتك الجليلة خطاك على درب المجد!
+أوه، لتبارك جنية النور قبعتك إلى الأبد!
+إنه ليوم عظيم!
+الفرح الذي يغمرني شاهق كجبل فارادراس!
+وشاسع كالبحر العظيم!
+إلى السفينة!
+
+key: cinematics/conversations.basiliskconversationmanualconversation01.loctext 4985068395766180776 v1 Revised
+لقد صدقت كلمات العرافة!
+أيتها القائدة، هذه الغابة المظلمة تخفي مزارا ذا قوة هائلة!
+للمزارات القديمة العتيقة إرادة خاصة بها!
+فهي مشبعة بالقوة الإلهية لهالتاران الحكيم، ولا تكشف عن نفسها إلا للوريث الحقيقي لرومالدا!
+
+key: cinematics/conversations.basiliskconversationmanualconversation02.loctext 3443754371217095352 v1 Revised
+وحدك أنت، أيتها المختارة، تستطيعين التناغم مع سحره!
+وحدك أنت، يا ابنة النجوم، تستطيعين حمل نصل العدالة الإلهية!
+هيا أيتها القائدة.
+أطلقي سحرك السماوي وهمسي بالكلمات السرية.
+لتنر أفعالك دربنا!
+
+key: cinematics/conversations.bullconversation-toast.loctext -7051457219668344233 v1 Revised
+في صحتكم.
+
+key: cinematics/conversations.charon_intro_10.loctext -6023813036665436211 v1 Revised
+ليست هناك مهمة أهم من هذه.
+(Stella)لا تنسي هذا أبدا يا ستيلا.
+
+تفضلي، هناك شيء علي أن أعطيك إياه.
+
+key: cinematics/conversations.charon_intro_11.loctext -7979453569688952836 v1 Revised
+والآن، كوني حذرة جدا معه.
+(Everlight)[CatFishingReact]إنه النور الأبدي.
+رمز مكانتك هنا، والأداة الوحيدة التي ستحتاجين إليها على الإطلاق.
+
+(Woh)[CatAttackAndWait]مهلا، ما الذي تفعله؟...
+[CatAttackWait2]...
+(O)[CatAttackWait2]أوه، يا له من تصرف غير لائق إطلاقا...
+[CatAttackCharon_GetBack]
+(Mmm)[ShowBubble]حسنا، هذا يحسم الأمر.
+
+(Everlight)سيعينك النور الأبدي طوال رحلاتك.
+[CatGetsUp]سيكون الضوء الذي يسطع في الظلام، وآخر ما تبقى من أمل للراحلين.
+
+key: cinematics/conversations.charon_intro_12.loctext 4285840726544981165 v1 Revised
+(Listen){RaiseStaff_3}الأمل شعلة، نور لا يخبو أبدا، ومنارة الأبدية.
+{RaiseStaff_to_Idle|Idle_Passive}إنه ثقيل ومرهق، لكن لا واجب أعظم من هذا.
+
+{PointStella|Idle_Passive}مصير الأرواح التائهة بات على عاتقك.
+(I){PointStella_to_Idle}اسمعي، لقد غمرني كل هذا أنا أيضا في البداية.
+حاولي فقط أن تحافظي على تركيزك.
+(Woh)خطوة بخطوة.
+ستألفين هذا المكان قريبا.
+وستعتادين هذه اللحظات.
+(Spiritfarer)فأنتما ناقلا الأرواح الجديدان في نهاية المطاف.
+
+(JustOneThing){FingerUp}أوه، أمر أخير:
+بعد رحيلي، سيكون عليك أن تجدي سفينة خاصة بك.
+[CatIdleBreakSleep]فسفينتي لا تناسبك، وستتلاشى حين أرحل.
+(Mmm){FingerUp_to_Idle}قد تجدين واحدة على مقربة من هنا، إن واصلت التجديف في الاتجاه الصحيح لبعض الوقت.
+على الأرجح.
+حان الوقت. ها أنا ذا أمضي.
+
+(ByeBye){Goodbye}وداعا يا ستيلا. وحظا موفقا. ستحتاجين إليه.
+
+key: cinematics/conversations.charon_intro_5.loctext 981215422896803654 v1 Obsolete
+[NOTUSED_TEMP_ToKeepCopyOfAll_Charon6Effects]
+
+key: cinematics/conversations.charon_intro_6.loctext 6897209657118473338 v1 Revised
+(A)آه، أخيرا.
+ظننت للحظة أنك لن تستيقظي أبدا يا صغيرة.
+لكانت تلك مفارقة ساخرة، أليس كذلك؟
+(Bonjour)[CatIdleBreakSleep]{PointSelf}أنا خارون.
+
+key: cinematics/conversations.charon_intro_7.loctext 807632659799954506 v1 Revised
+(Spiritfarer)[Wait]ناقل الأرواح.
+
+key: cinematics/conversations.charon_intro_8.loctext -8080499230399852436 v1 Revised
+{RaiseStaff_to_Idle|INTRO-Stella_Sits_Neutral}حسنا، هذا ما كنته حتى وصولك.
+
+(No)لا أستطيع القول إنني حزين على الرحيل، لكن كانت لا تزال لدي بضعة أمور لم أنجزها هنا.
+أخشى أن عليك أن تكملي الأمور من حيث تركتها.
+فهذا، في نهاية المطاف، يومي الأخير.
+
+{PointStella}ومن تكونين أنت؟
+[HideBubbleAndWait]{|INTRO-Stella_Gets_Up}...
+(Stella)[ShowBubble]ستيلا.
+{Welcome}أهلا بك يا ستيلا.
+
+(Mmm){PointDog}أرى أنك أحضرت معك صديقا. ما اسمه؟
+[HideBubble]...
+(Daffodil)[CatGetsUpAndShowBubble]دافوديل.
+فهمت.
+{PointDog_to_Idle}إذن ستتقاسمان العبء معا.
+(Me)[CatIdleBreakSleep]وتحملانه عني.
+
+كما قلت، بعد دقائق قليلة سأرحل عن هذا العالم.
+(You)ولهذا أنت هنا.
+{|INTRO-Surprise}ستكونين ناقلة الأرواح الجديدة.
+
+(Listen){FingerUp}اسمعي، مهمتك هنا لن تكون سهلة أبدا، لكنها بسيطة مع ذلك.
+{|INTRO-Surprise_to_Idle_Neutral}اذهبي واجلبي الأرواح الشاردة العالقة على الجزر، وحين تصبح مستعدة، أعيديها إلى هنا.
+فالأرواح المحتضرة لا تستطيع العبور وحدها.
+(You)سيكون عليك مساعدتها على تحقيق طلباتها الأخيرة، وأن تكوني في خدمتها حتى أنفاسها الأخيرة.
+
+key: cinematics/conversations.charon_intro_9.loctext -950591737930742446 v1 Revised
+(Everdoor){RaiseStaff_2}ذلك الجسر الكبير المستدير هناك هو ((الباب الأبدي)).
+الألف حيث يبدأ كل شيء، والياء حيث ينتهي كل شيء.
+هنا تكتمل كل المهام، وهنا يبلغ الوجود عتبته.
+
+key: cinematics/conversations.deerconversation-bargain1.loctext -1282666129401553141 v1 Revised
+ثيودور.
+أعرف ما الذي تفعله هنا.
+وعليك أن تخجل من نفسك يا راكون القمامة.
+أمثالك هم سبب وجود الإصبع الوسطى.
+
+key: cinematics/conversations.deerconversation-bargain2.loctext 7275936297903140162 v1 Revised
+صديقتي هذه هي ناقلة الأرواح الجديدة.
+لكنها ليست مبتدئة.
+ولا أنا كذلك.
+حيلتك الصغيرة هذه لن تنطلي علينا.
+
+key: cinematics/conversations.deerconversation-bargain3.loctext 8252514160287183093 v1 Revised
+احذر يا ابن عرس المخطط الغادر.
+لن أتحمل هذا السلوك ثانية واحدة أخرى.
+لا مزيد من الألاعيب، ولا مزيد من الغدر.
+أسعار عادلة فحسب.
+
+key: cinematics/conversations.deerconversation-bargain4.loctext -3666904603224796503 v1 Revised
+لذا كف عن الاحتيال فورا.
+وفي المرة القادمة التي أراك فيها، سأحاول أن أكون ألطف.
+إن بدأت تكون أذكى.
+مفهوم؟
+
+key: cinematics/conversations.deerconversation-toast.loctext 7423855202072305667 v1 Obsolete
+نخب مضيفنا العظيم!
+ونخب ستيلا.
+
+key: cinematics/conversations.frogconversation-toastmanualconversation01.loctext 5134062710544609706 v1 Revised
+شكرا جزيلا لكم على اجتماعكم هنا!
+ما كنت لأستطيع فعل كل هذا وحدي.
+أشعر وكأنه عشاء عائلي حقيقي.
+لقد جعلتموني جميعا أشعر بأنني فرد من عائلتكم!
+
+key: cinematics/conversations.frogconversation-toastmanualconversation02.loctext 6216945831878382071 v1 Revised
+وبالطبع، ستيلا.
+ابنة أخي.
+شكرا لك.
+حسنا، سأكف عن الكلام الآن.
+هيا، كلوا بالهناء والشفاء.
+
+key: cinematics/conversations.hades_intro_1.loctext -1606048082456067135 v1 Obsolete
+(VO_Hades_Intro_1a)لقد قالت الأقدار كلمتها.
+
+()لقد منح الأوبول العبور.
+
+()أفسحوا الطريق للمختارين، حملة النور الجدد!
+
+key: cinematics/conversations.hades_intro_2.loctext 8235523772915833066 v1 Obsolete
+(VO_Hades_Intro_2a)تعلم أنني لا أملك حق الاختيار، ولا أنت كذلك.
+
+()ثم ماذا كنت تتوقع؟
+
+key: cinematics/conversations.hades_intro_3.loctext -3113316534460065427 v1 Obsolete
+(VO_Hades_Intro_3)ستكون هي المختارة.
+
+key: cinematics/conversations.hades_intro_4.loctext 2769752957275184789 v1 Obsolete
+(VO_Hades_Intro_4)هذا قط.
+
+key: cinematics/conversations.hades_intro_5.loctext 1380241337372886750 v1 Obsolete
+(VO_Hades_Intro_5a)بالفعل.
+
+()أراك قريبا يا صديقي القديم.
+
+key: cinematics/conversations.lionconversation-encounter01.loctext -633588127056219771 v1 Revised
+أستريد!
+أوه... أستريد...
+
+key: cinematics/conversations.lionconversation-encounter02.loctext 1063028354902327592 v1 Revised
+دائما!
+{Call}وأنت أيضا تبدين رائعة يا أميرتي!
+
+key: cinematics/conversations.lionconversation-encounter02_2.loctext 6861760955537790252 v1 Revised
+{Expression_Depressed}أستريد، كنت أبحث عنك!
+{Expression_Depressed}في كل مكان ذهبت إليه، لم أجدك!
+{Expression_Depressed}يا حبيبتي، حياتي خاوية من دونك.
+{Expression_Depressed}للهواء طعم الغبار!
+{Expression_Depressed}والأرض تترنح تحت قدمي!
+{Expression_Depressed}والنجوم اختفت من السماء!
+{Expression_Depressed}ولا أحد هنا ليحك لي ظهري!
+{Expression_Sad}حتى إنني اضطررت لشراء حكاكة للظهر!
+{Expression_Sad}-=تعرفين، تلك الخشبية التي في طرفها يد بلاستيكية صغيرة=-
+
+key: cinematics/conversations.lionconversation-encounter03.loctext 1821434814033088957 v1 Revised
+لكن؟
+
+key: cinematics/conversations.lionconversation-encounter04.loctext 8136134380115034405 v1 Revised
+همم...
+
+key: cinematics/conversations.lionconversation-encounter04_2.loctext -4724956506687818986 v1 Revised
+{Expression_Happy}نعم!
+{Expression_Happy}أوه، نعم يا أميرتي!
+{Expression_Happy}كوني سندي وسأريك كم يمكنني أن أكون جديرا بالثقة!
+سأغمرك بالهدايا، ولن أختلس أدنى نظرة إلى امرأة أخرى ما حييت!
+يا للسماء، بل سأكف عن النظر إلى الناس أجمعين!
+لك كلمتي!
+
+key: cinematics/conversations.lynxconversation-encounter01.loctext -6046678097998697677 v1 Revised
+أولغا!
+لم تتغيري قيد أنملة يا صديقتي القديمة!
+ما زلت... خضراء هكذا!
+
+key: cinematics/conversations.lynxconversation-encounter02.loctext 3174080498311724783 v1 Revised
+كما قلت، لقد عدت إلى العالم!
+وأول ما أردت فعله هو أن أزورك زيارة قصيرة.
+تعرفين... لنتبادل الأخبار!
+كيف حالك أنت وأختاك؟
+
+key: cinematics/conversations.lynxconversation-encounter03.loctext 1933192415815089981 v1 Revised
+نعم؟
+
+key: cinematics/conversations.lynxconversation-encounter04.loctext -6329719240113958661 v1 Revised
+ماذا؟
+
+key: cinematics/conversations.lynxconversation-encounter05.loctext -5202253389894456536 v1 Revised
+ماذا!؟
+لا أصدق هذا!
+
+key: cinematics/conversations.lynxconversation-encounter06.loctext -6171062333115820261 v1 Revised
+لاااااااا...
+أنت تمزحين!
+لا يصدق!
+حسنا، لطالما عرفت كيف توقع الشبان في شباكها...
+
+key: cinematics/conversations.lynxconversation-encounter07.loctext -7763207392879189887 v1 Revised
+جيو...
+جيوفاني عاد؟
+من أخبرك بهذا؟
+أين؟
+متى؟
+
+key: cinematics/conversations.lynxconversation-encounter08.loctext -1257169984415907840 v1 Revised
+نعم!
+ماذا؟ لا!
+لا... لا يهمني ما يفعله...
+لا أريد أن أعرف.
+فليمرح كما يحلو له.
+
+key: cinematics/conversations.lynxconversation-encounter09.loctext -8212115737023125269 v1 Revised
+بالتأكيد، حسنا.
+لكن لا داعي للعجلة.
+أنا سعيدة لأن ستيلا وجدتني، وأريد أن أقضي بعض الوقت معها ومع طاقمها الآن.
+أولغا يا عزيزتي، هلا أريتها ما تستطيعين فعله؟
+أنا واثقة أن مساعدتك ستكون محل تقدير كبير.
+
+key: cinematics/conversations.lynxconversation-loverencounter01.loctext -8686861728248395056 v1 Revised
+جيوفاني.
+
+key: cinematics/conversations.lynxconversation-loverencounter02.loctext -6866900986781425421 v1 Revised
+تبدو بحال جيدة.
+
+key: cinematics/conversations.lynxconversation-loverencounter03.loctext 2568848859870593866 v1 Revised
+{Expression_Angry}كفى يا جيوفاني.
+{Expression_Angry}لم أنس ما فعلته.
+{Expression_Angry}ولن أنساه أبدا.
+{Expression_Angry}...
+{Expression_Angry}لكن...
+
+key: cinematics/conversations.lynxconversation-loverencounter04.loctext -1001687888716717063 v1 Revised
+{Expression_Angry}لكنني مستعدة لأن أسامحك.
+{Expression_Angry}بشرط واحد فقط: أن تعدني بأن تحسن التصرف.
+هل تستطيع ذلك يا جيوفاني؟
+هل أستطيع أن أثق بك في هذا؟
+{Expression_Angry}أم علي أن أنساك هنا والآن؟
+
+key: cinematics/conversations.lynxconversation-loverencounter05.loctext -5252993812275935675 v1 Revised
+حسنا!
+{Expression_Happy}حسنا يا جيوفي الصغير...
+{Expression_Angry}لكنك ما زلت تحت المراقبة يا سيد!
+{Expression_Angry}إن رأيتك يوما تفعل شيئا مريبا، فسأقتلك!
+{Expression_Angry}أتسمعني؟
+{Expression_Happy}والآن تعال إلى هنا، لدي الكثير لأخبرك به...
+
+key: cinematics/conversations.lynxconversationmanualconversation01.loctext -6023519316471436776 v1 Revised
+{|Expression_Idle_Neutral}لقد حانت الساعة يا أصدقائي!
+{|Expression_Idle_Neutral}لندس أشواك الظلم بأقدامنا!
+{|Expression_Idle_Neutral}لنحرق الحبال المتشابكة للعمل بأجور زهيدة!
+{|Expression_Idle_Neutral}لنهدم الأسوار الذهبية للطبقة العليا!
+{|Expression_Idle_Neutral}لقد كانت ظروفكم هنا مزرية!
+{|Expression_Idle_Neutral}حان وقت الثورة!
+{|Expression_Idle_Neutral}لنثبت لهذا الخنزير الرأسمالي أن عملكم أنتم هو ما يصنع الثروة والقيمة!
+{|Expression_Idle_Neutral}عملكم أنتم هو ما يدر عليه الأرباح!
+{|Expression_Idle_Neutral}وهو وحده من يعيش على أكتافكم أنتم!
+
+key: cinematics/conversations.lynxconversationmanualconversation02.loctext 4723082285796946163 v1 Revised
+{|Expression_Idle_Neutral}لا تيأسوا يا أصدقائي!
+{|Expression_Idle_Neutral}معا، نستطيع أن نعكس هذا التيار الجائر من الإثراء!
+{|Expression_Idle_Neutral}معا، نستطيع أخيرا أن نعيد السلطة إلى الطبقة العاملة!
+{|Expression_Idle_Neutral}سلطة تستحقونها أنتم، وثروة يجب أن تنتفعوا بها أنتم!
+{|Expression_Idle_Neutral}حان الوقت لتطالبوا بما هو حق لكم يا أصدقائي!
+
+key: cinematics/conversations.lynxconversation-secondencounter01.loctext -5351688207126998852 v1 Revised
+ماشا!
+سعيدة برؤيتك مجددا أيتها العجوز الشمطاء!
+لقد انعزلت أبعد بكثير مما ظننت!
+كيف حالك هذه الأيام؟
+
+key: cinematics/conversations.lynxconversation-secondencounter02.loctext -8948553776883641093 v1 Revised
+هذا لطف منك، لكن...
+لن يكون ذلك ضروريا، لا، شكرا لك.
+لقد رحبت بي ستيلا على متن قاربها وبنت لي بيتا رائعا، بينما كنا نجوب المحيطات.
+كل حاجاتي ملباة بفضل هذه الشابة الرائعة!
+في الواقع، ما أسعى إليه هو المعلومات.
+عزيزتي، هل سمعت شيئا عن جيوفاني؟
+أعلم أن الأمر سخيف، لكنني ما زلت أبحث عن زوجي الكسول.
+قالت أولغا في رسالة إن لديك خيطا يدل على مكانه؟
+
+key: cinematics/conversations.lynxconversation-secondencounter03.loctext 8514612593532251536 v1 Revised
+أوه يا ماشا يا عزيزتي، هذا صحيح!
+لكن ما رأيك في شجار السير لانغدون مع زوجته؟
+كل ذلك لأن "أحدهم" أفشى أمر عشيقته لخادمة السيدة لانغدون...
+أوه، وماذا عن تلك المرة التي اكتشف فيها الصغير بوبي "صدفة" من قتل طائره الأليف زكريا؟
+أوه... أوه...
+وما رأيك في الضجة التي أثارها "الكشف" الخفي عن مخبأ السيدة غاردنر السري للمشروبات الفاخرة؟
+ويمكنني أن أستمر وأستمر وأستمر يا عزيزتي...
+
+key: cinematics/conversations.lynxconversation-secondencounter04.loctext 3361154074117477077 v1 Revised
+أين هو يا ماشا؟
+
+key: cinematics/conversations.lynxconversation-secondencounter05.loctext -546932944000387237 v1 Revised
+لم يكن الأمر صعبا إلى هذا الحد، أليس كذلك؟
+شكرا جزيلا لمساعدتي يا ماشا!
+طيبتك عملاقة كجبهتك!
+لقد أحسنت صنعا، ولن أنسى لك هذا.
+من يدري، قد يصلك صندوق أو اثنان من الصوف المغزول حديثا بعد أسبوعين!
+وقد تحتاج ستيلا إلى خدماتك!
+سأترككما لشأنكما.
+أراك قريبا يا ماشا!
+-=تبا، كم أكره وجهها الغبي.=-
+-=سأرحل من هنا.=-
+
+key: cinematics/conversations.mushroom-playmanualconversation01.loctext -3505508989960625658 v1 Revised
+هناك بنت بقبعة كبيرة.
+هي طويلة.
+تركض في كل مكان.
+تفعل كل شيء.
+
+key: cinematics/conversations.mushroom-playmanualconversation02.loctext -5604045398208019470 v1 Revised
+وهناك بوابة كبيرة.
+كبيرة جدا جدا.
+ولامعة.
+أين هي أصلا؟
+البنت تعرف.
+لأنك عندما تكون جاهزا، تأخذك.
+ثم تذهب معها.
+والطريق طويل.
+والجميع حزينون.
+ثم...
+بوم!
+
+key: cinematics/conversations.mushroom-playmanualconversation03.loctext 3249916099878421170 v1 Revised
+أضواء كبيرة!
+و... هدير كبير!
+انفجار!
+ريح!
+غبار!
+دخان في كل مكان.
+ويصير كل شيء هادئا لثانية.
+
+key: cinematics/conversations.mushroom-playmanualconversation04.loctext -2150668957279128445 v1 Revised
+ثم لا نرى صديقنا مرة أخرى.
+وعندها يبدأ الألم الحقيقي.
+...
+النهاية.
+شكرا لأنكم جئتم.
+
+key: cinematics/conversations.owlconversation-toast.loctext -8541366005122507819 v1 Revised
+يا لها من متعة أن أكون بين الأصدقاء.
+
+key: cinematics/conversations.raccoonconversation-bargain1.loctext -1747225845245807575 v1 Revised
+{Expression_Surprised|}ماذا؟!
+{Expression_Surprised|}سيدتي، ما معنى هذا؟
+
+key: cinematics/conversations.raccoonconversation-bargain2.loctext -8628471369957616845 v1 Revised
+{Expression_Surprised|}لكن...
+{Expression_Surprised|}أنا...
+{Expression_Surprised|}أؤكد لك أن معاملاتي التجارية نزيهة تماما!
+
+key: cinematics/conversations.raccoonconversation-bargain3.loctext -1101267216979261327 v1 Revised
+{Expression_Surprised|}أنا...
+{Expression_Surprised|}أنا...
+
+key: cinematics/conversations.raccoonconversation-bargain4.loctext -1808260637011099006 v1 Revised
+{Expression_Surprised|}لكن...
+{Expression_Sad|}نعم!
+{Expression_Sad|}نعم، بالطبع!
+{Expression_Sad|}أعدك بأنني سأعدل أسعاري!
+{Expression_Sad|}أتوسل إليك، أرجوك كفي عن توبيخي!
+{Expression_Sad|}بل سأمنحك خصما أيضا!
+
+key: cinematics/conversations.snakeconversation-toast.loctext 7126033001731940626 v1 Revised
+أحسنت.
+
+key: cinematics/conversations.turtleconversation-encounter01.loctext -5370963863521456623 v1 Revised
+أستريد!
+عزيزتي أستريد العجوز!
+يسعدني أن أراك!
+ويسعدني أن أراك وقد خرجت أخيرا من قوقعتك القديمة!
+هل يعود الفضل في ذلك إلى هذه الشابة الفاتنة؟
+أنت ناقلة الأرواح الجديدة، أليس كذلك؟
+كان ألبرت يخبر الجميع بأن خارون قد استبدل!
+ستيلا، أليس كذلك؟
+وحين أتذكر أنه استعار فرشاة شعري ولم يعدها قط...
+حسنا، لا بأس.
+آمل ألا يثقل عملك الجديد هذا كتفيك الرقيقتين كثيرا.
+يمكنك الاعتماد علي في مد يد العون يا سيدتي الصغيرة!
+والآن أخبريني يا أستريد، ما الذي أتى بك إلى هنا؟
+
+key: cinematics/conversations.turtleconversation-encounter02.loctext -4794859119670455476 v1 Revised
+أوه، تعرفين، إيرينا ما زالت منكبة على دراستها.
+أما ماشا فقد وجدت هواية جديدة.
+الحياكة!
+تقول إنها تبقي توترها منخفضا.
+مع أنها لم تفعل في حياتها شيئا يبعث على التوتر حقا، صدقيني.
+لكنها تصنع قفازات صغيرة لطيفة للشتاء!
+عليك أن تزوريهما أيضا!
+أوه، وأستريد!
+
+key: cinematics/conversations.turtleconversation-encounter03.loctext 7678757309683333327 v1 Revised
+لن تصدقي ما سمعته قبل أيام!
+
+key: cinematics/conversations.turtleconversation-encounter04.loctext -6487802501098258648 v1 Revised
+الآنسة شروزبري حامل!
+مرة أخرى!
+
+key: cinematics/conversations.turtleconversation-encounter05.loctext 7077346505902523521 v1 Revised
+نعم!
+وأتعرفين ماذا أيضا؟
+بوب ليس الأب!
+
+key: cinematics/conversations.turtleconversation-encounter06.loctext 8677891648315404098 v1 Revised
+وبمناسبة الحديث عن الرجال...
+سمعت أن جيوفاني قد عاد...
+ومن مصدر موثوق أيضا...
+
+key: cinematics/conversations.turtleconversation-encounter07.loctext -7645008053569112154 v1 Revised
+حسنا، إن كنت مهتمة، يمكنني أن أتقصى أكثر.
+لكن هل أنت كذلك؟
+مهتمة؟
+
+key: cinematics/conversations.turtleconversation-encounter08.loctext 8897626390443279031 v1 Revised
+كما تشائين.
+لكن أتعرفين؟
+سأتحقق من مصادري، وسأراسلك.
+تحسبا فقط.
+والآن بما أنك تسافرين في صحبة طيبة، أعرف أين أجدك.
+
+key: cinematics/conversations.turtleconversation-encounter09.loctext 4436008449881791423 v1 Revised
+بالطبع!
+والآن إلى العرض الرئيسي.
+تعالي يا سيدتي الصغيرة!
+أنا عجوز طاعنة في السن، لكنني لست حكيمة جدا.
+نعم، أشبه قليلا بأستريد.
+لكن هناك أشياء أستطيع فعلها!
+اختصاصي هو الصبر.
+وفطائر السبانخ المنفوشة، لكننا لن نتحدث عنها الآن.
+إن أمعنت النظر، فستجدين 3 أوعية على ظهري.
+تزرعين فيها جذوعا أو خامات أو صخورا.
+ثم تنتظرين.
+تنتظرين أن أعود إلى السطح.
+وحين أعود، ستكون الصخور أو الجذوع التي استخدمتها قد صارت شجرة أو صخرة تعدين!
+أليس هذا لطيفا؟
+لا أستطيع أن أخبرك بسري، لكن عليك أن تعرفي أمرا واحدا.
+من الطبيعي أن تفوح منها رائحة الفراولة، اتفقنا؟
+هيا، اقفزي على ظهري يا سيدتي الصغيرة!
+
+key: cinematics/conversations.turtleconversation-secondencounter01.loctext -268458348405315621 v1 Revised
+حسنا، حسنا...
+انظروا من جاء، إنها أستريد!
+لم تكوني لطيفة معي هكذا من قبل!
+هل أرسلتك أولغا؟
+أينبغي أن أفترض أنك تحتاجين إلى خدمة؟
+إن كان الأمر يتعلق بوشاح، فآسفة يا عزيزتي، لقد أعطيت للتو آخر وشاح حكته لشاب لطيف هناك في الجبال.
+لكن لا تزال لدي بعض الجوارب الشتوية إن كانت تهمك...
+
+key: cinematics/conversations.turtleconversation-secondencounter02.loctext -6210124179184746119 v1 Revised
+أوه، في الواقع، نعم سمعت!
+لكن يا أستريد...
+تعرفين أنني لست ممن يتاجرون بالقيل والقال...
+أولغا ربما، أما إيرينا فلن أتحدث عنها أصلا...
+لكن أنا؟
+يا إلهي، أبدا!
+...
+أتذكرين حين ذكرت للسير بروغوود دون قصد...
+كيف التقت زوجته بابن عمه في الحديقة السفلى؟
+أو حين ائتمنتني السيدة فريدريكس على سر عشيقها الأجنبي؟
+لا تذكرين؟
+بالضبط!
+ذلك لأنني لم أخبر أحدا قط!
+
+key: cinematics/conversations.turtleconversation-secondencounter03.loctext 5728723611774299937 v1 Revised
+...
+أنا...
+لكن!
+ذلك كان مختلفا!
+
+key: cinematics/conversations.turtleconversation-secondencounter04.loctext -3336449030314550918 v1 Revised
+أوه، حسنا، لا بأس.
+إنه في ((لونبرغ)).
+لقد ارتبط بإحداهن.
+لا أعرف التفاصيل.
+

@@ -1,0 +1,57 @@
+key: hedgehog_mood/conversations.hedgehog_moodconversation-askstobecarriedintroduction._independenttextbubbleloc -5332341153383346695 v1 Revised
+ساقاي...
+
+key: hedgehog_mood/conversations.hedgehog_moodconversation-askstobecarriedintroduction.loctext -5095859542792411965 v1 Revised
+{|Expression_Empathy}ساقاي العجوزان لم تعودا تحملانني.
+{|Expression_Empathy}هل لك أن تساعديني على بلوغ مقدمة القارب، لو سمحت؟
+
+key: hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-1stouting._commenttext 1768213904597220942 v1 Revised
+يا له من يوم جميل!
+
+key: hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-1stouting.loctext -7491478228333199863 v1 Revised
+{|Expression_Headnod}هواء البحر عليل جدا!
+ذات مرة، خرجت أنا وابنتي آني في نزهة صغيرة إلى شاطئ البحر.
+كان يوما جميلا حقا.
+أوه، كانت هناك صورة لذلك اليوم في الظرف الذي وجدته قبل أيام.
+[learnOutfit]{|Expression_Headnod}إنها معي هنا. انظري إلى هندامها. كانت أنيقة دائما!
+{|Expression_Pensive}غير أنها فقدت قبعتها في ذلك اليوم نفسه بسبب هبة ريح.
+يا للأسف...
+أوه، هل أنت مستعدة لترافقيني في طريق العودة إلى البيت؟
+
+key: hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-1stouting-allnighter._commenttext -3912076110635798940 v1 Revised
+أريد أن أغادر!
+
+key: hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-1stouting-allnighter.loctext -8792611461783888252 v1 Revised
+أشعر بالبرد والتعب.
+لقد تركتني هنا طوال الليل!
+هل نسيتني حقا؟
+ومع ذلك...
+
+key: hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-2ndouting._commenttext -3936674897986464753 v1 Revised
+آني؟
+
+key: hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-2ndouting.loctext 2637861704979695013 v1 Revised
+{|Expression_Surprise}أوه، أنت لست آني...
+{|Expression_Surprise_to_Idle}آسفة، لا أدري فيم كنت أفكر.
+هل حان وقت العودة بعد؟
+
+key: hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-2ndouting-allnighter._commenttext 6801290882156084513 v1 Revised
+آني، أشعر بالبرد...
+
+key: hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-2ndouting-allnighter.loctext 6600945485154298107 v1 Revised
+{|Expression_Empathy}بدأ التعب يتسلل إلي. والجو بارد.
+
+key: hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-3rdouting._commenttext 6847416529969472023 v1 Revised
+ما هذا المكان؟
+
+key: hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-3rdouting.loctext 2935861793486777601 v1 Revised
+{Expression_Sad|Expression_Idle_Neutral}أوه، من أنت؟
+{Expression_Sad|Expression_Idle_Neutral}ما الذي أنا...
+{Expression_Sad|Expression_Idle_Neutral}أوه...
+{Expression_Sad|Expression_Idle_Neutral}أوه، آسفة، شردت قليلا.
+{|Expression_Idle_Neutral}أنا بخير. لا بأس علي.
+{|Expression_Idle_Neutral}نعم، نعم، أنا متأكدة، تابعي يومك فحسب.
+
+key: hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprowvalidation1.loctext 4191979469297005476 v1 Revised
+هذه نهاية نزهتي الأولى.
+

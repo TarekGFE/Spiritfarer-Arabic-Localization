@@ -1,0 +1,778 @@
+## FILE items/documents.txt
+
+@@ items/documents.basilisk_document_adventurercard._locdocumenttext
+شكرا لك أيها القارئ العزيز.
+أنت من سلالة نادرة من المغامرين، ومن القلائل الذين تجرؤوا على تحدي البحار واستعادة الكنوز الضائعة لشركة كروز إند. وتقديرا لتفانيك، إليك عضوية مدى الحياة في نقابة المغامرين البارعين الشهيرة. نرحب بك بأذرع مفتوحة.
+
+شكرا لدعمك الذي لا يتزعزع،
+- كاسبر كرايفورد *أملاها ولم يقرأها
+
+@@ items/documents.basilisk_document_adventurercard.description
+مكتوب على الواجهة: "إلى المغامرة من الدرجة الأولى: ستيلا"
+
+@@ items/documents.basilisk_document_adventurercard.displayname
+من مكتب كاسبر كرايفورد
+
+@@ items/documents.basilisk_document_treasuremap01._locdocumenttext
+تقدم مجلة الناهبين الأدبية أول كنوز شركة كروز إند الضائعة. وتذكر... قد يكون الملح عدوا غادرا إن كنت مصنوعا من الجليد. انظر خريطة الملاحة المرفقة للاسترشاد.
+
+@@ items/documents.basilisk_document_treasuremap01.description
+مكتوب على الواجهة: "إلى المغامر من الدرجة الأولى: باك"
+
+@@ items/documents.basilisk_document_treasuremap01.displayname
+مجلة الناهبين الأدبية
+
+@@ items/documents.basilisk_document_treasuremap02._locdocumenttext
+تقدم مجلة الناهبين الأدبية ثاني كنوز شركة كروز إند الضائعة. وتذكر... السفينة لا تتأخر أبدا، بل تصل دائما في موعدها. انظر خريطة الملاحة المرفقة للاسترشاد.
+
+@@ items/documents.basilisk_document_treasuremap02.description
+مكتوب على الواجهة: "إلى المغامر من الدرجة الأولى: باك"
+
+@@ items/documents.basilisk_document_treasuremap02.displayname
+مجلة الناهبين الأدبية
+
+@@ items/documents.basilisk_document_treasuremap03._locdocumenttext
+تقدم مجلة الناهبين الأدبية ثالث كنوز شركة كروز إند الضائعة. وتذكر... البداية الجيدة تكون من البداية. مرفقة خريطة ملاحة للاسترشاد.
+
+@@ items/documents.basilisk_document_treasuremap03.description
+مكتوب على الواجهة: "إلى المغامر من الدرجة الأولى: باك"
+
+@@ items/documents.basilisk_document_treasuremap03.displayname
+مجلة الناهبين الأدبية
+
+@@ items/documents.basilisk_document_treasuremap04._locdocumenttext
+تقدم مجلة الناهبين الأدبية رابع كنوز شركة كروز إند الضائعة. وتذكر... التونة ليست مجرد سمكة، بل حالة ذهنية. ومن هنا جاءت كلمة "التناغم". انظر خريطة الملاحة المرفقة للاسترشاد.
+
+@@ items/documents.basilisk_document_treasuremap04.description
+مكتوب على الواجهة: "إلى المغامر من الدرجة الأولى: باك"
+
+@@ items/documents.basilisk_document_treasuremap04.displayname
+مجلة الناهبين الأدبية
+
+@@ items/documents.basilisk_document_treasuremap05._locdocumenttext
+تقدم مجلة الناهبين الأدبية خامس كنوز شركة كروز إند الضائعة. وتذكر... ما المطر إلا أسرع طريقة يسافر بها الماء. مرفقة خريطة ملاحة للاسترشاد.
+
+@@ items/documents.basilisk_document_treasuremap05.description
+مكتوب على الواجهة: "إلى المغامر من الدرجة الأولى: باك"
+
+@@ items/documents.basilisk_document_treasuremap05.displayname
+مجلة الناهبين الأدبية
+
+@@ items/documents.basilisk_document_treasuremap06._locdocumenttext
+تقدم مجلة الناهبين الأدبية سادس كنوز شركة كروز إند الضائعة. وتذكر... ليست كل الأضواء الساطعة بشائر مضيئة. انظر خريطة الملاحة المرفقة للاسترشاد.
+
+@@ items/documents.basilisk_document_treasuremap06.description
+مكتوب على الواجهة: "إلى المغامر من الدرجة الأولى: باك"
+
+@@ items/documents.basilisk_document_treasuremap06.displayname
+مجلة الناهبين الأدبية
+
+@@ items/documents.bottle_adriftmessage._locdocumentopeneddescription
+النجدة!
+
+@@ items/documents.bottle_adriftmessage._locdocumentopenedtitle
+النجدة!
+
+@@ items/documents.bottle_adriftmessage._locdocumenttext
+أنقذوني!
+أنا تائه في البحر.
+آمل أن تصل هذه الزجاجة إلى صديقك.
+هذا موقعي على الخريطة:
+((58, -11))
+
+@@ items/documents.bottle_brochure01._locdocumentopeneddescription
+كتيب سياحي لجولات فوروغاوا
+
+@@ items/documents.bottle_brochure01._locdocumentopenedtitle
+كتيب جولات فوروغاوا
+
+@@ items/documents.bottle_brochure01._locdocumenttext
+تحيات من فوروغاوا!
+عش روائع غابة ((البلوط)) العظيمة وسكينة حقول الأرز الخلابة!
+متوفرة الآن في ((حقول غورينو))!
+
+@@ items/documents.bottle_denizenbr2_poetry._locdocumentopeneddescription
+قصيدة
+
+@@ items/documents.bottle_denizenbr2_poetry._locdocumentopenedtitle
+أنشودة إلى فأس
+
+@@ items/documents.bottle_denizenbr2_poetry._locdocumenttext
+حطاب بلا فأس،
+يبكي وينتحب.
+والأشجار العتيقة لا تشعر بالقطع.
+قالت ضاحكة: سنشيخ نحن.
+
+@@ items/documents.bulkitems_field.description
+علبة عينات تضم كل ((بذور الحقل)) المفضلة لديك
+
+@@ items/documents.bulkitems_field.displayname
+علبة عينات بذور الحقل
+
+@@ items/documents.bulkitems_garden.description
+علبة عينات تضم كل ((بذور الحديقة)) المفضلة لديك
+
+@@ items/documents.bulkitems_garden.displayname
+علبة عينات بذور الحديقة
+
+@@ items/documents.bulkitems_orchard.description
+علبة عينات تضم كل ((بذور البستان)) المفضلة لديك
+
+@@ items/documents.bulkitems_orchard.displayname
+علبة عينات بذور البستان
+
+@@ items/documents.denizena1_document_letter01._locdocumenttext
+سايمون،
+أخبرتني هذه الشابة بما حل بك من مصائب.
+فإما أنك أتعس إنسان حظا في العالم، وإما أنك حقا لا تريد رؤية عائلتك.
+أرفقت لك عنواني.
+لا تضل طريقك هذه المرة.
+
+أختك،
+
+- أغاثا
+
+@@ items/documents.denizena1_document_letter01.description
+مكتوب على الواجهة: "إلى سايمون، أيها الأحمق"
+
+@@ items/documents.denizena1_document_letter01.displayname
+رسالة من أختك
+
+@@ items/documents.denizenar1_document_brochure01._locdocumenttext
+تحيات من فوروغاوا!
+عش روائع الطبيعة الخلابة.
+يمكنك الآن القيام بجولة في المدينة.
+تجول بين المتاجر.
+زر مزارنا.
+استمتع بالمعالم.
+متوفرة الآن في ((فوروغاوا)).
+
+@@ items/documents.denizenar1_document_brochure01.description
+كتيب سياحي لجزيرة في فوروغاوا
+
+@@ items/documents.denizenar1_document_brochure01.displayname
+جولات فوروغاوا
+
+@@ items/documents.denizenb1_document_fooddelivery_ceo._locdocumenttext
+عزيزي عميل فيدوراما،
+نسعى نحن في فيدوراما إلى بلوغ آفاق جديدة في إعداد الطعام.
+ولهذا جددنا اشتراكك في خدمة التوصيل لدينا.
+سنرسل إليك وجبات جاهزة كل أسبوع.
+فلتدم بهجة الطعام!
+نتمنى لك كل الخير، ونأمل أن تنال استراتيجيتنا التسويقية الجديدة إعجابك،
+
+- آلن شيبلي، الرئيس التنفيذي لفيدوراما
+
+@@ items/documents.denizenb1_document_fooddelivery_ceo.description
+من آلن شيبلي، الرئيس التنفيذي لفيدوراما
+
+@@ items/documents.denizenb1_document_fooddelivery_ceo.displayname
+رسالة من فيدوراما
+
+@@ items/documents.denizenb1_document_fooddelivery_generic01._locdocumenttext
+عزيزي عميل فيدوراما،
+إليك طردك.
+
+موظف فيدوراما رقم 2322
+
+@@ items/documents.denizenb1_document_fooddelivery_generic01.description
+من المقر الرئيسي لفيدوراما
+
+@@ items/documents.denizenb1_document_fooddelivery_generic01.displayname
+طرد توصيل من فيدوراما
+
+@@ items/documents.denizenb1_document_fooddelivery_generic02._locdocumenttext
+عزيزي عميل فيدوراما،
+إليك طردك.
+
+موظف فيدوراما رقم 2322
+
+@@ items/documents.denizenb1_document_fooddelivery_generic02.description
+من المقر الرئيسي لفيدوراما
+
+@@ items/documents.denizenb1_document_fooddelivery_generic02.displayname
+طرد توصيل من فيدوراما
+
+@@ items/documents.denizenb1_document_fooddelivery_generic03._locdocumenttext
+عزيزي عميل فيدوراما،
+إليك طردك.
+
+موظف فيدوراما رقم 2322
+
+@@ items/documents.denizenb1_document_fooddelivery_generic03.description
+من المقر الرئيسي لفيدوراما
+
+@@ items/documents.denizenb1_document_fooddelivery_generic03.displayname
+طرد توصيل من فيدوراما
+
+@@ items/documents.denizenb1_document_fooddelivery1._locdocumenttext
+أهلا بك يا ستيلا؛
+معك ماديسون من فيدوراما.
+هذا الأسبوع نهدي الحب والعناية لكل ما هو حلو.
+نمنحك نظرة حصرية على عالم الحلويات.
+بقليل من ((الطحين)) و((توت العليق))، ستحلقين إلى السماء.
+فطيرة توت لأصحاب القلوب الحلوة.
+نتمنى لك يوما بطعم التوت.
+
+@@ items/documents.denizenb1_document_fooddelivery1.description
+من ماديسون في فيدوراما.
+
+@@ items/documents.denizenb1_document_fooddelivery1.displayname
+طرد توصيل فيدوراما رقم 1
+
+@@ items/documents.denizenb1_document_fooddelivery2._locdocumenttext
+ماديسون من فيدوراما.
+عدنا لأسبوع جديد مع طبق شهي من خيرات البحر.
+التناغم المثالي بين المذاق والنكهة.
+غوصوا في ((لفائف الكركند)) الجديدة لدينا.
+مزيج مثالي من ((الطحين)) و((الكركند)).
+إلى اللقاء قريبا يا عشاق الطعام.
+
+@@ items/documents.denizenb1_document_fooddelivery2.description
+من ماديسون في فيدوراما.
+
+@@ items/documents.denizenb1_document_fooddelivery2.displayname
+طرد توصيل فيدوراما رقم 2
+
+@@ items/documents.denizenb1_document_fooddelivery3._locdocumenttext
+أسبوع آخر، وطرد آخر من ماديسون في فيدوراما.
+قررنا هذا الأسبوع أن نبدأ يومك كما ينبغي.
+قليل من ((لحم الخنزير)) مع بعض ((البيض)).
+فطور تقليدي بنكهة قوية.
+استمتعوا بأسبوعكم!
+
+@@ items/documents.denizenb1_document_fooddelivery3.description
+من ماديسون في فيدوراما.
+
+@@ items/documents.denizenb1_document_fooddelivery3.displayname
+طرد توصيل فيدوراما رقم 3
+
+@@ items/documents.denizenb1_document_fooddelivery4._locdocumenttext
+معكم ماديسون يا جماعة.
+نغير الأجواء هذا الأسبوع في فيدوراما.
+لدينا الوجبة المثالية للعشاق.
+أرسلنا إليكم ((الحليب)) و((الأرز)).
+ومعا يصنعان أشهى ((أرز بالحليب)).
+اجعلوه حلوى يومكم.
+
+@@ items/documents.denizenb1_document_fooddelivery4.description
+من ماديسون في فيدوراما.
+
+@@ items/documents.denizenb1_document_fooddelivery4.displayname
+طرد توصيل فيدوراما رقم 4
+
+@@ items/documents.denizenb1_document_fooddelivery5._locdocumenttext
+إنها صديقتك ماديسون!
+بما أن اليوم هو آخر أيامي، فهذا وداعي الأخير.
+لكنني أتركك في أيد أمينة.
+فالقائمون على فيدوراما يجربون شيئا غريبا تماما.
+وقد وعدوني بأن هذا الصندوق الغامض هو صيحة الموسم.
+جربيه بنفسك.
+يا لها من هدية وداع رائعة.
+
+@@ items/documents.denizenb1_document_fooddelivery5.description
+من ماديسون في فيدوراما.
+
+@@ items/documents.denizenb1_document_fooddelivery5.displayname
+طرد توصيل فيدوراما رقم 5
+
+@@ items/documents.denizenb1_document_fooddeliveryreminder._locdocumenttext
+عزيزي العميل المستقبلي،
+معك ماديسون من فيدوراما.
+نقدم حاليا عرضا ترويجيا لخدمة توصيل الطعام الجديدة لدينا.
+مر على ((هامينغبرغ)) لتعرف كل التفاصيل.
+مندوب مبيعات في انتظارك.
+
+مع التحية،
+
+ماديسون
+
+@@ items/documents.denizenb1_document_fooddeliveryreminder.description
+من الطيبين في فيدوراما.
+
+@@ items/documents.denizenb1_document_fooddeliveryreminder.displayname
+منشور فيدوراما الإعلاني
+
+@@ items/documents.dog_document_letter01._locdocumenttext
+ستيلا،
+أظن أنك نلت ما يكفي من الراحة.
+حددت لك بعض المهام لتقومي بها.
+سيزودك فرانسيس بالتفاصيل.
+
+- إيلينا
+
+@@ items/documents.dog_document_letter01.description
+مكتوب على الواجهة: "إلى ستيلا"
+
+@@ items/documents.dog_document_letter01.displayname
+رسالة من إيلينا
+
+@@ items/documents.dog_document_letter02._locdocumenttext
+ستيلا،
+ما زال أمامك القليل.
+أظن أنك قادرة على تطوير محطاتك.
+
+- إيلينا
+
+@@ items/documents.dog_document_letter02.description
+مكتوب على الواجهة: "إلى ستيلا"
+
+@@ items/documents.dog_document_letter02.displayname
+رسالة من إيلينا
+
+@@ items/documents.hospital_brochure._locdocumenttext
+أنت هناك!
+هل أنت مصاب؟
+هل أنت مريض؟
+هل أنت ثري؟
+إذن تعال إلى ((أوفربروك))، وجهتك الوحيدة لكل احتياجاتك الصحية!
+نقدم لك طاقما طبيا خبيرا وأحدث التجهيزات، وأطباقا فاخرة من مقصفنا العصري!
+نراك قريبا!
+
+@@ items/documents.hospital_brochure.description
+كتيب من نوع ما، اصفرت أوراقه من القدم.
+
+@@ items/documents.hospital_brochure.displayname
+كتيب أوفربروك
+
+@@ items/documents.hyena_document_letter01._locdocumenttext
+إلى من يهمه الأمر،
+بالنيابة عن بنك الضراط في ضراطوبوليس، الذي تعد من أبرز المستفيدين منه، يرجى قبول أرباح الضراط المرفقة.
+
+هذه ليست رسالة من البنك حقا. إنها من جاكي. وقد ضرطت في الظرف. خدعتك! أردت فقط أن أخبرك بأن آلة البيع أعيد ملؤها أخيرا. تعالي وألقي نظرة!
+
+@@ items/documents.hyena_document_letter01.description
+مكتوبة على ورق رسمي لمستشفى أوفربروك.
+
+@@ items/documents.hyena_document_letter01.displayname
+رسالة من جاكي
+
+@@ items/documents.hyena_document_lettertodaria01._locdocumenttext
+مرحبا يا داريا!
+ما أخبارك؟ سمعت أن حالك تحسن منذ أن تولت ستيلا الأمر بدلا مني. سعدت كثيرا بسماع ذلك. لقد
+<i>[بقية الرسالة فارغة.]</i>
+
+@@ items/documents.hyena_document_lettertodaria01.description
+رسالة مجعدة بخط جاكي.
+
+@@ items/documents.hyena_document_lettertodaria01.displayname
+رسالة مجعدة من جاكي
+
+@@ items/documents.hyena_document_lettertodaria02._locdocumenttext
+عزيزتي داريا،
+أقرأ حاليا كتابا عن التعامل مع مشاكل الغضب. يقول إن أول خطوة نحو التحسن هي طلب الصفح ممن آذيتهم. أعرف أن هذا يبدو سخيفا، لكن هل يمكنك
+<i>[الرسالة ممزقة هنا.]</i>
+
+@@ items/documents.hyena_document_lettertodaria02.description
+رسالة ممزقة بخط جاكي. ما زالت بعض أجزائها مقروءة.
+
+@@ items/documents.hyena_document_lettertodaria02.displayname
+رسالة ممزقة من جاكي
+
+@@ items/documents.hyena_document_lettertodaria03._locdocumenttext
+<s>أعرف أنني آذيتك.</s>
+لقد <s>كنت أفكر.</s>
+أشعر بالسوء الشديد.
+آمل <s>أن تستطيعي </s>أن تسامحيني.
+<s>آمل أن تستطيعي النسيان</s>
+<s>أنا</s> آسفة.
+
+@@ items/documents.hyena_document_lettertodaria03.description
+رسالة بخط جاكي. معظم جملها مقروءة رغم كثرة الشطب عليها.
+
+@@ items/documents.hyena_document_lettertodaria03.displayname
+رسالة مشطوبة من جاكي
+
+@@ items/documents.lion_document_letter01._locdocumenttext
+جيوفاني يا عزيزي،
+إنني أتوق إلى زئيرك.
+كل يوم من دونك عذاب.
+لاقني عند الغسق.
+سأنتظرك في بيتي في ((أوكسبري)).
+
+- حبيبتك الوحيدة، جينيفر
+
+@@ items/documents.lion_document_letter01.description
+مكتوب على الواجهة: "إلى جيوفاني"
+
+@@ items/documents.lion_document_letter01.displayname
+رسالة من جينيفر
+
+@@ items/documents.lynx_document_letter01._locdocumenttext
+"يا عمال العالم، اتحدوا!
+كفاكم أجورا ظالمة!
+كفاكم استغلالا لمصلحة الطبقة العليا!
+قولوا لا للظلم الرأسمالي!
+انضموا إلى قضيتنا في ((شركة بوتوم لاين))!
+اتحاد السكان العاملين"
+
+@@ items/documents.lynx_document_letter01.description
+منشور مكتوب بخط أحمر صارخ.
+
+@@ items/documents.lynx_document_letter01.displayname
+منشور احتجاجي
+
+@@ items/documents.lynx_document_letter02._locdocumenttext
+عزيزي العميل،
+بسبب نقص غير متوقع في الإمدادات في مستودعنا في ((شركة بوتوم لاين))، لن تتمكن شركة الراكون بعد الآن من تطبيق برنامج الخصم الخاص بعملائنا الدائمين.
+نحيطكم علما بهذا الوضع ببالغ الأسف، وكن على ثقة، أيها العميل العزيز، بأننا نبذل جهودا متواصلة لتحسينه.
+
+شركة الراكون، التجارة اسم عائلتنا!
+
+@@ items/documents.lynx_document_letter02.description
+يبدو أنه منشور إعلاني من شركة الراكون.
+
+@@ items/documents.lynx_document_letter02.displayname
+منشور شركة الراكون
+
+@@ items/documents.shark_document_blocker_fog._locdocumenttext
+عزيزي العميل،
+يمكنك الآن إضافة ملحق قيم جديد إلى مقدمة قاربك.
+هذا الملحق سيبدد الضباب لتواصل رحلاتك بلا عناء.
+
+- ألبرت، صانع السفن في حيك
+
+@@ items/documents.shark_document_blocker_fog.description
+مكتوب على الواجهة: "مهرجان ملحقات القوارب".
+
+@@ items/documents.shark_document_blocker_fog.displayname
+رسالة من ألبرت
+
+@@ items/documents.shark_document_blocker_heat._locdocumenttext
+مرحبا أيها العميل؛
+يمكنك الآن إضافة ملحق آخر إلى مقدمة قاربك.
+
+هذا الملحق سيصد الحر إلى الأبد. يا لحظك.
+
+- ألبرت، صانع السفن في حيك
+
+@@ items/documents.shark_document_blocker_heat.description
+مكتوب على الواجهة: "مهرجان ملحقات القوارب".
+
+@@ items/documents.shark_document_blocker_heat.displayname
+رسالة من ألبرت
+
+@@ items/documents.shark_document_blocker_ice._locdocumenttext
+عزيزي العميل،
+بفضل إنجاز ثوري في تكنولوجيا السفن،
+يمكنك الآن إضافة ملحقات قيمة إلى مقدمة قاربك.
+والتي تسمى بلغة البحارة المحترفين: الحيزوم.
+هذا الملحق سيكسر الجليد أثناء رحلاتك.
+
+- ألبرت، صانع السفن في حيك
+
+@@ items/documents.shark_document_blocker_ice.description
+مكتوب على الواجهة: "مهرجان ملحقات القوارب".
+
+@@ items/documents.shark_document_blocker_ice.displayname
+رسالة من ألبرت
+
+@@ items/documents.shark_document_blueprint_airdraft._locdocumenttext
+عزيزي العميل الكريم،
+لدينا عرض ترويجي خاص.
+مرفق نوع جديد من المباني.
+وهو جزء من سلسلتنا الجديدة "المرح الخارق".
+جهاز ((تيار هوائي)).
+نتمنى لك وقتا ممتعا وأنت تحلق في الهواء.
+
+- ألبرت، صانع السفن في حيك
+
+@@ items/documents.shark_document_blueprint_airdraft.description
+مكتوب على الواجهة: "هدية خاصة".
+
+@@ items/documents.shark_document_blueprint_airdraft.displayname
+رسالة من ألبرت
+
+@@ items/documents.shark_document_blueprint_bounce._locdocumenttext
+عزيزي العميل الكريم،
+لدينا عرض ترويجي خاص.
+مرفق أحد مبانينا الجديدة.
+وهو جزء من سلسلتنا الجديدة "المرح الخارق".
+منصة ((نطاطة)).
+نتمنى لك وقتا ممتعا في الهواء.
+
+- ألبرت، صانع السفن في حيك
+
+@@ items/documents.shark_document_blueprint_bounce.description
+مكتوب على الواجهة: "هدية خاصة".
+
+@@ items/documents.shark_document_blueprint_bounce.displayname
+رسالة من ألبرت
+
+@@ items/documents.shark_document_blueprint_zipline._locdocumenttext
+عزيزي العميل الكريم،
+لفترة خاصة، لدينا عرض ترويجي خاص.
+مرفق ((مخطط)) خاص.
+وهو جزء من سلسلتنا الجديدة "المرح الخارق".
+عمود ((الحبل المنزلق)).
+انطلق عبر الهواء كطائر مهيب.
+
+- ألبرت، صانع السفن في حيك
+
+@@ items/documents.shark_document_blueprint_zipline.description
+مكتوب على الواجهة: "هدية المرح الخارق الخاصة".
+
+@@ items/documents.shark_document_blueprint_zipline.displayname
+رسالة من ألبرت
+
+@@ items/documents.shark_document_blueprintstation_tier3._locdocumenttext
+هل سئمت محطة المخططات القديمة؟
+إذن تعال إلى ((حوض ألبرت لبناء السفن))!
+لدينا طراز جديد من محطات المخططات في انتظارك!
+طراز "الخبير" سيبهرك حتما.
+
+- ألبرت، صانع السفن في حيك
+
+@@ items/documents.shark_document_blueprintstation_tier3.description
+مكتوب على الواجهة: "تطوير محطة المخططات"!
+
+@@ items/documents.shark_document_blueprintstation_tier3.displayname
+رسالة من ألبرت
+
+@@ items/documents.shark_document_blueprintstation_tier4._locdocumenttext
+تعال إلى ((حوض ألبرت لبناء السفن)).
+وصلتنا محطة مخططات جديدة.
+طراز "المعلم" مجهز بالكامل.
+طراز "المعلم" لن يخذلك.
+"المعلم" هو أنت.
+
+- ألبرت، صانع السفن في حيك
+
+@@ items/documents.shark_document_blueprintstation_tier4.description
+مكتوب على الواجهة: "تطوير محطة المخططات"!
+
+@@ items/documents.shark_document_blueprintstation_tier4.displayname
+رسالة من ألبرت
+
+@@ items/documents.shark_document_letter01._locdocumenttext
+ستيلا،
+احرصي على تغيير عنوانك بشكل دائم.
+ستصلك رسائل أخرى قريبا.
+واحرصي على المواظبة على الكتابة.
+أصدقاء المراسلة هم خير الأصدقاء.
+الجميع يعرف ذلك.
+
+- ألبرت، صانع السفن في حيك
+
+@@ items/documents.shark_document_letter01.description
+مكتوب على الواجهة: "إلى ستيلا"
+
+@@ items/documents.shark_document_letter01.displayname
+رسالة من ألبرت
+
+@@ items/documents.shark_document_upgrade_boathuge._locdocumenttext
+عزيزي العميل الكريم،
+يسرك أن تعلم أن خبرتنا قد اتسعت.
+أصبح بإمكاننا الآن توسيع سفينتك مقابل رسوم زهيدة إلى حد السخافة!
+كفاك اختناقا في حوض أسماكك الضيق!
+وسع آفاقك!
+وسع مساحة سفينتك!
+
+- ألبرت، صانع السفن في حيك
+
+@@ items/documents.shark_document_upgrade_boathuge.description
+مكتوب على الواجهة: "عرض خاص للقوارب".
+
+@@ items/documents.shark_document_upgrade_boathuge.displayname
+رسالة من ألبرت
+
+@@ items/documents.shark_document_upgrade_boathuger._locdocumenttext
+عزيزي العميل،
+أخبار مثيرة أخرى من ((حوض ألبرت لبناء السفن)).
+طور سفينتك مجددا مقابل رسوم.
+
+- ألبرت، صانع السفن في حيك
+
+@@ items/documents.shark_document_upgrade_boathuger.description
+مكتوب على الواجهة: "عرض خاص للقوارب".
+
+@@ items/documents.shark_document_upgrade_boathuger.displayname
+رسالة من ألبرت
+
+@@ items/documents.shark_document_upgrade_sawmill._locdocumenttext
+ستيلا،
+سعدت بلقاء عمك أتول. يا له من رجل!
+أعطاني بعض النصائح بشأن الحوض.
+فأردت أن أرد له الجميل.
+وجد رجالي هذا عند أرصفتنا.
+ربما تجدين هناك شيئا مفيدا.
+على أي حال، أبلغي عمك تحياتي!
+
+- ألبرت، صانع السفن في حيك
+
+@@ items/documents.shark_document_upgrade_sawmill.description
+مكتوب على الواجهة: "إلى ستيلا"
+
+@@ items/documents.shark_document_upgrade_sawmill.displayname
+رسالة من ألبرت
+
+@@ items/documents.shop_bulkseeds._locdocumentopeneddescription
+كتيب سياحي لجولات فوروغاوا
+
+@@ items/documents.shop_bulkseeds._locdocumentopenedtitle
+كتيب جولات فوروغاوا
+
+@@ items/documents.stan_drawing_01.description
+يبدو صارما! أظن أنه لم يترك انطباعا جيدا.
+
+@@ items/documents.stan_drawing_01.displayname
+رسم لغوستاف
+
+@@ items/documents.stan_drawing_02.description
+هذه أنا! ومعي... معول؟ لو كان لدينا ثلاجة فقط...
+
+@@ items/documents.stan_drawing_02.displayname
+رسم لستيلا
+
+@@ items/documents.stan_drawing_03.description
+لطالما عرف أتول كيف يتعامل مع الأطفال.
+
+@@ items/documents.stan_drawing_03.displayname
+رسم لأتول
+
+@@ items/documents.stan_drawing_04.description
+ماذا؟ ستانلي لم يلتق غوين قط... كيف رسم هذا؟
+
+@@ items/documents.stan_drawing_04.displayname
+رسم لغوين
+
+@@ items/documents.stan_drawing_05.description
+أتقن ستانلي رسم العيون حقا. الغضب، والألم...
+
+@@ items/documents.stan_drawing_05.displayname
+رسم لبروس وميكي
+
+@@ items/documents.stan_drawing_06.description
+ما زلت أشم رائحة الحلوى التي كانت أليس تعدها له.
+
+@@ items/documents.stan_drawing_06.displayname
+رسم لأليس
+
+@@ items/documents.stan_drawing_07.description
+القارب، والماء، والنسيم، وطيور النورس. منظر مثالي.
+
+@@ items/documents.stan_drawing_07.displayname
+رسم للقارب
+
+@@ items/documents.stan_drawing_08.description
+لا شك أن ستانلي يجيد رسم صورته الذاتية.
+
+@@ items/documents.stan_drawing_08.displayname
+رسم لستانلي
+
+@@ items/documents.stan_drawing_09.description
+ستانلي يعشق جيوفاني عشقا. يمكنه قضاء ساعات وهو يصغي إلى حديثه.
+
+@@ items/documents.stan_drawing_09.displayname
+رسم لجيوفاني
+
+@@ items/documents.stan_drawing_10.description
+لا يبدو أن أستريد تكترث لستانلي أدنى اكتراث.
+
+@@ items/documents.stan_drawing_10.displayname
+رسم لأستريد
+
+@@ items/documents.stan_drawing_11.description
+تظهر سمر في هذا الرسم شخصية إيجابية تبعث على السكينة.
+
+@@ items/documents.stan_drawing_11.displayname
+رسم لسمر
+
+@@ items/documents.stan_drawing_12.description
+لا يبخل باك أبدا بوقته في المزاح مع ستانلي.
+
+@@ items/documents.stan_drawing_12.displayname
+رسم لباك
+
+@@ items/documents.stan_drawing_13.description
+تكاد تشعر بنظرات إيلينا الناقدة تخترقك من ذلك الرسم.
+
+@@ items/documents.stan_drawing_13.displayname
+رسم لإيلينا
+
+@@ items/documents.tinyowl_document_letter._locdocumenttext
+مرحبا يا حلوتي،
+
+حين يتسنى لك الوقت، هلا مررت بشقتي في ((أوكسبري))؟ لدي بعض الأسئلة أود طرحها عليك.
+
+- بيف
+
+@@ items/documents.tinyowl_document_letter.description
+مكتوب على الواجهة: "إلى ستيلا"
+
+@@ items/documents.tinyowl_document_letter.displayname
+رسالة من بيفرلي
+
+@@ items/documents.treasuremap_coincollection._locdocumenttext
+الموقع على الخريطة: 40، -50
+
+@@ items/documents.treasuremap_coincollection.description
+خريطة كنز تقود إلى غنيمة ضائعة.
+
+@@ items/documents.treasuremap_coincollection.displayname
+خريطة الكنز
+
+@@ items/documents.treasuremap_h1position._locdocumenttext
+الموقع على الخريطة: 220، 167
+
+@@ items/documents.treasuremap_orchardupgrade._locdocumentopeneddescription
+خريطة كنز تقود إلى غنيمة ضائعة.
+
+@@ items/documents.treasuremap_orchardupgrade._locdocumentopenedtitle
+خريطة الكنز
+
+@@ items/documents.treasuremap_ring._locdocumenttext
+الموقع على الخريطة: 34، 69
+
+@@ items/documents.treasuremap_ring.description
+خريطة كنز تقود إلى غنيمة ضائعة.
+
+@@ items/documents.treasuremap_ring.displayname
+خريطة الكنز
+
+@@ items/documents.treasuremap_sawmillupgrade._locdocumentopeneddescription
+خريطة كنز تقود إلى غنيمة ضائعة.
+
+@@ items/documents.treasuremap_sawmillupgrade._locdocumentopenedtitle
+خريطة الكنز
+
+@@ items/documents.treasuremap_sawmillupgrade._locdocumenttext
+الموقع على الخريطة: 85، 165
+
+@@ items/documents.treasuremap_smelterupgrade._locdocumenttext
+الموقع على الخريطة: -58، -52
+
+@@ items/documents.turtle_document_letter01._locdocumenttext
+أستريد،
+بينما كنا منشغلتين بآخر الأخبار والثرثرة، نسيت أن أعطيك شيئا.
+وجدته وأنا أقلب صفحات المجلات.
+وقد ذكرني بك!
+إنه يناسب ذوقك وأناقتك تماما!
+وسمعت أيضا شائعة بأن زوجك قد يكون في ((ريف إيواشيما)).
+قد يستحق الأمر أن تتحققي منه.
+سأواصل السؤال، تحسبا لأي شيء.
+
+صديقتك القديمة،
+
+- أولغا
+
+@@ items/documents.turtle_document_letter01.description
+مكتوب على الواجهة: "إلى أستريد"
+
+@@ items/documents.turtle_document_letter01.displayname
+رسالة من أولغا
+
+@@ items/documents.turtle_document_letter02._locdocumenttext
+أستريد،
+خبر مهم!
+يسرك أن تعلمي أن مصادري أثمرت أخيرا.
+سمعت أن أختي ماشا قد تعرف شيئا عن مكان زوجك.
+عليك أن تزوريها.
+
+- أولغا
+
+@@ items/documents.turtle_document_letter02.description
+مكتوب على الواجهة: "إلى أستريد"
+
+@@ items/documents.turtle_document_letter02.displayname
+رسالة من أولغا

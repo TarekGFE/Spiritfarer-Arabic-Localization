@@ -1,0 +1,9 @@
+key: quests/seal.gameeventquest._descriptionloc 8584274168854027047 v1 Revised
+جربي ((الخط السريع)) لأليكس.
+
+key: quests/seal.gameeventquest._flavortextloc -10392072761352861 v1 Revised
+سائق الحافلة هذا يريدني حقا أن أستكشف العالم معه.
+
+key: quests/seal.gameeventquest._namekeyloc 1504759541342654941 v1 Revised
+سائق الحافلة
+

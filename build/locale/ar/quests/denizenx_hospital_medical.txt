@@ -1,0 +1,30 @@
+key: quests/denizenx_hospital_medical.animalbabysitter._flavortextloc 6904788918419549033 v1 Revised
+هناك الكثير مما يجب فعله لإبقاء هذه الطيور حية ونشيطة. الأفضل أن أبدأ العمل!
+
+key: quests/denizenx_hospital_medical.buycrackerfromvendingmachine._descriptionloc 5999887881488691027 v1 Revised
+جدي 5 حبات ((كرز)) لطيور الطبيب.
+
+key: quests/denizenx_hospital_medical.buycrackerfromvendingmachine._flavortextloc 7978878444506254520 v1 Revised
+((آلة الوجبات الخفيفة)) هذه فيها كل شيء حقا!
+
+key: quests/denizenx_hospital_medical.compositequest._namekeyloc 1560775758760223617 v1 Revised
+جليسة للحيوان الأليف
+
+key: quests/denizenx_hospital_medical.currencyheldquest._descriptionloc -7211754859825508345 v1 Revised
+ادفعي 10 000 ((لمعة)) للطبيب في ((الحي المركزي القديم)).
+
+key: quests/denizenx_hospital_medical.findalotofglims._flavortextloc 225087358311845052 v1 Revised
+هذا الجراح يبدو فظا حقا. وإن كان يكلف كل هذا المبلغ فلا بد أنه بارع. أليس كذلك؟
+
+key: quests/denizenx_hospital_medical.findalotofglims._namekeyloc -5273086344097269559 v1 Revised
+الطبيب الماهر
+
+key: quests/denizenx_hospital_medical.parrot._descriptionloc 4179555254552634620 v1 Revised
+جدي جليسة للحيوانات في ((حارة إدجبورو)).
+
+key: quests/denizenx_hospital_medical.parrot._flavortextloc 1726797829627029795 v1 Revised
+علي أن ألقي نظرة في ((حارة إدجبورو)). على ما يبدو أن "ملك السحالي" يقدم خدمة رعاية الحيوانات.
+
+key: quests/denizenx_hospital_medical.talktoperson._descriptionloc -7666229439584368360 v1 Revised
+تحدثي إلى الطبيب على الشرفة في ((أوفربروك)).
+

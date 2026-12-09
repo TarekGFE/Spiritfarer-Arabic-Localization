@@ -1,0 +1,833 @@
+key: owl/conversations._talktoowldenizen2validation.loctext 1128593166884190598 v1 Revised
+{|Expression_Idle_Neutral}آه، لقد عدت!
+{|Expression_Idle_Neutral}هل تمكنت من الحصول على المطبوعة الناقصة؟
+{|Expression_Idle_Neutral}لا؟ بيعت قبل وصولك؟؟
+{|Expression_Idle_Neutral}ولكن... كيف؟؟
+{|Expression_Idle_Neutral}مهلا... أيعقل أن... هناك جامع تحف منافسا يتجول في الأرجاء؟
+{|Expression_Idle_Neutral}سيدة من +=الفظ=+، تقولين؟
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}بالطبع!
+{|Expression_Idle_Neutral}بالطبع كانت هي!
+{|Expression_Surprise}أوه، تلك المرأة البغيضة!
+{|Expression_Surprise}تلك الدجالة البليدة المغرورة المتعالية!
+{|Expression_Surprise}إنها تسمي نفسها "الجامعة"، أتصدقين ذلك؟
+{|Expression_Surprise}وهي لا تجمع شيئا على الإطلاق!
+{|Expression_Surprise}أوه، أنا واثق أنها اشترت المطبوعة نكاية بي فحسب. ما كان علي أبدا أن أخبرها عن مجموعتي!
+{|Expression_Unhappy}تلك القبيحة اللعينة ذات الوجه المترهل كالكيس...
+{|Expression_Idle_Neutral}حسنا، لست ممن يتهربون من المنافسة!
+{|Expression_Idle_Neutral}الساحرة القبيحة مختبئة.
+{|Expression_Surprise}مختبئة منك أنت!!
+{|Expression_Surprise}لا أعرف السبب تحديدا، لكن خبر ظهور ناقلة أرواح جديدة جعلها تفر مذعورة كصرصار حقير.
+{|Expression_Idle_Neutral}وهذا يليق بها تماما!
+{|Expression_Idle_Neutral}نعم، نعم، أنت ناقلة الأرواح...
+{|Expression_Idle_Neutral}أخبريني بشيء لا أعرفه +=أنا=+...
+{|Expression_Idle_Neutral}على أنه كان حريا بها ألا تخبرني بموقع مخبئها.
+{|Expression_Idle_Neutral}إنها مختبئة عند هذه الإحداثيات: <nobr>((-150, 150))</nobr>.
+{|Expression_Idle_Neutral}زوريها، هلا فعلت؟
+{|Expression_Idle_Neutral}وحين ترينها، أريها هذا التمثال الصغير. ستفهم...
+{|Expression_Idle_Neutral}صدقيني، ستفهم +=جيدا=+...
+{|Expression_Idle_Neutral}هذا؟ أوه، لا تقلقي، إنه مجرد خردة أعطاني إياها ثيودور.
+
+key: owl/conversations._talktoowldenizen3validation.loctext -5719725846520567546 v1 Revised
+{|Expression_Idle_Neutral}عدت مجددا، أليس كذلك؟
+ويا للعجب، معك القطعة!
+أوه يا ستيلا، هذا رائع حقا!
+{|Expression_Idle_Neutral}لقد انتزعت المطبوعة الخشبية من يدي تلك العجوز الشمطاء الباردتين!
+{|Expression_Idle_Neutral}يا للدهاء! ويا للجسارة!
+{|Expression_Idle_Neutral}نعم، ستكونين سندا لا يقدر بثمن في كل مساعي!
+{|Expression_Idle_Neutral}أو بالأحرى، في مساعينا!
+{|Expression_Idle_Neutral}...
+حسنا، لقد حسم الأمر إذن!
+لم يعد لي ما أسعى إليه في هذه الجزيرة.
+{|Expression_Happy}ولذلك، سأنضم إلى رحلتك الصغيرة!
+بصفتي راكبا، انتبهي، لا فردا من الطاقم.
+نعم، نعم، قد يكون قارب كهذا المعرض المثالي تماما...
+حسنا، ماذا ننتظر؟ هيا بنا!
+
+key: owl/conversations._talktoowldenizenvalidation._commenttext -3490910006871037960 v1 Revised
+والآن، أين يمكن أن تكون؟
+
+key: owl/conversations._talktoowldenizenvalidation._independenttextbubbleloc -7424896088922420728 v1 Revised
+أنت، هناك!
+
+key: owl/conversations._talktoowldenizenvalidation.loctext -242819721784789674 v1 Revised
+{|Expression_Surprise}أوه، يا له من توقيت مثالي!
+{|Expression_Surprise}إنني في أمس الحاجة إلى المساعدة.
+{|Expression_Idle_Neutral}أستطيع أن أرى من وجهك الودود المألوف أنك بلا شك من النوع الذي يحب المساعدة!
+{|Expression_Idle_Neutral}اسمعي، أسعى إلى إكمال هذه المجموعة من خمس مطبوعات خشبية تقليدية.
+{|Expression_Idle_Neutral}إنها تعود إلى عصر أوشيرو، ولذلك فهي لا تقدر بثمن!
+{|Expression_Idle_Neutral}وجدت أربعا منها، لكن، وا أسفاه، الأخيرة ما زالت تراوغني.
+{|Expression_Idle_Neutral}أنا على يقين أنها في هذه القرية بالذات.
+{|Expression_Idle_Neutral}بل إنني متأكد تماما أنها كانت مؤخرا في حوزة صاحب المتجر المحلي، ثيودور.
+{|Expression_Idle_Neutral}لكنه يرفض حتى الاعتراف بوجودها!
+{|Expression_Idle_Neutral}يا له من رجل صغير مزعج...
+{|Expression_Idle_Neutral}راكون...
+{|Expression_Unhappy}تانوكي...
+{|Expression_Unhappy}أيا كان ما هو!
+{|Expression_Idle_Neutral}لكن بمساعدتك...
+{|Expression_Idle_Neutral}نعم! بابتسامتك الصغيرة العذبة هذه، وطبعك المسالم عموما...
+{|Expression_Idle_Neutral}حسنا، أنا واثق أنك ستنالين بلباقتك وتوددك تلك القطعة الثمينة الأخيرة!
+{|Expression_Idle_Neutral}ستكون القطعة الناقصة الأخيرة في هذا اللغز المراوغ!
+{|Expression_Idle_Neutral}هيا إذن يا قبطانة، لم أعد أطيق الانتظار!
+
+key: owl/conversations.foodaccept.loctext -8782708557064283919 v1 Revised
+{Eat}شكرا لك يا قبطانة!
+{Eat}هذه الوجبة...
+{eat}مغذية...
+
+key: owl/conversations.foodaccept_dislike.loctext 4340322284007169225 v1 Revised
+{Eat}هذا الطعام سيئ.
+
+key: owl/conversations.foodaccept_like.loctext -9206281712726027777 v1 Revised
+{Eat}هذا الطعام لافت حقا!
+
+key: owl/conversations.foodaccept_love.loctext -7897482045035974244 v1 Revised
+{Eat}هذا طعامي المفضل! شكرا لك!
+
+key: owl/conversations.foodrefuse.loctext 6150587683459632959 v1 Revised
+لست جائعا.
+
+key: owl/conversations.foodrefuse_inedible.loctext -3041684027867760530 v1 Revised
+هذا ليس طعاما... بالمعنى الدقيق للكلمة.
+
+key: owl/conversations.foodrefuse_same.loctext -8926262768141098290 v1 Revised
+تناولت هذا مؤخرا. ألديك شيء آخر؟
+
+key: owl/conversations.foodrefuse_same_fallback01.loctext 18431965994435684 v1 Revised
+{|Expression_Idle_Neutral}أفضل شيئا مختلفا.
+
+key: owl/conversations.foodrefuse_same_fallback02.loctext -3137823346335841826 v1 Revised
+{|Expression_Idle_Neutral}أظنني سأتناول شيئا آخر.
+
+key: owl/conversations.owl_lastvoyage_tendersequence_a.loctext -1711802069637120390 v1 Revised
+يبدو لي أن طلبي الرحيل قد فاجأك كثيرا.
+ويبدو لي أنه ما زال يفاجئك.
+لكن عليك أن تفهمي يا ستيلا،
+أن كل شيء ليس إلا ترتيبا عبثيا للذرات.
+كل ما عرفته أو رأيته أو عشته في حياتك.
+مصادفات محضة.
+وفي قلب الفوضى الكونية، نشأت البشرية.
+ليست أكثر غاية من سائر الأشياء ولو قيد أنملة،
+لكنها تملك ملكة مدهشة:
+ملكة صنع المعنى، مهما كان عابرا.
+
+key: owl/conversations.owl_lastvoyage_tendersequence_b.loctext -6564048203521540376 v1 Revised
+ليس لي معنى متأصل.
+ولا لك أنت.
+لكننا نستطيع أن نخلق، وننظم، ونرتب.
+وبذلك نصنع الغاية والمعنى.
+ونسمو فوق الفوضى الأزلية.
+هكذا تفعل البشرية جمعاء.
+نصنع آلات نافعة. لنمسك بزمام الأمور.
+آلات مثل الكرسي،
+ذلك الكرسي الذي ابتلعني.
+لكنه ربما جعلني أيضا أدرك حقا معنى الزوال.
+فمخلوقاتنا الكثيرة لا معنى لها إلا ما دامت نافعة.
+وحين يستغنى عنها أخيرا،
+تعود مرة أخرى أكواما من المعدن والخشب والعظام.
+تذوب عائدة إلى الفوضى الكونية.
+مجردة من إنسانيتها المتأصلة.
+وكذلك أجسادنا كلها، وعقولنا كلها.
+...
+لا أعرف بعد ما الذي ينبغي فعله حيال ذلك.
+
+key: owl/conversations.owl_lastvoyage_tendersequence_c.loctext 8169129602544723495 v1 Revised
+النفع طريق سهل إلى المعنى.
+لكنه طريق لا يؤتمن.
+فهو يتلاشى بالسرعة التي نتلاشى بها.
+ولذا يبدو أن أمل البشرية الوحيد في السمو هو الفن.
+معنى ننتزعه من عقولنا الفوضوية،
+لا لمنفعة،
+بل لذاته.
+وبعد أن يرحل الفنان بزمن طويل،
+ويصير ترابا،
+يبقى الفن.
+وحتى بعد أن يعود آخر البشر جميعا
+إلى الفوضى الأزلية،
+ما دمنا قد حميناه،
+سيبقى الفن.
+
+key: owl/conversations.owl_lastvoyage_tendersequence_d.loctext 4548518296696019226 v1 Revised
+وهكذا لا يبقى من بعدنا إلا الفن.
+الشكل الحقيقي الوحيد للسمو الذي كان يوما في متناولنا.
+شاهد على وجودنا، وعلى محاولاتنا البائسة للنهوض من الفوضى،
+كما تشهد كتابة مجهولة على سلطان غابر.
+...
+
+key: owl/conversations.owl_lastvoyage_tendersequence_e.loctext 970982390647852484 v1 Revised
+أوه، لقد وصلنا!
+
+key: owl/conversations.owl_lastvoyage_tendersequence_f.loctext -5598157533210015639 v1 Revised
+حسنا، حسنا، والآن يا ستيلا. أوزيماندياس يدعونا. هيا بنا.
+
+key: owl/conversations.owl_like_acquiredtaste.loctext -783754035890580674 v1 Revised
+{Expression_Pensive|Expression_Idle_Neutral}أتعلمين، بعض الناس لا يفهمون ببساطة.
+{Expression_MakingAPoint|Expression_Idle_Neutral}أوه، لا تفتحي معي موضوع الذوق...
+{Expression_Pensive|Expression_Idle_Neutral}ما زالت هناك بوارق خافتة من الحضارة في هذا المسلخ الهمجي الذي كان يعرف يوما بالبشرية...
+{|Expression_Idle_Neutral}وهذا... هو تلك البوارق بعينها.
+{|Expression_Idle_Neutral}مذاق فريد، مميز للغاية...
+{Eat}لا أفهم حتى لماذا قد يسمي بعضهم هذا ((ذوقا مكتسبا)).
+{Eat}مبتدئون، دون أدنى شك.
+{Eat}هذا رائع يا قبطانة، شكرا لك.
+
+key: owl/conversations.owl_like_acquiredtaste_fallback01.loctext 490649969193864288 v1 Revised
+{Expression_MakingAPoint|Expression_Idle_Neutral}سيلفت هذا الأنظار حتما!
+{Eat}وحده ضيق الأفق قد يسمي هذا ((ذوقا مكتسبا)).
+{Eat}إنه ببساطة طعام أرقى مستوى.
+
+key: owl/conversations.owl_like_acquiredtaste_fallback02.loctext 1368108836430740545 v1 Revised
+{|Expression_Idle_Neutral}كل ما هو من ((الذوق المكتسب)) يفرض الاحترام.
+{Eat}شكرا لك يا ستيلا على هذه الوجبة الجريئة المقدامة!
+
+key: owl/conversations.owl_like_exotic.loctext 2255592685864287860 v1 Revised
+ها!
+ستيلا!
+{Expression_Positive}وجدت نقطة ضعفي مجددا، أليس كذلك؟
+{Expression_Positive}هذا المزيج المعقد المبهج من النكهات...
+نعم، الأطايب ((الغريبة)) تناسب ذوقي تماما!
+{Eat}أوه!
+{Eat}نعم، جيد جدا!
+{Eat}جيد جدا حقا!
+
+key: owl/conversations.owl_like_exotic_fallback01.loctext 2367019123408790802 v1 Revised
+{Expression_Positive}وجه آخر من وجوه وجودي يتكشف.
+{Expression_Positive}بصفتي مواطنا عالميا، أرى أن جميع الأطعمة سواسية.
+{Eat}قد يكون هذا ((غريبا)) في نظر البعض، لكنني أراه ضرورة!
+
+key: owl/conversations.owl_like_exotic_fallback02.loctext -5008069404732562751 v1 Revised
+بوسعك أن تتذوقي... لا... أن تشعري بالنكهات الغنية!
+{Eat}يا له من ذوق ((غريب)) رفيع يا قبطانة!
+
+key: owl/conversations.owl_love_surstromming.loctext 2829264885486558386 v1 Revised
+{Expression_Negative}أوه!
+{Expression_Negative}يا للعجب!
+{Expression_Negative}يا إلهي!!
+أنا...
+ما كنت لأظن أبدا أنني سأغرس أسناني...
+في هذه المتعة +=الاستثنائية=+ مرة أخرى!
+{Expression_Positive}ستيلا، لقد تفوقت على نفسك!
+{Expression_Positive}عبقرية ببساطة!
+{Eat}طبق ((سورستروميغ)) ليس لضعاف الإرادة.
+{Eat}ولا لضعاف القلوب
+{Eat}لكنه لي أنا، بلا ريب!
+{Eat}بوسعي أن آكل منه دلوين...
+
+key: owl/conversations.owl_love_surstromming_fallback01.loctext 8020079480164110117 v1 Revised
+{Expression_Positive}تحياتي للطاهية!
+{Eat}طبق ((سورستروميغ)) آخر محضر بإتقان بديع.
+{Eat}قد يرحب المرء بالموت بعد وجبة مذهلة كهذه.
+
+key: owl/conversations.owl_love_surstromming_fallback02.loctext -7012834488861396266 v1 Revised
+{Expression_Pensive}يا لها من رائحة نفاذة...
+{Expression_MakingAPoint}((سورستروميغ))، مرة أخرى!
+{Eat}ستيلا، حقا، لقد عقدت لساني. شكرا لك.
+
+key: owl/conversations.owl_refuse_fried.loctext 4480328920114081626 v1 Revised
+{|Expression_Idle_Neutral}لا.
+{|Expression_Idle_Neutral}قطعا لا.
+{|Expression_Idle_Neutral}آسف يا قبطانة، لن آكل أي شيء ((مقلي)).
+{|Expression_Idle_Neutral}قد أكون مغرورا، لكن لدي معايير.
+
+key: owl/conversations.owl_refuse_fried_fallback01.loctext -6526822972494562542 v1 Revised
+{|Expression_Idle_Neutral}أخشى أنني لن أسمح لأي شيء ((مقلي)) بالاقتراب مني.
+{|Expression_Idle_Neutral}لا أريد أن تعلق رائحته بثيابي.
+
+key: owl/conversations.owl_refuse_fried_fallback02.loctext -5534234986891833911 v1 Revised
+{|Expression_Idle_Neutral}والآن يا قبطانة، لقد خضنا هذا النقاش من قبل.
+{|Expression_Idle_Neutral}لا أريد أن أرى أي طعام ((مقلي)).
+
+key: owl/conversations.owl_refuse_sweet.loctext 3820252300469074794 v1 Revised
+{|Expression_Idle_Neutral}أوه، يا عزيزتي.
+{|Expression_Idle_Neutral}إنها محاولة طيبة القلب، لكن لا، لا أستطيع أن أسمح لنفسي بالانسياق وراء الإغراء.
+{|Expression_Idle_Neutral}تناول أي شيء ((حلو)) يخالف مبادئي.
+{|Expression_Idle_Neutral}ليست لدي مبادئ كثيرة.
+{|Expression_Idle_Neutral}لكن لدي هذا المبدأ على الأقل.
+
+key: owl/conversations.owl_refuse_sweet_fallback01.loctext -4025261142052751172 v1 Revised
+{|Expression_Idle_Neutral}تناول أي شيء ((حلو)) أشبه بتحدي القدر.
+{|Expression_Idle_Neutral}وأنا أريد الحظ في صفي.
+
+key: owl/conversations.owl_refuse_sweet_fallback02.loctext 4656303923440742976 v1 Revised
+{|Expression_Idle_Neutral}لم يكن الثبات مشكلة بالنسبة إلي قط.
+{|Expression_Idle_Neutral}ألا تصدقينني؟
+حسنا، اشهدي على قوة شخصيتي، وأنا أرفض هذه التقدمة ((الحلوة)).
+
+key: owl/conversations.owlcall.loctext -110144428055698181 v1 Revised
+يا له من مكان رائع!
+
+key: owl/conversations.owlconversation-askaboutfrogvalidation.loctext 7804812176798946715 v1 Revised
+{|Expression_Pensive}وقتي ثمين للغاية.
+{|Expression_Pensive}ومع ذلك، لاحظت أن أحد الركاب مفقود.
+{|Expression_Pensive}ما كان اسمه؟
+{|Expression_Pensive}صديقك ذاك، الطنان الصاخب؟
+{|Expression_Pensive}أوه، حسنا...
+
+key: owl/conversations.owlconversation-askaboutplayvalidation.loctext -3755918927408138369 v1 Revised
+ذكرني ذلك بأيام الجامعة.
+تلك التجارب الأولى الساذجة مع الشكل المسرحي.
+يا له من فن نبيل نابض بالحياة.
+الفن الحي والعروض الأدائية ليست مجال براعتي، لكنني أؤيد الفكرة بلا تحفظ.
+{|Expression_Unhappy}كان ذلك الصغير رديئا من الناحية التقنية، هذا مؤكد.
+لكن نيته كانت صادقة، وهذا يحسب له على الأقل.
+
+key: owl/conversations.owlconversation-builddeskvalidation._independenttextbubbleloc -3337727747160774400 v1 Revised
+انظري إلى هذا!
+
+key: owl/conversations.owlconversation-builddeskvalidation.loctext 6487243999708714406 v1 Revised
+{Expression_Pensive}وصل أخيرا! انظري إليه!
+{Expression_MakingAPoint}انظري إلى انحناءاته!
+{Expression_Pensive}انظري إلى التلاحم المثالي بين مواده!
+{Expression_Pensive}إنه تحفة فنية حقا...
+{Expression_Pensive}سأتمكن من إنجاز عملي الهائل براحة أكبر بكثير!
+{Expression_MakingAPoint}وبأبهة أكبر!
+والآن، بوسعي تدبر أغلب القطع الصغيرة بنفسي.
+أما القطع الكبيرة، كالمكتب، فعلينا أن نصنعها بأيدينا!
+وحين تصلني تصاميم من المتعاونين معي، سأسلمها إليك.
+{Expression_MakingAPoint}أنا واثق أنك ستكونين، كعادتك، على أتم الكفاءة في تنفيذها.
+
+key: owl/conversations.owlconversation-buildforgevalidation._independenttextbubbleloc 157732334804440070 v1 Revised
+مهيب!
+
+key: owl/conversations.owlconversation-buildforgevalidation.loctext -5575276935706442199 v1 Revised
+مع أنه من الفظاظة أن أدعي أنني متخصص حقيقي، أؤكد لك أن هذه الآلة التي بنيتها مثالية!
+{Expression_Positive}افخري بنفسك يا قبطانة!
+الآن يمكنك صنع أكثر المواد تعقيدا بأقصى سهولة!
+{Expression_MakingAPoint}أخيرا يستطيع الفن أن يمضي قدما!
+{Expression_Pensive|Expression_Idle_Neutral}هناك... بطبيعة الحال... بعض التفاصيل التقنية.
+{Expression_Pensive|Expression_Idle_Neutral}كما قلت، أنا أبعد ما يكون عن حداد ماهر.
+{Expression_Pensive|Expression_Idle_Neutral}كل ما يمكنني قوله يا قبطانة هو أن الأمر -=على الأرجح=- بسيط نوعا ما.
+{Expression_Pensive|Expression_Idle_Neutral}على حد فهمي، لكل مادة خصائصها الخاصة في التسخين والتشكيل بالمطرقة.
+{|Expression_Idle_Neutral}بعضها يتطلب ضربات مطرقة صغيرة متواصلة.
+{|Expression_Idle_Neutral}وبعضها سيجعلك تهوين عليه بأقصى ما تستطيعين من قوة.
+{|Expression_Idle_Neutral}ستكون مراقبة سخونة مطرقتك مهارة ملاحظة حاسمة.
+{|Expression_Idle_Neutral}لكن كفانا ثرثرة!
+{|Expression_Idle_Neutral}هيا، إلى العمل!
+{|Expression_Idle_Neutral}سأراقبك من مسافة آمنة، من هنا بالضبط!
+
+key: owl/conversations.owlconversation-buildofficeintroduction._independenttextbubbleloc 5477129144138742619 v1 Revised
+والآن، إلى العمل الحقيقي!
+
+key: owl/conversations.owlconversation-buildofficeintroduction.loctext -8926265299366708036 v1 Revised
+{|Expression_Idle_Neutral}الآن وقد اكتمل عملنا التحضيري تماما، أظن أن الوقت قد حان للشروع في بنية تحتية لائقة.
+{|Expression_Pensive}من الناحية المثالية، يتطلب مشروع بهذا الاتساع مساحة مخصصة تحمي القطع الأكثر هشاشة من تقلبات الطقس.
+{|Expression_Pensive}لكنه يتطلب أيضا مكتبا يستطيع القيم على المعرض العمل منه براحة،
+{|Expression_Unhappy}فضلا عن منطقة انتظار، ومكتب استقبال، ومخزن، وربما حتى متجر هدايا. وإن كنا قد نستغني عنه...
+{|Expression_Unhappy}ماذا؟ أهذا كثير بعض الشيء؟
+{|Expression_Unhappy}على العكس يا ستيلا، أؤكد لك أن كل هذا ضروري تماما!
+{|Expression_Idle_Neutral}لحسن الحظ، بصفتي رجلا عقلانيا، أدرك أن المساحة قد تكون مشكلة.
+{|Expression_Idle_Neutral}ولهذا فكرت في مساحة متعددة الأغراض ستفي بالحاجة على أكمل وجه!
+
+key: owl/conversations.owlconversation-buildofficeintroduction_end.loctext -6875230878767059720 v1 Revised
+حسنا، ما دمت تصرين! سأدعك تباشرين العمل إذن.
+
+key: owl/conversations.owlconversation-buildofficeintroduction_part2.loctext 6219264399721607117 v1 Revised
+لنباشر إذن. أمسكي قلما، وأصغي جيدا.
+{Expression_MakingAPoint|Expression_Blueprint}المعرض الفني فضاء متناقض، إذ إنه يحتضن الأعمال الفنية وهو نفسه عمل فني.
+{Expression_MakingAPoint|Expression_Blueprint}فالعمارة، في نهاية المطاف، هي أول تعبير عن سيطرة البشرية على الطبيعة.
+{Expression_MakingAPoint|Expression_Blueprint}[fadein]ولذلك، فالمعرض اللائق، كالمعبد، يحتاج إلى...
+{Expression_MakingAPoint|Expression_Unhappy}[fadeout]وتلك إحدى الطرق الكثيرة التي أدمجت بها مدرسة الباوهاوس في شيكاغو عمارة الإتروسكان في أفكارها.
+{|Expression_Unhappy}حسنا، هل دونت كل ذلك؟ لا أمانع في مراجعة النقاط الدقيقة من المحاضرة مرة أخرى.
+{|Expression_Idle_Neutral}أتريدين أن أعيد؟
+
+key: owl/conversations.owlconversation-buildofficevalidation._independenttextbubbleloc 2059239689215054056 v1 Revised
+مذهل!
+
+key: owl/conversations.owlconversation-buildofficevalidation.loctext 6040049877726184240 v1 Revised
+كالعادة يا ستيلا، أديت نصيبك من الاتفاق بكل حماس!
+{|Expression_Unhappy}ومع أنني ألاحظ أنك تجاهلت الكثير من توجيهاتي السابقة...
+{Expression_Positive|Expression_Happy}يا لروعة المساحة التي أنشأتها!
+{|Expression_Headnod}ستكون بيئة عمل أفضل بكثير من بيت الضيافة الصاخب ذاك.
+{|Expression_Surprise}والأجمل من ذلك، أنني أستطيع حتى الانتقال للعيش فيها، لأتفرغ كليا لعملي!
+{Expression_Positive|Expression_Surprise}أوه، لا تتظاهري بالدهشة. لم أشعر يوما أنني في بيتي إلا وأنا محاط بعملي.
+{Expression_MakingAPoint|Expression_Happy}قد يعد البعض النوم في المكتب عقابا، أما أنا فأتطلع إليه حقا!
+لا أطيق صبرا حتى أملأ هذه المساحة الفارغة.
+يا للإثارة!
+{Expression_MakingAPoint}تابعي من فضلك!
+سأجمع أغراضي وأفكاري، وسأخبرك حين نكون مستعدين للخطوة التالية.
+
+key: owl/conversations.owlconversationcall-fireflies_first._independenttextbubbleloc 2990057659185522613 v1 Revised
+ما هذا؟
+
+key: owl/conversations.owlconversationcall-fireflies_first.loctext -2190320052367831623 v1 Revised
+[CancelTimer]{|Expression_Idle_Neutral}أتسمعين هذا يا ستيلا؟
+{|Expression_Idle_Neutral}أهذه... موسيقى؟
+{|Expression_Idle_Neutral}وأرغن؟ وآلات وترية؟
+{|Expression_Idle_Neutral}يا لها من موسيقى مؤثرة إلى أبعد حد!
+{|Expression_Idle_Neutral}يا لها من قتامة وغموض!
+{|Expression_Idle_Neutral}أوه، يا للجمال!
+{|Expression_Idle_Neutral}ستيلا، هلا سمحت للموسيقى بالدخول؟
+{|Expression_Idle_Neutral}سيعني ذلك لي الكثير...
+
+key: owl/conversations.owlconversationcall-fireflies_no.loctext 7293892580441942343 v1 Revised
+{|Expression_Idle_Neutral}أوه...!
+{|Expression_Idle_Neutral}حسنا...
+{|Expression_Idle_Neutral}في المرة القادمة، ربما.
+
+key: owl/conversations.owlconversationcall-fireflies_yes.loctext 4159319299735634150 v1 Revised
+دعي الأنغام تسري فيك يا ستيلا!
+دعي الموسيقى تنفذ إلى قلبك مباشرة!
+
+key: owl/conversations.owlconversationcall-fireflies1._independenttextbubbleloc -503767408471080702 v1 Revised
+أوه، سكون؟
+
+key: owl/conversations.owlconversationcall-fireflies1.loctext 4177040529986718653 v1 Revised
+[CancelTimer]{|Expression_Idle_Neutral}ظلام، وصمت...
+{|Expression_Idle_Neutral}سيمفونية أخرى تبدأ!
+{|Expression_Idle_Neutral}ما رأيك؟
+
+key: owl/conversations.owlconversationcall-fireflies2._independenttextbubbleloc -3355567475237310233 v1 Revised
+أوه، إنها قادمة...
+
+key: owl/conversations.owlconversationcall-fireflies2.loctext 656876323159724835 v1 Revised
+[CancelTimer]{|Expression_Idle_Neutral}هذه المشاعر العميقة...
+{|Expression_Idle_Neutral}الموسيقى ستحررنا منها يا ستيلا!
+{|Expression_Idle_Neutral}هيا، أطلقي العواطف المكبوتة في داخلك!
+
+key: owl/conversations.owlconversation-chapter1blockerintroduction.loctext -5446728008172880188 v1 Obsolete
+في الحقيقة، أتعلمين؟ قد لا آتي على الفور.
+ربما لاحقا!
+
+key: owl/conversations.owlconversation-clockintroduction._independenttextbubbleloc -9021014470937551083 v1 Revised
+تصميم جديد!
+
+key: owl/conversations.owlconversation-clockintroduction.loctext 5021525320389121118 v1 Revised
+أوه يا ستيلا، لقد تلقيت أروع مشاركة على الإطلاق!
+إنه تصميم لساعة.
+{Expression_MakingAPoint|Expression_Idle_Neutral}أحد أقوى رموز تفاني البشرية في الارتقاء فوق منزلتها المتواضعة.
+{Expression_MakingAPoint|Expression_Idle_Neutral}فقياس الوقت يمهد الطريق إلى حسابه.
+{Expression_MakingAPoint|Expression_Idle_Neutral}وهذا بدوره يتيح التخطيط بعيد المدى!
+{Expression_Pensive|Expression_Idle_Neutral}حين شرع البشر الأوائل في هذه المهمة الجبارة التي تبدو بلا جدوى، مهمة قياس الوقت،
+انتزعوا أنفسهم من اللحظة الراهنة.
+{Expression_Pensive|Expression_Idle_Neutral}كفوا عن الصراع من أجل البقاء كالحيوانات.
+{Expression_Pensive|Expression_Idle_Neutral}وبدلا من ذلك، صاروا يصارعون من أجل بقاء نوعهم.
+{Expression_MakingAPoint|Expression_Idle_Neutral}ولدت البشرية حين قررت القردة أن تلعب دور حراس الزمن.
+{Expression_Pensive|Expression_Idle_Neutral}...
+{Expression_Positive|Expression_Idle_Neutral}أوه، معذرة، لقد سرحت في أفكاري!
+على أي حال، هذا التصميم الجديد يثير حماستي كثيرا، وأنا أعهد به إليك.
+
+key: owl/conversations.owlconversation-commentaboutplay01.loctext -9156700083878167315 v1 Revised
+مثير للاهتمام.
+
+key: owl/conversations.owlconversation-deskquestintroduction._independenttextbubbleloc -2918478158571004399 v1 Revised
+ظهري...
+
+key: owl/conversations.owlconversation-deskquestintroduction.loctext 3822358176704160090 v1 Revised
+{|Expression_Idle_Neutral}لقد اصطدمت بعقبة مرة أخرى.
+{|Expression_Idle_Neutral}كما تعلمين، يتطلب جزء كبير من عملي التواصل مع مراسلي الموثوقين.
+{|Expression_Idle_Neutral}وبالطبع، كنت تساعدينني في ذلك كثيرا فيما مضى.
+{|Expression_Idle_Neutral}لكن انظري إلي الآن، وقد استعدت كامل قوتي!
+{|Expression_Idle_Neutral}ومع أنني لا أحتاج إلى سكرتيرة، ما زلت أحتاج إلى مكتب.
+{|Expression_Idle_Neutral}الآن، بوسعنا استخدام أي مكتب قديم، لكن ذلك سيناقض غايتنا، أليس كذلك؟
+{|Expression_Idle_Neutral}الأفضل فقط، من أجل المعرض.
+{|Expression_Idle_Neutral}ولهذه الغاية، تمكنت من تعقب نجار ذي سمعة ممتازة.
+{|Expression_Idle_Neutral}أعلم أنه يعيش في ((أوكسبري))، لكنني لم أتمكن من الاتصال به.
+{Expression_MakingAPoint|Expression_Headnod}لذا عليك أن تذهبي وتتحري الأمر! شيء من العمل الميداني الأصيل على الطريقة القديمة!
+{Expression_MakingAPoint|Expression_Pensive}ومع أنني لا أعرف أين قد يكون بالضبط،
+{Expression_MakingAPoint|Expression_Pensive}فأنا أعلم أن رفيقته تعمل في مقهى ما.
+{Expression_MakingAPoint|Expression_Pensive}ربما يقودك ذلك إلى أثره؟
+
+key: owl/conversations.owlconversation-deskquestintroduction_followup.loctext -7167791638575775166 v1 Revised
+{|Expression_Idle_Neutral}أوه، وفي سياق متصل، لقد فكرت مليا.
+{|Expression_Idle_Neutral}لست متأكدا من أن التشكيلة الواسعة من الأدوات التي وضعتها تحت تصرفنا ستكفي بعد.
+{|Expression_Idle_Neutral}وبما أن كل شيء على ما يبدو يجب أن يكرر من المواد الخام،
+{|Expression_Idle_Neutral}فستتطلب بعض المواد الأرقى ورشة أكثر تخصصا.
+{|Expression_Headnod}عليك أن تفكري في بناء ((الحدادة)) لتساعدنا في ذلك!
+
+key: owl/conversations.owlconversation-equiptheboatintroduction._independenttextbubbleloc -3321285633827696863 v1 Revised
+والآن، من أين أبدأ...
+
+key: owl/conversations.owlconversation-equiptheboatintroduction.loctext -3781257054744113932 v1 Revised
+{Expression_MakingAPoint}قبل أن نبدأ العمل على المعرض بحد ذاته، لا بد من بعض التحضيرات.
+{Expression_MakingAPoint}أعني التأكد من أن لدينا منشآت لائقة.
+{Expression_MakingAPoint|Expression_Blueprint}والآن، اصبري علي قليلا. هل القارب مجهز بما يلي:
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_end_everythingbuilt._independenttextbubbleloc -3476241422850691528 v1 Revised
+مهلا
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_end_everythingbuilt.loctext 346620878951622947 v1 Revised
+حسنا، يبدو أنك شطبت كل ما في قائمتي!
+لا بد أن أقول إنني متحمس للغاية!
+لقد تمكنت من تجهيز ورشة لا يستهان بها على هذا القارب يا قبطانة.
+إنه إنجاز مبهر، بلا شك!
+{|Expression_Idle_Neutral}ولكن!
+{|Expression_Idle_Neutral}لا تتراخي!
+{|Expression_Idle_Neutral}فأنت لا تعرفين أبدا كيف قد يكمن لك الفن في الزوايا الفاترة لساحات المعارك التافهة!
+{|Expression_Idle_Neutral}ولن نسمح لأنفسنا بالغرق في قبر الضجر اللزج، أو الأسوأ من ذلك، في سوء الذوق!
+{|Expression_Idle_Neutral}استريحي يا قبطانة.
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_end_noteverythingbuilt._independenttextbubbleloc 8975845472400194031 v1 Revised
+مهلا!
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_end_noteverythingbuilt.loctext 737057507947396650 v1 Revised
+{|Expression_Idle_Neutral}حسنا، يبدو أن بندين أو ثلاثة لم تشطب بعد.
+{|Expression_Idle_Neutral}سأدعك تباشرين العمل.
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_loom.loctext 7308749341776788107 v1 Revised
+{Expression_MakingAPoint|Expression_Pensive}كما أن ((النول)) سيتيح لنا صنع الملابس وقماش الرسم.
+{Expression_MakingAPoint|Expression_Pensive}هل يوجد واحد على متن القارب؟
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_loomno.loctext 4930413579978197188 v1 Revised
+لا؟ إنه ضروري للغاية رغم ذلك.
+{|Expression_Headnod}فكري جديا في تزويدنا بواحد.
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_loomyes.loctext -8080237313633996986 v1 Revised
+{Expression_Positive|Expression_Happy}رائع!
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_mailbox.loctext -869914872832032798 v1 Revised
+{Expression_MakingAPoint|Expression_Pensive}وأخيرا، حجر الأساس في عمل أي قيم على معرض: ((صندوق البريد)).
+{Expression_MakingAPoint|Expression_Pensive}المراسلة مع زملائي الأكاديميين وجامعي التحف أمر جوهري لعملي هنا!
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_mailboxno.loctext -227383219351275774 v1 Revised
+لا يوجد ((صندوق بريد))؟ هذا مؤسف.
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_mailboxyes.loctext -3100073892295035649 v1 Revised
+{Expression_Positive|Expression_Headnod}بنيت ((صندوق البريد)) بالفعل؟ رائع!
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_sawmill.loctext 3176124176832633861 v1 Revised
+{Expression_MakingAPoint|Expression_Pensive}منشأة ما لأعمال الخشب، مثل ((المنشرة))؟
+{Expression_MakingAPoint|Expression_Pensive}ستكون لها استخدامات إنشائية عديدة.
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_sawmillno.loctext 7306040498828381543 v1 Revised
+لا؟ حسنا، سنضيفها إلى القائمة.
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_sawmillyes.loctext -6136661417391587167 v1 Revised
+{Expression_Positive|Expression_Headnod} نعم؟ يا له من أمر ملائم!
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_smelter.loctext 4000540312915939454 v1 Revised
+{Expression_MakingAPoint|Expression_Pensive}كما أن ((المسبك)) المزود بأدوات تشغيل المعادن له استخدامات عدة.
+{Expression_MakingAPoint|Expression_Pensive}هل لديك ما يفي بالغرض؟
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_smelterno.loctext -7816288483820728784 v1 Revised
+{|Expression_Idle_Neutral}لا شيء؟ حسنا، أسرعي واحصلي على واحد.
+{|Expression_Idle_Neutral}ستشكرينني على ذلك!
+
+key: owl/conversations.owlconversation-equiptheboatintroduction_smelteryes.loctext 4932556374798301245 v1 Revised
+{Expression_Positive|Expression_Happy}يوجد؟ ((مسبك)) يعمل بكامل طاقته؟
+{Expression_Positive|Expression_Happy}سفينتك مجهزة تجهيزا ممتازا يا ستيلا!
+
+key: owl/conversations.owlconversation-exhibitcompletedvalidation._independenttextbubbleloc 7623540603933098090 v1 Revised
+بسرعة يا ستيلا!
+
+key: owl/conversations.owlconversation-exhibitcompletedvalidation.loctext -475656363573025432 v1 Revised
+ها أنت ذي!
+*احم*
+{Expression_MakingAPoint}بكل فخر وبفرح لا حد له، أقدم لك:
+{Expression_MakingAPoint|Expression_Happy}"إرث البشرية"، أروع معارضي حتى الآن!
+{Expression_MakingAPoint|Expression_Happy}ليس سيئا، ألا تظنين؟
+{Expression_MakingAPoint|Expression_Happy}افتتاح رسمي؟
+أوه، لا، لا، لا.
+أنت تعرفين طبعي. الأضواء ليست لي.
+ثم إن حفلات الافتتاح مضيعة للوقت.
+{|Expression_Pensive}ليست سوى فرصة للمسؤولين ليتراكضوا هنا وهناك،
+{|Expression_Pensive}يلعق كل منهم...
+{|Expression_Pensive}حسنا، تعرفين ما أقصد.
+...
+حسنا إذن، أعهد بكل هذا إلى رعايتك الطيبة.
+أعلم أن بوسعي الاعتماد عليك بعد رحيلي.
+أوه، لا تتظاهري بالدهشة.
+تعرفين جيدا أنني لست ممن يطيلون البقاء أكثر من اللازم.
+وأنا واثق تماما أنني فعلت كل ما بوسعي هنا!
+{|Expression_Headnod}غوستاف العزيز، ينظر دائما إلى الأمام!
+...
+لكنه كان مسعى مبهجا للغاية، كل هذا، أليس كذلك؟
+...
+حسنا، حالما نمر عند ((الباب الأبدي))، كوني لطيفة وأنزليني هناك.
+سأكون ممتنا لذلك!
+
+key: owl/conversations.owlconversationfavouritefoodhint._independenttextbubbleloc 8192643462660045889 v1 Revised
+أوه!
+
+key: owl/conversations.owlconversationfavouritefoodhint.loctext 4589027181043777278 v1 Revised
+هل تذوقت يوما طبقا مخمرا فاخرا؟
+هناك إجابة صحيحة واحدة فقط، وينبغي أن تكون نعم.
+{Expression_Positive}إنه عبقري ببساطة.
+{Expression_Positive}إبداع خالص من فنون الطهي الإسكندنافية في أبهى صورها.
+{Expression_Positive}وأنا مولع بشكل خاص بطبق معين يدعى ((سورستروميغ)).
+يمكن القول إنه طبقي ((المفضل)) على الإطلاق.
+{Expression_Positive}وكما يقولون، أجمل ما في الحياة يحتاج دائما إلى وقت.
+
+key: owl/conversations.owlconversation-fireplaceintroduction._independenttextbubbleloc 3720898094846208190 v1 Revised
+عمل لك!
+
+key: owl/conversations.owlconversation-fireplaceintroduction.loctext -2593110516565382109 v1 Revised
+أخبار رائعة يا ستيلا!
+{|Expression_Pensive}لقد تلقيت للتو تصميما مذهلا لمدفأة!
+{Expression_MakingAPoint|Expression_Pensive}تشعرين بالبرد؟ أوه، يا لسذاجتك، ليست لتدفئة المعرض!
+{Expression_MakingAPoint|Expression_Pensive}لا، لا، فالموقد كان منذ غابر الأزمان قطعة محورية في كل بيت.
+{Expression_MakingAPoint|Expression_Pensive}إنه يجمع القبيلة، ويمثل الوحدة والدفء والنور في وجه الطبيعة القاسية.
+{Expression_MakingAPoint|Expression_Pensive}رمز جوهري إلى حد أنه حاضر في جميع الثقافات تقريبا!
+هذه القطعة إعادة تفسير للمفهوم. تعليق على الجماعة، إن شئت.
+أنا واثق أنك ستفهمين بوضوح تام حين تبنى.
+
+key: owl/conversations.owlconversation-flagquestintroduction._independenttextbubbleloc 7743273547876286977 v1 Revised
+يا للرتابة!
+
+key: owl/conversations.owlconversation-flagquestintroduction.loctext 8913324208714881104 v1 Revised
+{Expression_Pensive|Expression_Pensive}ستيلا، القارب يبدو بديعا، لكن...
+{Expression_MakingAPoint}هذه المقدمة، يا لها من مساحة مهدرة!
+حقا، عليك أن تفكري في إضفاء بعض البهجة عليها بإضافة ((تمثال مقدمة))!
+{|Expression_Headnod}أنا واثق أن أي صانع سفن محترم يستطيع مساعدتك في ذلك...
+
+key: owl/conversations.owlconversationhungry01.loctext -8348357009420622237 v1 Revised
+{Expression_MakingAPoint|Expression_Unhappy}شح الطعام على هذه السفينة محبط للغاية.
+
+key: owl/conversations.owlconversationhungry02.loctext 3174445467881578393 v1 Revised
+{Expression_MakingAPoint|Expression_Unhappy}أنا واثق أنك تستطيعين إيجاد شيء مغذ لي.
+
+key: owl/conversations.owlconversationhungrymaster._commenttext -582958268056673819 v1 Revised
+أوه!
+
+key: owl/conversations.owlconversation-inviteowlintroduction.loctext -4784485679085444192 v1 Revised
+{Expression_Pensive|Expression_Idle_Neutral}عرض مسرحي تجريبي؟
+{Expression_Pensive|Expression_Idle_Neutral}الليلة!
+{Expression_Pensive|Expression_Idle_Neutral}يا لها من متعة!
+
+key: owl/conversations.owlconversation-islandnarrative_a3_default.loctext -7297356072788015884 v1 Revised
+أوه، تقدمي أنت.
+سألحق بك حين أنتهي هنا.
+
+key: owl/conversations.owlconversation-islandnarrative_a3_main._commenttext 8241096902344667023 v1 Revised
+أوه!
+
+key: owl/conversations.owlconversation-islandnarrative_a3_main.loctext -2028765242290375186 v1 Revised
+ها أنت ذي!
+تسألين كيف وجدت هذا المكان؟
+{Expression_MakingAPoint|Expression_Pensive}الأمر بسيط! تتبعت الرائحة!
+{Expression_MakingAPoint|Expression_Pensive}لطالما امتلكت حاسة شم قوية، في نهاية المطاف.
+-=ومن هنا ازدرائي للأطعمة المقلية.=-
+ورائحة الكتب القديمة المغبرة، حسنا، أليست أروع عبير على الإطلاق؟
+وافق هذا الشخص اللطيف على أن يدعني أنبش في مجموعته.
+ويا لها من مجموعة لطيفة!
+-=حسنا، ليست لطيفة إلى هذا الحد.=-
+-=بل هي أقرب إلى خليط متنافر من الكلاسيكيات والتفاهات الشعبية.=-
+
+key: owl/conversations.owlconversation-narrativebeat1validation._commenttext 7676995362319099367 v1 Revised
+ستيلا!
+
+key: owl/conversations.owlconversation-narrativebeat1validation.loctext 584780518460596758 v1 Revised
+خطر لي هذا للتو يا ستيلا.
+هذا المعرض الذي أكدح من أجله بحمى...
+لم أخض قط في أي من تفاصيله، أليس كذلك؟
+حسنا، اسمحي لي أن أنير بصيرتك.
+فأنت مساعدتي، وهذا أقل ما يمكنني فعله!
+{Expression_MakingAPoint|Expression_Idle_Neutral}كما تعلمين جيدا،
+{|Expression_Idle_Neutral}نظمت عددا لا بأس به من المعارض طوال حياتي.
+{|Expression_Idle_Neutral}بل قد يقول المرء إنها كانت مهنتي،
+{|Expression_Idle_Neutral}وإن كنت أفضل أن أعدها رسالتي.
+{|Expression_Idle_Neutral}لكن كل واحد منها،
+{|Expression_Idle_Neutral}متاحف، وصالات عرض خاصة أو عامة،
+{|Expression_Idle_Neutral}ومهرجانات،
+{|Expression_Pensive}وتجمعات مناهضة للفاشية،
+{|Expression_Pensive}ومخططات ضريبية لشركات،
+{|Expression_Pensive}وعروض أدائية حية.
+{|Expression_Pensive}كل واحد منها أفسدته سياسات وضيعة،
+{|Expression_Pensive}بليدة،
+{|Expression_Pensive}غبية.
+{|Expression_Idle_Neutral}"الجمهور ليس مستعدا لهذا العمل يا غوستاف."
+{|Expression_Idle_Neutral}"هذا الفنان نام مع تلك الفنانة، وبينهما ضغينة."
+{|Expression_Idle_Neutral}"الملكة تفضل هذه القطعة الفاترة من الفن البرجوازي."
+{|Expression_Idle_Neutral}لم يسمح لي قط، ولا مرة واحدة، بمطلق الحرية في تنظيم معرض.
+{|Expression_Idle_Neutral}وكثيرا ما كنت أقول لنفسي:
+{Expression_Pensive|Expression_Idle_Neutral}"يا غوستاف، ستحظى بالاحترام حين تكبر في السن.
+{|Expression_Idle_Neutral}لن يجرؤ أحد على التشكيك في ذوقك!"
+{|Expression_Idle_Neutral}ولكن بعد ذلك، حسنا..
+{|Expression_Idle_Neutral}تعرفين ما حدث.
+{|Expression_Idle_Neutral}حين خذلني جسدي، وصارت ساقاي متصلبتين كقطعتين من الخشب.
+{|Expression_Idle_Neutral}والمرض يزحف ببطء، حتى تجمدت ملامحي في تكشيرة مضحكة.
+{|Expression_Idle_Neutral}لم أبال بكل ذلك.
+{|Expression_Idle_Neutral}ففي النهاية، ما الجسد إلا أداة للعقل.
+{|Expression_Idle_Neutral}وعقلي كان دائما صافيا كماء الينبوع العذب.
+{|Expression_Idle_Neutral}لا، ما كنت أمقته هو نظرة الآخرين إلي.
+{|Expression_Idle_Neutral}حين تتحول إلى تمثال مشوه لنفسك...
+{|Expression_Idle_Neutral}يبدأ الناس بمعاملتك كقطعة أثاث.
+{|Expression_Idle_Neutral}كل هذا العمل، كل تلك السنين...
+{|Expression_Idle_Neutral}التضحيات، والإهانات...
+{|Expression_Idle_Neutral}كل ذلك فقد قيمته فجأة.
+{|Expression_Idle_Neutral}حاولت مواصلة عملي، كما تذكرين.
+{|Expression_Idle_Neutral}وبفضل مساعدتك.
+{|Expression_Idle_Neutral}لكن الأمور لم تعد كما كانت أبدا.
+{|Expression_Idle_Neutral}...
+{|Expression_Headnod}حسنا، هذه المرة سيكون الأمر مختلفا.
+{Expression_MakingAPoint|Expression_Surprise}سيكون هذا المعرض فوضى خالصة.
+{Expression_MakingAPoint|Expression_Surprise}دوامة من الحساسيات الفنية،
+{Expression_MakingAPoint|Expression_Surprise}ألقيت معا تحديا لكل القوانين البشرية.
+{Expression_MakingAPoint|Expression_Idle_Neutral}لترسيخ هذه الرسالة العظمى: السمو عبر الجمال...
+{|Expression_Idle_Neutral}نعم، هذا هو هدفي الآن.
+{|Expression_Idle_Neutral}وهدفك أنت أيضا، إن اخترت مواصلة مساعدتي!
+أنا واثق أنك ستفعلين.
+
+key: owl/conversations.owlconversation-narrativebeat2validation._independenttextbubbleloc -5354556811855389396 v1 Revised
+يا للشناعة!
+
+key: owl/conversations.owlconversation-narrativebeat2validation.loctext -5508193206796742868 v1 Revised
+{Expression_Negative|Expression_Idle_Neutral}أوه، يا للمهانة!
+{Expression_Negative|Expression_Idle_Neutral}ستيلا، أنا غاضب أشد الغضب!
+لن تصدقي ما حدث للتو!
+وغد بذيء اللسان لا خير فيه تجرأ للتو على أن يدعوني...
+لا أستطيع حتى أن أقولها...
+{Expression_Negative|Expression_Idle_Neutral}+=جامع تحف!=+
+أمر مرفوض تماما، مرفوض كليا!
+من؟ لن أخبرك.
+أنا رجل شرف! ومبادئ! ولست بالتأكيد واشيا تافها!
+جامع تحف...
+كأنني واحد من تلك المخلوقات الوضيعة الجشعة.
+يا لها من إهانة!
+أحمق ضيق الأفق. لست جامع تحف!
+{Expression_MakingAPoint|Expression_Idle_Neutral}أنا +=قيم فني=+!
+أنا لا أكدس، ولا أثمن، ولا أوازن، ولا أغامر!
+أنا لا أتاجر!
+أنا أحمي!
+أنا وحدي أصون إرث أعظم إنجازات البشرية!
+ماذا؟ أبالغ في رد فعلي؟ هل جننت؟
+{Expression_MakingAPoint|Expression_Unhappy}كنت أظن بك خيرا من هذا يا ستيلا!
+{|Expression_Unhappy}...
+{|Expression_Unhappy}ولكن من جهة أخرى...
+ربما تحتاج الحساسيات الفجة إلى التهذيب.
+وربما هذا أيضا هو الدور الجوهري للقيم الفني.
+...
+كالعادة، تدفعينني إلى التفكير يا قبطانة.
+ربما أهدأ قليلا، قليلا فقط. قد يخرج من هذا شيء من الخير بعد كل شيء.
+
+key: owl/conversations.owlconversation-owlbigmealfoodintroduction.loctext -3520053969066849798 v1 Revised
+{Expression_Pensive|Expression_Idle_Neutral}هممم...
+{Expression_Pensive|Expression_Idle_Neutral}صديقك المفرط النشاط ذاك ينظم عشاء.
+{Expression_Pensive|Expression_Idle_Neutral}من حسن الحظ أنك تتولين أمر الطعام يا عزيزتي.
+{Expression_Pensive|Expression_Idle_Neutral}لنر.
+{Expression_Pensive|Expression_Idle_Neutral}شيء يتطلب مهارة.
+{|Expression_Idle_Neutral}بعض ((تونة تاتاكي))، ربما.
+{|Expression_Idle_Neutral}يبدو ذلك لائقا.
+
+key: owl/conversations.owlconversation-recruitowlreminder.loctext -3535884674669841151 v1 Revised
+حسنا، ماذا تنتظرين؟
+اجعلي ذلك الراكون يتكلم!
+
+key: owl/conversations.owlconversation-releaseowlreminder._independenttextbubbleloc 875356966493042230 v1 Revised
+هيا بنا.
+
+key: owl/conversations.owlconversation-releaseowlreminder.loctext 3274721227833559362 v1 Revised
+أفهم أنك مستعدة لأخذي بعيدا؟
+
+key: owl/conversations.owlconversation-releaseowlreminder-noanswer_conversation.loctext -573191898832185632 v1 Revised
+حسنا، من الأفضل أن تسرعي!
+لدي أماكن ينبغي أن أكون فيها!
+
+key: owl/conversations.owlconversation-releaseowlreminder-yesanswer_conversation.loctext -899597300359304746 v1 Revised
+حسنا جدا! إلى الأمام!
+
+key: owl/conversations.owlconversation-sleepingoutside.loctext -1174634276258751309 v1 Revised
+حسنا يا قبطانة!
+هذا غير مقبول لشخص من طرازي.
+
+key: owl/conversations.owlconversationstarving01.loctext -5454846253108724355 v1 Revised
+أنا أتضور جوعا هنا.
+لست أبالغ.
+أنت التي تبالغين.
+
+key: owl/conversations.owlconversationstarving02.loctext -4854031454986369958 v1 Revised
+أرى رؤى لوجبات تناولتها في الماضي.
+لا يمكن أن تكون هذه علامة جيدة.
+
+key: owl/conversations.owlconversationstarvingmaster._commenttext -5439632956015181996 v1 Revised
+أوه!
+
+key: owl/conversations.owlconversation-talktoowlabouttinyowlintroduction.loctext 3874823910952963891 v1 Revised
+ثرثرة، تقولين؟ عن بيفرلي؟
+{Expression_MakingAPoint|Expression_Pensive}حسنا يا ستيلا، مع أن النميمة والقيل والقال، للأسف، طفيليات متجذرة بعمق في عالم الفن،
+{Expression_MakingAPoint|Expression_Pensive}دعيني أطمئنك: لن أشارك فيها، ولا أشارك فيها، ولم أشارك فيها قط.
+ثم إنني منشغل جدا بمساعي.
+
+key: owl/conversations.owlconversation-talktoowldenizen2reminder.loctext 1090109154657560326 v1 Revised
+تعرفين ما عليك فعله يا ستيلا!
+هيا، واجهي تلك المرأة البغيضة!
+
+key: owl/conversations.owlconversation-toastreminder.loctext 2443157642753344797 v1 Revised
+على الأقل، أصبت في طلبي.
+
+key: owl/conversations.owlconversation-useforgevalidation._independenttextbubbleloc -6872196850785463962 v1 Revised
+رائع!
+
+key: owl/conversations.owlconversation-useforgevalidation.loctext 5045555148942863040 v1 Revised
+كان ذلك مبهرا يا قبطانة!
+{Expression_Positive}أبليت حسنا حقا بالنسبة إلى مبتدئة!
+{Expression_Pensive}لا بد أنك لاحظت أنه إذا سخنت مطرقتك أكثر من اللازم، فمن الأهمية القصوى أن تدعيها تبرد دون أن تضربي المواد!
+{Expression_MakingAPoint}إنها لعبة صبر ودقة وعزم!
+المواد المختلفة ستتصرف بطرق مختلفة، وهذا أمر يمكنك الجزم به.
+{|Expression_Unhappy}أوه، لكنني واثق أنك تكادين تطيرين شوقا إلى طرق مواد جديدة!
+{|Expression_Unhappy}حسنا، لا تيأسي يا تلميذتي الصغيرة!
+{Expression_Positive|Expression_Idle_Neutral}فسنحتاج إلى تشكيلة واسعة من العناصر الرفيعة لبناء كل ما يدور في ذهني!
+
+key: owl/conversations.owlconversation-welcomenewspirit01.loctext 1420456446844532060 v1 Revised
+زائر جديد!
+
+key: owl/conversations.owlfoodsame.loctext -5003346402781461529 v1 Revised
+لا أريد أن آكل الشيء نفسه مرتين.
+
+key: owl/conversations.owl-givesushi._commenttext 4980025029904601354 v1 Revised
+لقد أعددت السوشي!
+
+key: owl/conversations.owl-givesushi.loctext 7126966793799631944 v1 Revised
+لقد أعددت طبقا فاخرا.
+تفضلي بعض ((السوشي))!
+أطعميه للآخرين، سيحبونه.
+
+key: owl/conversations.owl-givetchotcke._commenttext -4717865174896158668 v1 Revised
+انظري!
+
+key: owl/conversations.owl-givetchotcke.loctext -3568279112527761862 v1 Revised
+وجدت شيئا قد يعجبك، ربما.
+إليك هدية من مجموعتي.
+آمل أن تقدري قيمة هذه الغرائب.
+
+key: owl/conversations.owlhugaccept.loctext 2681922584978773508 v1 Revised
+لا أمانع لحظة حنان بين حين وآخر.
+
+key: owl/conversations.owlhughappy01.loctext -232284916805312543 v1 Revised
+حسنا، جيد.
+لكن لا نجعلن هذا عادة!
+
+key: owl/conversations.owlhughappy02.loctext 9013889711632979992 v1 Revised
+جيد.
+جيد.
+
+key: owl/conversations.owlhugrefuse.loctext -8408736175185388885 v1 Revised
+{|Expression_Idle_Neutral}هذا قريب بما يكفي!
+
+key: owl/conversations.owlhugrefuse01.loctext 1349972961169096662 v1 Revised
+{|Expression_Idle_Neutral}أخشى أن هذا يكفي.
+
+key: owl/conversations.owlhugrefuse02.loctext -874974287585147125 v1 Revised
+{|Expression_Idle_Neutral}لست في مزاج لذلك.
+
+key: owl/conversations.owl-verysadconversation.loctext 7927598823696179071 v1 Revised
+{Expression_Sad}أنا حزين إلى حد لا أقدر معه على فعل أي شيء.
+
+key: owl/conversations.owlwelcome.loctext 1378230766210309381 v1 Revised
+{|Expression_Idle_Neutral}حسنا، حسنا، أعرف أنني أستطيع فعلها...
+{|Expression_Idle_Neutral}صحيح أنها قد تسبب وخزا خفيفا، لكن...
+{|Expression_Idle_Neutral}حسنا، ماذا لو كانت مؤلمة؟
+{|Expression_Idle_Neutral}آه، أنت هنا، جيد.
+{|Expression_Idle_Neutral}لن تجعليها مؤلمة، أليس كذلك؟
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}حسنا، لا أثق بك حقا، لكن هل لدي خيار آخر على أي حال؟
+
+key: owl/conversations.owlwelcomeend.loctext 3217721044606462800 v1 Revised
+ها!
+فعلتها! ولم يغم علي حتى!
+الشعور ليس سيئا في الواقع!
+من كان ليظن؟
+{Expression_Positive|Expression_Surprise}حسنا إذن، لنبدأ!
+{Expression_MakingAPoint|Expression_Pensive}ماذا؟ أوه، بالطبع، اعذري حماستي!
+{Expression_Negative|Expression_Pensive}نسيت أن أعرفك بنفسي!
+{Expression_Negative|Expression_Pensive}يا لي من كثير نسيان قليل تهذيب!
+{Expression_Positive|Expression_Happy}أنا غوستاف!
+{Expression_MakingAPoint|Expression_Pensive}ولا أعرف السبب، لكنني لا أستطيع التخلص من شعور بأننا التقينا من قبل...
+{Expression_Positive|Expression_Headnod}على أي حال، يسعدني أن طرقنا تقاطعت على هذه الجزيرة!
+وأعلم أننا معا سننجز أمورا عظيمة!
+هذا العالم مزيج من الروعة والبشاعة، وكذلك الفن!
+حقا يا ستيلا، لقد ألهمتنا الآلهة إلهاما عظيما.
+ومن واجبنا المقدس أن نسمو بالأرواح بالجمال والرهبة.
+عزيمتي قوية يا ستيلا: سأقيم أعظم معرض في حياتي!
+{Expression_Positive|Expression_Happy}وستساعدينني! أوه، كم سيكون مهيبا...
+{Expression_MakingAPoint}آه، لكن أولا: الأجر!
+{Expression_MakingAPoint}لقد نعتت بأشياء كثيرة، لكن لم ينعتني أحد بالبخيل قط.
+

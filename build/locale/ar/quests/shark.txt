@@ -1,0 +1,36 @@
+key: quests/shark.building101.flavortext 1955130211438237480 v1 Revised
+إن استمر الحال هكذا، فسأصبح مهندسة معمارية في وقت قصير.
+
+key: quests/shark.building101.name -61605741210151263 v1 Revised
+البناء 101
+
+key: quests/shark.buildmailbox._flavortextloc 8622277163632883714 v1 Revised
+ينبغي أن تكون هناك رسائل في انتظاري في صندوق بريدي الجديد.
+
+key: quests/shark.buildmailbox._namekeyloc 5441165507946388371 v1 Revised
+وصلك بريد!
+
+key: quests/shark.buildnewtemphouse._descriptionloc 2554486383439724752 v1 Revised
+((ابني)) ((بيت ضيافة)) جديدا.
+
+key: quests/shark.buildnewtemphouse._flavortextloc 6851134651541358334 v1 Revised
+ألبرت محق! ينبغي أن يكون لدي ((بيت ضيافة)) لركابي الجدد الذين ليس لهم بيت بعد.
+
+key: quests/shark.buildnewtemphouse._namekeyloc -1015535356326716868 v1 Revised
+بدايات جديدة
+
+key: quests/shark.maininventoryquest._descriptionloc -7901557663812110189 v1 Revised
+تفقدي صندوق بريدك الذي بنيته حديثا.
+
+key: quests/shark.readsharkletter._descriptionloc -2604823834556607947 v1 Revised
+اقرئي أول رسالة لك.
+
+key: quests/shark.shark._talktodescription 438291646938032624 v1 Revised
+تحدثي إلى ألبرت.
+
+key: quests/shark.upgradeblueprintstation._descriptionloc -1605184828166543490 v1 Revised
+((طوري)) طاولة المخططات.
+
+key: quests/shark.upgradenow.name -7751946268794505846 v1 Revised
+إكس إل
+

@@ -1,0 +1,15 @@
+key: quests/denizenx_hospital_maintenance.buybarfromvendingmachine._descriptionloc -5015354395360106356 v1 Revised
+جدي ((تفاحة)) للبستاني قرب الأطلال في ((أوفربروك)).
+
+key: quests/denizenx_hospital_maintenance.healthbar._flavortextloc -3298959024851505254 v1 Revised
+يبدو أن هناك ضغينة بين الأطباء وطاقم الصيانة. الأفضل أن أذهب لأرى كيف أرأب هذا الصدع.
+
+key: quests/denizenx_hospital_maintenance.healthbar._namekeyloc 7216148199051349314 v1 Revised
+رحلة إلى اللب
+
+key: quests/denizenx_hospital_maintenance.talktodoctor._descriptionloc -6079361908223683083 v1 Revised
+تحدثي إلى كبير الأطباء على الشرفة في ((أوفربروك)).
+
+key: quests/denizenx_hospital_maintenance.talktomaintenance._descriptionloc 3758660898496088747 v1 Revised
+تحدثي إلى البستاني قرب الأطلال في ((أوفربروك)).
+

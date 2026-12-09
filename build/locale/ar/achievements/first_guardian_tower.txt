@@ -1,0 +1,6 @@
+key: achievements/first_guardian_tower.description -4390189430386036834 v1 Revised
+أجري حديثك الأول مع هاديس.
+
+key: achievements/first_guardian_tower.name 3740611003772130662 v1 Revised
+اللقاء الأول
+

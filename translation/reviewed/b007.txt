@@ -1,0 +1,523 @@
+## FILE cinematics/conversations.txt
+
+@@ cinematics/conversations.basiliskconversationmanualconversation.loctext
+{Expression_Happy|Expression_Idle_Neutral}بحق النجوم الإحدى عشرة!
+{Expression_Happy|Expression_Idle_Neutral}كنت أعلم أنك ستأتين!
+{Expression_Happy|Expression_Idle_Neutral}المختارة!
+{Expression_Happy|Expression_Idle_Neutral}ناقلة الأرواح!
+{Expression_Happy|Expression_Idle_Neutral}لمحة واحدة من شراعك الأبيض في الأفق، يتلألأ بالأمل والفضيلة، كانت كافية لتضيء روحي!
+{Expression_Happy|Expression_Idle_Neutral}نظرة عابرة إلى سفينتك المجيدة جعلت قلبي يخفق رهبة وإجلالا!
+الحمد والثناء لهالور!
+ها أنت هنا أيتها القائدة!
+لا يملك المرء إلا أن ينحني أمام حضرتك اللامعة!
+أنا باك، خادمك المتواضع وراوي حكايتك!
+سيهدي وجودي المتواضع على متن سفينتك الجليلة خطاك على درب المجد!
+أوه، لتبارك جنية النور قبعتك إلى الأبد!
+إنه ليوم عظيم!
+الفرح الذي يغمرني شاهق كجبل فارادراس!
+وشاسع كالبحر العظيم!
+إلى السفينة!
+
+@@ cinematics/conversations.basiliskconversationmanualconversation01.loctext
+لقد صدقت كلمات العرافة!
+أيتها القائدة، هذه الغابة المظلمة تخفي مزارا ذا قوة هائلة!
+للمزارات القديمة العتيقة إرادة خاصة بها!
+فهي مشبعة بالقوة الإلهية لهالتاران الحكيم، ولا تكشف عن نفسها إلا للوريث الحقيقي لرومالدا!
+
+@@ cinematics/conversations.basiliskconversationmanualconversation02.loctext
+وحدك أنت، أيتها المختارة، تستطيعين التناغم مع سحره!
+وحدك أنت، يا ابنة النجوم، تستطيعين حمل نصل العدالة الإلهية!
+هيا أيتها القائدة.
+أطلقي سحرك السماوي وهمسي بالكلمات السرية.
+لتنر أفعالك دربنا!
+
+@@ cinematics/conversations.bullconversation-toast.loctext
+في صحتكم.
+
+@@ cinematics/conversations.charon_intro_10.loctext
+ليست هناك مهمة أهم من هذه.
+(Stella)لا تنسي هذا أبدا يا ستيلا.
+
+تفضلي، هناك شيء علي أن أعطيك إياه.
+
+@@ cinematics/conversations.charon_intro_11.loctext
+والآن، كوني حذرة جدا معه.
+(Everlight)[CatFishingReact]إنه النور الأبدي.
+رمز مكانتك هنا، والأداة الوحيدة التي ستحتاجين إليها على الإطلاق.
+
+(Woh)[CatAttackAndWait]مهلا، ما الذي تفعله؟...
+[CatAttackWait2]...
+(O)[CatAttackWait2]أوه، يا له من تصرف غير لائق إطلاقا...
+[CatAttackCharon_GetBack]
+(Mmm)[ShowBubble]حسنا، هذا يحسم الأمر.
+
+(Everlight)سيعينك النور الأبدي طوال رحلاتك.
+[CatGetsUp]سيكون الضوء الذي يسطع في الظلام، وآخر ما تبقى من أمل للراحلين.
+
+@@ cinematics/conversations.charon_intro_12.loctext
+(Listen){RaiseStaff_3}الأمل شعلة، نور لا يخبو أبدا، ومنارة الأبدية.
+{RaiseStaff_to_Idle|Idle_Passive}إنه ثقيل ومرهق، لكن لا واجب أعظم من هذا.
+
+{PointStella|Idle_Passive}مصير الأرواح التائهة بات على عاتقك.
+(I){PointStella_to_Idle}اسمعي، لقد غمرني كل هذا أنا أيضا في البداية.
+حاولي فقط أن تحافظي على تركيزك.
+(Woh)خطوة بخطوة.
+ستألفين هذا المكان قريبا.
+وستعتادين هذه اللحظات.
+(Spiritfarer)فأنتما ناقلا الأرواح الجديدان في نهاية المطاف.
+
+(JustOneThing){FingerUp}أوه، أمر أخير:
+بعد رحيلي، سيكون عليك أن تجدي سفينة خاصة بك.
+[CatIdleBreakSleep]فسفينتي لا تناسبك، وستتلاشى حين أرحل.
+(Mmm){FingerUp_to_Idle}قد تجدين واحدة على مقربة من هنا، إن واصلت التجديف في الاتجاه الصحيح لبعض الوقت.
+على الأرجح.
+حان الوقت. ها أنا ذا أمضي.
+
+(ByeBye){Goodbye}وداعا يا ستيلا. وحظا موفقا. ستحتاجين إليه.
+
+@@ cinematics/conversations.charon_intro_5.loctext
+[NOTUSED_TEMP_ToKeepCopyOfAll_Charon6Effects]
+
+@@ cinematics/conversations.charon_intro_6.loctext
+(A)آه، أخيرا.
+ظننت للحظة أنك لن تستيقظي أبدا يا صغيرة.
+لكانت تلك مفارقة ساخرة، أليس كذلك؟
+(Bonjour)[CatIdleBreakSleep]{PointSelf}أنا خارون.
+
+@@ cinematics/conversations.charon_intro_7.loctext
+(Spiritfarer)[Wait]ناقل الأرواح.
+
+@@ cinematics/conversations.charon_intro_8.loctext
+{RaiseStaff_to_Idle|INTRO-Stella_Sits_Neutral}حسنا، هذا ما كنته حتى وصولك.
+
+(No)لا أستطيع القول إنني حزين على الرحيل، لكن كانت لا تزال لدي بضعة أمور لم أنجزها هنا.
+أخشى أن عليك أن تكملي الأمور من حيث تركتها.
+فهذا، في نهاية المطاف، يومي الأخير.
+
+{PointStella}ومن تكونين أنت؟
+[HideBubbleAndWait]{|INTRO-Stella_Gets_Up}...
+(Stella)[ShowBubble]ستيلا.
+{Welcome}أهلا بك يا ستيلا.
+
+(Mmm){PointDog}أرى أنك أحضرت معك صديقا. ما اسمه؟
+[HideBubble]...
+(Daffodil)[CatGetsUpAndShowBubble]دافوديل.
+فهمت.
+{PointDog_to_Idle}إذن ستتقاسمان العبء معا.
+(Me)[CatIdleBreakSleep]وتحملانه عني.
+
+كما قلت، بعد دقائق قليلة سأرحل عن هذا العالم.
+(You)ولهذا أنت هنا.
+{|INTRO-Surprise}ستكونين ناقلة الأرواح الجديدة.
+
+(Listen){FingerUp}اسمعي، مهمتك هنا لن تكون سهلة أبدا، لكنها بسيطة مع ذلك.
+{|INTRO-Surprise_to_Idle_Neutral}اذهبي واجلبي الأرواح الشاردة العالقة على الجزر، وحين تصبح مستعدة، أعيديها إلى هنا.
+فالأرواح المحتضرة لا تستطيع العبور وحدها.
+(You)سيكون عليك مساعدتها على تحقيق طلباتها الأخيرة، وأن تكوني في خدمتها حتى أنفاسها الأخيرة.
+
+@@ cinematics/conversations.charon_intro_9.loctext
+(Everdoor){RaiseStaff_2}ذلك الجسر الكبير المستدير هناك هو ((الباب الأبدي)).
+الألف حيث يبدأ كل شيء، والياء حيث ينتهي كل شيء.
+هنا تكتمل كل المهام، وهنا يبلغ الوجود عتبته.
+
+@@ cinematics/conversations.deerconversation-bargain1.loctext
+ثيودور.
+أعرف ما الذي تفعله هنا.
+وعليك أن تخجل من نفسك يا راكون القمامة.
+أمثالك هم سبب وجود الإصبع الوسطى.
+
+@@ cinematics/conversations.deerconversation-bargain2.loctext
+صديقتي هذه هي ناقلة الأرواح الجديدة.
+لكنها ليست مبتدئة.
+ولا أنا كذلك.
+حيلتك الصغيرة هذه لن تنطلي علينا.
+
+@@ cinematics/conversations.deerconversation-bargain3.loctext
+احذر يا ابن عرس المخطط الغادر.
+لن أتحمل هذا السلوك ثانية واحدة أخرى.
+لا مزيد من الألاعيب، ولا مزيد من الغدر.
+أسعار عادلة فحسب.
+
+@@ cinematics/conversations.deerconversation-bargain4.loctext
+لذا كف عن الاحتيال فورا.
+وفي المرة القادمة التي أراك فيها، سأحاول أن أكون ألطف.
+إن بدأت تكون أذكى.
+مفهوم؟
+
+@@ cinematics/conversations.deerconversation-toast.loctext
+نخب مضيفنا العظيم!
+ونخب ستيلا.
+
+@@ cinematics/conversations.frogconversation-toastmanualconversation01.loctext
+شكرا جزيلا لكم على اجتماعكم هنا!
+ما كنت لأستطيع فعل كل هذا وحدي.
+أشعر وكأنه عشاء عائلي حقيقي.
+لقد جعلتموني جميعا أشعر بأنني فرد من عائلتكم!
+
+@@ cinematics/conversations.frogconversation-toastmanualconversation02.loctext
+وبالطبع، ستيلا.
+ابنة أخي.
+شكرا لك.
+حسنا، سأكف عن الكلام الآن.
+هيا، كلوا بالهناء والشفاء.
+
+@@ cinematics/conversations.hades_intro_1.loctext
+(VO_Hades_Intro_1a)لقد قالت الأقدار كلمتها.
+
+()لقد منح الأوبول العبور.
+
+()أفسحوا الطريق للمختارين، حملة النور الجدد!
+
+@@ cinematics/conversations.hades_intro_2.loctext
+(VO_Hades_Intro_2a)تعلم أنني لا أملك حق الاختيار، ولا أنت كذلك.
+
+()ثم ماذا كنت تتوقع؟
+
+@@ cinematics/conversations.hades_intro_3.loctext
+(VO_Hades_Intro_3)ستكون هي المختارة.
+
+@@ cinematics/conversations.hades_intro_4.loctext
+(VO_Hades_Intro_4)هذا قط.
+
+@@ cinematics/conversations.hades_intro_5.loctext
+(VO_Hades_Intro_5a)بالفعل.
+
+()أراك قريبا يا صديقي القديم.
+
+@@ cinematics/conversations.lionconversation-encounter01.loctext
+أستريد!
+أوه... أستريد...
+
+@@ cinematics/conversations.lionconversation-encounter02.loctext
+دائما!
+{Call}وأنت أيضا تبدين رائعة يا أميرتي!
+
+@@ cinematics/conversations.lionconversation-encounter02_2.loctext
+{Expression_Depressed}أستريد، كنت أبحث عنك!
+{Expression_Depressed}في كل مكان ذهبت إليه، لم أجدك!
+{Expression_Depressed}يا حبيبتي، حياتي خاوية من دونك.
+{Expression_Depressed}للهواء طعم الغبار!
+{Expression_Depressed}والأرض تترنح تحت قدمي!
+{Expression_Depressed}والنجوم اختفت من السماء!
+{Expression_Depressed}ولا أحد هنا ليحك لي ظهري!
+{Expression_Sad}حتى إنني اضطررت لشراء حكاكة للظهر!
+{Expression_Sad}-=تعرفين، تلك الخشبية التي في طرفها يد بلاستيكية صغيرة=-
+
+@@ cinematics/conversations.lionconversation-encounter03.loctext
+لكن؟
+
+@@ cinematics/conversations.lionconversation-encounter04.loctext
+همم...
+
+@@ cinematics/conversations.lionconversation-encounter04_2.loctext
+{Expression_Happy}نعم!
+{Expression_Happy}أوه، نعم يا أميرتي!
+{Expression_Happy}كوني سندي وسأريك كم يمكنني أن أكون جديرا بالثقة!
+سأغمرك بالهدايا، ولن أختلس أدنى نظرة إلى امرأة أخرى ما حييت!
+يا للسماء، بل سأكف عن النظر إلى الناس أجمعين!
+لك كلمتي!
+
+@@ cinematics/conversations.lynxconversation-encounter01.loctext
+أولغا!
+لم تتغيري قيد أنملة يا صديقتي القديمة!
+ما زلت... خضراء هكذا!
+
+@@ cinematics/conversations.lynxconversation-encounter02.loctext
+كما قلت، لقد عدت إلى العالم!
+وأول ما أردت فعله هو أن أزورك زيارة قصيرة.
+تعرفين... لنتبادل الأخبار!
+كيف حالك أنت وأختاك؟
+
+@@ cinematics/conversations.lynxconversation-encounter03.loctext
+نعم؟
+
+@@ cinematics/conversations.lynxconversation-encounter04.loctext
+ماذا؟
+
+@@ cinematics/conversations.lynxconversation-encounter05.loctext
+ماذا!؟
+لا أصدق هذا!
+
+@@ cinematics/conversations.lynxconversation-encounter06.loctext
+لاااااااا...
+أنت تمزحين!
+لا يصدق!
+حسنا، لطالما عرفت كيف توقع الشبان في شباكها...
+
+@@ cinematics/conversations.lynxconversation-encounter07.loctext
+جيو...
+جيوفاني عاد؟
+من أخبرك بهذا؟
+أين؟
+متى؟
+
+@@ cinematics/conversations.lynxconversation-encounter08.loctext
+نعم!
+ماذا؟ لا!
+لا... لا يهمني ما يفعله...
+لا أريد أن أعرف.
+فليمرح كما يحلو له.
+
+@@ cinematics/conversations.lynxconversation-encounter09.loctext
+بالتأكيد، حسنا.
+لكن لا داعي للعجلة.
+أنا سعيدة لأن ستيلا وجدتني، وأريد أن أقضي بعض الوقت معها ومع طاقمها الآن.
+أولغا يا عزيزتي، هلا أريتها ما تستطيعين فعله؟
+أنا واثقة أن مساعدتك ستكون محل تقدير كبير.
+
+@@ cinematics/conversations.lynxconversation-loverencounter01.loctext
+جيوفاني.
+
+@@ cinematics/conversations.lynxconversation-loverencounter02.loctext
+تبدو بحال جيدة.
+
+@@ cinematics/conversations.lynxconversation-loverencounter03.loctext
+{Expression_Angry}كفى يا جيوفاني.
+{Expression_Angry}لم أنس ما فعلته.
+{Expression_Angry}ولن أنساه أبدا.
+{Expression_Angry}...
+{Expression_Angry}لكن...
+
+@@ cinematics/conversations.lynxconversation-loverencounter04.loctext
+{Expression_Angry}لكنني مستعدة لأن أسامحك.
+{Expression_Angry}بشرط واحد فقط: أن تعدني بأن تحسن التصرف.
+هل تستطيع ذلك يا جيوفاني؟
+هل أستطيع أن أثق بك في هذا؟
+{Expression_Angry}أم علي أن أنساك هنا والآن؟
+
+@@ cinematics/conversations.lynxconversation-loverencounter05.loctext
+حسنا!
+{Expression_Happy}حسنا يا جيوفي الصغير...
+{Expression_Angry}لكنك ما زلت تحت المراقبة يا سيد!
+{Expression_Angry}إن رأيتك يوما تفعل شيئا مريبا، فسأقتلك!
+{Expression_Angry}أتسمعني؟
+{Expression_Happy}والآن تعال إلى هنا، لدي الكثير لأخبرك به...
+
+@@ cinematics/conversations.lynxconversationmanualconversation01.loctext
+{|Expression_Idle_Neutral}لقد حانت الساعة يا أصدقائي!
+{|Expression_Idle_Neutral}لندس أشواك الظلم بأقدامنا!
+{|Expression_Idle_Neutral}لنحرق الحبال المتشابكة للعمل بأجور زهيدة!
+{|Expression_Idle_Neutral}لنهدم الأسوار الذهبية للطبقة العليا!
+{|Expression_Idle_Neutral}لقد كانت ظروفكم هنا مزرية!
+{|Expression_Idle_Neutral}حان وقت الثورة!
+{|Expression_Idle_Neutral}لنثبت لهذا الخنزير الرأسمالي أن عملكم أنتم هو ما يصنع الثروة والقيمة!
+{|Expression_Idle_Neutral}عملكم أنتم هو ما يدر عليه الأرباح!
+{|Expression_Idle_Neutral}وهو وحده من يعيش على أكتافكم أنتم!
+
+@@ cinematics/conversations.lynxconversationmanualconversation02.loctext
+{|Expression_Idle_Neutral}لا تيأسوا يا أصدقائي!
+{|Expression_Idle_Neutral}معا، نستطيع أن نعكس هذا التيار الجائر من الإثراء!
+{|Expression_Idle_Neutral}معا، نستطيع أخيرا أن نعيد السلطة إلى الطبقة العاملة!
+{|Expression_Idle_Neutral}سلطة تستحقونها أنتم، وثروة يجب أن تنتفعوا بها أنتم!
+{|Expression_Idle_Neutral}حان الوقت لتطالبوا بما هو حق لكم يا أصدقائي!
+
+@@ cinematics/conversations.lynxconversation-secondencounter01.loctext
+ماشا!
+سعيدة برؤيتك مجددا أيتها العجوز الشمطاء!
+لقد انعزلت أبعد بكثير مما ظننت!
+كيف حالك هذه الأيام؟
+
+@@ cinematics/conversations.lynxconversation-secondencounter02.loctext
+هذا لطف منك، لكن...
+لن يكون ذلك ضروريا، لا، شكرا لك.
+لقد رحبت بي ستيلا على متن قاربها وبنت لي بيتا رائعا، بينما كنا نجوب المحيطات.
+كل حاجاتي ملباة بفضل هذه الشابة الرائعة!
+في الواقع، ما أسعى إليه هو المعلومات.
+عزيزتي، هل سمعت شيئا عن جيوفاني؟
+أعلم أن الأمر سخيف، لكنني ما زلت أبحث عن زوجي الكسول.
+قالت أولغا في رسالة إن لديك خيطا يدل على مكانه؟
+
+@@ cinematics/conversations.lynxconversation-secondencounter03.loctext
+أوه يا ماشا يا عزيزتي، هذا صحيح!
+لكن ما رأيك في شجار السير لانغدون مع زوجته؟
+كل ذلك لأن "أحدهم" أفشى أمر عشيقته لخادمة السيدة لانغدون...
+أوه، وماذا عن تلك المرة التي اكتشف فيها الصغير بوبي "صدفة" من قتل طائره الأليف زكريا؟
+أوه... أوه...
+وما رأيك في الضجة التي أثارها "الكشف" الخفي عن مخبأ السيدة غاردنر السري للمشروبات الفاخرة؟
+ويمكنني أن أستمر وأستمر وأستمر يا عزيزتي...
+
+@@ cinematics/conversations.lynxconversation-secondencounter04.loctext
+أين هو يا ماشا؟
+
+@@ cinematics/conversations.lynxconversation-secondencounter05.loctext
+لم يكن الأمر صعبا إلى هذا الحد، أليس كذلك؟
+شكرا جزيلا لمساعدتي يا ماشا!
+طيبتك عملاقة كجبهتك!
+لقد أحسنت صنعا، ولن أنسى لك هذا.
+من يدري، قد يصلك صندوق أو اثنان من الصوف المغزول حديثا بعد أسبوعين!
+وقد تحتاج ستيلا إلى خدماتك!
+سأترككما لشأنكما.
+أراك قريبا يا ماشا!
+-=تبا، كم أكره وجهها الغبي.=-
+-=سأرحل من هنا.=-
+
+@@ cinematics/conversations.mushroom-playmanualconversation01.loctext
+هناك بنت بقبعة كبيرة.
+هي طويلة.
+تركض في كل مكان.
+تفعل كل شيء.
+
+@@ cinematics/conversations.mushroom-playmanualconversation02.loctext
+وهناك بوابة كبيرة.
+كبيرة جدا جدا.
+ولامعة.
+أين هي أصلا؟
+البنت تعرف.
+لأنك عندما تكون جاهزا، تأخذك.
+ثم تذهب معها.
+والطريق طويل.
+والجميع حزينون.
+ثم...
+بوم!
+
+@@ cinematics/conversations.mushroom-playmanualconversation03.loctext
+أضواء كبيرة!
+و... هدير كبير!
+انفجار!
+ريح!
+غبار!
+دخان في كل مكان.
+ويصير كل شيء هادئا لثانية.
+
+@@ cinematics/conversations.mushroom-playmanualconversation04.loctext
+ثم لا نرى صديقنا مرة أخرى.
+وعندها يبدأ الألم الحقيقي.
+...
+النهاية.
+شكرا لأنكم جئتم.
+
+@@ cinematics/conversations.owlconversation-toast.loctext
+يا لها من متعة أن أكون بين الأصدقاء.
+
+@@ cinematics/conversations.raccoonconversation-bargain1.loctext
+{Expression_Surprised|}ماذا؟!
+{Expression_Surprised|}سيدتي، ما معنى هذا؟
+
+@@ cinematics/conversations.raccoonconversation-bargain2.loctext
+{Expression_Surprised|}لكن...
+{Expression_Surprised|}أنا...
+{Expression_Surprised|}أؤكد لك أن معاملاتي التجارية نزيهة تماما!
+
+@@ cinematics/conversations.raccoonconversation-bargain3.loctext
+{Expression_Surprised|}أنا...
+{Expression_Surprised|}أنا...
+
+@@ cinematics/conversations.raccoonconversation-bargain4.loctext
+{Expression_Surprised|}لكن...
+{Expression_Sad|}نعم!
+{Expression_Sad|}نعم، بالطبع!
+{Expression_Sad|}أعدك بأنني سأعدل أسعاري!
+{Expression_Sad|}أتوسل إليك، أرجوك كفي عن توبيخي!
+{Expression_Sad|}بل سأمنحك خصما أيضا!
+
+@@ cinematics/conversations.snakeconversation-toast.loctext
+أحسنت.
+
+@@ cinematics/conversations.turtleconversation-encounter01.loctext
+أستريد!
+عزيزتي أستريد العجوز!
+يسعدني أن أراك!
+ويسعدني أن أراك وقد خرجت أخيرا من قوقعتك القديمة!
+هل يعود الفضل في ذلك إلى هذه الشابة الفاتنة؟
+أنت ناقلة الأرواح الجديدة، أليس كذلك؟
+كان ألبرت يخبر الجميع بأن خارون قد استبدل!
+ستيلا، أليس كذلك؟
+وحين أتذكر أنه استعار فرشاة شعري ولم يعدها قط...
+حسنا، لا بأس.
+آمل ألا يثقل عملك الجديد هذا كتفيك الرقيقتين كثيرا.
+يمكنك الاعتماد علي في مد يد العون يا سيدتي الصغيرة!
+والآن أخبريني يا أستريد، ما الذي أتى بك إلى هنا؟
+
+@@ cinematics/conversations.turtleconversation-encounter02.loctext
+أوه، تعرفين، إيرينا ما زالت منكبة على دراستها.
+أما ماشا فقد وجدت هواية جديدة.
+الحياكة!
+تقول إنها تبقي توترها منخفضا.
+مع أنها لم تفعل في حياتها شيئا يبعث على التوتر حقا، صدقيني.
+لكنها تصنع قفازات صغيرة لطيفة للشتاء!
+عليك أن تزوريهما أيضا!
+أوه، وأستريد!
+
+@@ cinematics/conversations.turtleconversation-encounter03.loctext
+لن تصدقي ما سمعته قبل أيام!
+
+@@ cinematics/conversations.turtleconversation-encounter04.loctext
+الآنسة شروزبري حامل!
+مرة أخرى!
+
+@@ cinematics/conversations.turtleconversation-encounter05.loctext
+نعم!
+وأتعرفين ماذا أيضا؟
+بوب ليس الأب!
+
+@@ cinematics/conversations.turtleconversation-encounter06.loctext
+وبمناسبة الحديث عن الرجال...
+سمعت أن جيوفاني قد عاد...
+ومن مصدر موثوق أيضا...
+
+@@ cinematics/conversations.turtleconversation-encounter07.loctext
+حسنا، إن كنت مهتمة، يمكنني أن أتقصى أكثر.
+لكن هل أنت كذلك؟
+مهتمة؟
+
+@@ cinematics/conversations.turtleconversation-encounter08.loctext
+كما تشائين.
+لكن أتعرفين؟
+سأتحقق من مصادري، وسأراسلك.
+تحسبا فقط.
+والآن بما أنك تسافرين في صحبة طيبة، أعرف أين أجدك.
+
+@@ cinematics/conversations.turtleconversation-encounter09.loctext
+بالطبع!
+والآن إلى العرض الرئيسي.
+تعالي يا سيدتي الصغيرة!
+أنا عجوز طاعنة في السن، لكنني لست حكيمة جدا.
+نعم، أشبه قليلا بأستريد.
+لكن هناك أشياء أستطيع فعلها!
+اختصاصي هو الصبر.
+وفطائر السبانخ المنفوشة، لكننا لن نتحدث عنها الآن.
+إن أمعنت النظر، فستجدين 3 أوعية على ظهري.
+تزرعين فيها جذوعا أو خامات أو صخورا.
+ثم تنتظرين.
+تنتظرين أن أعود إلى السطح.
+وحين أعود، ستكون الصخور أو الجذوع التي استخدمتها قد صارت شجرة أو صخرة تعدين!
+أليس هذا لطيفا؟
+لا أستطيع أن أخبرك بسري، لكن عليك أن تعرفي أمرا واحدا.
+من الطبيعي أن تفوح منها رائحة الفراولة، اتفقنا؟
+هيا، اقفزي على ظهري يا سيدتي الصغيرة!
+
+@@ cinematics/conversations.turtleconversation-secondencounter01.loctext
+حسنا، حسنا...
+انظروا من جاء، إنها أستريد!
+لم تكوني لطيفة معي هكذا من قبل!
+هل أرسلتك أولغا؟
+أينبغي أن أفترض أنك تحتاجين إلى خدمة؟
+إن كان الأمر يتعلق بوشاح، فآسفة يا عزيزتي، لقد أعطيت للتو آخر وشاح حكته لشاب لطيف هناك في الجبال.
+لكن لا تزال لدي بعض الجوارب الشتوية إن كانت تهمك...
+
+@@ cinematics/conversations.turtleconversation-secondencounter02.loctext
+أوه، في الواقع، نعم سمعت!
+لكن يا أستريد...
+تعرفين أنني لست ممن يتاجرون بالقيل والقال...
+أولغا ربما، أما إيرينا فلن أتحدث عنها أصلا...
+لكن أنا؟
+يا إلهي، أبدا!
+...
+أتذكرين حين ذكرت للسير بروغوود دون قصد...
+كيف التقت زوجته بابن عمه في الحديقة السفلى؟
+أو حين ائتمنتني السيدة فريدريكس على سر عشيقها الأجنبي؟
+لا تذكرين؟
+بالضبط!
+ذلك لأنني لم أخبر أحدا قط!
+
+@@ cinematics/conversations.turtleconversation-secondencounter03.loctext
+...
+أنا...
+لكن!
+ذلك كان مختلفا!
+
+@@ cinematics/conversations.turtleconversation-secondencounter04.loctext
+أوه، حسنا، لا بأس.
+إنه في ((لونبرغ)).
+لقد ارتبط بإحداهن.
+لا أعرف التفاصيل.

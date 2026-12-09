@@ -1,0 +1,186 @@
+key: items/seeds.fieldseed_coffeebeans.description 4257221005888594790 v1 Revised
+عند زرعها في ((الحقل))، ستنمو هذه البذور إلى ((حبوب قهوة)).
+
+key: items/seeds.fieldseed_coffeebeans.displayname 4242051849887017976 v1 Revised
+بذرة حبوب القهوة
+
+key: items/seeds.fieldseed_coffeebeans1.description -3106561594592028976 v1 Revised
+عند زرعها في ((الحقل))، ستنمو هذه البذور إلى ((حبوب قهوة)).
+
+key: items/seeds.fieldseed_coffeebeans1.displayname 4070139696957382101 v1 Revised
+بذرة حبوب القهوة
+
+key: items/seeds.fieldseed_corn.description -2131855160692161444 v1 Revised
+عند زرعها في ((الحقل))، ستنمو هذه البذور إلى ((ذرة)) شهية.
+
+key: items/seeds.fieldseed_corn.displayname -2300494736537170254 v1 Revised
+بذرة الذرة
+
+key: items/seeds.fieldseed_cotton.description -2172253797760564747 v1 Revised
+عند زرعها في ((الحقل))، ستنمو هذه البذرة إلى قطن. ولا شيء يمنعك من نسج الناتج إلى ((خيط قطن)).
+
+key: items/seeds.fieldseed_cotton.displayname 1648828165123597772 v1 Revised
+بذرة القطن
+
+key: items/seeds.fieldseed_flax.description 5811711189314384597 v1 Revised
+عند زرعها في ((الحقل))، ستنبت هذه البذرة كتانا، يمكن نسجه بالأدوات المناسبة إلى ((خيط كتان)).
+
+key: items/seeds.fieldseed_flax.displayname 8410161991575313419 v1 Revised
+بذرة الكتان
+
+key: items/seeds.fieldseed_garlic.description 5451119329863535438 v1 Revised
+عند زرعها في ((الحقل))، ستصير هذه البذرة ((ثوما)) شهيا.
+
+key: items/seeds.fieldseed_garlic.displayname 8112422829234809472 v1 Revised
+بذرة الثوم
+
+key: items/seeds.fieldseed_rice.description 6741351954353082900 v1 Revised
+عند زرعها في ((الحقل))، ستنبت هذه البذرة ((أرزا)).
+
+key: items/seeds.fieldseed_rice.displayname -6396140885035281886 v1 Revised
+بذرة الأرز
+
+key: items/seeds.fieldseed_sugarcane.description 2665081637339095387 v1 Revised
+عند زرعها في ((الحقل))، ستنبت هذه البذرة ((قصب سكر)).
+
+key: items/seeds.fieldseed_sugarcane.displayname -6563787418493600698 v1 Revised
+بذرة قصب السكر
+
+key: items/seeds.fieldseed_sunflower.description -2993845815526209893 v1 Revised
+عند زرعها في ((الحقل))، ستنبت هذه البذرة ((عباد الشمس)). ويمكن أيضا سحق هذه البذور في ((الكسارة)) للحصول على ((زيت عباد الشمس)).
+
+key: items/seeds.fieldseed_sunflower.displayname -247903741802235396 v1 Revised
+بذرة عباد الشمس
+
+key: items/seeds.fieldseed_tealeaves.description 5680389878782688254 v1 Revised
+عند زرعها في ((الحقل))، ستنمو هذه البذور إلى ((أوراق شاي)).
+
+key: items/seeds.fieldseed_tealeaves.displayname -4734745874609033805 v1 Revised
+بذرة الشاي
+
+key: items/seeds.fieldseed_tomato.description 7993555779027687374 v1 Revised
+عند زرعها في ((الحقل))، ستنبت هذه البذرة ((طماطم)).
+
+key: items/seeds.fieldseed_tomato.displayname 8496585246827267272 v1 Revised
+بذرة الطماطم
+
+key: items/seeds.fieldseed_wheat.description -3217746635344196773 v1 Revised
+عند زرعها في ((الحقل))، ستنمو هذه البذرة إلى ((قمح)).
+
+key: items/seeds.fieldseed_wheat.displayname -8591309283113000997 v1 Revised
+بذرة القمح
+
+key: items/seeds.gardenseed_cabbage.description 8202734790562619434 v1 Revised
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((ملفوفا)) شهيا.
+
+key: items/seeds.gardenseed_cabbage.displayname -7346451933337119824 v1 Revised
+بذرة الملفوف
+
+key: items/seeds.gardenseed_cabbage1.description 3707297745572668819 v1 Revised
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((ملفوفا)) شهيا.
+
+key: items/seeds.gardenseed_cabbage1.displayname -1660844982045150689 v1 Revised
+بذرة الملفوف
+
+key: items/seeds.gardenseed_carrot.description -1527345638238970992 v1 Revised
+عند زرعها في ((الحديقة))، ستنمو هذه البذور إلى ((جزرة)) لذيذة.
+
+key: items/seeds.gardenseed_carrot.displayname 5671413934995133841 v1 Revised
+بذرة الجزر
+
+key: items/seeds.gardenseed_celery.description -5848128343974697392 v1 Revised
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((كرفسا)).
+
+key: items/seeds.gardenseed_celery.displayname -3576288680938181726 v1 Revised
+بذرة الكرفس
+
+key: items/seeds.gardenseed_fireglow.description -2970547836478852995 v1 Revised
+عند زرعها في ((الحديقة))، ستصير هذه البذور نبتة ((جمر الوهج)) غريبة.
+
+key: items/seeds.gardenseed_fireglow.displayname -3116902073936822956 v1 Revised
+بذرة جمر الوهج
+
+key: items/seeds.gardenseed_leek.description -5471822404930108221 v1 Revised
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((كراثا)).
+
+key: items/seeds.gardenseed_leek.displayname 5071213952062876466 v1 Revised
+بذرة الكراث
+
+key: items/seeds.gardenseed_lettuce.description -3461738109966381461 v1 Revised
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((خسا)).
+
+key: items/seeds.gardenseed_lettuce.displayname -1363117049406305906 v1 Revised
+بذرة الخس
+
+key: items/seeds.gardenseed_mushroomseed.description 4109675555863093065 v1 Revised
+هذه البذرة الغامضة تتحرك من تلقاء نفسها. يا للغرابة! لا بد أنها مهمة. ينبغي أن أزرعها في ((الحديقة)) بسرعة.
+
+key: items/seeds.gardenseed_mushroomseed.displayname -7525295701106903616 v1 Revised
+بذرة غامضة
+
+key: items/seeds.gardenseed_mystery.description -5272092200911534667 v1 Revised
+ما هذه؟ عند زرعها في ((الحديقة))، قد تصير أي شيء. أتمنى أن يكون شيئا جيدا.
+
+key: items/seeds.gardenseed_mystery.displayname 1413028560370235396 v1 Revised
+بذرة غريبة
+
+key: items/seeds.gardenseed_onion.description -1244819376036863899 v1 Revised
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((بصلة)).
+
+key: items/seeds.gardenseed_onion.displayname -3099632898397843570 v1 Revised
+بذرة البصل
+
+key: items/seeds.gardenseed_potato.description -4889370586567428055 v1 Revised
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((بطاطس)) لذيذة.
+
+key: items/seeds.gardenseed_potato.displayname -1632522094484309969 v1 Revised
+بذرة البطاطس
+
+key: items/seeds.gardenseed_turnip.description -1382131417105589319 v1 Revised
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((لفتا)) شهيا.
+
+key: items/seeds.gardenseed_turnip.displayname 3740159304231147671 v1 Revised
+بذرة اللفت
+
+key: items/seeds.orchardseed_apple.description -496238439292107776 v1 Revised
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شجرة ((تفاح)) جميلة.
+
+key: items/seeds.orchardseed_apple.displayname -2098978407458076741 v1 Revised
+بذرة التفاح
+
+key: items/seeds.orchardseed_butterfly.description 2121201814834577433 v1 Obsolete
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شيء غريب.
+
+key: items/seeds.orchardseed_butterfly.displayname 13341017661514050 v1 Obsolete
+بذرة عجيبة
+
+key: items/seeds.orchardseed_cherry.description 3359582686842898912 v1 Revised
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شجرة ((كرز)) رائعة.
+
+key: items/seeds.orchardseed_cherry.displayname -3948382632302505934 v1 Revised
+بذرة الكرز
+
+key: items/seeds.orchardseed_mulberry.description 4404951207180362147 v1 Revised
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شجرة ((توت شامي))، تعيش عليها ديدان قز لطيفة. ثم ستنمو ((ألياف الحرير)) ولا شيء سواها.
+
+key: items/seeds.orchardseed_mulberry.displayname 7258433146344332469 v1 Revised
+بذرة التوت الشامي
+
+key: items/seeds.orchardseed_olive.description 4667609412530883321 v1 Revised
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شجرة ((زيتون)) معمرة جليلة.
+
+key: items/seeds.orchardseed_olive.displayname 7834380588129881579 v1 Revised
+بذرة الزيتون
+
+key: items/seeds.orchardseed_peach.description -25589811081962471 v1 Revised
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شجرة ((خوخ)) باسقة ومثمرة.
+
+key: items/seeds.orchardseed_peach.displayname -2317720301149550597 v1 Revised
+بذرة الخوخ
+
+key: items/seeds.orchardseed_pear.description -8031551724142024173 v1 Revised
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شجرة ((إجاص)) وفيرة العطاء.
+
+key: items/seeds.orchardseed_pear.displayname 8044819169652398009 v1 Revised
+بذرة الإجاص
+

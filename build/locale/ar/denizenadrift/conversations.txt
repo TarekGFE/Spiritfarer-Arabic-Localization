@@ -1,0 +1,12 @@
+key: denizenadrift/conversations.denizenadriftconversation-seeadriftdenizenintroduction._independenttextbubbleloc 5697896830855527954 v1 Placeholder
+-PH- نداء روح!
+
+key: denizenadrift/conversations.denizenadriftconversation-seeadriftdenizenintroduction.loctext -7723368529503624000 v1 Placeholder
+محادثة الساكن التائه، تقديم رؤية الساكن التائه
+
+key: denizenadrift/conversations.denizenadriftconversation-seeadriftdenizenreminder._commenttext -6322422898001871155 v1 Placeholder
+-PH- تعالي إلى هنا!
+
+key: denizenadrift/conversations.denizenadriftconversation-seeadriftdenizenreminder.loctext -8009296090875264423 v1 Placeholder
+محادثة الساكن التائه، تذكير رؤية الساكن التائه
+

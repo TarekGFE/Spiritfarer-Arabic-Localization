@@ -1,0 +1,243 @@
+key: onionmonkey/conversations.monkeyquest_acetate_souvenir03._displayname 8698607563387713876 v1 Revised
+صوف كثيف، وغضب أكثف!
+
+key: onionmonkey/conversations.monkeyquest_basilisk1._displayname -8602471515550773421 v1 Revised
+رؤى الزيت
+
+key: onionmonkey/conversations.monkeyquest_bat._displayname -5273097012298554377 v1 Revised
+قابل للكسر، احمليه بعناية
+
+key: onionmonkey/conversations.monkeyquest_cereals_t1._displayname 8608250923153613720 v1 Revised
+كوب شاي يا سيدي المحترم؟
+
+key: onionmonkey/conversations.monkeyquest_cereals_t2._displayname 4635345354464350277 v1 Revised
+بصق بذور عباد الشمس
+
+key: onionmonkey/conversations.monkeyquest_cereals_t3._displayname -6369536989576490023 v1 Revised
+فورة السكر المشؤومة
+
+key: onionmonkey/conversations.monkeyquest_cereals_t4._displayname 6499721413619292615 v1 Revised
+أنفاس الثوم
+
+key: onionmonkey/conversations.monkeyquest_cereals_t5._displayname 4835067461427049760 v1 Revised
+مصدر اللمعات هو الطماطم
+
+key: onionmonkey/conversations.monkeyquest_dog1._displayname -5708112331819194105 v1 Revised
+درس إيلينا
+
+key: onionmonkey/conversations.monkeyquest_dog2._displayname 7229461411219197336 v1 Revised
+مطلب إيلينا
+
+key: onionmonkey/conversations.monkeyquest_dog3._displayname 4669166239372627982 v1 Revised
+شرط إيلينا
+
+key: onionmonkey/conversations.monkeyquest_eventtogem_t1._displayname 1806401548460270187 v1 Revised
+تحويل العناصر
+
+key: onionmonkey/conversations.monkeyquest_eventtogem_t2._displayname -1981713743207839931 v1 Revised
+بريق لا ينطفئ
+
+key: onionmonkey/conversations.monkeyquest_eventtogem_t3._displayname -8123999233115574003 v1 Revised
+علم العقيقيات المتحجرة
+
+key: onionmonkey/conversations.monkeyquest_eventtogem_t4._displayname 7475341994186155619 v1 Revised
+ما هو إلا خدش جمشتي
+
+key: onionmonkey/conversations.monkeyquest_eventtogem_t5._displayname -8849474929247171112 v1 Revised
+الألماس صديق الجميع المفضل
+
+key: onionmonkey/conversations.monkeyquest_fish_to_honey._displayname 6157299589814111476 v1 Revised
+يا عسل، لقد قلصت الأسماك
+
+key: onionmonkey/conversations.monkeyquest_fish_to_maplesyrup._displayname 3393985513159110126 v1 Revised
+متعة كوخ السكر
+
+key: onionmonkey/conversations.monkeyquest_fruits_to_peach._displayname -4313558119886081028 v1 Revised
+خوخ وقشدة
+
+key: onionmonkey/conversations.monkeyquest_h1map._displayname 3463168398738543257 v1 Revised
+قائمة تسوق ليلة السبت
+
+key: onionmonkey/conversations.monkeyquest_smeltermap._displayname -9121707179579200507 v1 Revised
+قليل من الشمس
+
+key: onionmonkey/conversations.monkeyquest_unique_takeout_t1._displayname 6649764850228145218 v1 Revised
+قائمة طعام صحية
+
+key: onionmonkey/conversations.monkeyquest_unique_takeout_t2._displayname -877968710502404011 v1 Revised
+أصناف أكثر من اللازم في القائمة
+
+key: onionmonkey/conversations.monkeyquest_unique_takeout_t3._displayname 6898562660092445623 v1 Revised
+كوليسترول جيد! كوليسترول سيئ!
+
+key: onionmonkey/conversations.monkeyquest_unique_takeout_t4._displayname -467664851682426411 v1 Revised
+مطعم الملعقة الدسمة
+
+key: onionmonkey/conversations.monkeyquest_unique_takeout_t5._displayname -6467231434211414312 v1 Revised
+مطعم الملوك
+
+key: onionmonkey/conversations.monkeyquest_veggies_t1._displayname -181287337934872723 v1 Revised
+لنرفع حرارة الشواء
+
+key: onionmonkey/conversations.monkeyquest_veggies_t2._displayname 4320689691200232129 v1 Revised
+نمل على جذع
+
+key: onionmonkey/conversations.monkeyquest_veggies_t3._displayname -1175263586029200634 v1 Revised
+صحيح بطاطسيا!
+
+key: onionmonkey/conversations.monkeyquest_veggies_t4._displayname -1179305900728033975 v1 Revised
+يا بصلاه... ليس هذا!
+
+key: onionmonkey/conversations.monkeyquest_veggies_t5._displayname 2767773756685163759 v1 Revised
+سعرات أقل، لمعات أكثر!
+
+key: onionmonkey/conversations.monkeyquest_ziplinematerial._displayname -8420062146448119904 v1 Revised
+انزلقي وانطلقي
+
+key: onionmonkey/conversations.onionmonkeyconversation-allabilitiesacquired_h1validation._independenttextbubbleloc -3328613530341439554 v1 Revised
+آه!
+
+key: onionmonkey/conversations.onionmonkeyconversation-allabilitiesacquired_h1validation.loctext -1524797535260911653 v1 Revised
+{|Expression_Surprise}لدي معروف أطلبه منك.
+نعم، نعم.
+أنا من يطلب معروفا!
+{|Expression_Pensive}لا بد أن هذا غريب عليك.
+لا أظن أحدا يطلب منك معروفا على ذلك القارب العملاق.
+اسمعي!
+بصفتي تاجرا متجولا، أبحث دائما عن الزبون التالي.
+{|Expression_Idle_Neutral}لا أستطيع حقا أن أنعم بأبسط أمور الحياة.
+{|Expression_Idle_Neutral}علي أن أبقى مستعدا على الدوام.
+والآن...
+لدي ((مشوار)) مهم لك.
+أحتاج...
+{|Expression_Surprise}-=أحتاج أن تشتري لي حاجيات البقالة.=-
+أعرف، أعرف.
+لكنني لا أستطيع العيش على السمك والنوارس إلى الأبد.
+هيا، ألقي نظرة.
+{|Expression_Pensive}قد تبدو لك قائمة مشترياتي غريبة.
+{|Expression_Pensive}لكنني أؤكد لك أنها مألوفة جدا في موطني.
+
+key: onionmonkey/conversations.onionmonkeyconversation-basiliskerrandintroduction._independenttextbubbleloc -8075811714478966380 v1 Revised
+آه، نعم...
+
+key: onionmonkey/conversations.onionmonkeyconversation-basiliskerrandintroduction.loctext -3642683451906857940 v1 Revised
+أوه!
+ها ها، مغامرة مرحة!
+أوه! هذا صحيح!
+{|Expression_Idle_Neutral}علي أن أتقمص الشخصية، وأنفض الغبار عن أسلوبي القديم في التمثيل المنهجي.
+{|Expression_Idle_Neutral}امنحيني دقيقة.
+{|Expression_Unhappy}-=هممم...=-، -=هممم...=-
+{|Expression_Unhappy}+=لا لا لا لا!!!=+
+{|Expression_Unhappy}-=غرغر، غرغر، غرغر...=-
+{|Expression_Idle_Neutral}أهلا يا عزيزتي.
+{|Expression_Idle_Neutral}مرحبا بك على متن مركبي المتواضع!
+{|Expression_Idle_Neutral}أنا فيليس!
+{|Expression_Idle_Neutral}أنهب القرى وأسرق من جثة اليوم!
+{|Expression_Idle_Neutral}أغراضهم كلها عندي!
+{|Expression_Idle_Neutral}أغراض... الموتى!
+{|Expression_Idle_Neutral}-=باك، هل أنت متأكد من هذا؟=-
+{|Expression_Idle_Neutral}-=يبدو الأمر كئيبا بعض الشيء...=-
+{|Expression_Idle_Neutral}إن وجدت لي المزيد من هذه الأغراض، فسأكافئك!
+{|Expression_Idle_Neutral}وسأغمرك بكنوز لا توصف!
+{|Expression_Idle_Neutral}-=أوف، كان ذلك أصعب مما ظننت.=-
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}كيف كان أدائي؟
+{|Expression_Idle_Neutral}جيد، أليس كذلك؟
+{|Expression_Unhappy}أظنني أتقنته تماما.
+{|Expression_Unhappy}أراد باك نبرة قاتمة.
+{|Expression_Unhappy}وأظنها وصلت بوضوح!
+
+key: onionmonkey/conversations.onionmonkeyconversation-monkeyquestintroduction._independenttextbubbleloc 5006939767679126323 v1 Revised
+هنا.
+
+key: onionmonkey/conversations.onionmonkeyconversation-monkeyquestintroduction.loctext 4993940539702478187 v1 Revised
+{|Expression_Pensive}إن تكدست لديك أي خردة، فأنا مهتم بها دائما.
+{|Expression_Happy}بل ربما نتبادل.
+{|Expression_Headnod}تعطينني أغراضك التي لا نفع لها، وأعطيك أغراضي.
+مجرد التفكير في تحف جديدة يصيبني بالدوار.
+لقد رتبت بضاعتي بعناية في ((مشاوير)).
+{|Expression_Headnod}ألقي نظرة بنفسك.
+
+key: onionmonkey/conversations.onionmonkeyconversation-monkeyquestskipconversation._independenttextbubbleloc -3463461352298122869 v1 Revised
+أحسنت صنعا!
+
+key: onionmonkey/conversations.onionmonkeyconversation-monkeyquestskipconversation.loctext 2046620492400205475 v1 Revised
+تتعلمين بسرعة يا رفيقة البحر.
+
+key: onionmonkey/conversations.onionmonkeyconversation-monkeyquestvalidation._independenttextbubbleloc 7984470421997666571 v1 Revised
+أحسنت!
+
+key: onionmonkey/conversations.onionmonkeyconversation-monkeyquestvalidation.loctext 4215093390877666388 v1 Revised
+لقد أنجزت أول مشوار لك.
+يا لها من غنيمة رائعة.
+هناك الكثير غيره، إن رغبت في ذلك يوما.
+{|Expression_Headnod}سأكون موجودا دائما.
+
+key: onionmonkey/conversations.onionmonkeyconversation-rumorsreminder.loctext -1541228339467789888 v1 Revised
+اذهبي إلى ذلك المكان الذي أريتك إياه.
+
+key: onionmonkey/conversations.onionmonkeyconversation-sundeckintroduction._independenttextbubbleloc -8570471150096928849 v1 Revised
+آه!
+
+key: onionmonkey/conversations.onionmonkeyconversation-sundeckintroduction.loctext 8850115259505190483 v1 Revised
+لقد عثرت على أول خريطة كنز لك.
+قد تقودك إلى شيء مثير للاهتمام.
+{|Expression_Happy}انظري داخلها، وستجدين إحداثيات كنز ما.
+
+key: onionmonkey/conversations.onionmonkeyrumor_intro._independenttextbubbleloc -1032385806466027693 v1 Revised
+انتظري!
+
+key: onionmonkey/conversations.onionmonkeyrumor_intro.loctext 8905289818694609423 v1 Revised
+سفينتك خاوية ومتقشفة إلى حد بعيد.
+{|Expression_Pensive}ليس لديك شيء.
+{|Expression_Pensive}تحتاجين إلى لوحات، ونباتات خضراء، وثريات، وموسيقى!
+{|Expression_Pensive}تحتاجين إلى أصدقاء وأعداء ينعمون بفوضاك الجميلة!
+{|Expression_Pensive}لا أطيق رؤية قارب بهذا الفراغ.
+دعيني أمد لك يد العون.
+عليك أن تخرجي وتتعرفي إلى أناس جدد.
+{|Expression_Happy}لقد رأيت بعضهم يتسكعون هناك.
+
+key: onionmonkey/conversations.onionmonkeytalk-default._independenttextbubbleloc 1429715462374779260 v1 Revised
+هنا!
+
+key: onionmonkey/conversations.onionmonkeytalk-default.loctext -7464640295966841021 v1 Revised
+يغمرني السرور أيما غمر وأنا أرى شابة مفعمة بالحيوية تعمل بهذا الجد!
+{|Expression_Idle_Neutral}لا أقول إن خارون لم يكن محترفا حقيقيا، لكن طباعه كانت...
+{|Expression_Idle_Neutral}حسنا، كانت بعض الشيء...
+{|Expression_Idle_Neutral}باردة، إن كنت تفهمين قصدي.
+{|Expression_Unhappy}وكان يحتفظ بكل ما يجده لنفسه!
+{|Expression_Unhappy}يا للأسف.
+لكنك هنا الآن!
+مرحى، إن جاز لي القول!
+آه، ولا تقلقي يا ابنة البحر الواعدة!
+إن احتجت إليه يوما، فلن يكون فرانسيس العجوز بعيدا أبدا!
+{|Expression_Idle_Neutral}لكن لا تدعيني أقف عائقا أمام شغفك بالمغامرة!
+{|Expression_Idle_Neutral}هيا، ارفعي الأشرعة يا بحارتي الصغيرة!
+
+key: onionmonkey/conversations.onionmonkeytalk-introduction._independenttextbubbleloc 2202080495619307501 v1 Revised
+اقفزي إلى الأسفل!
+
+key: onionmonkey/conversations.onionmonkeytalk-introduction.loctext 7197622754224456252 v1 Revised
+{|Expression_Surprise}مرحبا أيتها الشابة!
+{|Expression_Headnod}لا بد أنك ناقلة الأرواح الجديدة!
+يسعدني التعرف إليك.
+{|Expression_Headnod}أنا فرانسيس!
+{|Expression_Pensive}يمكنك القول إنني تاجر متجول من نوع ما!
+{|Expression_Pensive}أتعلمين... أنا أعشق "الأشياء" عشقا جما!
+{|Expression_Pensive}الأغراض، والطرائف، والتحف الصغيرة...
+{|Expression_Surprise}أنا أشتري كل شيء ببساطة!
+{|Expression_Idle_Neutral}باختصار، سأشتري أي شيء لم تعودي تريدينه.
+{|Expression_Idle_Neutral}أنا واثق أنك صادفت بعض الكنوز الثمينة بالفعل!
+{|Expression_Idle_Neutral}فأخبريني، ما الذي تودين التخلي عنه؟
+
+key: onionmonkey/conversations.onionmonkeytalk-newerrand._independenttextbubbleloc 3956569151065113272 v1 Revised
+شيء جديد!
+
+key: onionmonkey/conversations.onionmonkeytalk-newerrand.loctext 9177063630580194902 v1 Revised
+يقول فرانسيس...
+إنه يوم حظك!
+يا لك من محظوظة.
+{|Expression_Happy}لدي ((مشوار)) جديد خصيصا لك.
+خرج للتو من المطبعة!
+هيا، ألقي نظرة سريعة.
+

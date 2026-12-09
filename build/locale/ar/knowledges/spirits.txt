@@ -1,0 +1,138 @@
+key: knowledges/spirits.basiliskdata.cabinet01 -112264943157141572 v1 Revised
+يعتقد سرا أن شياطين وغيلان الإصدار الثاني أفضل من الأول.
+
+key: knowledges/spirits.basiliskdata.cabinet02 7426555360581815328 v1 Revised
+لديه ولع ببول بنيان.
+
+key: knowledges/spirits.basiliskdata.cabinet03 -2656007461519503445 v1 Revised
+لا يتمالك نفسه من تصحيح كلام من يقول "لا يهمني إلا قليلا".
+
+key: knowledges/spirits.batdata.cabinet01 -8665455466578272428 v1 Revised
+لديها خاصية رؤية الألوان عند سماع الأصوات، أو الحس المتزامن بين الصوت واللون.
+
+key: knowledges/spirits.batdata.cabinet02 -1745649298849211982 v1 Revised
+كانت محبوبة جدا في أرجاء أكاديمية الفنون.
+
+key: knowledges/spirits.batdata.cabinet03 6822327464881369266 v1 Revised
+تتمنى لو لم تكن تفقد اتزانها هكذا عندما يزورها أحد.
+
+key: knowledges/spirits.bulldata.cabinet01 -8155589845450219569 v1 Revised
+يرى أنك لا تحتاجين إلى المعرفة الآن!
+
+key: knowledges/spirits.bulldata.cabinet02 110487171337514613 v1 Revised
+يعشق الرخام على كل شيء.
+
+key: knowledges/spirits.bulldata.cabinet03 5051713546825290157 v1 Revised
+يقول إن ميكي لم يخسر قتالا قط.
+
+key: knowledges/spirits.butterfliesdata.cabinet01 7603520083346291234 v1 Revised
+لا ترفض مشروبا أبدا.
+
+key: knowledges/spirits.butterfliesdata.cabinet02 -6619185391479000827 v1 Revised
+تخشى المجهول الكبير.
+
+key: knowledges/spirits.butterfliesdata.cabinet03 -970318526740781570 v1 Revised
+تقف دائما إلى جانب أختها الكبرى.
+
+key: knowledges/spirits.deerdata.cabinet01 7793087160581482993 v1 Revised
+كادت تفقد إصبعا وهي تعيش في مزرعة في إنديانا.
+
+key: knowledges/spirits.deerdata.cabinet02 -6500611484181397727 v1 Revised
+علامة السجائر المفضلة لديها كانت دائما التفاحة الحمراء.
+
+key: knowledges/spirits.deerdata.cabinet03 -8238858769753073804 v1 Revised
+في الليلة التي ماتت فيها أمها، أكلت خمسة دلاء من الفشار لتتجاوز حزنها.
+
+key: knowledges/spirits.dogdata.cabinet01 7839120113631784495 v1 Revised
+ربما لديها عينان في مؤخرة رأسها.
+
+key: knowledges/spirits.dogdata.cabinet02 -881237683512858335 v1 Revised
+تكره المتلكئين والمماطلين.
+
+key: knowledges/spirits.dogdata.cabinet03 -7320672468125370733 v1 Revised
+رأت فيك الإمكانات منذ البداية.
+
+key: knowledges/spirits.frogdata.cabinet01 7511290990681533051 v1 Revised
+اصطاد سمكة بيديه العاريتين.
+
+key: knowledges/spirits.frogdata.cabinet02 7256832848425170105 v1 Revised
+نال جائزة مشاركة في مسابقة نحت الخشب
+
+key: knowledges/spirits.frogdata.cabinet03 -5947431236242506525 v1 Revised
+يجلس أثناء الاستحمام.
+
+key: knowledges/spirits.hedgehogdata.cabinet01 832322643430231368 v1 Revised
+عجينة فطيرتها السرية في الحقيقة مشتراة من المتجر.
+
+key: knowledges/spirits.hedgehogdata.cabinet02 7262477108539477628 v1 Revised
+تحب إحدى حفيداتها أكثر من الباقيات، لكنها لن تبوح بذلك أبدا.
+
+key: knowledges/spirits.hedgehogdata.cabinet03 2984954907251139493 v1 Revised
+تحلم أحيانا بذراعي أنسغار القويتين.
+
+key: knowledges/spirits.hyenadata.cabinet01 -2222575362171018895 v1 Revised
+يحب التباهي بأصوله الأجنبية، لكنه لا يعرف الكثير عن بلد أبيه.
+
+key: knowledges/spirits.hyenadata.cabinet02 -7777338563895034466 v1 Revised
+كثيرا ما يكون بملابسه الداخلية، لأنه "حار الطبع".
+
+key: knowledges/spirits.hyenadata.cabinet03 1082299500254626108 v1 Revised
+ذكريات طفولته ضبابية.
+
+key: knowledges/spirits.knowledge_first_movingobject._textloc -8371128951760162706 v1 Obsolete
+يبدو ميكي حقا من النوع العنيف. المحيط قد يلتهمنا أحياء.
+
+key: knowledges/spirits.liondata.cabinet01 -7634417488430822126 v1 Revised
+يرش على نفسه عطور الآخرين كلما استطاع.
+
+key: knowledges/spirits.liondata.cabinet02 -8248054349833660927 v1 Revised
+سرق ذات مرة منفضة سجائر كانت ملكه أصلا.
+
+key: knowledges/spirits.liondata.cabinet03 5235126099602295046 v1 Revised
+يحفظ قصائد بابلو نيرودا كلها تقريبا عن ظهر قلب.
+
+key: knowledges/spirits.lynxdata.cabinet01 785340827745510709 v1 Revised
+تصنع غواكامولي لا يقاوم لكنها تكره أكله.
+
+key: knowledges/spirits.lynxdata.cabinet02 2170713811834256844 v1 Revised
+رغم احتجاجاتها العالية، تحب سماع غطيط جيوفاني.
+
+key: knowledges/spirits.lynxdata.cabinet03 -7674435920408276029 v1 Revised
+صفعت جنديا نازيا بمقلاة من الحديد الزهر أثناء الحرب.
+
+key: knowledges/spirits.mushroomdata.cabinet01 6231721833649619910 v1 Revised
+رأى سنجابا ذات مرة.
+
+key: knowledges/spirits.mushroomdata.cabinet02 647966890830278010 v1 Revised
+أكل فطورين في يوم واحد مرة.
+
+key: knowledges/spirits.mushroomdata.cabinet03 -1576672839336875131 v1 Revised
+يحب النظر إلى النجوم في الليل.
+
+key: knowledges/spirits.owldata.cabinet01 7536572300414569112 v1 Revised
+لا يفهم سر الضجة حول نبيذ شابلي.
+
+key: knowledges/spirits.owldata.cabinet02 5278632334868041771 v1 Revised
+يحب الرغبي كثيرا.
+
+key: knowledges/spirits.owldata.cabinet03 6944042466528412147 v1 Revised
+يرى أن التحول الفكري في حركات ما بعد الحداثة كان خطأ.
+
+key: knowledges/spirits.snakedata.cabinet01 8579376933824947152 v1 Revised
+تظن أن السترين والكوارتز حجران مختلفان.
+
+key: knowledges/spirits.snakedata.cabinet02 320369883681831305 v1 Revised
+قلدت ذات مرة حركات حقل عباد الشمس يوما كاملا.
+
+key: knowledges/spirits.snakedata.cabinet03 5262793705833312208 v1 Revised
+تعتقد سرا أن عائلة روز غريبة.
+
+key: knowledges/spirits.tinyowldata.cabinet01 833618145483503216 v1 Revised
+فازت بالمركز الثاني في مسابقة تشيلسي السنوية لطبخ التشيلي.
+
+key: knowledges/spirits.tinyowldata.cabinet02 8323963636104292613 v1 Revised
+لا تنسى أبدا إن أساء إليها أحد يوما.
+
+key: knowledges/spirits.tinyowldata.cabinet03 -799595564936897080 v1 Revised
+لم يكن لها في حياتها سوى جار مفضل واحد.
+

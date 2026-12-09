@@ -1,0 +1,6 @@
+key: achievements/stella_last_voyage_done.description 450590975481228797 v1 Revised
+أنجزي هدفك الأخير.
+
+key: achievements/stella_last_voyage_done.name -7994643409677323924 v1 Revised
+دعيه يرحل
+

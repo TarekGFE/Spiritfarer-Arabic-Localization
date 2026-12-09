@@ -1,0 +1,6 @@
+key: achievements/gave_tour_guide_tip.description -3158983539754023988 v1 Revised
+أعطي مرشد جولة فوروغاوا إكرامية.
+
+key: achievements/gave_tour_guide_tip.name 4224504915057780083 v1 Revised
+أكثر من 15%
+

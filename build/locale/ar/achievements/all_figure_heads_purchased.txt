@@ -1,0 +1,6 @@
+key: achievements/all_figure_heads_purchased.description -4236427001436319290 v1 Revised
+اجمعي جميع تماثيل مقدمة القارب.
+
+key: achievements/all_figure_heads_purchased.name 5604857567588802472 v1 Revised
+مقدمة تخطف الأنظار
+

@@ -1,0 +1,247 @@
+key: shark/conversations._snake-buildheatersharkconversation._independenttextbubbleloc 8379812204377198575 v1 Revised
+ما الأمر؟
+
+key: shark/conversations._snake-buildheatersharkconversation.loctext 5739457988909103323 v1 Revised
+{|Expression_Surprise}أوه، أعرف هذا الوجه جيدا!
+{|Expression_Surprise}الأمر يتعلق بذلك البيت، الأخضر والبني، صحيح؟
+لديك مشكلة ما معه، أليس كذلك؟
+نعم، كان ذلك واضحا من على بعد ميل.
+{|Expression_Pensive}اسمعي، أنا أعرف عملي جيدا. أنا والرفاق محترفون حقيقيون.
+{|Expression_Pensive}ونادرا ما ننتقد صنعة عامل آخر
+{|Expression_Pensive}لكن ذلك البيت، يا إلهي.
+{|Expression_Pensive}لا بد أنه أسوأ عمل رأيته في حياتي.
+[laugh]{|Expression_Unhappy}رارارا!
+فاعتبري هذا درسا. لا تثقي بأي هاو كان.
+اذهبي دائما إلى محترف!
+والآن أخبريني، مم تشكو راكبتك؟
+ماذا، إنها نائمة؟
+أوه، بالطبع.
+{|Expression_Pensive}رأسها الأصلع ذاك حساس جدا لتغيرات الحرارة.
+{|Expression_Pensive}تخيلي كم تشعر بالبرد.
+ناهيك عن جلدها الجاف المتقشر.
+لا، لا، إنها بحاجة إلى نظام للتحكم في الحرارة والرطوبة.
+{|Expression_Surprise}لحسن الحظ، ذلك المكان مصمم بإهمال شديد لدرجة أن فيه شقوقا تكفي لكل الأسلاك والأجهزة.
+[laugh]{|Expression_Unhappy}رارارا!
+إذن، تفضلي. خطط ومخططات لنظام متكامل وأنيق للتدفئة والتهوية والتكييف.
+بجودة احترافية!
+اعتبريها مجاملة مني. ففي النهاية، كيف ستسددين دينك إن تفكك قاربك إلى قطع؟
+[laugh]{|Expression_Unhappy}رارارا!
+
+key: shark/conversations.sharkcall.loctext -7985986817627023309 v1 Revised
+هنا!
+
+key: shark/conversations.sharkconversation-buildnewtemphouseintroduction._independenttextbubbleloc -7342935879542148222 v1 Revised
+أنت هناك!
+
+key: shark/conversations.sharkconversation-buildnewtemphouseintroduction.loctext -8977567034583978291 v1 Revised
+حسنا، حسنا، حسنا!
+{|Expression_Unhappy}يبدو أن هناك من لا تستطيع إسعاد طاقمها!
+{|Expression_Unhappy}أخبرني عصفور صغير أنه ليس لديك حتى ((بيت ضيافة))!
+{|Expression_Unhappy}أي نوع من السفن تديرين هناك؟
+{|Expression_Unhappy}أين ينام طاقمك؟
+{|Expression_Unhappy}على سطح القارب؟
+{|Expression_Unhappy}والماء يتناثر عليهم من كل جانب؟
+{|Expression_Unhappy}والنوارس تنقر أيديهم؟
+{|Expression_Unhappy}لا، لا، لا!
+{|Expression_Unhappy}لا أريد سماع أعذارك.
+{|Expression_Unhappy}عليك أن ترتبي أمورك.
+إن لم ((تبني)) لهم ((بيت ضيافة))، فقد يتمردون عليك!
+رأيت ذلك يحدث لقباطنة أفضل منك.
+{|Expression_Pensive}أحد هؤلاء القباطنة -=سقط=- من على السفينة وفي ظهره معول مغروس.
+{|Expression_Pensive}وإن لم تقض عليه السقطة، فقد قضت عليه أسماك البيرانا بالتأكيد!
+{|Expression_Unhappy}[Laugh]رارارارا!
+حسنا، كان حديثا لطيفا.
+استمتعي ببقية يومك.
+سيكون يوما حارا جدا!
+
+key: shark/conversations.sharkconversation-buy01.loctext -6645534362166049406 v1 Revised
+أهلا بك في حوض بناء السفن خاصتي، أيتها المسافرة الشابة.
+حيث أسعاري هي أعز أصدقاء الزبون.
+إذن، ماذا تحتاجين؟
+
+key: shark/conversations.sharkconversation-buy02.loctext 2525090003300057175 v1 Revised
+أهلا بعودتك إلى حوض بناء السفن يا ستيلا!
+أخبريني، ماذا تحتاجين؟
+
+key: shark/conversations.sharkconversation-intro._independenttextbubbleloc 6873576788641554616 v1 Revised
+هنا!
+
+key: shark/conversations.sharkconversation-intro.loctext -2800986088989375864 v1 Revised
+{|Expression_Surprise}أهلا بك في حوض بناء السفن خاصتي، أيتها المسافرة الشابة!
+{|Expression_Idle_Neutral}[Laugh]حيث أسعاري هي أعز أصدقاء الزبون!
+{|Expression_Idle_Neutral}أنا ألبرت!
+{|Expression_Idle_Neutral}أعمل في صناعة السفن منذ زمن طويل.
+{|Expression_Idle_Neutral}هل لي أن أفترض أنك ناقلة الأرواح الجديدة؟
+{|Expression_Headnod}طبعا، ومن غيرك!
+على أي حال، لقد تمكنت من تشغيل هذه السفينة والإبحار بها إلى هنا!
+أصابت غوين حين أرشدتك إلى مؤسستي المتواضعة.
+ها، دعيني أرى ما لديك هنا...
+[Laugh]يا له من زورق صغير لطيف!
+{|Expression_Idle_Neutral}من الطريف أنه يشبه تماما زورقا صنعته منذ مدة وخزنته في حوض السفن القديم خاصتي!
+{|Expression_Idle_Neutral}كما ترين، لم يكن خارون راضيا عن فلكه الكئيب الرطب.
+{|Expression_Idle_Neutral}في الحقيقة، كان دائم التذمر من كل شيء.
+{|Expression_Idle_Neutral}لكن الزبون دائما على حق!
+{|Expression_Idle_Neutral}فصنعت له فلكا أحدث وأفضل.
+{|Expression_Idle_Neutral}وبالطبع، لم يكن ليتخلى أبدا عن قاربه القديم.
+{|Expression_Idle_Neutral}العادات القديمة لا تموت بسهولة!
+{|Expression_Idle_Neutral}لكن لا تقلقي، يمكنك الاحتفاظ بهذا!
+{|Expression_Idle_Neutral}[Laugh]لنعتبره مجرد إعارة.
+{|Expression_Idle_Neutral}ودعيني أخبرك بشيء.
+{|Expression_Idle_Neutral}أتعرفين كيف نمزح دائما بشأن أعمال البناء هنا؟
+{|Expression_Idle_Neutral}لا تقلقي.
+{|Expression_Unhappy}ما زلنا نعمل عليها.
+{|Expression_Unhappy}[Laugh]رارارارا!
+{|Expression_Headnod}على أي حال، مع قليل من الحب، سيعود هذا القارب متألقا من جديد!
+{|Expression_Headnod}أول ما ستحتاجين إليه هو ((طاولة مخططات)) لائقة.
+وبما أنه يوم حظك، وأشعر بالكرم، سأقدمها لك هدية!
+مجانا تماما!
+{|Expression_Idle_Neutral}لكن انتبهي، إنها بسيطة بعض الشيء من حيث الوظائف.
+{|Expression_Unhappy}[Laugh]لكن التطويرات اللاحقة ستأتي بسعر زهيد جدا لدرجة أنك سترغبين في شرائها على الفور تقريبا!
+فقط اطلبي مني ((تطوير)) السفينة!
+
+key: shark/conversations.sharkconversation-joke01.loctext 2664222340528709697 v1 Revised
+{|Expression_Idle_Neutral}كان لي صديق قطع إصبع قدمه ذات مرة.
+{|Expression_Idle_Neutral}فركبوا له إصبعا جديدا من المطاط.
+{|Expression_Unhappy}فصرنا نناديه: مطاطو!
+{|Expression_Unhappy}فهمتها؟
+[Laugh]{|Expression_Unhappy}رارررارارررر!!!
+
+key: shark/conversations.sharkconversation-joke03.loctext 2430783117394164875 v1 Revised
+هل تعلمين أنني الأفضل في النوم؟
+{|Expression_Unhappy}بارع لدرجة أنني أستطيع فعله وعيناي مغمضتان.
+[Laugh]{|Expression_Unhappy}رارررارارارررر!!!
+
+key: shark/conversations.sharkconversation-joke04.loctext -7122724653160910601 v1 Revised
+سنغلق مبكرا اليوم يا ستيلا.
+{|Expression_Idle_Neutral}لدي موعد عند طبيب الأسنان.
+{|Expression_Unhappy}في تمام الساعة ضرس ونصف.
+[Laugh]رارررارارارررر!!!
+
+key: shark/conversations.sharkconversation-joke-cellar.loctext -3233154901028731055 v1 Revised
+{|Expression_Idle_Neutral}أتمنى أن تكون هناك مرآة في ((القبو)) خاصتك!
+{|Expression_Unhappy}لأنه يبدو جبنيا... أقصد جميلا!
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+
+key: shark/conversations.sharkconversation-joke-coop.loctext -7312466413048285473 v1 Revised
+{|Expression_Idle_Neutral}كان لدى أمي ((قن دجاج)) في مزرعة طفولتها.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}آه، أمي!
+{|Expression_Idle_Neutral}لم تكن تغضب مني حين أفعل أشياء سيئة.
+{|Expression_Idle_Neutral}بل كانت تشعر بخيبة أمل مني!
+{|Expression_Unhappy}أظنني لم أكن تلك البيضة الذهبية التي حلمت بها!
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+
+key: shark/conversations.sharkconversation-joke-cow.loctext -281864581427330614 v1 Revised
+{|Expression_Idle_Neutral}لديك بقرة على قاربك.
+{|Expression_Idle_Neutral}هذا رائع.
+{|Expression_Idle_Neutral}…
+{|Expression_Unhappy}أتعرفين لماذا للأبقار حوافر بدل الأقدام؟
+{|Expression_Unhappy}لأن من يعمل بجد يستحق الحوافر... أقصد الحوافز!
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+
+key: shark/conversations.sharkconversation-joke-crusher.loctext 3966887956651774948 v1 Revised
+{|Expression_Idle_Neutral}هل أنت جائعة؟
+{|Expression_Idle_Neutral}أعرف مكانا رائعا للأكل.
+{|Expression_Idle_Neutral}اسمه "الصحراء".
+{|Expression_Unhappy}وهو مشهور برمله الطازج، وأنا واثق أنه سيعجبك... قرمشة في كل لقمة!
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+
+key: shark/conversations.sharkconversation-joke-field.loctext 1760080745831833150 v1 Revised
+{|Expression_Idle_Neutral}سمعت أنهم طردوا للتو موظفا من مصنع الفشار.
+{|Expression_Idle_Neutral}كان عاملا جيدا.
+{|Expression_Idle_Neutral}لكن...
+{|Expression_Unhappy}وجدوه نائما على الكوز وقت الدوام، فطار من عمله كحبة فشار!
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+
+key: shark/conversations.sharkconversation-joke-forge.loctext 9170208586495626132 v1 Revised
+{|Expression_Idle_Neutral}صديقي جون دخل السجن.
+{|Expression_Idle_Neutral}كان حدادا.
+{|Expression_Unhappy}…
+{|Expression_Unhappy}ضبطوه يزور تواقيع الناس... بيد من حديد!
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+
+key: shark/conversations.sharkconversation-joke-garden.loctext 1875596615725924589 v1 Revised
+يا لها من ((حديقة)) جميلة.
+طق! طق!
+{|Expression_Idle_Neutral}…
+{|Expression_Idle_Neutral}من الطارق؟
+{|Expression_Idle_Neutral}…
+{|Expression_Idle_Neutral}خس.
+{|Expression_Idle_Neutral}…
+{|Expression_Idle_Neutral}خس من؟
+{|Expression_Idle_Neutral}...
+{|Expression_Unhappy}خسارة أنك لم تفتحي الباب بعد لتعرفي!
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+
+key: shark/conversations.sharkconversation-joke-loom.loctext 1042250137991169539 v1 Revised
+انتظري لحظة!
+ليست لدي نكتة عن ((النول)) بعد.
+{|Expression_Idle_Neutral}قد تخطر لي واحدة قريبا.
+{|Expression_Idle_Neutral}إنها قادمة.
+{|Expression_Unhappy}أشعر بها...
+{|Expression_Unhappy}تنسج خيوطها في رأسي.
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+
+key: shark/conversations.sharkconversation-joke-master._commenttext 2424208133638141113 v1 Revised
+أوه! أوه!
+
+key: shark/conversations.sharkconversation-joke-mill.loctext -6428681493167160651 v1 Revised
+{|Expression_Idle_Neutral}تبدو تلك ((الطاحونة)) مذهلة.
+{|Expression_Unhappy}أتعرفين ماذا يسمون حبة ذرة وحيدة فوق شجرة؟
+{|Expression_Unhappy}…
+{|Expression_Unhappy}لا، خمني!
+{|Expression_Unhappy}...
+{|Expression_Unhappy}بلوطة! لأنها مسكينة، بلا وطن!
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+
+key: shark/conversations.sharkconversation-joke-orchard.loctext -2299025491933436904 v1 Revised
+{|Expression_Idle_Neutral}لديك ((بستان)) جميل مليء بالتفاح.
+{|Expression_Idle_Neutral}أنت تعرفين طبعا ما الذي يعيش ويقرأ بداخله، أليس كذلك؟
+{|Expression_Idle_Neutral}...
+{|Expression_Unhappy}ديدان الكتب.
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+
+key: shark/conversations.sharkconversation-joke-sawmill.loctext 8660813622310031073 v1 Revised
+{|Expression_Idle_Neutral}يمكنك فعل أشياء مذهلة بالمنشرة هذه الأيام.
+{|Expression_Idle_Neutral}يمكنك حتى الدخول إلى الإنترنت.
+{|Expression_Unhappy}وتنشرين المنشورات!
+{|Expression_Unhappy}فهمتها؟
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+
+key: shark/conversations.sharkconversation-joke-sheep.loctext 4411894692156765303 v1 Revised
+{|Expression_Idle_Neutral}انظري إلى شعرك!
+{|Expression_Idle_Neutral}يبدو أن أحدهم زار الحلاق... أقصد الجزاز، ماااء!
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+{|Expression_Unhappy}...
+{|Expression_Unhappy}فهمتها؟
+{|Expression_Unhappy}بسبب الخروف الذي على قاربك.
+{|Expression_Unhappy}لا عليك.
+
+key: shark/conversations.sharkconversation-joke-smelter.loctext -3610364046362615016 v1 Revised
+{|Expression_Idle_Neutral}يا له من مسبك جبار!
+{|Expression_Idle_Neutral}حين بنوه...
+{|Expression_Unhappy}كانوا حتما يفكرون خارج صندوق البوكسيت.
+[Laugh]{|Expression_Unhappy}راراراراررر!!!
+
+key: shark/conversations.sharkconversation-mailboxintro._independenttextbubbleloc 7624926503550797685 v1 Revised
+ستيلا!
+
+key: shark/conversations.sharkconversation-mailboxintro.loctext 2006337971627933080 v1 Revised
+بريدك يصلني هنا منذ شهر كامل.
+{|Expression_Unhappy}أنا لست مكتب بريد.
+{|Expression_Unhappy}عليك أن تضيفي صندوق بريد إلى قاربك.
+{|Expression_Unhappy}إن وصلتني رسالة أخرى محشوة بالبريق، سأفقد صوابي.
+{|Expression_Unhappy}أنا أحذرك.
+[Laugh]{|Expression_Unhappy}قد تكونين زبونة، لكنني أحتفظ بحقي في الصراخ عليك.
+{|Expression_Unhappy}أنجزي الأمر.
+
+key: shark/conversations.sharkconversation-upgradeblueprintstationvalidation._independenttextbubbleloc -4152423872149119206 v1 Revised
+تفضلي.
+
+key: shark/conversations.sharkconversation-upgradeblueprintstationvalidation.loctext 3940598783648264165 v1 Revised
+ستتمكنين من ((بناء)) مبانيك على قاربك و((تعديلها)).
+يا لها من متعة.
+[Laugh]{|Expression_Unhappy}لكن إن أردت حقا ((تطوير)) قاربك حجما ومتعة، فأنا الرجل المناسب.
+عودي حين تشعرين أن قاربك أصبح مزدحما أكثر من اللازم.
+مع السلامة.
+

@@ -1,0 +1,24 @@
+key: quests/frogshowfloor.cooking.description 6816873654721004020 v1 Demo
+جربي حظك في الطهي في المطبخ
+
+key: quests/frogshowfloor.cooking.flavortext 5585049129905445587 v1 Demo
+أتول يثق بمهاراتي في الطهي. المطبخ في انتظاري.
+
+key: quests/frogshowfloor.cooking.name 8290303100529763411 v1 Demo
+الطاهية الماهرة
+
+key: quests/frogshowfloor.fishing.description -5548022724153989763 v1 Demo
+اذهبي للصيد!
+
+key: quests/frogshowfloor.fishing.flavortext 6455852851448648673 v1 Demo
+أتول يريدني أن أجرب حظي في الصيد. ما الذي قد يسوء؟
+
+key: quests/frogshowfloor.fishing.name 5526394572278717414 v1 Demo
+صيدة رائعة!
+
+key: quests/frogshowfloor.specialfood.description -8137357209426247477 v1 Demo
+هل جربت أن تطعميني؟
+
+key: quests/frogshowfloor.thunderstorm.name 6853515065661100262 v1 Obsolete
+مهمة الراية
+

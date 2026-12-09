@@ -1,0 +1,6 @@
+key: achievements/used_fast_travel_many_times.description 8168083196275690076 v1 Revised
+استخدمي محطات حافلات أليكس 50 مرة.
+
+key: achievements/used_fast_travel_many_times.name 1574226793204615074 v1 Revised
+المواصلات العامة
+

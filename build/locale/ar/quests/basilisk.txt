@@ -1,0 +1,165 @@
+key: quests/basilisk.activeshrine._descriptionloc 1509335434619947159 v1 Revised
+اكتسبي قوى النور.
+
+key: quests/basilisk.adventurerscard._flavortextloc 4597980318463161239 v1 Revised
+قال باك إنني سأتلقى بطاقة أو شيئا من هذا القبيل في البريد. علي أن أذهب لأرى ما هي!
+
+key: quests/basilisk.bas-continuedndquest._descriptionloc -2248933693290918645 v1 Revised
+اجمعي وجبات خفيفة لحفل باك!
+
+key: quests/basilisk.basequest._descriptionloc -7596630865543777574 v1 Revised
+تحدثي إلى باك في ((فوروغاوا)).
+
+key: quests/basilisk.bas-gatherallfooditemsfordndparty_corndog._descriptionloc 4935051130967947792 v1 Revised
+((أعطي)) باك ((كورن دوغ)).
+
+key: quests/basilisk.bas-gatherallfooditemsfordndparty_corndog_1._descriptionloc 531141256328708678 v1 Revised
+((أعطي)) باك ((فشارا)).
+
+key: quests/basilisk.bas-gatherallfooditemsfordndparty_toffee._descriptionloc 1277611199229853245 v1 Revised
+((أعطي)) باك ((توفي)).
+
+key: quests/basilisk.bas-headwheredndparyisnow._descriptionloc 8957291746582021308 v1 Revised
+توجهي إلى ((نوردفايلر)) للقاء أصدقاء باك.
+
+key: quests/basilisk.basilisk._talktodescription -2008025904420657390 v1 Revised
+تحدثي إلى باك.
+
+key: quests/basilisk.basiliskhouse._flavortextloc 5046782496343152844 v1 Revised
+راكب آخر. بيت آخر. وبحسب ما سمعت، هذا البيت معقد.
+
+key: quests/basilisk.basiliskhouse._namekeyloc 771874642078512024 v1 Revised
+عرين العجائب
+
+key: quests/basilisk.bas-shadyraccoonblueprint._descriptionloc 5045811835539172779 v1 Revised
+((اشتري)) مخطط غرفة باك في ((حارة إدجبورو)).
+
+key: quests/basilisk.buildbasilisksbuilding.description -1397872116215704902 v1 Revised
+((ابني)) عرين العجائب لباك.
+
+key: quests/basilisk.checkthemail._descriptionloc -6870257227996767886 v1 Revised
+تفقدي البريد.
+
+key: quests/basilisk.compositequest._flavortextloc -2550482302954182437 v1 Revised
+مغامرة مع شجرة عرافة غريبة الأطوار وأصدقاء يلعبون لعب الأدوار. خيال باك نشط فعلا...
+
+key: quests/basilisk.denizenadvice._descriptionloc 9094578576180443508 v1 Revised
+قابلي ملك السحالي في ((حارة إدجبورو)).
+
+key: quests/basilisk.denizenadvice._flavortextloc 1682843303652098936 v1 Revised
+ما هو ملك السحالي؟ ليتني أعرف!
+
+key: quests/basilisk.denizenadvice._namekeyloc 9194484609315487029 v1 Revised
+ملك السحالي
+
+key: quests/basilisk.denizenadvice2._descriptionloc 1397399579150458836 v1 Revised
+نفذي أوامر ملوك السحالي.
+
+key: quests/basilisk.dl_lighthouse._descriptionloc 6418215757918581939 v1 Revised
+يجب إشعال نيران توندور. يبدو أن المقصود منارات تحتاج إلى تشغيل.
+
+key: quests/basilisk.dl_lighthouse._namekeyloc -4820769593185983283 v1 Revised
+نيران توندور
+
+key: quests/basilisk.dndfriendb1._descriptionloc -2310381678188481422 v1 Revised
+جدي جيروم صديق باك في ((هامينغبرغ)).
+
+key: quests/basilisk.dndfriendc1._descriptionloc 7998331100506250941 v1 Revised
+جدي بوب صديق باك في ((أوكسبري)).
+
+key: quests/basilisk.dndfriendd1._descriptionloc -4866709378827583348 v1 Revised
+جدي بريان صديق باك في ((شركة بوتوم لاين)).
+
+key: quests/basilisk.findfriends._namekeyloc -8438297588426879695 v1 Revised
+الرفقة الفضية
+
+key: quests/basilisk.haveoneobol._descriptionloc -8154338282247595996 v1 Revised
+احصلي على ((أوبول)) واحد.
+
+key: quests/basilisk.headwhere2nddndpartyisnow._descriptionloc 4093949980814210715 v1 Revised
+توجهي إلى ((-185))، ((-92)).
+
+key: quests/basilisk.lightal._descriptionloc 5241802708100925880 v1 Revised
+أضيئي ((منارة هيكاريشيما)).
+
+key: quests/basilisk.lightbl._descriptionloc 7340819284416631051 v1 Revised
+أضيئي ((رصيف نوردسي)).
+
+key: quests/basilisk.lightcl._descriptionloc 812170411089260069 v1 Revised
+أضيئي ((ممشى ساندويتش)).
+
+key: quests/basilisk.lightthelighthouses._flavortextloc -6186209806525371694 v1 Revised
+يجب إشعال نيران توندور. يبدو أن المقصود منارات تحتاج إلى تشغيل.
+
+key: quests/basilisk.lightthelighthouses._namekeyloc 8964295759790063999 v1 Revised
+نيران توندور
+
+key: quests/basilisk.monkeyquest._descriptionloc -3485914593396718366 v1 Revised
+أنجزي ((المشوار)) المناسب.
+
+key: quests/basilisk.monkeyquest._flavortextloc -8819609911991761453 v1 Revised
+ما قصة هذا الشخص؟ تاجر متجول... إنه ((فرانسيس)) بلا شك، أليس كذلك؟
+
+key: quests/basilisk.monkeyquest._namekeyloc 309036145338080362 v1 Revised
+رؤى الزيت
+
+key: quests/basilisk.peekabooafteral._descriptionloc 2426954700735703463 v1 Revised
+قاتلي ((الأورك ذوي الفولاذ الظلي)).
+
+key: quests/basilisk.peekabooafterbl._descriptionloc -9175283683079380143 v1 Revised
+قاتلي ((الأورك ذوي الفولاذ الظلي)).
+
+key: quests/basilisk.peekabooaftercl._descriptionloc 2959813572995568658 v1 Revised
+قاتلي ((الأورك ذوي الفولاذ الظلي)).
+
+key: quests/basilisk.peekabooafterthirdlighthouse._descriptionloc 5564290614585660130 v1 Revised
+قاتلي ((الأورك ذوي الفولاذ الظلي)).
+
+key: quests/basilisk.readletter._descriptionloc -3568044730510370107 v1 Revised
+اقرئي الرسالة.
+
+key: quests/basilisk.shrineadventure._flavortextloc 7739056667658819265 v1 Revised
+مزار في وسط المحيط. وشر قديم. ما احتمال ذلك؟
+
+key: quests/basilisk.shrineadventure._namekeyloc 3633305042394482945 v1 Revised
+شياطين النور
+
+key: quests/basilisk.talkattavern._descriptionloc 3059981261866996909 v1 Revised
+توجهي إلى ((نوردفايلر)).
+
+key: quests/basilisk.talkattavern_1._descriptionloc 4488233110020117719 v1 Revised
+تحدثي إلى باك.
+
+key: quests/basilisk.talktooracle._descriptionloc -7518475437793683902 v1 Revised
+تحدثي إلى شجرة العرافة في ((فوروغاوا)).
+
+key: quests/basilisk.treasuremap01acquired._descriptionloc 1995106790214026090 v1 Revised
+جدي الغنيمة الضائعة لشركة كروز إند.
+
+key: quests/basilisk.treasuremaps._flavortextloc 8061153210444124241 v1 Revised
+باك متحمس جدا لمجلة أو دورية أو أيا كان اسمها.
+
+key: quests/basilisk.treasuremaps._namekeyloc -2275708835287841854 v1 Revised
+مجلة الناهبين الأدبية
+
+key: quests/basilisk.treasuremaps_1._flavortextloc -8332353194369799980 v1 Revised
+عدد آخر من مجلة الناهبين الأدبية كفيل بأن يرسلني في رحلة طويلة.
+
+key: quests/basilisk.viewtreasuremap01._descriptionloc -5464026971071169545 v1 Revised
+((اعرضي)) ((خريطة بورتولان رقم 1 من مجلة الناهبين الأدبية)) في ((غرفة الأرشيف ب-2522)).
+
+key: quests/basilisk.viewtreasuremap02._descriptionloc 603774593031260395 v1 Revised
+((اعرضي)) ((خريطة بورتولان رقم 2 من مجلة الناهبين الأدبية)) في ((غرفة الأرشيف ب-2522)).
+
+key: quests/basilisk.viewtreasuremap03._descriptionloc -5120254472578331748 v1 Revised
+((اعرضي)) ((خريطة بورتولان رقم 3 من مجلة الناهبين الأدبية)) في ((غرفة الأرشيف ب-2522)).
+
+key: quests/basilisk.viewtreasuremap04._descriptionloc 6618784995351608619 v1 Revised
+((اعرضي)) ((خريطة بورتولان رقم 4 من مجلة الناهبين الأدبية)) في ((غرفة الأرشيف ب-2522)).
+
+key: quests/basilisk.viewtreasuremap05._descriptionloc -6427658490696316847 v1 Revised
+((اعرضي)) ((خريطة بورتولان رقم 5 من مجلة الناهبين الأدبية)) في ((غرفة الأرشيف ب-2522)).
+
+key: quests/basilisk.viewtreasuremap06._descriptionloc 4584696323264508646 v1 Revised
+((اعرضي)) ((خريطة بورتولان رقم 6 من مجلة الناهبين الأدبية)) في ((غرفة الأرشيف ب-2522)).
+

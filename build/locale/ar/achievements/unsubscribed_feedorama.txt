@@ -1,0 +1,6 @@
+key: achievements/unsubscribed_feedorama.description 2898270952552153885 v1 Revised
+ألغي اشتراكك في فيدوراما.
+
+key: achievements/unsubscribed_feedorama.name -1130136385796035844 v1 Revised
+إلغاء الاشتراك
+

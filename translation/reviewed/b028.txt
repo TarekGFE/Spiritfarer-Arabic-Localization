@@ -1,0 +1,2795 @@
+## FILE achievements/all_abilities_acquired.txt
+
+@@ achievements/all_abilities_acquired.description
+فعلي جميع المزارات.
+
+@@ achievements/all_abilities_acquired.name
+البهلوانة
+
+## FILE achievements/all_buildings_on_boat.txt
+
+@@ achievements/all_buildings_on_boat.description
+ابني جميع البيوت والمحطات على القارب مرة واحدة على الأقل.
+
+@@ achievements/all_buildings_on_boat.name
+سطح عامر بالبناء
+
+## FILE achievements/all_collections_completed.txt
+
+@@ achievements/all_collections_completed.description
+أكملي جميع مجموعات سوزان.
+
+@@ achievements/all_collections_completed.name
+الجامعة
+
+## FILE achievements/all_decorations_basilisk.txt
+
+@@ achievements/all_decorations_basilisk.description
+حسني عرين باك العجيب بالكامل.
+
+@@ achievements/all_decorations_basilisk.name
+تحسين كامل: باك
+
+## FILE achievements/all_decorations_bull.txt
+
+@@ achievements/all_decorations_bull.description
+حسني وكر بروس وميكي بالكامل.
+
+@@ achievements/all_decorations_bull.name
+تحسين كامل: بروس وميكي
+
+## FILE achievements/all_decorations_deer.txt
+
+@@ achievements/all_decorations_deer.description
+حسني نزل غوين بالكامل.
+
+@@ achievements/all_decorations_deer.name
+تحسين كامل: غوين
+
+## FILE achievements/all_decorations_dog.txt
+
+@@ achievements/all_decorations_dog.description
+حسني حجرة إيلينا بالكامل.
+
+@@ achievements/all_decorations_dog.name
+تحسين كامل: إيلينا
+
+## FILE achievements/all_decorations_frog.txt
+
+@@ achievements/all_decorations_frog.description
+حسني ورشة أتول بالكامل
+
+@@ achievements/all_decorations_frog.name
+تحسين كامل: أتول
+
+## FILE achievements/all_decorations_hedgehog.txt
+
+@@ achievements/all_decorations_hedgehog.description
+حسني كوخ أليس بالكامل.
+
+@@ achievements/all_decorations_hedgehog.name
+تحسين كامل: أليس
+
+## FILE achievements/all_decorations_lynx.txt
+
+@@ achievements/all_decorations_lynx.description
+حسني بنغل أستريد بالكامل.
+
+@@ achievements/all_decorations_lynx.name
+تحسين كامل: أستريد
+
+## FILE achievements/all_decorations_mushroom.txt
+
+@@ achievements/all_decorations_mushroom.description
+حسني غرفة ألعاب ستانلي بالكامل.
+
+@@ achievements/all_decorations_mushroom.name
+تحسين كامل: ستانلي
+
+## FILE achievements/all_decorations_owl.txt
+
+@@ achievements/all_decorations_owl.description
+حسني معرض غوستاف بالكامل.
+
+@@ achievements/all_decorations_owl.name
+تحسين كامل: غوستاف
+
+## FILE achievements/all_decorations_snake.txt
+
+@@ achievements/all_decorations_snake.description
+حسني ملاذ سمر بالكامل.
+
+@@ achievements/all_decorations_snake.name
+تحسين كامل: سمر
+
+## FILE achievements/all_figure_heads_purchased.txt
+
+@@ achievements/all_figure_heads_purchased.description
+اجمعي جميع تماثيل مقدمة القارب.
+
+@@ achievements/all_figure_heads_purchased.name
+مقدمة تخطف الأنظار
+
+## FILE achievements/all_lighthouses_lit.txt
+
+@@ achievements/all_lighthouses_lit.description
+أضيئي جميع المنارات.
+
+@@ achievements/all_lighthouses_lit.name
+كل شيء مضيء
+
+## FILE achievements/all_recipes_cooked.txt
+
+@@ achievements/all_recipes_cooked.description
+اكتشفي جميع الوصفات.
+
+@@ achievements/all_recipes_cooked.name
+الطاهية الماهرة
+
+## FILE achievements/all_sheep_collected.txt
+
+@@ achievements/all_sheep_collected.description
+اعثري على جميع الأغنام وآويها.
+
+@@ achievements/all_sheep_collected.name
+حارسة الأغنام
+
+## FILE achievements/all_spirits_ecstatic.txt
+
+@@ achievements/all_spirits_ecstatic.description
+اجعلي جميع الأرواح تبلغ مزاج النشوة مرة واحدة على الأقل
+
+@@ achievements/all_spirits_ecstatic.name
+في قمة الحماس
+
+## FILE achievements/all_spirits_released.txt
+
+@@ achievements/all_spirits_released.description
+أوصلي جميع الأرواح القابلة للتحرر إلى الباب الأبدي.
+
+@@ achievements/all_spirits_released.name
+أرواح عبرت
+
+## FILE achievements/any_monkey_quest_completed.txt
+
+@@ achievements/any_monkey_quest_completed.description
+أنجزي مشوارا واحدا لفرانسيس.
+
+@@ achievements/any_monkey_quest_completed.name
+القرود 101
+
+## FILE achievements/any_spirit_ecstatic.txt
+
+@@ achievements/any_spirit_ecstatic.description
+اجعلي روحا واحدة تبلغ مزاج النشوة مرة واحدة على الأقل.
+
+@@ achievements/any_spirit_ecstatic.name
+على الأقل أحدهم سعيد
+
+## FILE achievements/fifty_monkey_quest_completed.txt
+
+@@ achievements/fifty_monkey_quest_completed.description
+أنجزي 30 مشوارا لفرانسيس.
+
+@@ achievements/fifty_monkey_quest_completed.name
+أعمال القرود
+
+## FILE achievements/first_guardian_tower.txt
+
+@@ achievements/first_guardian_tower.description
+أجري حديثك الأول مع هاديس.
+
+@@ achievements/first_guardian_tower.name
+اللقاء الأول
+
+## FILE achievements/gave_tour_guide_tip.txt
+
+@@ achievements/gave_tour_guide_tip.description
+أعطي مرشد جولة فوروغاوا إكرامية.
+
+@@ achievements/gave_tour_guide_tip.name
+أكثر من 15%
+
+## FILE achievements/heard_many_dad_jokes.txt
+
+@@ achievements/heard_many_dad_jokes.description
+تحملي 10 من نكات ألبرت.
+
+@@ achievements/heard_many_dad_jokes.name
+وضع الأب
+
+## FILE achievements/many_items_bought.txt
+
+@@ achievements/many_items_bought.description
+اشتري 100 غرض على الأقل من شركة الراكون.
+
+@@ achievements/many_items_bought.name
+المنفقة الكبيرة
+
+## FILE achievements/many_items_sold.txt
+
+@@ achievements/many_items_sold.description
+بيعي 200 غرض على الأقل.
+
+@@ achievements/many_items_sold.name
+إخراج القمامة
+
+## FILE achievements/many_sheep_sheared.txt
+
+@@ achievements/many_sheep_sheared.description
+جزي الأغنام 50 مرة على الأقل.
+
+@@ achievements/many_sheep_sheared.name
+منظفة الأغنام
+
+## FILE achievements/multiple_spirits_ecstatic.txt
+
+@@ achievements/multiple_spirits_ecstatic.description
+اجعلي خمس أرواح تبلغ مزاج النشوة مرة واحدة على الأقل.
+
+@@ achievements/multiple_spirits_ecstatic.name
+كلما زدنا ازددنا سرورا
+
+## FILE achievements/second_guardian_tower.txt
+
+@@ achievements/second_guardian_tower.description
+أجري حديثك الثاني مع هاديس.
+
+@@ achievements/second_guardian_tower.name
+اللقاء الثاني
+
+## FILE achievements/signed_up_feedorama.txt
+
+@@ achievements/signed_up_feedorama.description
+اشتركي في فيدوراما.
+
+@@ achievements/signed_up_feedorama.name
+توصيل الطعام
+
+## FILE achievements/stella_gave_dating_advice.txt
+
+@@ achievements/stella_gave_dating_advice.description
+قدمي بعض النصائح العاطفية.
+
+@@ achievements/stella_gave_dating_advice.name
+مدربة المواعيد الغرامية
+
+## FILE achievements/stella_kept_cheating_lion.txt
+
+@@ achievements/stella_kept_cheating_lion.description
+لا تخبري أستريد عن خرجات جيوفاني الليلية.
+
+@@ achievements/stella_kept_cheating_lion.name
+شفاه مختومة
+
+## FILE achievements/stella_last_voyage_done.txt
+
+@@ achievements/stella_last_voyage_done.description
+أنجزي هدفك الأخير.
+
+@@ achievements/stella_last_voyage_done.name
+دعيه يرحل
+
+## FILE achievements/stella_told_cheating_lion.txt
+
+@@ achievements/stella_told_cheating_lion.description
+أخبري أستريد عن خرجات جيوفاني الليلية
+
+@@ achievements/stella_told_cheating_lion.name
+لسان طويل
+
+## FILE achievements/third_guardian_tower.txt
+
+@@ achievements/third_guardian_tower.description
+أجري حديثك الأخير مع هاديس.
+
+@@ achievements/third_guardian_tower.name
+اللقاء الثالث
+
+## FILE achievements/twelve_monkey_quest_completed.txt
+
+@@ achievements/twelve_monkey_quest_completed.description
+أنجزي 12 مشوارا لفرانسيس.
+
+@@ achievements/twelve_monkey_quest_completed.name
+اثنا عشر قردا
+
+## FILE achievements/unsubscribed_feedorama.txt
+
+@@ achievements/unsubscribed_feedorama.description
+ألغي اشتراكك في فيدوراما.
+
+@@ achievements/unsubscribed_feedorama.name
+إلغاء الاشتراك
+
+## FILE achievements/used_fast_travel_many_times.txt
+
+@@ achievements/used_fast_travel_many_times.description
+استخدمي محطات حافلات أليكس 50 مرة.
+
+@@ achievements/used_fast_travel_many_times.name
+المواصلات العامة
+
+## FILE boatbuildings.txt
+
+@@ boatbuildings.building_basilisk_data._componentdescriptionloc
+فيه كل المقتنيات والألعاب التي قد يتمناها أي فتى مراهق.
+
+@@ boatbuildings.building_basilisk_data._componentnameloc
+عرين باك العجيب
+
+@@ boatbuildings.building_bat_data._componentdescriptionloc
+KEY TO ADD HERE
+
+@@ boatbuildings.building_bat_data._componentnameloc
+بيت داريا
+
+@@ boatbuildings.building_bull_data._componentdescriptionloc
+لم يراوغ بروس وميكي قط حين قالا إنهما يريدان قصرا.
+
+@@ boatbuildings.building_bull_data._componentnameloc
+وكر بروس وميكي
+
+@@ boatbuildings.building_butterflies_data._componentdescriptionloc
+KEY TO ADD HERE
+
+@@ boatbuildings.building_butterflies_data._componentnameloc
+بيت الفراشات
+
+@@ boatbuildings.building_clocktower_data._componentdescriptionloc
+ستكونين دائما في الموعد!
+
+@@ boatbuildings.building_clocktower_data._componentnameloc
+برج ساعة الوقواق
+
+@@ boatbuildings.building_deer_data._componentdescriptionloc
+يضم كل وسائل الرفاهية التي تحتاجها غوين لتنجو في عرض البحار.
+
+@@ boatbuildings.building_deer_data._componentnameloc
+نزل غوين
+
+@@ boatbuildings.building_dog_data._componentdescriptionloc
+لا يترك مجالا للخيال.
+
+@@ boatbuildings.building_dog_data._componentnameloc
+حجرة إيلينا
+
+@@ boatbuildings.building_frog_data._componentdescriptionloc
+ورشة مفروشة بالكامل مع كبسولة نوم مسجلة ببراءة اختراع تعمل بالمياه العذبة.
+
+@@ boatbuildings.building_frog_data._componentnameloc
+ورشة أتول
+
+@@ boatbuildings.building_guesthouse_data._componentdescriptionloc
+بيت ضيافة جديد لجميع أصدقائك.
+
+@@ boatbuildings.building_guesthouse_data._componentnameloc
+بيت ضيافة آخر
+
+@@ boatbuildings.building_hedgehog_data._componentdescriptionloc
+مكان مريح تستجم فيه أليس.
+
+@@ boatbuildings.building_hedgehog_data._componentnameloc
+كوخ أليس
+
+@@ boatbuildings.building_hyena_data._componentdescriptionloc
+غرفة مملة جدا بلا أي ميزة تشفع لها.
+
+@@ boatbuildings.building_hyena_data._componentnameloc
+غرفة مناوبة جاكي
+
+@@ boatbuildings.building_lion_data._componentdescriptionloc
+KEY TO ADD HERE
+
+@@ boatbuildings.building_lion_data._componentnameloc
+بيت جيوفاني
+
+@@ boatbuildings.building_lynx_data._componentdescriptionloc
+بارك الله في هذه الفوضى.
+
+@@ boatbuildings.building_lynx_data._componentnameloc
+بنغل أستريد
+
+@@ boatbuildings.building_mushroom_data._componentdescriptionloc
+حول بيت الضيافة إلى بيته الشجري الصغير.
+
+@@ boatbuildings.building_mushroom_data._componentnameloc
+غرفة ألعاب ستانلي
+
+@@ boatbuildings.building_owl_data._componentdescriptionloc
+مساحة صممت لتكون معرضا ومكتبا في آن واحد. وفيها شيء ما عن الإتروسكان أيضا.
+
+@@ boatbuildings.building_owl_data._componentnameloc
+معرض غوستاف
+
+@@ boatbuildings.building_snake_data._componentdescriptionloc
+مريح وهادئ ومرطب بما يكفي.
+
+@@ boatbuildings.building_snake_data._componentnameloc
+ملاذ سمر
+
+@@ boatbuildings.building_stella_data._componentdescriptionloc
+الوطن حيث يكون دافوديل!
+
+@@ boatbuildings.building_stella_data._componentnameloc
+بيت ستيلا
+
+@@ boatbuildings.building_temphousing_data._componentdescriptionloc
+الجميع مرحب بهم في بيت الضيافة.
+
+@@ boatbuildings.building_temphousing_data._componentnameloc
+بيت الضيافة
+
+@@ boatbuildings.building_tinyowl_data._componentdescriptionloc
+دافئ ومثالي لقيلولة قصيرة.
+
+@@ boatbuildings.building_tinyowl_data._componentnameloc
+بيت بيفرلي الريفي
+
+@@ boatbuildings.common_archiveroom_data._componentdescriptionloc
+مكان تستعيدين فيه ذكرياتك المفضلة.
+
+@@ boatbuildings.common_archiveroom_data._componentnameloc
+غرفة الأرشيف ب-2522
+
+@@ boatbuildings.common_archiveroom_data1._componentdescriptionloc
+مكان تستعيدين فيه ذكرياتك المفضلة.
+
+@@ boatbuildings.common_archiveroom_data1._componentnameloc
+غرفة الأرشيف ب-2522
+
+@@ boatbuildings.common_diningroom_data._componentdescriptionloc
+مكان لتناول وجبة خفيفة والاسترخاء.
+
+@@ boatbuildings.common_diningroom_data._componentnameloc
+غرفة الطعام
+
+@@ boatbuildings.common_lounge_data._componentdescriptionloc
+استرخي. تناولي مشروبا. واستمعي إلى لحن.
+
+@@ boatbuildings.common_lounge_data._componentnameloc
+الصالة
+
+@@ boatbuildings.common_lounge_data1._componentnameloc
+الصالة
+
+@@ boatbuildings.common_musichall_data._componentdescriptionloc
+استمتعي بالموسيقى.
+
+@@ boatbuildings.common_musichall_data._componentnameloc
+قاعة الموسيقى
+
+@@ boatbuildings.common_sundeck_data._componentdescriptionloc
+استمتعي بالشمس.
+
+@@ boatbuildings.common_sundeck_data._componentnameloc
+سطح الشمس
+
+@@ boatbuildings.misc_airdraft_data._componentdescriptionloc
+أخيرا، يمكنك الذهاب لمشاهدة بعض الغيوم.
+
+@@ boatbuildings.misc_airdraft_data._componentnameloc
+المنطاد
+
+@@ boatbuildings.misc_bouncy_data._componentdescriptionloc
+اقفزي! اقفزي! اقفزي!
+
+@@ boatbuildings.misc_bouncy_data._componentnameloc
+النطاط
+
+@@ boatbuildings.misc_junkpile_data._componentdescriptionloc
+كومة من القمامة.
+
+@@ boatbuildings.misc_junkpile_data._componentnameloc
+كومة الخردة
+
+@@ boatbuildings.misc_mailbox_data._componentdescriptionloc
+خذي بعض الوقت لتكتبي إلى أصدقائك بالمراسلة.
+
+@@ boatbuildings.misc_mailbox_data._componentnameloc
+صندوق البريد
+
+@@ boatbuildings.misc_zipline_data._componentdescriptionloc
+هيا بنا نركب.
+
+@@ boatbuildings.misc_zipline_data._componentnameloc
+الحبل المنزلق
+
+@@ boatbuildings.station_beehive_data._componentdescriptionloc
+ماذا قد يسوء؟
+
+@@ boatbuildings.station_beehive_data._componentnameloc
+خلية النحل
+
+@@ boatbuildings.station_churn_data._componentdescriptionloc
+الوصول إلى الزبدة رحلة مخض طويلة.
+
+@@ boatbuildings.station_churn_data._componentnameloc
+المخضة
+
+@@ boatbuildings.station_coop_data._componentdescriptionloc
+هنا تتعاون الدجاجات وتتقاسم النتائج.
+
+@@ boatbuildings.station_coop_data._componentnameloc
+قن الدجاج
+
+@@ boatbuildings.station_cow_data._componentdescriptionloc
+حيث تأوي الأبقار إلى فراشها.
+
+@@ boatbuildings.station_cow_data._componentnameloc
+حظيرة الأبقار
+
+@@ boatbuildings.station_crusher_data._componentdescriptionloc
+حان الوقت لتحطيم بعض ((الصخور)) إلى أنعم ((غبار))!
+
+@@ boatbuildings.station_crusher_data._componentnameloc
+الكسارة
+
+@@ boatbuildings.station_field_data._componentdescriptionloc
+بقليل من الماء والعناية، ستنمو ((بذور الحبوب)) وتصير نباتات في وقت قصير!
+
+@@ boatbuildings.station_field_data._componentnameloc
+الحقل
+
+@@ boatbuildings.station_forge_data._componentdescriptionloc
+أطلقي الحداد الكامن في داخلك.
+
+@@ boatbuildings.station_forge_data._componentnameloc
+الحدادة
+
+@@ boatbuildings.station_garden_data._componentdescriptionloc
+المكان المثالي لرعاية ((بذور الخضار)) حتى تصير خضرة يانعة!
+
+@@ boatbuildings.station_garden_data._componentnameloc
+الحديقة
+
+@@ boatbuildings.station_kitchen_data._componentdescriptionloc
+لكل احتياجاتك في الطهي!
+
+@@ boatbuildings.station_kitchen_data._componentnameloc
+المطبخ
+
+@@ boatbuildings.station_loom_data._componentdescriptionloc
+حان وقت نسج تلك ((الألياف)) إلى ((خيوط)) لامعة!
+
+@@ boatbuildings.station_loom_data._componentnameloc
+النول
+
+@@ boatbuildings.station_mill_data._componentdescriptionloc
+سخري قوة الرياح لإنتاج أجود أنواع ((الطحين)).
+
+@@ boatbuildings.station_mill_data._componentnameloc
+الطاحونة
+
+@@ boatbuildings.station_orchard_data._componentdescriptionloc
+سجلي في تقويمك موعد ((الفاكهة)): حان وقت الحصاد!
+
+@@ boatbuildings.station_orchard_data._componentnameloc
+البستان
+
+@@ boatbuildings.station_sawmill_data._componentdescriptionloc
+من ((الجذوع)) إلى ((الألواح)): هيا نقطع بعض الخشب!
+
+@@ boatbuildings.station_sawmill_data._componentnameloc
+المنشرة
+
+@@ boatbuildings.station_sheepenclosure_data._componentdescriptionloc
+مكان يمنع أغنامك من التهام محاصيلك كلها.
+
+@@ boatbuildings.station_sheepenclosure_data._componentnameloc
+حظيرة الأغنام
+
+@@ boatbuildings.station_shelf_data._componentdescriptionloc
+ملاذ التخمير.
+
+@@ boatbuildings.station_shelf_data._componentnameloc
+القبو
+
+@@ boatbuildings.station_smelter_data._componentdescriptionloc
+صهري ((الخامات)) إلى ((سبائك))، أو أذيبي همومك!
+
+@@ boatbuildings.station_smelter_data._componentnameloc
+المسبك
+
+## FILE boatupgrade.txt
+
+@@ boatupgrade.blockerupgradeice.description
+يفتح ممرا في الجليد الطافي.
+
+@@ boatupgrade.blockerupgrademist.description
+يزيل أي بقعة.
+
+@@ boatupgrade.blockerupgraderock.description
+حان وقت سحق بعض الصخور.
+
+## FILE categories.txt
+
+@@ categories.blueprintcategory.displaynameloc
+مخططات
+
+@@ categories.clothcategory.displaynameloc
+أقمشة
+
+@@ categories.defaultcategory.displaynameloc
+غير مصنف
+
+@@ categories.dishescollection._displayname
+أطباق بسيطة
+
+@@ categories.documentcategory.displaynameloc
+وثائق
+
+@@ categories.elaboratedishescategory.displaynameloc
+أطباق متقنة
+
+@@ categories.figurinescategory.displaynameloc
+تماثيل صغيرة
+
+@@ categories.fishcategory.displaynameloc
+الصيد
+
+@@ categories.fruitsandveggiecategory.displaynameloc
+فواكه وخضار
+
+@@ categories.gemcategory.displaynameloc
+جواهر
+
+@@ categories.glasscategory.displaynameloc
+زجاج
+
+@@ categories.graincategory.displaynameloc
+حبوب
+
+@@ categories.ingredientscategory.displaynameloc
+مكونات
+
+@@ categories.metalcategory.displaynameloc
+معادن
+
+@@ categories.other.displaynameloc
+تحف صغيرة
+
+@@ categories.questcategory.displaynameloc
+خاصة
+
+@@ categories.resourcestations.displaynameloc
+محطات الموارد
+
+@@ categories.rockcategory.displaynameloc
+صخور
+
+@@ categories.seedscategory.displaynameloc
+بذور
+
+@@ categories.simpledishescategory.displaynameloc
+أطباق
+
+@@ categories.spirithomes.displaynameloc
+بيوت الأرواح
+
+@@ categories.woodcategory.displaynameloc
+خشب
+
+## FILE demo/conversations.txt
+
+@@ demo/conversations.conversationowlday01.loctext
+الحياة معاناة، وهي قاسية.
+
+العالم ملعون.
+
+لكنك تجدين مع ذلك أسبابا لمواصلة العيش.
+
+إياك أن تنسي هذا يا صغيرة.
+
+@@ demo/conversations.conversationowlday02.loctext
+لطالما اعتززت بأن أخلاقي لا تشوبها شائبة
+
+ولم يكن يهم مدى سوء ما حولي ووضاعته
+
+أوه تبا، ها أنا أنثر عليك دروس الحياة مرة أخرى
+
+أرجو أن تقبلي أصدق اعتذاراتي.
+
+حسنا الآن، إلى اللقاء يا صغيرة، واصلي طريقك...
+
+@@ demo/conversations.conversationowl-intro.loctext
+هذه المحادثة مقدمة لمهمة. لاحظي موضع ظهورها.
+إنها مرتبطة بمخطط المهمة.
+كما أن الشرطة السفلية في اسم المجلد الذي توجد فيه مهمة أيضا!
+
+@@ demo/conversations.conversationowlnight01.loctext
+النجوم
+
+العالم ملعون.
+
+لكنك تجدين مع ذلك أسبابا لمواصلة العيش.
+
+إياك أن تنسي هذا أبدا يا صغيرة، تبا!
+
+@@ demo/conversations.conversationowlnight02.loctext
+الحياة معاناة، وهي قاسية.
+
+العالم ملعون.
+
+لكنك تجدين مع ذلك أسبابا لمواصلة العيش.
+
+إياك أن تنسي هذا أبدا يا صغيرة، تبا!
+
+@@ demo/conversations.conversationowlnotwelcomed.loctext
+أنا مستعد للحديث معك يا فتاة!
+
+@@ demo/conversations.conversationowlsleep.loctext
+زززز
+
+ززز
+
+زززززز ززز
+
+ززززززز
+
+ززز
+
+@@ demo/conversations.conversationowlstorm01.loctext
+الحياة معاناة، وهي قاسية.
+
+العالم ملعون.
+
+لكنك تجدين مع ذلك أسبابا لمواصلة العيش.
+
+إياك أن تنسي هذا أبدا يا صغيرة، تبا!
+
+@@ demo/conversations.conversationowl-validation.loctext
+هذه المحادثة للتحقق من مهمة. لاحظي موضع ظهورها.
+إنها مرتبطة بمخطط المهمة.
+كما أن الشرطة السفلية في اسم المجلد الذي توجد فيه مهمة أيضا!
+
+## FILE denizenadrift/conversations.txt
+
+@@ denizenadrift/conversations.denizenadriftconversation-seeadriftdenizenintroduction._independenttextbubbleloc
+-PH- نداء روح!
+
+@@ denizenadrift/conversations.denizenadriftconversation-seeadriftdenizenintroduction.loctext
+محادثة الساكن التائه، تقديم رؤية الساكن التائه
+
+@@ denizenadrift/conversations.denizenadriftconversation-seeadriftdenizenreminder._commenttext
+-PH- تعالي إلى هنا!
+
+@@ denizenadrift/conversations.denizenadriftconversation-seeadriftdenizenreminder.loctext
+محادثة الساكن التائه، تذكير رؤية الساكن التائه
+
+## FILE denizens/conversations.txt
+
+@@ denizens/conversations.denizens_b2_leader_random3.loctext
+{|Expression_Idle_Neutral}هذا البيت كبير جدا حتى إن الناس يضلون أحيانا وهم يمشون فيه.
+{|Expression_Idle_Neutral}يتجولون ساعات، بل أياما.
+{|Expression_Pensive}ويزدادون جوعا شيئا فشيئا.
+{|Expression_Pensive}ويلمحون أطيافا قاتمة تتسلل خارجة وداخلة على حافة نظرهم.
+{|Expression_Pensive}متاهة لا تنتهي من الثراء والبهاء...
+{|Expression_Pensive_to_Idle}ماذا؟ أنا؟
+{|Expression_Idle_Neutral}لا، بالطبع، لم يحدث لي هذا قط، فالبيت بيتي كما هو واضح.
+{|Expression_Idle_Neutral}يا لها من فكرة سخيفة.
+
+@@ denizens/conversations.denizens_b2_leader_random4.loctext
+{|Expression_Idle_Neutral}تسألين لماذا لا أغادر هذه الشرفة أبدا؟
+{|Expression_Idle_Neutral}لأنه بيتي، وأفعل فيه ما أشاء. هذا هو السبب.
+{|Expression_Idle_Neutral}أنا ثري.
+
+@@ denizens/conversations.denizens_b2_leader_welcome.loctext
+{|Expression_Idle_Neutral}أهلا بك أيتها المسافرة الصغيرة في قصري المتواضع!
+{|Expression_Idle_Neutral}كل ما أملكه من أجود الأصناف.
+{|Expression_Idle_Neutral}وكل شيء مثبت بالمسامير أيضا، فلا تخطر لك أي أفكار ماكرة.
+
+## FILE destinations.txt
+
+@@ destinations.00_deathportal.name
+الباب الأبدي
+
+@@ destinations.a1_sidea.name
+فوروغاوا
+
+@@ destinations.a2_sideb.name
+جبل تورواياما
+
+@@ destinations.a3_mine.name
+محجر هوسيكي
+
+@@ destinations.al_lighthouse.name
+منارة هيكاريشيما
+
+@@ destinations.ar1_field01.name
+حقول غورينو
+
+@@ destinations.ar2_field02.name
+مروج ريسوتينو
+
+@@ destinations.ar3_field03.name
+ريف إيواشيما
+
+@@ destinations.b1_canalcity.name
+هامينغبرغ
+
+@@ destinations.b2_mansion.name
+فيلا ماجوري
+
+@@ destinations.b3_wintervillage.name
+نوردفايلر
+
+@@ destinations.b4_wintermountain.name
+لونبرغ
+
+@@ destinations.bl_lighthouse.name
+رصيف نوردسي
+
+@@ destinations.br1_forest01.name
+جدول باركنزهايم
+
+@@ destinations.br2_forest02.name
+خليج غرينهالتن
+
+@@ destinations.br3_forest03.name
+خليج موستاين الصغير
+
+@@ destinations.br4_winter01.name
+مناجم كالتشتاين
+
+@@ destinations.br5_winter02.name
+وجهة بي آر 5 وينتر 02
+
+@@ destinations.c1_neighbor.name
+أوكسبري
+
+@@ destinations.c2_downtown.name
+الحي المركزي القديم
+
+@@ destinations.c3_parking.name
+حارة إدجبورو
+
+@@ destinations.c4_billboards.name
+ممشى ساندويتش
+
+@@ destinations.c5_containercity.name
+شواطئ الحطام
+
+@@ destinations.c5_farm.name
+وجهة سي 5 مزرعة
+
+@@ destinations.c6_port.name
+أرصفة ساوثبوينت
+
+@@ destinations.cl_lighthouse.name
+وجهة سي إل منارة
+
+@@ destinations.cr1_field01.name
+ساحة الينبوع المشمس
+
+@@ destinations.cr2_field02.name
+حديقة أمبرتاون
+
+@@ destinations.cr3_field03.name
+وجهة سي آر 3 حقل 03
+
+@@ destinations.d1_industry.name
+شركة بوتوم لاين
+
+@@ destinations.d2_occult.name
+قمم الضباب الرمادي
+
+@@ destinations.d3_shack.name
+شركة كروز إند
+
+@@ destinations.discoverypanel._onfindtext
+[destination] تم اكتشافها!
+
+@@ destinations.discoverypanel._onreachedtext
+[destination]
+
+@@ destinations.dl_lighthouse.name
+وجهة دي إل منارة
+
+@@ destinations.dr1_forest01.name
+غابة الظلال
+
+@@ destinations.dr2_forest02.name
+الغابة الضبابية
+
+@@ destinations.dr3_forest03.name
+الأيكة الخفية
+
+@@ destinations.dr4_forest04.name
+الظلة المعتمة
+
+@@ destinations.e_hospital.name
+أوفربروك
+
+@@ destinations.h1.name
+المزار المفقود
+
+@@ destinations.h2.name
+المزار الخفي
+
+@@ destinations.h3.name
+وجهة إتش 3
+
+@@ destinations.x_collector.name
+متحف سوزان
+
+@@ destinations.x_shipyard.name
+حوض ألبرت لبناء السفن
+
+@@ destinations.x_trashisland.name
+ميناء ألت
+
+## FILE events.txt
+
+@@ events.adriftdenizen.name
+تائه في البحر
+
+@@ events.albacore_tuna.name
+تونة الألباكور
+
+@@ events.bluefin_tuna.name
+تونة زرقاء الزعنفة
+
+@@ events.crates.name
+صناديق
+
+@@ events.darkdragon.name
+تنين الذهب
+
+@@ events.eventnotfound.name
+???
+
+@@ events.fast_travel.name
+محطة حافلة
+
+@@ events.fireflies.name
+اليراعات
+
+@@ events.greendragon.name
+تنين الألمنيوم
+
+@@ events.jellyfish.name
+قناديل البحر المرحلة الأولى
+
+@@ events.jellyfish_four.name
+قناديل البحر المرحلة الرابعة
+
+@@ events.jellyfish_three.name
+قناديل البحر المرحلة الثالثة
+
+@@ events.jellyfish_two.name
+قناديل البحر المرحلة الثانية
+
+@@ events.onionmonkey.name
+فرانسيس، التاجر المتجول
+
+@@ events.reddragon.name
+تنين الفضة
+
+@@ events.snails.name
+حشرات السديم
+
+@@ events.thunderstorm.name
+العاصفة
+
+@@ events.tuna.name
+تونة
+
+@@ events.turtleone.name
+أولغا
+
+@@ events.turtlethree.name
+ماشا
+
+@@ events.turtletwo.name
+إيرينا
+
+@@ events.yellowdragon.name
+تنين الكوارتز
+
+@@ events.yellowfin_tuna.name
+تونة صفراء الزعنفة
+
+## FILE fasttravelperson/conversations.txt
+
+@@ fasttravelperson/conversations.seaconversation-default.loctext
+كاو كاو كاو!
+
+## FILE frog/conversations.txt  — speaker: Atul (frog spirit)
+
+@@ frog/conversations.frogfooddislikes02.loctext
+أف... طعمه ليس كالدجاج بالتأكيد.
+
+@@ frog/conversations.frogfooddislikes03.loctext
+لماذا تصرين على إعطائي هذه القمامة؟
+
+@@ frog/conversations.frogfoodrefuse01.loctext
+ما زلت أهيئ معدتي لوجبة خفيفة.
+
+@@ frog/conversations.frogfoodrefuse02.loctext
+معدتي لا تقرقر.
+...
+ليس بعد.
+
+@@ frog/conversations.frogfoodsame.loctext
+ما هذا؟
+شيئا آخر من فضلك.
+
+@@ frog/conversations.frogfoodsame_fallback01.loctext
+{|Expression_Idle_Neutral}من القواعد عندي ألا آكل الطبق نفسه مرتين متتاليتين!
+{|Expression_Idle_Neutral}ففي الدنيا أصناف كثيرة من الطعام تغني عن التكرار.
+
+@@ frog/conversations.frogfoodsame_fallback02.loctext
+{|Expression_Idle_Neutral}لا، وألف لا يا برعمتي.
+{|Expression_Idle_Neutral}يمكنك أن تفكري في شيء آخر.
+
+@@ frog/conversations.froghug.loctext
+عناق صغير يضيء يومي دائما.
+
+@@ frog/conversations.froghughappy.loctext
+ألم يكن رائعا يا ابنة أخي المفضلة؟
+
+@@ frog/conversations.froghugrefuse.loctext
+{|Expression_Idle_Neutral}لا أشعر برغبة في ذلك الآن، حقا.
+
+@@ frog/conversations.froghugrefuse1.loctext
+{|Expression_Idle_Neutral}ليس هذا أفضل وقت للعناق.
+
+@@ frog/conversations.froghugrefuse2.loctext
+{|Expression_Idle_Neutral}عندي شيء يشغل بالي.
+{|Expression_Idle_Neutral}أمهليني دقيقة.
+
+@@ frog/conversations.frogrefusedefault01.loctext
+لا، شكرا.
+
+@@ frog/conversations.frogrefusedefault02.loctext
+أنا بخير من دون ذلك.
+
+@@ frog/conversations.frogrefusedefault03.loctext
+لا بأس يا ستيلا.
+
+@@ frog/conversations.frogshowfloorconversation-cookingskipconversation._independenttextbubbleloc
+رائع!
+
+@@ frog/conversations.frogshowfloorconversation-cookingskipconversation.loctext
+أنت بالفعل أستاذة في الشواء!
+
+@@ frog/conversations.frogshowfloorconversation-fishingskipconversation._independenttextbubbleloc
+مذهل!
+
+@@ frog/conversations.frogshowfloorconversation-fishingskipconversation.loctext
+أرى أنك جربت حظك في الصيد بالفعل.
+
+@@ frog/conversations.frogwelcome.loctext
+أوه، يا للروعة.
+هذا القارب مذهل.
+وهنا المفاجأة الكبرى يا شقية.
+استعدي لجمع شمل العائلة!
+
+@@ frog/conversations.frogwelcomeend.loctext
+هذا أنا يا ستيلا!
+{|Expression_Surprise}عمك أتول.
+{|Expression_Surprise}متفاجئة؟
+{|Expression_Happy}أرجو أن تكوني سعيدة!
+لقد مكثت على تلك الجزيرة مدة طويلة.
+لا أطيق صبرا لأرى المناظر والبحر معك.
+كانت الوحدة موحشة، لم يكن معي سوى أفكاري.
+{|Expression_Headnod}والآن صرت معي يا برعمتي!
+{|Expression_Headnod}هيا نبحر في مغامرة عظيمة.
+إلى الأمام.
+{|Expression_Pensive}انتظري لحظة!
+{Expression_Panic|Expression_Pensive}هل...
+{Expression_Panic|Expression_Pensive}ذلك...
+{Expression_Panic|Expression_Pensive}...
+
+@@ frog/conversations.giveallberriestostella._commenttext
+عندي مفاجأة!
+
+@@ frog/conversations.giveallberriestostella.loctext
+كنت جائعا كالعادة.
+فقررت أن أفعل شيئا حيال ذلك.
+خرجت من القارب وجمعت بعض التوت.
+لكنني بالغت قليلا.
+فصار عندي الكثير.
+تفضلي.
+{Expression_Happy}أتمنى لك يوما رائعا!
+
+@@ frog/conversations.giveallplankstostella._commenttext
+حصلت على ألواح!
+
+@@ frog/conversations.giveallplankstostella.loctext
+{|Expression_Surprise}+=ألواح! ألواح! من يريد ألواحا؟=+
+{|Expression_Surprise}صنعت لك بعض الألواح يا ستيلا.
+{|Expression_Surprise_to_Idle}بالهناء والشفاء!
+
+@@ frog/conversations.harvestingberries._commenttext
+واو، توت!
+
+@@ frog/conversations.harvestingberries.loctext
+تبدو مذهلة.
+كنت أحلم بها قبل قليل.
+
+@@ frog/conversations.harvestingwood._commenttext
+انظري إلى كل هذه الأشجار!
+
+@@ frog/conversations.harvestingwood.loctext
+{Expression_Happy}سأجمع بعض الخشب!
+{Idle}آمل أن أشتغل عليه لاحقا.
+
+@@ frog/conversations.lionfoodsame.loctext
+ما زلت أهيئ معدتي لوجبة خفيفة.
+
+@@ frog/conversations.verysadconversation.loctext
+{Expression_Sad}أنا حزين جدا فلا أقدر على فعل شيء في الوقت الحالي.
+
+## FILE gamestats.txt
+
+@@ gamestats.distance_traveled
+المسافة المقطوعة
+
+@@ gamestats.glims_earned
+اللمعات المكتسبة
+
+@@ gamestats.glims_spent
+اللمعات المنفقة
+
+@@ gamestats.time_played
+وقت اللعب
+
+## FILE hedgehog_mood/conversations.txt  — speaker: Alice (hedgehog spirit) mood lines
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-askstobecarriedintroduction._independenttextbubbleloc
+ساقاي...
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-askstobecarriedintroduction.loctext
+{|Expression_Empathy}ساقاي العجوزان لم تعودا تحملانني.
+{|Expression_Empathy}هل لك أن تساعديني على بلوغ مقدمة القارب، لو سمحت؟
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-1stouting._commenttext
+يا له من يوم جميل!
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-1stouting.loctext
+{|Expression_Headnod}هواء البحر عليل جدا!
+ذات مرة، خرجت أنا وابنتي آني في نزهة صغيرة إلى شاطئ البحر.
+كان يوما جميلا حقا.
+أوه، كانت هناك صورة لذلك اليوم في الظرف الذي وجدته قبل أيام.
+[learnOutfit]{|Expression_Headnod}إنها معي هنا. انظري إلى هندامها. كانت أنيقة دائما!
+{|Expression_Pensive}غير أنها فقدت قبعتها في ذلك اليوم نفسه بسبب هبة ريح.
+يا للأسف...
+أوه، هل أنت مستعدة لترافقيني في طريق العودة إلى البيت؟
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-1stouting-allnighter._commenttext
+أريد أن أغادر!
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-1stouting-allnighter.loctext
+أشعر بالبرد والتعب.
+لقد تركتني هنا طوال الليل!
+هل نسيتني حقا؟
+ومع ذلك...
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-2ndouting._commenttext
+آني؟
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-2ndouting.loctext
+{|Expression_Surprise}أوه، أنت لست آني...
+{|Expression_Surprise_to_Idle}آسفة، لا أدري فيم كنت أفكر.
+هل حان وقت العودة بعد؟
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-2ndouting-allnighter._commenttext
+آني، أشعر بالبرد...
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-2ndouting-allnighter.loctext
+{|Expression_Empathy}بدأ التعب يتسلل إلي. والجو بارد.
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-3rdouting._commenttext
+ما هذا المكان؟
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprow-3rdouting.loctext
+{Expression_Sad|Expression_Idle_Neutral}أوه، من أنت؟
+{Expression_Sad|Expression_Idle_Neutral}ما الذي أنا...
+{Expression_Sad|Expression_Idle_Neutral}أوه...
+{Expression_Sad|Expression_Idle_Neutral}أوه، آسفة، شردت قليلا.
+{|Expression_Idle_Neutral}أنا بخير. لا بأس علي.
+{|Expression_Idle_Neutral}نعم، نعم، أنا متأكدة، تابعي يومك فحسب.
+
+@@ hedgehog_mood/conversations.hedgehog_moodconversation-startcarry_fromprowvalidation1.loctext
+هذه نهاية نزهتي الأولى.
+
+## FILE hints.txt
+
+@@ hints.acquireability_bounce.message
+اضغطي $JUMP$ لتقفزي أعلى على الأسطح النطاطة.
+
+@@ hints.acquireability_bounce.title
+ارتداد
+
+@@ hints.acquireability_dash.message
+اضغطي $DASH$ لإطلاق طاقة النور الأبدي والاندفاع إلى الأمام.
+
+@@ hints.acquireability_dash.title
+اندفاع
+
+@@ hints.acquireability_doublejump.description
+"قوة القفز عاليا جدا ممتعة للغاية" - إدوارد لودفيك
+
+@@ hints.acquireability_doublejump.message
+وأنت في الهواء، اضغطي $JUMP$ مرة أخرى لتقفزي قفزة مزدوجة!
+
+@@ hints.acquireability_doublejump.title
+قفزة مزدوجة
+
+@@ hints.acquireability_fishplus.message
+???? نص تحديث السمك+ مطلوب
+
+@@ hints.acquireability_fishplus.title
+السمك+
+
+@@ hints.acquireability_glide.message
+وأنت في الهواء، اضغطي مطولا على $JUMP$ لتحلقي.
+
+@@ hints.acquireability_glide.title
+تحليق
+
+@@ hints.acquireability_lightburst.message
+اضغطي $EXPAND_EVERLIGHT$ لإطلاق طاقة النور الأبدي في كل الاتجاهات من حولك.
+
+@@ hints.acquireability_lightburst.message_mobile
+المسي ستيلا لإطلاق طاقة النور الأبدي في كل الاتجاهات من حولك.
+
+@@ hints.acquireability_lightburst.title
+انفجار الضوء
+
+@@ hints.acquireability_mineplus.message
+معزز من النور الأبدي يحسن التعدين والصيد معا.
+
+@@ hints.acquireability_mineplus.title
+أدوات محسنة
+
+@@ hints.acquireability_woodplus.message
+???? نص تحديث الخشب+ مطلوب
+
+@@ hints.acquireability_woodplus.title
+الخشب+
+
+@@ hints.acquireability_zipline.message
+اضغطي مطولا على $VERTICAL|+$ للانزلاق على الحبال والأسلاك.
+
+@@ hints.acquireability_zipline.title
+الحبل المنزلق
+
+@@ hints.boat_ring_bell.message
+اقرعي الجرس لتشغيل القارب من جديد.
+
+@@ hints.boat_stopped.message
+عندما تغادر ستيلا أو دافوديل القارب، يتوقف. وسيعاود الإبحار تلقائيا حالما يعود الجميع إلى متنه.
+
+@@ hints.chicken_coop_full.message
+قن الدجاج ممتلئ.
+
+@@ hints.default.message
+تلميح افتراضي
+
+@@ hints.diving_treasure.message
+اضغطي مطولا على $VERTICAL|-$ ثم اضغطي $JUMP$ للغوص.
+
+@@ hints.fishing_bobber_missed.message
+عندما يهتز العوام، اضغطي $INTERACT$ لتبدئي السحب!
+
+@@ hints.fishing_bobber_missed.message_mobile
+عندما يهتز العوام، المسي أي مكان على الشاشة لتبدئي السحب!
+
+@@ hints.fishing_hold_input.message
+اضغطي مطولا على $INTERACT$ للسحب.
+
+@@ hints.fishing_hold_input.message_mobile
+أبقي إصبعك على الشاشة للسحب.
+
+@@ hints.fishing_line_broke.message
+عندما يحمر الخيط، يكون على وشك الانقطاع. اتركي $INTERACT$ بسرعة.
+
+@@ hints.fishing_line_broke.message_mobile
+عندما يحمر الخيط، يكون على وشك الانقطاع. ارفعي إصبعك عن الشاشة بسرعة.
+
+@@ hints.interact_prompt.message
+اضغطي $INTERACT$ للتفاعل مع أي شيء له إطار متوهج.
+
+@@ hints.interact_prompt_to_continue.message
+اضغطي $INTERACT$
+
+@@ hints.jump_tutorial.message
+اضغطي $JUMP$ للقفز.
+اضغطي مطولا على $JUMP$ لتقفزي أعلى.
+
+@@ hints.lighthouses_lightburst.message
+اضغطي $EXPAND_EVERLIGHT$ لإطلاق طاقة النور الأبدي في كل الاتجاهات من حولك.
+
+@@ hints.loom_hold_input.message
+اضغطي مطولا على $INTERACT$ لبدء النسج.
+
+@@ hints.loom_hold_input.message_mobile
+أبقي إصبعك على الشاشة لبدء النسج.
+
+@@ hints.mining_tutorial_long.message
+للتعدين بكفاءة، اتركي $INTERACT$ في آخر لحظة ممكنة دون أن تفشلي.
+
+@@ hints.mining_tutorial_long.message_mobile
+للتعدين بكفاءة، ارفعي إصبعك عن الشاشة في آخر لحظة ممكنة دون أن تفشلي.
+
+@@ hints.mining_tutorial_short.message
+اضغطي مطولا على $INTERACT$ أطول مدة ممكنة لتكسري عقدة التعدين.
+
+@@ hints.mining_tutorial_short.message_mobile
+أبقي إصبعك على الشاشة أطول مدة ممكنة لتكسري عقدة التعدين.
+
+@@ hints.music_tutorial.message
+اضغطي مطولا على $CONTEXTUAL_ACTION$ لتعزفي على الغيتار.
+
+@@ hints.music_tutorial.message_mobile
+المسي $CONTEXTUAL_ACTION$ لتعزفي على الغيتار.
+
+@@ hints.open_request_log.message
+اضغطي $OPEN_REQUEST_LOG$ لمراجعة الطلبات الجارية.
+
+@@ hints.passthrough_down_tutorial.message
+اضغطي مطولا على $VERTICAL|-$ و$JUMP$ للنزول.
+
+@@ hints.passthrough_tutorial.message
+اضغطي مطولا على $VERTICAL|+$ أثناء القفز لتتسلقي عبر المنصات.
+
+@@ hints.plant_dried_out.message
+تذكري أن تسقي نباتاتك!
+
+@@ hints.plant_tap_button.message
+اضغطي مطولا على $INTERACT$ للسحب.
+
+@@ hints.plant_tap_button.message_mobile
+أبقي إصبعك على الشاشة للسحب.
+
+@@ hints.projector_cabin.message
+انظري داخل مقصورة ستيلا لتخططي لمغامرتك القادمة.
+
+@@ hints.projector_cant_start.message
+الظلام أشد من أن يسمح بالإبحار، وسيصبح ذلك ممكنا مجددا عند الفجر.
+
+@@ hints.projector_destination.message
+اختاري على الخريطة وجهة تريدين زيارتها.
+
+@@ hints.projector_projector.message
+تفاعلي مع جهاز العرض داخل مقصورة ستيلا.
+
+@@ hints.second_player_inactive.message
+وضع اللعب التعاوني للاعبين اثنين مفعل، لكن اللاعب الثاني غير نشط. يرجى تعطيل اللاعب الثاني لمتابعة اللعب بلاعب واحد.
+
+@@ hints.showfloor_interact_prompt.message
+اضغطي $INTERACT$ للتفاعل مع الأشياء والركاب.
+
+@@ hints.woodcutting_tutorial.message
+حركي المنشار ذهابا وإيابا بالضغط على $HORIZONTAL|-$ و$HORIZONTAL|+$ لقطع الشجرة.
+
+@@ hints.woodcutting_tutorial.message_mobile
+مرري إصبعك من اليسار إلى اليمين لقطع الشجرة.
+
+@@ hints.zoom_out_clock.message
+اضغطي $SHOW_NAV_INFO$ لإظهار الساعة وعرض المسار أو إخفائهما
+
+## FILE items/bottles.txt
+
+@@ items/bottles.bottle_adriftmessage.description
+زجاجة فيها رسالة. ترى ما عساها تكون؟
+
+@@ items/bottles.bottle_adriftmessage.displayname
+رسالة في زجاجة
+
+@@ items/bottles.bottle_brochure01.description
+زجاجة فيها رسالة. ترى ما عساها تكون؟
+
+@@ items/bottles.bottle_brochure01.displayname
+رسالة في زجاجة
+
+@@ items/bottles.bottle_denizenbr2_poetry.description
+زجاجة فيها رسالة. ترى ما عساها تكون؟
+
+@@ items/bottles.bottle_denizenbr2_poetry.displayname
+رسالة في زجاجة
+
+@@ items/bottles.bottle_glims_large.description
+زجاجة ممتلئة باللمعات حتى حافتها. يا لحسن الحظ!
+
+@@ items/bottles.bottle_glims_large.displayname
+زجاجة لمعات كبيرة
+
+@@ items/bottles.bottle_glims_medium.description
+زجاجة مليئة بكمية لا بأس بها من اللمعات.
+
+@@ items/bottles.bottle_glims_medium.displayname
+زجاجة لمعات متوسطة
+
+@@ items/bottles.bottle_glims_small.description
+زجاجة فيها بعض الفكة.
+
+@@ items/bottles.bottle_glims_small.displayname
+زجاجة لمعات صغيرة
+
+@@ items/bottles.empty_bottle.description
+زجاجة زجاجية فارغة. يمكن صهرها إلى ((زجاج)) في ((المسبك))، أو استخدامها وعاء لبعض الأنشطة.
+
+@@ items/bottles.empty_bottle.displayname
+زجاجة فارغة
+
+@@ items/bottles.shop_bulkfieldseeds.description
+اشتري ((بذور الحقل)) بالجملة.
+
+@@ items/bottles.shop_bulkfieldseeds.displayname
+العبوة العائلية لبذور الحقل من شركة الراكون
+
+@@ items/bottles.treasuremap_h1position.description
+خريطة كنز لغنيمة ضائعة.
+
+@@ items/bottles.treasuremap_h1position.displayname
+خريطة الكنز
+
+@@ items/bottles.treasuremap_orchardupgrade.description
+خريطة كنز لغنيمة ضائعة.
+
+@@ items/bottles.treasuremap_orchardupgrade.displayname
+خريطة الكنز
+
+@@ items/bottles.treasuremap_sawmillupgrade.description
+خريطة كنز لغنيمة ضائعة.
+
+@@ items/bottles.treasuremap_sawmillupgrade.displayname
+خريطة الكنز
+
+@@ items/bottles.treasuremap_smelterupgrade._locdocumenttext
+موقع الخريطة: 180، 100
+
+@@ items/bottles.treasuremap_smelterupgrade.description
+خريطة كنز لغنيمة ضائعة.
+
+@@ items/bottles.treasuremap_smelterupgrade.displayname
+خريطة الكنز
+
+## FILE items/collections.txt
+
+@@ UNKNOWN_KEY
+تمثال صغير غامض
+
+@@ UNKNOWN_KEY
+لم تعثري على هذا التمثال الصغير بعد.
+
+@@ UNKNOWN_KEY
+معدن غامض
+
+@@ UNKNOWN_KEY
+لم تعثري على هذا المعدن بعد.
+
+## FILE items/descriptor.txt
+
+@@ items/descriptor.dishtype.acquiredtaste
+نوع الطبق: ((الذوق المكتسب))
+
+@@ items/descriptor.dishtype.breakfast
+نوع الطبق: ((فطور))
+
+@@ items/descriptor.dishtype.breakfastandplain
+نوع الطبق: ((فطور))، ((عادي))
+
+@@ items/descriptor.dishtype.comfort
+نوع الطبق: ((الطعام المريح))
+
+@@ items/descriptor.dishtype.dessert
+نوع الطبق: ((حلوى))
+
+@@ items/descriptor.dishtype.dessertandbreakfast
+نوع الطبق: ((حلوى))، ((فطور))
+
+@@ items/descriptor.dishtype.disgusting
+نوع الطبق: ((مقزز))
+
+@@ items/descriptor.dishtype.exotic
+نوع الطبق: ((الطعام الغريب))
+
+@@ items/descriptor.dishtype.exoticandbreakfast
+نوع الطبق: ((الطعام الغريب))، ((فطور))
+
+@@ items/descriptor.dishtype.exoticandcomfort
+نوع الطبق: ((الطعام الغريب))، ((الطعام المريح))
+
+@@ items/descriptor.dishtype.exoticandhealthy
+نوع الطبق: ((الطعام الغريب))، ((صحي))
+
+@@ items/descriptor.dishtype.exoticandsoup
+نوع الطبق: ((الطعام الغريب))، ((حساء))
+
+@@ items/descriptor.dishtype.finedining
+نوع الطبق: ((الطعام الفاخر))
+
+@@ items/descriptor.dishtype.finediningandsoup
+نوع الطبق: ((الطعام الفاخر))، ((حساء))
+
+@@ items/descriptor.dishtype.healthy
+نوع الطبق: ((صحي))
+
+@@ items/descriptor.dishtype.incredible
+نوع الطبق: ((مذهل))
+
+@@ items/descriptor.dishtype.oldfashioned
+نوع الطبق: ((الطراز القديم))
+
+@@ items/descriptor.dishtype.plain
+نوع الطبق: ((عادي))
+
+@@ items/descriptor.dishtype.pub
+نوع الطبق: ((طعام الحانات))
+
+@@ items/descriptor.dishtype.salad
+نوع الطبق: ((سلطة))
+
+@@ items/descriptor.dishtype.soup
+نوع الطبق: ((حساء))
+
+@@ items/descriptor.dishtype.stimulant
+نوع الطبق: ((منبه))
+
+@@ items/descriptor.dishtype.stimulantandstimulant
+نوع الطبق: ((الطعام الغريب))، ((منبه))
+
+@@ items/descriptor.mealsize.large
+حجم الوجبة: ((كبيرة))
+
+@@ items/descriptor.mealsize.regular
+حجم الوجبة: ((عادية))
+
+@@ items/descriptor.mealsize.small
+حجم الوجبة: ((صغيرة))
+
+@@ items/descriptor.mealsize.snack
+حجم الوجبة: ((وجبة خفيفة))
+
+## FILE items/glimspickup.txt
+
+@@ items/glimspickup.largeglimbag.displayname
+كيس لمعات كبير
+
+@@ items/glimspickup.mediumglimbag.displayname
+كيس لمعات متوسط
+
+@@ items/glimspickup.smallglimbag.displayname
+كيس لمعات صغير
+
+## FILE items/recipe.txt
+
+@@ items/recipe.recipe_01_01_nicefishdish.description
+وصفة لطبق سمك لذيذ
+
+@@ items/recipe.recipe_01_01_nicefishdish.displayname
+وصفة طبق سمك لذيذ
+
+@@ items/recipe.recipe_01_02_veggieplatter.description
+وصفة لوجبة طبق خضار مشكل
+
+@@ items/recipe.recipe_01_02_veggieplatter.displayname
+وصفة طبق الخضار المشكل
+
+@@ items/recipe.recipe_01_03_popcorn.description
+وصفة لبعض الفشار
+
+@@ items/recipe.recipe_01_03_popcorn.displayname
+وصفة الفشار
+
+@@ items/recipe.recipe_01_04_nicegrilledfish.description
+وصفة لسمكة مشوية لذيذة
+
+@@ items/recipe.recipe_01_04_nicegrilledfish.displayname
+وصفة سمكة مشوية لذيذة
+
+@@ items/recipe.recipe_01_05_roastedveggie.description
+وصفة لبعض الخضار المحمصة
+
+@@ items/recipe.recipe_01_05_roastedveggie.displayname
+وصفة الخضار المحمصة
+
+## FILE items/seeds.txt
+
+@@ items/seeds.fieldseed_coffeebeans.description
+عند زرعها في ((الحقل))، ستنمو هذه البذور إلى ((حبوب قهوة)).
+
+@@ items/seeds.fieldseed_coffeebeans.displayname
+بذرة حبوب القهوة
+
+@@ items/seeds.fieldseed_coffeebeans1.description
+عند زرعها في ((الحقل))، ستنمو هذه البذور إلى ((حبوب قهوة)).
+
+@@ items/seeds.fieldseed_coffeebeans1.displayname
+بذرة حبوب القهوة
+
+@@ items/seeds.fieldseed_corn.description
+عند زرعها في ((الحقل))، ستنمو هذه البذور إلى ((ذرة)) شهية.
+
+@@ items/seeds.fieldseed_corn.displayname
+بذرة الذرة
+
+@@ items/seeds.fieldseed_cotton.description
+عند زرعها في ((الحقل))، ستنمو هذه البذرة إلى قطن. ولا شيء يمنعك من نسج الناتج إلى ((خيط قطن)).
+
+@@ items/seeds.fieldseed_cotton.displayname
+بذرة القطن
+
+@@ items/seeds.fieldseed_flax.description
+عند زرعها في ((الحقل))، ستنبت هذه البذرة كتانا، يمكن نسجه بالأدوات المناسبة إلى ((خيط كتان)).
+
+@@ items/seeds.fieldseed_flax.displayname
+بذرة الكتان
+
+@@ items/seeds.fieldseed_garlic.description
+عند زرعها في ((الحقل))، ستصير هذه البذرة ((ثوما)) شهيا.
+
+@@ items/seeds.fieldseed_garlic.displayname
+بذرة الثوم
+
+@@ items/seeds.fieldseed_rice.description
+عند زرعها في ((الحقل))، ستنبت هذه البذرة ((أرزا)).
+
+@@ items/seeds.fieldseed_rice.displayname
+بذرة الأرز
+
+@@ items/seeds.fieldseed_sugarcane.description
+عند زرعها في ((الحقل))، ستنبت هذه البذرة ((قصب سكر)).
+
+@@ items/seeds.fieldseed_sugarcane.displayname
+بذرة قصب السكر
+
+@@ items/seeds.fieldseed_sunflower.description
+عند زرعها في ((الحقل))، ستنبت هذه البذرة ((عباد الشمس)). ويمكن أيضا سحق هذه البذور في ((الكسارة)) للحصول على ((زيت عباد الشمس)).
+
+@@ items/seeds.fieldseed_sunflower.displayname
+بذرة عباد الشمس
+
+@@ items/seeds.fieldseed_tealeaves.description
+عند زرعها في ((الحقل))، ستنمو هذه البذور إلى ((أوراق شاي)).
+
+@@ items/seeds.fieldseed_tealeaves.displayname
+بذرة الشاي
+
+@@ items/seeds.fieldseed_tomato.description
+عند زرعها في ((الحقل))، ستنبت هذه البذرة ((طماطم)).
+
+@@ items/seeds.fieldseed_tomato.displayname
+بذرة الطماطم
+
+@@ items/seeds.fieldseed_wheat.description
+عند زرعها في ((الحقل))، ستنمو هذه البذرة إلى ((قمح)).
+
+@@ items/seeds.fieldseed_wheat.displayname
+بذرة القمح
+
+@@ items/seeds.gardenseed_cabbage.description
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((ملفوفا)) شهيا.
+
+@@ items/seeds.gardenseed_cabbage.displayname
+بذرة الملفوف
+
+@@ items/seeds.gardenseed_cabbage1.description
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((ملفوفا)) شهيا.
+
+@@ items/seeds.gardenseed_cabbage1.displayname
+بذرة الملفوف
+
+@@ items/seeds.gardenseed_carrot.description
+عند زرعها في ((الحديقة))، ستنمو هذه البذور إلى ((جزرة)) لذيذة.
+
+@@ items/seeds.gardenseed_carrot.displayname
+بذرة الجزر
+
+@@ items/seeds.gardenseed_celery.description
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((كرفسا)).
+
+@@ items/seeds.gardenseed_celery.displayname
+بذرة الكرفس
+
+@@ items/seeds.gardenseed_fireglow.description
+عند زرعها في ((الحديقة))، ستصير هذه البذور نبتة ((جمر الوهج)) غريبة.
+
+@@ items/seeds.gardenseed_fireglow.displayname
+بذرة جمر الوهج
+
+@@ items/seeds.gardenseed_leek.description
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((كراثا)).
+
+@@ items/seeds.gardenseed_leek.displayname
+بذرة الكراث
+
+@@ items/seeds.gardenseed_lettuce.description
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((خسا)).
+
+@@ items/seeds.gardenseed_lettuce.displayname
+بذرة الخس
+
+@@ items/seeds.gardenseed_mushroomseed.description
+هذه البذرة الغامضة تتحرك من تلقاء نفسها. يا للغرابة! لا بد أنها مهمة. ينبغي أن أزرعها في ((الحديقة)) بسرعة.
+
+@@ items/seeds.gardenseed_mushroomseed.displayname
+بذرة غامضة
+
+@@ items/seeds.gardenseed_mystery.description
+ما هذه؟ عند زرعها في ((الحديقة))، قد تصير أي شيء. أتمنى أن يكون شيئا جيدا.
+
+@@ items/seeds.gardenseed_mystery.displayname
+بذرة غريبة
+
+@@ items/seeds.gardenseed_onion.description
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((بصلة)).
+
+@@ items/seeds.gardenseed_onion.displayname
+بذرة البصل
+
+@@ items/seeds.gardenseed_potato.description
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((بطاطس)) لذيذة.
+
+@@ items/seeds.gardenseed_potato.displayname
+بذرة البطاطس
+
+@@ items/seeds.gardenseed_turnip.description
+عند زرعها في ((الحديقة))، ستصير هذه البذور ((لفتا)) شهيا.
+
+@@ items/seeds.gardenseed_turnip.displayname
+بذرة اللفت
+
+@@ items/seeds.orchardseed_apple.description
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شجرة ((تفاح)) جميلة.
+
+@@ items/seeds.orchardseed_apple.displayname
+بذرة التفاح
+
+@@ items/seeds.orchardseed_butterfly.description
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شيء غريب.
+
+@@ items/seeds.orchardseed_butterfly.displayname
+بذرة عجيبة
+
+@@ items/seeds.orchardseed_cherry.description
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شجرة ((كرز)) رائعة.
+
+@@ items/seeds.orchardseed_cherry.displayname
+بذرة الكرز
+
+@@ items/seeds.orchardseed_mulberry.description
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شجرة ((توت شامي))، تعيش عليها ديدان قز لطيفة. ثم ستنمو ((ألياف الحرير)) ولا شيء سواها.
+
+@@ items/seeds.orchardseed_mulberry.displayname
+بذرة التوت الشامي
+
+@@ items/seeds.orchardseed_olive.description
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شجرة ((زيتون)) معمرة جليلة.
+
+@@ items/seeds.orchardseed_olive.displayname
+بذرة الزيتون
+
+@@ items/seeds.orchardseed_peach.description
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شجرة ((خوخ)) باسقة ومثمرة.
+
+@@ items/seeds.orchardseed_peach.displayname
+بذرة الخوخ
+
+@@ items/seeds.orchardseed_pear.description
+عند زرعها في ((البستان))، ستنمو هذه البذرة إلى شجرة ((إجاص)) وفيرة العطاء.
+
+@@ items/seeds.orchardseed_pear.displayname
+بذرة الإجاص
+
+## FILE knowledges/destinations.txt
+
+@@ knowledges/destinations.knowledge_a2_sideb_hinted._textloc
+جزيرة جبلية فيها منجم فارغ وخروف ضائع.
+
+@@ knowledges/destinations.knowledge_a3_mine_hinted._textloc
+منجم يعج بعمال أرهقهم العمل.
+
+@@ knowledges/destinations.knowledge_al_lighthouse_thelighthouselit._textloc
+منارة مضاءة تتيح لك اكتشاف جزر جديدة.
+
+@@ knowledges/destinations.knowledge_ar1_field01_hinted._textloc
+جزيرة هادئة وادعة مليئة بحقول الأرز وغابة بلوط رطبة.
+
+@@ knowledges/destinations.knowledge_ar2_field02_hinted._textloc
+جزيرة صغيرة فيها حقول أرز وصخرة غريبة.
+
+@@ knowledges/destinations.knowledge_ar3_field03_hinted._textloc
+جزيرة صغيرة مليئة بالمعادن والبلوط.
+
+@@ knowledges/destinations.knowledge_as4_mountaintop_hinted._textloc
+تلميح إيه إس 4 ماونتن توب
+
+@@ knowledges/destinations.knowledge_b1_canalcity_doublejump._textloc
+مزار جميل وغامض يقع في ساحة البلدة.
+
+@@ knowledges/destinations.knowledge_b1_canalcity_hinted._textloc
+مدينة عظيمة فيها مزار غامض.
+
+@@ knowledges/destinations.knowledge_b1_canalcity_raccoonshop._textloc
+تضم متجر شركة الراكون، فيه بضائع للبيع والشراء.
+
+@@ knowledges/destinations.knowledge_b2_mansion_deerparentshouse._textloc
+فيلا ألبية ضخمة كانت ذات يوم لوالدي غوين.
+
+@@ knowledges/destinations.knowledge_b3_wintervillage_hinted._textloc
+قرية شتوية نائية منسية.
+
+@@ knowledges/destinations.knowledge_b4_wintermountain_hinted._textloc
+بقايا كوخ مهجور.
+
+@@ knowledges/destinations.knowledge_bl_lighthouse_hinted._textloc
+تلميح سي إل لايتهاوس
+
+@@ knowledges/destinations.knowledge_br1_forest01_hinted._textloc
+غابة مورقة فيها أشجار القيقب.
+
+@@ knowledges/destinations.knowledge_br2_forest02_hinted._textloc
+غابة فيها أشجار القيقب وصخور.
+
+@@ knowledges/destinations.knowledge_br3_forest03_hinted._textloc
+غابة عظيمة فيها أشجار القيقب ورواسب الأردواز.
+
+@@ knowledges/destinations.knowledge_br4_winter01_hinted._textloc
+منجم مهجور لا يقصده كثير من الزوار.
+
+@@ knowledges/destinations.knowledge_bs5_wintermountaintop_hinted._textloc
+تلميح بي إس 5 ونتر ماونتن توب
+
+@@ knowledges/destinations.knowledge_c1_neighbor_hinted._textloc
+مدينة عالمية فيها شتى أنواع المتاجر وأناس مثيرون للاهتمام.
+
+@@ knowledges/destinations.knowledge_c2_downtown_hinted._textloc
+ناطحات سحاب! ترف!
+
+@@ knowledges/destinations.knowledge_c3_parking_hinted._textloc
+الجانب المظلم من المدينة بحسب دليل السفر.
+
+@@ knowledges/destinations.knowledge_c4_billboards_flashinglights._textloc
+أضواء وامضة وشاشات عملاقة!
+
+@@ knowledges/destinations.knowledge_c6_port_hinted._textloc
+ميناء مليء بالحاويات وبأناس يعملون بجد.
+
+@@ knowledges/destinations.knowledge_ccontainercity_hinted._textloc
+ملجأ تحت الأرض بني من الحاويات.
+
+@@ knowledges/destinations.knowledge_collector_hinted._textloc
+مرفأ جامعة التحف العظيمة سوزان.
+
+@@ knowledges/destinations.knowledge_cr1_field01_hinted._textloc
+متنزه خلاب مليء بأشجار تحتضر.
+
+@@ knowledges/destinations.knowledge_cr2_field02_hinted._textloc
+متنزه ضخم بني تكريما لذكرى الراحل ثيودور الراكون.
+
+@@ knowledges/destinations.knowledge_cs6_downtowntop_hinted._textloc
+تلميح سي إس 6 داونتاون توب
+
+@@ knowledges/destinations.knowledge_d1_industry_hinted._textloc
+موطن أكبر مركز توزيع على هذا الجانب من البحر.
+
+@@ knowledges/destinations.knowledge_d2_occult_hinted._textloc
+موقع تخييم شهير لمحبي الغيبيات.
+
+@@ knowledges/destinations.knowledge_d3_factory_hinted._textloc
+مصنع مهجور بين الأشجار.
+
+@@ knowledges/destinations.knowledge_dl_lighthouse_hinted._textloc
+تلميح سي إل لايتهاوس
+
+@@ knowledges/destinations.knowledge_dr1_forest01_hinted._textloc
+غابة صغيرة تخيم عليها أشجار متسلطة.
+
+@@ knowledges/destinations.knowledge_dr2_forest02_hinted._textloc
+غابة مظلمة فيها شيء من الأناقة الجريئة.
+
+@@ knowledges/destinations.knowledge_dr3_forest03_hinted._textloc
+جزر غارقة لا يكاد يوجد فيها شيء يستحق المشاهدة.
+
+@@ knowledges/destinations.knowledge_dr4_forest04_hinted._textloc
+جزيرة معتمة مثالية للتنزه سيرا على الأقدام.
+
+@@ knowledges/destinations.knowledge_ds2_tower_hinted._textloc
+تلميح دي إس 2 تاور
+
+@@ knowledges/destinations.knowledge_e_hospital_hinted._textloc
+صرح مهيب يشهد على عظمة الطب الحديث.
+
+@@ knowledges/destinations.knowledge_h1_hinted._textloc
+جزيرة جرداء فيها مزار قديم.
+
+@@ knowledges/destinations.knowledge_h2_hinted._textloc
+حين كان هذا المزار ضائعا في البحر، كان يفيض بالحياة والقوة.
+
+@@ knowledges/destinations.knowledge_h3_hinted._textloc
+جزيرة فيها مزار غامض.
+
+@@ knowledges/destinations.knowledge_mistguardian_mysterious._textloc
+المجهول العظيم ينتظر في ما وراء ذلك الأفق.
+
+@@ knowledges/destinations.knowledge_tempisland._textloc
+جزيرة جميلة
+
+@@ knowledges/destinations.knowledge_trashisland_cleaned_hinted._textloc
+ميناء قديم جرى تنظيفه.
+
+@@ knowledges/destinations.knowledge_trashisland_hinted._textloc
+بقايا حوض سفن قديم.
+
+@@ knowledges/destinations.knowledge_trashisland_hinted1._textloc
+بقايا حوض سفن قديم.
+
+## FILE knowledges/events.txt
+
+@@ knowledges/events.knowledge_denizen_adrift._textloc
+تسمع صرخات الاستغاثة فوق الأمواج المتلاطمة على جانب قاربك.
+
+@@ knowledges/events.knowledge_dragon_showfloor._textloc
+حضور غامض يعكر صفو المياه.
+
+@@ knowledges/events.knowledge_first_movingobject._textloc
+يبدو ميكي حقا من النوع العنيف. المحيط قد يلتهمنا أحياء.
+
+@@ knowledges/events.knowledge_floatingcrates._textloc
+حطام سفن مرت من هنا.
+
+@@ knowledges/events.knowledge_jellyfish._textloc
+قناديل البحر مصدر الريح والضوء في هذه الأنحاء.
+
+@@ knowledges/events.knowledge_jellyfish_showfloor._textloc
+الريح والضوء في تلك الأنحاء غير مستقرين على غير العادة.
+
+@@ knowledges/events.knowledge_onionmonkey_shipyard._textloc
+بائع يتجول قرب ((حوض ألبرت لبناء السفن)) يبيع أغراضا صغيرة متنوعة.
+
+@@ knowledges/events.knowledge_onionmonkey_showfloor._textloc
+بائع يتجول في المحيط يبيع أغراضا صغيرة متنوعة.
+
+@@ knowledges/events.knowledge_storm._textloc
+هناك اضطراب فوق الماء. ربما عاصفة رعدية؟
+
+@@ knowledges/events.knowledge_turtle_sisterone._textloc
+أولغا، الأخت الوسطى بين الأخوات الثلاث. تستثمر جذوعك وخاماتك. سريعة الغضب بعض الشيء.
+
+@@ knowledges/events.knowledge_turtle_sisterthree._textloc
+ماشا، الكبرى بين الأخوات الثلاث. تستثمر معادنك وخشبك. تذكرك بأمك.
+
+@@ knowledges/events.knowledge_turtle_sistertwo._textloc
+إيرينا، الصغرى بين الأخوات الثلاث. تستثمر جذوعك وخاماتك التي تعبت في جمعها. ساذجة وطيبة.
+
+@@ knowledges/events.snakelikesfruitsandlovesfruitsalad._textloc
+تحب الفاكهة الناضجة، خصوصا في سلطة الفواكه
+
+## FILE knowledges/spirits.txt
+
+@@ knowledges/spirits.basiliskdata.cabinet01
+يعتقد سرا أن شياطين وغيلان الإصدار الثاني أفضل من الأول.
+
+@@ knowledges/spirits.basiliskdata.cabinet02
+لديه ولع ببول بنيان.
+
+@@ knowledges/spirits.basiliskdata.cabinet03
+لا يتمالك نفسه من تصحيح كلام من يقول "لا يهمني إلا قليلا".
+
+@@ knowledges/spirits.batdata.cabinet01
+لديها خاصية رؤية الألوان عند سماع الأصوات، أو الحس المتزامن بين الصوت واللون.
+
+@@ knowledges/spirits.batdata.cabinet02
+كانت محبوبة جدا في أرجاء أكاديمية الفنون.
+
+@@ knowledges/spirits.batdata.cabinet03
+تتمنى لو لم تكن تفقد اتزانها هكذا عندما يزورها أحد.
+
+@@ knowledges/spirits.bulldata.cabinet01
+يرى أنك لا تحتاجين إلى المعرفة الآن!
+
+@@ knowledges/spirits.bulldata.cabinet02
+يعشق الرخام على كل شيء.
+
+@@ knowledges/spirits.bulldata.cabinet03
+يقول إن ميكي لم يخسر قتالا قط.
+
+@@ knowledges/spirits.butterfliesdata.cabinet01
+لا ترفض مشروبا أبدا.
+
+@@ knowledges/spirits.butterfliesdata.cabinet02
+تخشى المجهول الكبير.
+
+@@ knowledges/spirits.butterfliesdata.cabinet03
+تقف دائما إلى جانب أختها الكبرى.
+
+@@ knowledges/spirits.deerdata.cabinet01
+كادت تفقد إصبعا وهي تعيش في مزرعة في إنديانا.
+
+@@ knowledges/spirits.deerdata.cabinet02
+علامة السجائر المفضلة لديها كانت دائما التفاحة الحمراء.
+
+@@ knowledges/spirits.deerdata.cabinet03
+في الليلة التي ماتت فيها أمها، أكلت خمسة دلاء من الفشار لتتجاوز حزنها.
+
+@@ knowledges/spirits.dogdata.cabinet01
+ربما لديها عينان في مؤخرة رأسها.
+
+@@ knowledges/spirits.dogdata.cabinet02
+تكره المتلكئين والمماطلين.
+
+@@ knowledges/spirits.dogdata.cabinet03
+رأت فيك الإمكانات منذ البداية.
+
+@@ knowledges/spirits.frogdata.cabinet01
+اصطاد سمكة بيديه العاريتين.
+
+@@ knowledges/spirits.frogdata.cabinet02
+نال جائزة مشاركة في مسابقة نحت الخشب
+
+@@ knowledges/spirits.frogdata.cabinet03
+يجلس أثناء الاستحمام.
+
+@@ knowledges/spirits.hedgehogdata.cabinet01
+عجينة فطيرتها السرية في الحقيقة مشتراة من المتجر.
+
+@@ knowledges/spirits.hedgehogdata.cabinet02
+تحب إحدى حفيداتها أكثر من الباقيات، لكنها لن تبوح بذلك أبدا.
+
+@@ knowledges/spirits.hedgehogdata.cabinet03
+تحلم أحيانا بذراعي أنسغار القويتين.
+
+@@ knowledges/spirits.hyenadata.cabinet01
+يحب التباهي بأصوله الأجنبية، لكنه لا يعرف الكثير عن بلد أبيه.
+
+@@ knowledges/spirits.hyenadata.cabinet02
+كثيرا ما يكون بملابسه الداخلية، لأنه "حار الطبع".
+
+@@ knowledges/spirits.hyenadata.cabinet03
+ذكريات طفولته ضبابية.
+
+@@ knowledges/spirits.knowledge_first_movingobject._textloc
+يبدو ميكي حقا من النوع العنيف. المحيط قد يلتهمنا أحياء.
+
+@@ knowledges/spirits.liondata.cabinet01
+يرش على نفسه عطور الآخرين كلما استطاع.
+
+@@ knowledges/spirits.liondata.cabinet02
+سرق ذات مرة منفضة سجائر كانت ملكه أصلا.
+
+@@ knowledges/spirits.liondata.cabinet03
+يحفظ قصائد بابلو نيرودا كلها تقريبا عن ظهر قلب.
+
+@@ knowledges/spirits.lynxdata.cabinet01
+تصنع غواكامولي لا يقاوم لكنها تكره أكله.
+
+@@ knowledges/spirits.lynxdata.cabinet02
+رغم احتجاجاتها العالية، تحب سماع غطيط جيوفاني.
+
+@@ knowledges/spirits.lynxdata.cabinet03
+صفعت جنديا نازيا بمقلاة من الحديد الزهر أثناء الحرب.
+
+@@ knowledges/spirits.mushroomdata.cabinet01
+رأى سنجابا ذات مرة.
+
+@@ knowledges/spirits.mushroomdata.cabinet02
+أكل فطورين في يوم واحد مرة.
+
+@@ knowledges/spirits.mushroomdata.cabinet03
+يحب النظر إلى النجوم في الليل.
+
+@@ knowledges/spirits.owldata.cabinet01
+لا يفهم سر الضجة حول نبيذ شابلي.
+
+@@ knowledges/spirits.owldata.cabinet02
+يحب الرغبي كثيرا.
+
+@@ knowledges/spirits.owldata.cabinet03
+يرى أن التحول الفكري في حركات ما بعد الحداثة كان خطأ.
+
+@@ knowledges/spirits.snakedata.cabinet01
+تظن أن السترين والكوارتز حجران مختلفان.
+
+@@ knowledges/spirits.snakedata.cabinet02
+قلدت ذات مرة حركات حقل عباد الشمس يوما كاملا.
+
+@@ knowledges/spirits.snakedata.cabinet03
+تعتقد سرا أن عائلة روز غريبة.
+
+@@ knowledges/spirits.tinyowldata.cabinet01
+فازت بالمركز الثاني في مسابقة تشيلسي السنوية لطبخ التشيلي.
+
+@@ knowledges/spirits.tinyowldata.cabinet02
+لا تنسى أبدا إن أساء إليها أحد يوما.
+
+@@ knowledges/spirits.tinyowldata.cabinet03
+لم يكن لها في حياتها سوى جار مفضل واحد.
+
+## FILE misc/conversations.txt
+
+@@ misc/conversations.defaultconversation.loctext
+...
+
+@@ misc/conversations.mourningconversation.loctext
+{Expression_Sad}...
+
+## FILE misc/credits.txt
+
+@@ misc/credits.endcredits.2dartist
+فنان الرسوم ثنائية الأبعاد
+
+@@ misc/credits.endcredits.addperformances
+أداءات إضافية بواسطة
+
+@@ misc/credits.endcredits.addperformances_harmonica
+ليو بيركوف (Harmonica)
+
+@@ misc/credits.endcredits.addperformances_violin
+ماريا غريغوريفا (Violin)
+
+@@ misc/credits.endcredits.addperformances_vocals
+مود بلانت-هوساروك (Vocals)
+
+@@ misc/credits.endcredits.animators
+رسامو الحركة
+
+@@ misc/credits.endcredits.animdirector
+مدير الرسوم المتحركة
+
+@@ misc/credits.endcredits.artdirector
+المدير الفني
+
+@@ misc/credits.endcredits.atypical_func_testers
+مختبرو الأداء الوظيفي
+
+@@ misc/credits.endcredits.atypical_qa_manager
+مدير استوديو ضمان الجودة
+
+@@ misc/credits.endcredits.ceo
+الرئيس والمدير التنفيذي
+
+@@ misc/credits.endcredits.commmanager
+مدير المجتمع
+
+@@ misc/credits.endcredits.copyeditor
+محرر النصوص الإنجليزية
+
+@@ misc/credits.endcredits.creativedirector
+المدير الإبداعي وكاتب القصة الرئيسي
+
+@@ misc/credits.endcredits.ep
+المنتج التنفيذي
+
+@@ misc/credits.endcredits.frenchloc
+الترجمة إلى الفرنسية
+
+@@ misc/credits.endcredits.gm_ass
+مساعد تصميم اللعبة
+
+@@ misc/credits.endcredits.gm_coor
+منسق تصميم اللعبة
+
+@@ misc/credits.endcredits.inlovingmemory
+تخليدا لذكرى
+
+@@ misc/credits.endcredits.japan_loc
+الترجمة إلى اليابانية
+
+@@ misc/credits.endcredits.japan_pub
+دعم النشر في اليابان
+
+@@ misc/credits.endcredits.ld
+مصمم المراحل
+
+@@ misc/credits.endcredits.ld_writers
+مصممو المراحل والكتاب
+
+@@ misc/credits.endcredits.leadqa
+كبير مختبري ضمان الجودة في التطوير
+
+@@ misc/credits.endcredits.linguistteam
+فريق اللغويين
+
+@@ misc/credits.endcredits.locprojectmanager
+مدير مشروع الترجمة
+
+@@ misc/credits.endcredits.locservices
+خدمات الترجمة
+
+@@ misc/credits.endcredits.man_dir
+المدير العام
+
+@@ misc/credits.endcredits.markdirector
+مدير التسويق
+
+@@ misc/credits.endcredits.musicby
+موسيقى
+
+@@ misc/credits.endcredits.netflix_bis_man
+مدير تطوير الأعمال
+
+@@ misc/credits.endcredits.netflix_head_external
+رئيس الألعاب الخارجية
+
+@@ misc/credits.endcredits.netflix_vp
+نائب الرئيس، الألعاب
+
+@@ misc/credits.endcredits.originalsongs
+أغان أصلية
+
+@@ misc/credits.endcredits.originalsongs_performed1
+أداء تيمبر سيربكي
+
+@@ misc/credits.endcredits.originalsongs_performed2
+أداء مود بلانت-هوساروك
+
+@@ misc/credits.endcredits.originalsongs_songname1
+"ماذا ستتركين خلفك (النسخة الأوركسترالية)"
+
+@@ misc/credits.endcredits.originalsongs_songname2
+"ماذا ستتركين خلفك (النسخة الأكوستيكية)"
+
+@@ misc/credits.endcredits.originalsongs_writtenby1
+تأليف ماكسيم لاكوست-لوبويس
+
+@@ misc/credits.endcredits.originalsongs_writtenby2
+تأليف ماكسيم لاكوست-لوبويس
+
+@@ misc/credits.endcredits.playdigious_assprod
+منتج مساعد
+
+@@ misc/credits.endcredits.playdigious_bdm
+مدير تطوير الأعمال
+
+@@ misc/credits.endcredits.playdigious_co1
+شريك مؤسس
+
+@@ misc/credits.endcredits.playdigious_comm
+مدير الاتصال
+
+@@ misc/credits.endcredits.playdigious_community_manager
+مدير المجتمع
+
+@@ misc/credits.endcredits.playdigious_da
+المدير الفني
+
+@@ misc/credits.endcredits.playdigious_dev
+مطور
+
+@@ misc/credits.endcredits.playdigious_dev_f
+مطورة
+
+@@ misc/credits.endcredits.playdigious_dev_m
+مطور
+
+@@ misc/credits.endcredits.playdigious_ext_dev
+رئيس التطوير الخارجي
+
+@@ misc/credits.endcredits.playdigious_int_dev
+رئيس التطوير الداخلي
+
+@@ misc/credits.endcredits.playdigious_lead_dev
+كبير المطورين
+
+@@ misc/credits.endcredits.playdigious_marketing
+رئيس التسويق
+
+@@ misc/credits.endcredits.playdigious_officemanager
+مدير المكتب
+
+@@ misc/credits.endcredits.playdigious_prod
+رئيس الإنتاج
+
+@@ misc/credits.endcredits.playdigious_qa
+مختبر ضمان الجودة
+
+@@ misc/credits.endcredits.playtesters
+اختبارات اللعب
+
+@@ misc/credits.endcredits.progdirector
+مدير البرمجة
+
+@@ misc/credits.endcredits.programmers
+المبرمجون
+
+@@ misc/credits.endcredits.project_coor
+منسق المشروع
+
+@@ misc/credits.endcredits.prservices
+خدمات الاتصالات والعلاقات العامة
+
+@@ misc/credits.endcredits.psy
+عالم نفس تنظيمي
+
+@@ misc/credits.endcredits.qa
+مختبرو ضمان الجودة
+
+@@ misc/credits.endcredits.research
+بناء العالم ودعم البحث
+
+@@ misc/credits.endcredits.sound
+تصميم الصوت ودمجه
+
+@@ misc/credits.endcredits.sound_designer1
+ماتيو بودي - مصمم صوت أول
+
+@@ misc/credits.endcredits.sound_designer2
+أولريك كوربي تريدل - مصمم صوت أول
+
+@@ misc/credits.endcredits.sound_designer3
+إيزابيل بوليو - مصممة صوت مبتدئة
+
+@@ misc/credits.endcredits.sound_lead
+إريك شو - رئيس قسم الصوتيات
+
+@@ misc/credits.endcredits.techart
+فنان تقني
+
+@@ misc/credits.endcredits.techdesigner
+مصمم تقني أول
+
+@@ misc/credits.endcredits.thanks
+ما كانت Spiritfarer لتتحقق لولا:
+
+@@ misc/credits.endcredits.thanks_alpha
+شكر خاص لمختبرينا في المرحلة التجريبية الأولى:
+
+@@ misc/credits.endcredits.thanks_beta
+ولمختبرينا في المرحلة التجريبية الثانية:
+
+@@ misc/credits.endcredits.thanks_corpo
+ما كانت Spiritfarer لتتحقق لولا
+
+@@ misc/credits.endcredits.thanks_demo
+ولمختبري النسخة التجريبية:
+
+@@ misc/credits.endcredits.thanks_friends
+شكر خاص لأصدقائنا وعائلاتنا الذين يدعموننا بكل محبة!
+
+@@ misc/credits.endcredits.thanks_tlgfans
+وبالطبع، كل حبنا لمحبينا ثاندرلينغز في أنحاء العالم. أنتم رائعون، ولولا دعمكم لما كان لاستوديونا وجود.
+
+@@ misc/credits.endcredits.thunderlotus
+ثاندر لوتس
+
+@@ misc/credits.endcredits.uiartist
+فنان واجهات المستخدم
+
+@@ misc/credits.endcredits.user_research_ass
+مساعد أبحاث المستخدم
+
+@@ misc/credits.endcredits.user_research_coor
+منسق أبحاث المستخدم
+
+@@ misc/credits.endcredits.viddirector
+مدير الفيديو
+
+@@ misc/credits.endcredits.xloc
+أدوات الترجمة والدعم مقدمة من شركة إكس لوك
+
+## FILE misc/spirits.txt
+
+@@ misc/spirits.basiliskdata._localizeddefaultname
+باك
+
+@@ misc/spirits.basiliskdata.moodperks.content
+يحصد الفطر.
+
+@@ misc/spirits.basiliskdata.moodperks.ecstatic
+يحصد جرعة الخبرة.
+
+@@ misc/spirits.basiliskdata.moodperks.happy
+يعطيك وجبات خفيفة.
+
+@@ misc/spirits.batdata._localizeddefaultname
+داريا
+
+@@ misc/spirits.bulldata._localizeddefaultname
+بروس وميكي
+
+@@ misc/spirits.bulldata.locname
+سكان أشداء
+
+@@ misc/spirits.bulldata.moodperks.content
+يقولان كلاما جارحا.
+
+@@ misc/spirits.bulldata.moodperks.ecstatic
+يحصدان خام النجم النابض.
+
+@@ misc/spirits.bulldata.moodperks.happy
+يحصدان الصوف.
+
+@@ misc/spirits.bulldata.moodperks.sad
+يطلقان الأغنام من حظيرتها.
+
+@@ misc/spirits.butterfliesdata._localizeddefaultname
+ليلي
+
+@@ misc/spirits.deerdata._localizeddefaultname
+غوين
+
+@@ misc/spirits.deerdata.locname
+ساكنة الميناء
+
+@@ misc/spirits.deerdata.moodperks.content
+تشتري الألياف.
+
+@@ misc/spirits.deerdata.moodperks.ecstatic
+تحصد الألياف.
+
+@@ misc/spirits.deerdata.moodperks.happy
+تشتري الخيوط.
+
+@@ misc/spirits.deerdata.moodperks.happy_2
+تستخدم النول.
+
+@@ misc/spirits.denizen
+جاكي
+
+@@ misc/spirits.denizen_a1data._localizeddefaultname
+مرشد جولة فوروغاوا
+
+@@ misc/spirits.denizen_adriftdata._localizeddefaultname
+ساكن تائه
+
+@@ misc/spirits.denizen_ar1data._localizeddefaultname
+مرشد جولة حقول غورينو
+
+@@ misc/spirits.denizen_b2data._localizeddefaultname
+بستاني فيلا ماجوري
+
+@@ misc/spirits.denizen_bl_producerdata._localizeddefaultname
+منتج أفلام رصيف نوردسي
+
+@@ misc/spirits.denizen_br4data._localizeddefaultname
+حارس مناجم كالتشتاين
+
+@@ misc/spirits.denizen_c1_diceboysdata._localizeddefaultname
+فرقة الراب في أوكسبري
+
+@@ misc/spirits.denizen_c1_lemonadedata._localizeddefaultname
+بائع من أوكسبري
+
+@@ misc/spirits.denizen_c3_gangdata._localizeddefaultname
+محب موسيقى من حارة إدجبورو
+
+@@ misc/spirits.denizen_c3_lizardkingdata._localizeddefaultname
+ملك حارة إدجبورو
+
+@@ misc/spirits.denizen_cr2data._localizeddefaultname
+عالم طبيعة من حديقة أمبرتاون
+
+@@ misc/spirits.denizen_dr4_berrydata._localizeddefaultname
+قاطف توت من الظلة المعتمة
+
+@@ misc/spirits.denizen_x_cleanupdata._localizeddefaultname
+مجدد جزيرة ميناء ألت
+
+@@ misc/spirits.denizen_x_hospital_caretakerdata._localizeddefaultname
+قيم أوفربروك
+
+@@ misc/spirits.denizen_x_hospital_kitchendata._localizeddefaultname
+طاقم مطبخ أوفربروك
+
+@@ misc/spirits.denizen_x_hospital_maintenancedata._localizeddefaultname
+طاقم صيانة أوفربروك
+
+@@ misc/spirits.denizen_x_hospital_medicaldata._localizeddefaultname
+الطاقم الطبي في أوفربروك
+
+@@ misc/spirits.denizen_x_hospital_patientsdata._localizeddefaultname
+مريض من أوفربروك
+
+@@ misc/spirits.dogdata._localizeddefaultname
+إيلينا
+
+@@ misc/spirits.dogdata.moodperks.sad
+تعطيك ملاحظات قاسية.
+
+@@ misc/spirits.frogdata._localizeddefaultname
+أتول
+
+@@ misc/spirits.frogdata.fooddislikes
+لا شيء
+
+@@ misc/spirits.frogdata.foodlikes
+كل شيء!
+
+@@ misc/spirits.frogdata.moodperks.content
+يصلح المباني على القارب.
+
+@@ misc/spirits.frogdata.moodperks.ecstatic
+يعزف موسيقى مفرحة.
+
+@@ misc/spirits.frogdata.moodperks.happy
+يحصد الخشب.
+
+@@ misc/spirits.frogdata.moodperks.happy_2
+يصنع الألواح.
+
+@@ misc/spirits.furogawa_denizen
+ساكن المدينة
+
+@@ misc/spirits.furogawa_village_denizen
+ساكن يجمع الفنون
+
+@@ misc/spirits.hedgehogdata._localizeddefaultname
+أليس
+
+@@ misc/spirits.hedgehogdata.moodperks.content_1
+تخرج الطعام المحترق.
+
+@@ misc/spirits.hedgehogdata.moodperks.content_2
+تطبخ لك الطعام.
+
+@@ misc/spirits.hedgehogdata.moodperks.ecstatic_1
+تعزف موسيقى مفرحة.
+
+@@ misc/spirits.hedgehogdata.moodperks.ecstatic_2
+تثرثر عن الوصفات.
+
+@@ misc/spirits.hedgehogdata.moodperks.happy_1
+تشتري المكونات.
+
+@@ misc/spirits.hedgehogdata.moodperks.happy_2
+تقطف فاكهة طازجة.
+
+@@ misc/spirits.hedgehogdata.moodperks.sad
+تقول كلاما جارحا.
+
+@@ misc/spirits.hummingberg_denizen
+ساكن السهول
+
+@@ misc/spirits.hyenadata._localizeddefaultname
+جاكي
+
+@@ misc/spirits.hyenadata.locname
+مجهول
+
+@@ misc/spirits.hyenadata.moodperks.ecstatic
+يساعد في أنحاء القارب
+
+@@ misc/spirits.hyenadata.moodperks.happy
+يحصد العسل
+
+@@ misc/spirits.hyenadata.moodperks.sad
+يتصرف بسوء
+
+@@ misc/spirits.importantdocumentsdata._localizeddefaultname
+وثائق مهمة
+
+@@ misc/spirits.liondata._localizeddefaultname
+جيوفاني
+
+@@ misc/spirits.liondata.locname
+ساكن جوال
+
+@@ misc/spirits.liondata.moodperks.content
+يغازل الركاب الآخرين.
+
+@@ misc/spirits.liondata.moodperks.ecstatic
+يحصد صخور المذنبات.
+
+@@ misc/spirits.liondata.moodperks.happy
+يعطيك جواهر.
+
+@@ misc/spirits.liondata.moodperks.sad
+يستلقي على الأريكة.
+
+@@ misc/spirits.lynxdata._localizeddefaultname
+أستريد
+
+@@ misc/spirits.lynxdata.moodperks.content
+تحصد الخام.
+
+@@ misc/spirits.lynxdata.moodperks.ecstatic
+تصطاد لك السمك.
+
+@@ misc/spirits.lynxdata.moodperks.happy
+تستخدم المسبك.
+
+@@ misc/spirits.lynxdata.moodperks.sad
+تقول كلاما جارحا.
+
+@@ misc/spirits.moodperks.verysad
+لا يفعل شيئا.
+
+@@ misc/spirits.mushroomdata._localizeddefaultname
+ستانلي
+
+@@ misc/spirits.mushroomdata.locname
+ساكن الحديقة
+
+@@ misc/spirits.mushroomdata.moodperks.content
+يجلب لك خردة لا نفع منها.
+
+@@ misc/spirits.mushroomdata.moodperks.ecstatic
+يتبعك أينما ذهبت.
+
+@@ misc/spirits.mushroomdata.moodperks.happy
+يعطيك رسومات جميلة.
+
+@@ misc/spirits.mushroomdata.moodperks.sad
+يكسر المحطات.
+
+@@ misc/spirits.neighbour_denizen
+ساكن الجوار
+
+@@ misc/spirits.onionmonkeydata._localizeddefaultname
+فرانسيس المكتنز
+
+@@ misc/spirits.owldata._localizeddefaultname
+غوستاف
+
+@@ misc/spirits.owldata.moodperks.content
+يعطيك أشياء ثمينة.
+
+@@ misc/spirits.owldata.moodperks.ecstatic
+يصنع السوشي.
+
+@@ misc/spirits.owldata.moodperks.happy
+يعزف موسيقى مبهجة.
+
+@@ misc/spirits.owldata.moodperks.sad
+يعزف موسيقى حزينة.
+
+@@ misc/spirits.pond_denizen
+ساكن البركة
+
+@@ misc/spirits.protest_denizen
+ساكن محتج
+
+@@ misc/spirits.sealdata._localizeddefaultname
+أليكس سائق الحافلة
+
+@@ misc/spirits.sharkdata._localizeddefaultname
+ألبرت صانع السفن
+
+@@ misc/spirits.snakedata._localizeddefaultname
+سمر
+
+@@ misc/spirits.snakedata.moodperks.ecstatic
+تشتري البذور.
+
+@@ misc/spirits.snakedata.moodperks.happy
+تعزف الموسيقى للنباتات.
+
+@@ misc/spirits.stelladata._localizeddefaultname
+ستيلا ودافوديل
+
+@@ misc/spirits.tinyowldata._localizeddefaultname
+بيفرلي
+
+@@ misc/spirits.tinyowldata.moodperks.content
+تحيك لك.
+
+@@ misc/spirits.tinyowldata.moodperks.ecstatic
+تعطيك جمر الوهج.
+
+@@ misc/spirits.tinyowldata.moodperks.happy
+تجلس على الكراسي.
+
+@@ misc/spirits.turtle_onedata._localizeddefaultname
+أولغا
+
+@@ misc/spirits.turtle_threedata._localizeddefaultname
+ماشا
+
+@@ misc/spirits.turtle_twodata._localizeddefaultname
+إيرينا
+
+@@ misc/spirits.uptight_denizen
+ساكن متزمت
+
+@@ misc/spirits.walrusdata._localizeddefaultname
+سوزان الجامعة للتحف
+
+## FILE misc/uimain_menu.txt
+
+@@ misc/uimain_menu.start_game
+ابدأ اللعبة
+
+## FILE mistguardian/conversations.txt  — speaker: Mist Guardians (Lily update)
+
+@@ mistguardian/conversations.mistguardian01-manualconversation.loctext
+{|Expression_Surprise}أخيرا نلتقي،
+{|Expression_Surprise}وجها لوجه.
+{|Expression_Surprise}طويلا ظللت أراقبك يا ستيلا.
+{|Expression_Surprise}قريبا وبعيدا في آن.
+{|Expression_Surprise}أبقيت بينك وبيني مسافة،
+{|Expression_Surprise}لكنك كنت تعلمين أنني هناك،
+{|Expression_Surprise}مختبئا في كل ظل،
+{|Expression_Surprise}متربصا في كل سكون.
+{|Expression_Surprise}منذ البداية الأولى وأنا جزء منك.
+{|Expression_Surprise}حتى حين كان وجودي مجرد فكرة غريبة.
+{|Expression_Surprise}وبينما أحاط بك أحباؤك بالرعاية والحنان،
+{|Expression_Surprise}انتظرت أنا في صمت.
+{|Expression_Surprise}فرحك وفخرك وسعادتك.
+{|Expression_Surprise}لحظات الضحك والنعيم والصداقة.
+{|Expression_Surprise}ولت.
+{|Expression_Surprise}أعلم أن الأمر يبدو كأنه حدث بالأمس،
+{|Expression_Surprise}لكن الساعة الرملية انقلبت،
+{|Expression_Surprise}وأخيرا،
+{|Expression_Surprise}وجدتني.
+{|Expression_Surprise}اذهبي الآن، فأنا لم أستيقظ تماما بعد.
+{|Expression_Surprise}عودي إلى واجباتك.
+{|Expression_Surprise}وواصلي رقصتك الرشيقة.
+{|Expression_Surprise}سنلتقي مجددا.
+{|Expression_Surprise}قريبا،
+{|Expression_Surprise}يا ناقلة الأرواح.
+
+@@ mistguardian/conversations.mistguardian02-manualconversation.loctext
+{|Expression_Surprise}وها أنت تعودين يا ناقلة الأرواح.
+{|Expression_Surprise}وقد أخضعتك حيرتك،
+{|Expression_Surprise}وارتباكك،
+{|Expression_Surprise}وخوفك.
+{|Expression_Surprise}مرة بعد مرة، تنادينني باسمي.
+{|Expression_Surprise}وتهمسين بأصداء جوهري لمن يخافون سماعه.
+{|Expression_Surprise}وأنت واقفة أمامي،
+{|Expression_Surprise}يغمر التردد قلبك.
+{|Expression_Surprise}تسعين إلى ترويضي، لكنك لا تفعلين سوى خدمتي.
+{|Expression_Surprise}والآن ترينني حقا.
+{|Expression_Surprise}ترين ما أفعله بمن تحبين.
+{|Expression_Surprise}كل هذه الدروب التي عبرتها، وهذه الأرواح التي احتضنتها.
+{|Expression_Surprise}حياتهم متشابكة مع حياتك.
+{|Expression_Surprise}ووجوههم منقوشة في ذاكرتك.
+{|Expression_Surprise}فتحت قلبك لمعاناة الآخرين،
+{|Expression_Surprise}وفي المقابل، تدفئ شرارتهم قلبك وترسم قدرك.
+{|Expression_Surprise}كل روح تذكير.
+{|Expression_Surprise}وكل روح وداع.
+{|Expression_Surprise}فماذا تعلمك هذه الأرواح؟
+{|Expression_Surprise}صراعاتهم، ومآسيهم؟
+{|Expression_Surprise}ذكرياتهم، وذكرياتك؟
+{|Expression_Surprise}أهم من يودعون، أم أنت من تودعين؟
+{|Expression_Surprise}لكنك لست مستعدة بعد يا ستيلا،
+{|Expression_Surprise}وهذه الأرواح ما زالت تحتاج إليك.
+{|Expression_Surprise}واصلي مهمتك يا ناقلة الأرواح.
+{|Expression_Surprise}قريبا يحين وقتك،
+{|Expression_Surprise}ونلتقي من جديد.
+{|Expression_Surprise}للمرة الأخيرة.
+
+@@ mistguardian/conversations.mistguardian03-manualconversation.loctext
+{|Expression_Surprise}كما كان مقدرا، ها نحن نلتقي مجددا يا ناقلة الأرواح.
+{|Expression_Surprise}للمرة الأخيرة.
+{|Expression_Surprise}واهنة وعاجزة، همسة خافتة تطفو في الصمت.
+{|Expression_Surprise}كلمات هامسة، وسؤال بسيط:
+{|Expression_Surprise}لماذا اخترت هذه الحياة يا ستيلا؟
+{|Expression_Surprise}لماذا أمضيتها ترافقين الآخرين في لحظاتهم الأخيرة؟
+{|Expression_Surprise}أكانت رسالتك واجبا حنونا ولد من الرحمة؟
+{|Expression_Surprise}أم استعراضا للأنانية، ولشك لا ينتهي؟
+{|Expression_Surprise}أفعلت ذلك من أجلهم؟
+{|Expression_Surprise}أم من أجلك؟
+{|Expression_Surprise}لتعرفيني، وتألفي حضوري؟
+{|Expression_Surprise}لتقهريني؟
+{|Expression_Surprise}هل صرت أقل رهبة في عينيك الآن؟
+{|Expression_Surprise}أم ما زلت ظلا مرعبا، وغيابا يصم الآذان؟
+{|Expression_Surprise}تذكري:
+{|Expression_Surprise}حين خانك جسدك، عرفت.
+{|Expression_Surprise}كنت قد رأيت ذلك ألف مرة.
+{|Expression_Surprise}عرفت أنني سآتي.
+{|Expression_Surprise}قاتلت ببسالة، ومع ذلك عانيت كل المعاناة.
+{|Expression_Surprise}كنت في أعماق قلبك،
+{|Expression_Surprise}كما كنت دائما.
+{|Expression_Surprise}في لحظاتك الأخيرة،
+{|Expression_Surprise}تلبين ندائي.
+{|Expression_Surprise}وتلفظين أنفاسك الأخيرة ببطء.
+{|Expression_Surprise}وها نحن هنا.
+{|Expression_Surprise}تعلمين أن هذه هي النهاية.
+{|Expression_Surprise}لكنك لست وحدك.
+{|Expression_Surprise}يحتضنك حب أمك.
+{|Expression_Surprise}والآن، أختك.
+{|Expression_Surprise}إنها هنا، تمسك بيدك.
+{|Expression_Surprise}اذهبي الآن.
+{|Expression_Surprise}لست وحدك.
+
+@@ mistguardian/conversations.mistowl-demo.loctext
+لا يمكنك المغامرة إلى ما وراء الضباب.
+
+@@ mistguardian/conversations.mistowl-requirementsmet.loctext
+لقد أتممت مهمتك، والقدر يناديك.
+انهضي، أيتها المنيرة!
+انهضي ونالي جزاءك العادل!
+يا لك من فتاة مرحة!
+
+@@ mistguardian/conversations.mistowl-requirementsnotmet.loctext
+أيتها المسافرة.
+لا يمكنك المغامرة إلى ما وراء الضباب.
+الأرواح الضائعة تحتاج إلى عزاء نورك الهادي.
+ابتعدي.
+

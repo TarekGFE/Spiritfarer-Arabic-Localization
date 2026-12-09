@@ -1,0 +1,2126 @@
+## FILE outfits/cat.txt
+
+@@ outfits/cat.dark._name
+غباري
+
+@@ outfits/cat.default._name
+فانيلا
+
+@@ outfits/cat.eshe._name
+كايتاغ
+
+@@ outfits/cat.pastel._name
+السيدة ماري آن
+
+@@ outfits/cat.periwinkle._name
+الأميرة
+
+@@ outfits/cat.purple._name
+بودينغ
+
+@@ outfits/cat.red._name
+غارفولد
+
+@@ outfits/cat.specialaliceoutfit._name
+توكس
+
+@@ outfits/cat.thora._name
+سكوغكات
+
+@@ outfits/cat.yellow._name
+سرخس
+
+## FILE outfits/full.txt
+
+@@ outfits/full.dark._name
+زي الشفق
+
+@@ outfits/full.default._name
+الزي الكلاسيكي
+
+@@ outfits/full.eshe._name
+زي إيشي
+
+@@ outfits/full.pastel._name
+زي الفصح
+
+@@ outfits/full.periwinkle._name
+زي الونكا
+
+@@ outfits/full.purple._name
+زي التوت الأسود
+
+@@ outfits/full.red._name
+زي القراصنة
+
+@@ outfits/full.specialaliceoutfit._name
+زي آني للشاطئ
+
+@@ outfits/full.thora._name
+زي ثورا
+
+@@ outfits/full.yellow._name
+زي يوم الأحد
+
+## FILE outfits/hat.txt
+
+@@ outfits/hat.dark._name
+قبعة داكنة
+
+@@ outfits/hat.default._name
+قبعة بحافة ذهبية
+
+@@ outfits/hat.eshe._name
+هتايتاغ
+
+@@ outfits/hat.pastel._name
+قبعة الأحد
+
+@@ outfits/hat.periwinkle._name
+قبعة ليلكية
+
+@@ outfits/hat.purple._name
+قبعة التوت
+
+@@ outfits/hat.red._name
+قبعة حمراء
+
+@@ outfits/hat.specialalicehat._name
+قبعة الشاطئ
+
+@@ outfits/hat.thora._name
+قبعة أودين
+
+@@ outfits/hat.yellow._name
+قبعة فيروزية
+
+## FILE outfits/pants.txt
+
+@@ outfits/pants.dark._name
+بنطال أخضر تنوبي
+
+@@ outfits/pants.default._name
+بنطال أخضر مزرق
+
+@@ outfits/pants.eshe._name
+فينغتاغش
+
+@@ outfits/pants.pastel._name
+بنطال بودري
+
+@@ outfits/pants.periwinkle._name
+بنطال برقوقي
+
+@@ outfits/pants.purple._name
+بنطال نيلي
+
+@@ outfits/pants.red._name
+بنطال عنابي
+
+@@ outfits/pants.specialalicepants._name
+جينز أزرق
+
+@@ outfits/pants.thora._name
+سروال كاونان
+
+@@ outfits/pants.yellow._name
+بنطال خردلي
+
+## FILE outfits/shirt.txt
+
+@@ outfits/shirt.dark._name
+بلوزة قطبية
+
+@@ outfits/shirt.default._name
+بلوزة صفراء
+
+@@ outfits/shirt.eshe._name
+فلوليويشيه
+
+@@ outfits/shirt.pastel._name
+بلوزة وردية
+
+@@ outfits/shirt.periwinkle._name
+بلوزة خزامية
+
+@@ outfits/shirt.purple._name
+بلوزة عاجية
+
+@@ outfits/shirt.red._name
+قميص ياقوتي
+
+@@ outfits/shirt.specialalicetop._name
+بلوزة كريمية
+
+@@ outfits/shirt.thora._name
+بلوزة إيسا
+
+@@ outfits/shirt.yellow._name
+بلوزة كتانية
+
+## FILE outfits/shoes.txt
+
+@@ outfits/shoes.dark._name
+حذاء رمادي
+
+@@ outfits/shoes.default._name
+حذاء أخضر
+
+@@ outfits/shoes.eshe._name
+شهتليهش
+
+@@ outfits/shoes.pastel._name
+حذاء وردي
+
+@@ outfits/shoes.periwinkle._name
+حذاء أرجواني فاتح
+
+@@ outfits/shoes.purple._name
+حذاء الأدميرال
+
+@@ outfits/shoes.red._name
+حذاء جينز
+
+@@ outfits/shoes.specialaliceshoes._name
+حذاء للمشي
+
+@@ outfits/shoes.thora._name
+حذاء جيرا
+
+@@ outfits/shoes.yellow._name
+حذاء مائي
+
+## FILE pager/conversations.txt
+
+@@ pager/conversations.hyenaconversation-errand1introduction.loctext
+()طوارئ بالمطبخ (1/3)
+[pause]-
+()[continue]أحتاج مساعدة حالا (2/3)
+[pause]-
+()[continue]أراك لاحقا (3/3)
+
+@@ pager/conversations.hyenaconversation-errand2introduction.loctext
+()أنا أنهار (1/3)
+[pause]-
+()[continue]ناس تائهون (2/3)
+[pause]-
+()[continue]ساعدوني رجاء (3/3)
+
+@@ pager/conversations.hyenaconversation-errand3introduction.loctext
+()لا شيء الآن(1/8)
+[pause]-
+()[continue]سآخذ غفوة (2/8)
+[pause]-
+()[continue]أختبئ من الحمقى (3/8)
+[pause]-
+()[continue]آسف رقم خطا (4/8)
+[pause]-
+()[continue]رقم خطا (5/8)
+[pause]-
+()[continue]رقم خاطئ* (6/8)
+[pause]-
+()[continue]ههه امزح امزح (7/8)
+[pause]-
+()[continue]ضحك (8/8)
+
+@@ pager/conversations.hyenaconversation-errand4introduction.loctext
+()انقطع التيار (1/3)
+[pause]-
+()[continue]مشغول عن الإصلاح (2/3)
+[pause]-
+()[continue]عاجل تعالوا رجاء (3/3)
+
+## FILE passenger/conversations.txt
+
+@@ passenger/conversations._snake-buildheaterfirstreminder._independenttextbubbleloc
+أين سمر؟
+
+@@ passenger/conversations._snake-buildheaterfirstreminder.loctext
+هل رأيت سمر اليوم؟
+{|Expression_Pensive}أظنها لم تستيقظ هذا الصباح.
+{|Expression_Pensive}هذا غريب. فهي تستيقظ عادة مع أول خيوط الضوء.
+
+@@ passenger/conversations._snake-buildheaterthirdreminder._independenttextbubbleloc
+علينا أن نفعل شيئا...
+
+@@ passenger/conversations._snake-buildheaterthirdreminder.loctext
+{|Expression_Pensive}يبدو أن هناك خطبا ما في بيتها.
+{|Expression_Headnod}ربما يستطيع ((ألبرت صانع السفن)) مساعدتنا؟
+
+@@ passenger/conversations.genericaccept-glue01.loctext
+{Restless}لا أشعر أنني بخير.
+
+@@ passenger/conversations.genericaccept-glue02.loctext
+{Restless}رأسي يؤلمني.
+
+@@ passenger/conversations.genericaccept-glue03.loctext
+{Restless}لا أستطيع الرؤية.
+
+@@ passenger/conversations.genericaccept-glue04.loctext
+{Restless}من أنت مجددا؟
+
+@@ passenger/conversations.genericrefuse.loctext
+شكرا لك، لكنني لا أريد ذلك.
+
+@@ passenger/conversations.hedgehog-movehousedownintroduction._independenttextbubbleloc
+هل يمكنني التحدث إليك؟
+
+@@ passenger/conversations.hedgehog-movehousedownintroduction.loctext
+ربما لاحظت ذلك، لكن أليس، حسنا...
+{|Expression_Pensive}يبدو أنها تجد صعوبة في التنقل، أليس كذلك؟
+{|Expression_Pensive}لا أظنها تستطيع استخدام السلالم بعد الآن...
+
+@@ passenger/conversations.passenger_startsnailsevent._independenttextbubbleloc
+ماذا لدينا هنا؟
+
+@@ passenger/conversations.passenger_startsnailsevent.loctext
+[CancelTimer]ستيلا، لا أظن أن أليس في حال تسمح بهذا.
+هل ما زلت تريدين اللعب؟
+
+@@ passenger/conversations.passenger_startsnailsevent_no.loctext
+حسنا، هيا بنا!
+
+@@ passenger/conversations.passenger_startsnailsevent_yes.loctext
+حسنا، هيا بنا!
+
+@@ passenger/conversations.passengerconversation-basilisk-morning._commenttext
+صباح الخير.
+
+@@ passenger/conversations.passengerconversation-bull-morning._commenttext
+صباح الخير يا صغيرة.
+
+@@ passenger/conversations.passengerconversation-butterflies-morning._commenttext
+صباح الخير.
+
+@@ passenger/conversations.passengerconversation-deer-morning._commenttext
+صباح الخير يا ستيلا.
+
+@@ passenger/conversations.passengerconversation-dog-morning._commenttext
+صباح الخير.
+
+@@ passenger/conversations.passengerconversation-fallingstarsatmosphere01.loctext
+لا يعجبني هذا.
+
+@@ passenger/conversations.passengerconversation-fallingstarsatmosphere02.loctext
+ما الذي يحدث؟
+
+@@ passenger/conversations.passengerconversation-frog-morning._commenttext
+صباح الخير يا برعمتي!
+
+@@ passenger/conversations.passengerconversation-gwenismissingreminder01._commenttext
+أين غوين؟
+
+@@ passenger/conversations.passengerconversation-gwenismissingreminder01._independenttextbubbleloc
+أين غوين؟
+
+@@ passenger/conversations.passengerconversation-gwenismissingreminder01.loctext
+لم أرها منذ فترة.
+{|Expression_Pensive}هل تظنين أنها هربت؟
+{|Expression_Pensive}ربما عادت إلى بيت والديها؟
+
+@@ passenger/conversations.passengerconversation-gwenismissingreminder02._commenttext
+غوين ليست هنا.
+
+@@ passenger/conversations.passengerconversation-gwenismissingreminder02._independenttextbubbleloc
+غوين رحلت.
+
+@@ passenger/conversations.passengerconversation-gwenismissingreminder02.loctext
+ربما ذهبت إلى جزيرة ما.
+{|Expression_Pensive}أين... لا أعلم.
+{|Expression_Pensive}هل تعرف أي مكان في هذا العالم أصلا؟
+
+@@ passenger/conversations.passengerconversation-gwenismissingreminder03._commenttext
+غريب!
+
+@@ passenger/conversations.passengerconversation-gwenismissingreminder03._independenttextbubbleloc
+عجيب!
+
+@@ passenger/conversations.passengerconversation-gwenismissingreminder03.loctext
+أتساءل أين عساها تكون غوين.
+{|Expression_Pensive}ربما سافرت لتصفي ذهنها؟
+{|Expression_Pensive}عليك أن تبحثي عن صديقتك يا ستيلا.
+
+@@ passenger/conversations.passengerconversation-hedgehog-morning._commenttext
+صباح الخير.
+
+@@ passenger/conversations.passengerconversation-hyena-morning._commenttext
+صباح الخير.
+
+@@ passenger/conversations.passengerconversation-jellyfisheventafterrelease._independenttextbubbleloc
+أوه!
+
+@@ passenger/conversations.passengerconversation-jellyfisheventafterrelease.loctext
+ربما رحلت صديقتك غوين، لكن قناديل البحر هذه لم ترحل.
+{|Expression_Pensive}ذلك الرمز على بابها يفعل شيئا ما.
+{|Expression_Pensive}قد يكون هو المفتاح لصد قناديل البحر هذه.
+{|Expression_Headnod}جربيه.
+
+@@ passenger/conversations.passengerconversation-lion-morning._commenttext
+صباح الخير.
+
+@@ passenger/conversations.passengerconversation-lynx-morning._commenttext
+صباح الخير.
+
+@@ passenger/conversations.passengerconversation-mushroom-morning._commenttext
+صباح الخير.
+
+@@ passenger/conversations.passengerconversation-owl-morning._commenttext
+صباح الخير.
+
+@@ passenger/conversations.passengerconversation-rain01.loctext
+أوه، هذا المطر!
+هل سيتوقف يوما ما؟
+
+@@ passenger/conversations.passengerconversation-rain02.loctext
+المطر يفسد اليوم حقا، أليس كذلك؟
+
+@@ passenger/conversations.passengerconversation-rain03.loctext
+لست من محبي هذا الطقس!
+
+@@ passenger/conversations.passengerconversation-readyforplay01.loctext
+لنر ما الذي تستطيعه هذه الصغيرة.
+
+@@ passenger/conversations.passengerconversation-readyforplay02.loctext
+حسنا، هيا بنا.
+
+@@ passenger/conversations.passengerconversation-sheepeatfood._independenttextbubbleloc
+أوه، لا!
+
+@@ passenger/conversations.passengerconversation-sheepeatfood.loctext
+ذلك الخروف يأكل محاصيلك!
+{|Expression_Surprise}آه، يا لحديقتك المسكينة.
+{|Expression_Headnod}عليك أن تضعيه في حظيرة في مكان ما.
+
+@@ passenger/conversations.passengerconversation-sheepeatfoodfield._independenttextbubbleloc
+رائع!
+
+@@ passenger/conversations.passengerconversation-sheepeatfoodfield.loctext
+هذه الخراف تأكل ما زرعته.
+{|Expression_Pensive}لن يعطي ذلك الحقل شيئا إن واصلت قضمه.
+{|Expression_Pensive}ألا توجد جزيرة فيها حظيرة في مكان ما؟
+
+@@ passenger/conversations.passengerconversation-snake-morning._commenttext
+صباح الخير يا نحلة العسل.
+
+@@ passenger/conversations.passengerconversation-tinyowl-morning._commenttext
+صباح الخير.
+
+@@ passenger/conversations.passenger-dragoncancel.loctext
+إنه مخيف حقا، أليس كذلك؟
+
+@@ passenger/conversations.passenger-dragonconfirm.loctext
+حسنا. لنستعد له.
+
+@@ passenger/conversations.passenger-notreadyatportal01.loctext
+لنخرج من هنا، رجاء.
+
+@@ passenger/conversations.passenger-notreadyatportal02.loctext
+لا أريد أن أكون هنا.
+
+@@ passenger/conversations.passenger-notreadyatportal03.loctext
+ماذا كنا نفعل هنا؟
+علينا أن نغادر.
+
+@@ passenger/conversations.passenger-notreadyatportal04.loctext
+لا أظن أنني على استعداد لأكون هنا.
+
+@@ passenger/conversations.passenger-sleepingoustidechainconversation.loctext
+عليك أن تضيفي ((بيت ضيافة)) إلى هذا القارب.
+
+@@ passenger/conversations.snakeconversation-dragonintro-generic.loctext
+سمر نائمة، لكن التنين جاء مع ذلك.
+هل تريدين مساعدته؟
+
+@@ passenger/conversations.snakeconversation-dragonoutro._independenttextbubbleloc
+يبدو أن ذلك ساعده.
+
+@@ passenger/conversations.snakeconversation-dragonoutro.loctext
+[start]يا له من عرض مذهل يا ستيلا!
+لا بد أن سمر كانت ستستحسن ذلك.
+
+## FILE presence/huge_boat.txt
+
+@@ presence/huge_boat.name
+على متن بقرة البحر المغامرة
+
+## FILE presence/huger_boat.txt
+
+@@ presence/huger_boat.name
+على متن الدلفين الجسور
+
+## FILE presence/huger_boat_01.txt
+
+@@ presence/huger_boat_01.name
+على متن حوت وحيد القرن المشاكس
+
+## FILE presence/huger_boat_02.txt
+
+@@ presence/huger_boat_02.name
+على متن حوت البيلوغا الخالي من العيوب
+
+## FILE presence/huger_boat_03.txt
+
+@@ presence/huger_boat_03.name
+على متن الأوركا الصامتة
+
+## FILE presence/huger_boat_04.txt
+
+@@ presence/huger_boat_04.name
+على متن الحوت المقدام
+
+## FILE presence/large_boat.txt
+
+@@ presence/large_boat.name
+على متن القضاعة الباسلة
+
+## FILE presence/startup_boat.txt
+
+@@ presence/startup_boat.name
+على متن الكريل المستكشف
+
+## FILE prompts/conversations.txt
+
+@@ prompts/conversations.interact-stellalastvoyagemanualconversation.loctext
+من هذه اللحظة فصاعدا، لا مجال للعودة.
+هل تريدين المتابعة؟
+
+## FILE quests/basilisk.txt
+
+@@ quests/basilisk.activeshrine._descriptionloc
+اكتسبي قوى النور.
+
+@@ quests/basilisk.adventurerscard._flavortextloc
+قال باك إنني سأتلقى بطاقة أو شيئا من هذا القبيل في البريد. علي أن أذهب لأرى ما هي!
+
+@@ quests/basilisk.bas-continuedndquest._descriptionloc
+اجمعي وجبات خفيفة لحفل باك!
+
+@@ quests/basilisk.basequest._descriptionloc
+تحدثي إلى باك في ((فوروغاوا)).
+
+@@ quests/basilisk.bas-gatherallfooditemsfordndparty_corndog._descriptionloc
+((أعطي)) باك ((كورن دوغ)).
+
+@@ quests/basilisk.bas-gatherallfooditemsfordndparty_corndog_1._descriptionloc
+((أعطي)) باك ((فشارا)).
+
+@@ quests/basilisk.bas-gatherallfooditemsfordndparty_toffee._descriptionloc
+((أعطي)) باك ((توفي)).
+
+@@ quests/basilisk.bas-headwheredndparyisnow._descriptionloc
+توجهي إلى ((نوردفايلر)) للقاء أصدقاء باك.
+
+@@ quests/basilisk.basilisk._talktodescription
+تحدثي إلى باك.
+
+@@ quests/basilisk.basiliskhouse._flavortextloc
+راكب آخر. بيت آخر. وعلى ما يبدو أن هذا البيت معقد.
+
+@@ quests/basilisk.basiliskhouse._namekeyloc
+عرين العجائب
+
+@@ quests/basilisk.bas-shadyraccoonblueprint._descriptionloc
+((اشتري)) مخطط غرفة باك في ((حارة إدجبورو)).
+
+@@ quests/basilisk.buildbasilisksbuilding.description
+((ابني)) عرين العجائب لباك.
+
+@@ quests/basilisk.checkthemail._descriptionloc
+تفقدي البريد.
+
+@@ quests/basilisk.compositequest._flavortextloc
+مغامرة مع شجرة عرافة غريبة الأطوار وأصدقاء يلعبون لعب الأدوار. باك خياله نشط فعلا...
+
+@@ quests/basilisk.denizenadvice._descriptionloc
+قابلي ملك السحالي في ((حارة إدجبورو)).
+
+@@ quests/basilisk.denizenadvice._flavortextloc
+ما هو ملك السحالي؟ ليتني أعرف!
+
+@@ quests/basilisk.denizenadvice._namekeyloc
+ملك السحالي
+
+@@ quests/basilisk.denizenadvice2._descriptionloc
+نفذي أوامر ملوك السحالي.
+
+@@ quests/basilisk.dl_lighthouse._descriptionloc
+يجب إشعال نيران توندور. يبدو أنها المنارات التي تحتاج إلى تشغيل.
+
+@@ quests/basilisk.dl_lighthouse._namekeyloc
+نيران توندور
+
+@@ quests/basilisk.dndfriendb1._descriptionloc
+جدي جيروم صديق باك في ((هامينغبرغ)).
+
+@@ quests/basilisk.dndfriendc1._descriptionloc
+جدي بوب صديق باك في ((أوكسبري)).
+
+@@ quests/basilisk.dndfriendd1._descriptionloc
+جدي بريان صديق باك في ((شركة بوتوم لاين)).
+
+@@ quests/basilisk.findfriends._namekeyloc
+الرفقة الفضية
+
+@@ quests/basilisk.haveoneobol._descriptionloc
+احصلي على ((أوبول)) واحد.
+
+@@ quests/basilisk.headwhere2nddndpartyisnow._descriptionloc
+توجهي إلى ((-185))، ((-92)).
+
+@@ quests/basilisk.lightal._descriptionloc
+أضيئي ((منارة هيكاريشيما)).
+
+@@ quests/basilisk.lightbl._descriptionloc
+أضيئي ((رصيف نوردسي)).
+
+@@ quests/basilisk.lightcl._descriptionloc
+أضيئي ((ممشى ساندويتش)).
+
+@@ quests/basilisk.lightthelighthouses._flavortextloc
+يجب إشعال نيران توندور. يبدو أنها المنارات التي تحتاج إلى تشغيل.
+
+@@ quests/basilisk.lightthelighthouses._namekeyloc
+نيران توندور
+
+@@ quests/basilisk.monkeyquest._descriptionloc
+أنجزي ((المشوار)) المناسب.
+
+@@ quests/basilisk.monkeyquest._flavortextloc
+ما قصة هذا الشخص؟ تاجر متجول... إنه ((فرانسيس)) بلا شك، أليس كذلك؟
+
+@@ quests/basilisk.monkeyquest._namekeyloc
+رؤى الزيت
+
+@@ quests/basilisk.peekabooafteral._descriptionloc
+قاتلي ((الأورك ذوي الفولاذ الظلي)).
+
+@@ quests/basilisk.peekabooafterbl._descriptionloc
+قاتلي ((الأورك ذوي الفولاذ الظلي)).
+
+@@ quests/basilisk.peekabooaftercl._descriptionloc
+قاتلي ((الأورك ذوي الفولاذ الظلي)).
+
+@@ quests/basilisk.peekabooafterthirdlighthouse._descriptionloc
+قاتلي ((الأورك ذوي الفولاذ الظلي)).
+
+@@ quests/basilisk.readletter._descriptionloc
+اقرئي الرسالة.
+
+@@ quests/basilisk.shrineadventure._flavortextloc
+مزار في وسط المحيط. وشر قديم. ما احتمال ذلك؟
+
+@@ quests/basilisk.shrineadventure._namekeyloc
+شياطين النور
+
+@@ quests/basilisk.talkattavern._descriptionloc
+توجهي إلى ((نوردفايلر)).
+
+@@ quests/basilisk.talkattavern_1._descriptionloc
+تحدثي إلى باك.
+
+@@ quests/basilisk.talktooracle._descriptionloc
+تحدثي إلى شجرة العرافة في ((فوروغاوا)).
+
+@@ quests/basilisk.treasuremap01acquired._descriptionloc
+جدي الغنيمة الضائعة لشركة كروز إند.
+
+@@ quests/basilisk.treasuremaps._flavortextloc
+باك متحمس جدا لمجلة أو دورية أو أيا كان اسمها.
+
+@@ quests/basilisk.treasuremaps._namekeyloc
+مجلة الناهبين الأدبية
+
+@@ quests/basilisk.treasuremaps_1._flavortextloc
+عدد آخر من مجلة الناهبين الأدبية كفيل بأن يرسلني في رحلة طويلة.
+
+@@ quests/basilisk.viewtreasuremap01._descriptionloc
+((اعرضي)) ((خريطة بورتولان رقم 1 من مجلة الناهبين الأدبية)) في ((غرفة الأرشيف ب-2522)).
+
+@@ quests/basilisk.viewtreasuremap02._descriptionloc
+((اعرضي)) ((خريطة بورتولان رقم 2 من مجلة الناهبين الأدبية)) في ((غرفة الأرشيف ب-2522)).
+
+@@ quests/basilisk.viewtreasuremap03._descriptionloc
+((اعرضي)) ((خريطة بورتولان رقم 3 من مجلة الناهبين الأدبية)) في ((غرفة الأرشيف ب-2522)).
+
+@@ quests/basilisk.viewtreasuremap04._descriptionloc
+((اعرضي)) ((خريطة بورتولان رقم 4 من مجلة الناهبين الأدبية)) في ((غرفة الأرشيف ب-2522)).
+
+@@ quests/basilisk.viewtreasuremap05._descriptionloc
+((اعرضي)) ((خريطة بورتولان رقم 5 من مجلة الناهبين الأدبية)) في ((غرفة الأرشيف ب-2522)).
+
+@@ quests/basilisk.viewtreasuremap06._descriptionloc
+((اعرضي)) ((خريطة بورتولان رقم 6 من مجلة الناهبين الأدبية)) في ((غرفة الأرشيف ب-2522)).
+
+## FILE quests/bat.txt
+
+@@ quests/bat.basequest._namekeyloc
+الحراسة الليلية
+
+@@ quests/bat.bat._talktodescription
+تحدثي إلى داريا.
+
+@@ quests/bat.completeallmindpalaceevents._descriptionloc
+اشتري أغراضا جديدة من ((آلة البيع)).
+
+@@ quests/bat.completeallmindpalaceevents._flavortextloc
+كانت تجربة داريا مذهلة حقا، لكنني أظنها تساعدها. فربما إن ساعدت في تحسين ((أوفربروك)) تتحسن حالتها أكثر؟
+
+@@ quests/bat.completeallmindpalaceevents._namekeyloc
+الأيام الجبارة
+
+@@ quests/bat.completemonkeyerrand._descriptionloc
+أنجزي مشوار فرانسيس لتحصلي على ((الآلة الموسيقية الغريبة)).
+
+@@ quests/bat.findstaff._descriptionloc
+أنجزي ((مقالب)) المشرف لملء الوظائف الشاغرة في ((أوفربروك)).
+
+@@ quests/bat.findstaff._flavortextloc
+بعد رحيل جاكي، صارت مشكلة نقص الموظفين في ((أوفربروك)) واضحة. علي أن أساعد المشرف في إيجاد موظفين جدد ليعتنوا بالمرضى على نحو أفضل.
+
+@@ quests/bat.findstaff._namekeyloc
+الحراسة الليلية
+
+@@ quests/bat.getbatinstrumentcomposite._flavortextloc
+طلبت مني داريا آلة موسيقية غريبة: "مركب رشيق، صواريه من البلور وأشرعته من فولاذ ملتو." ربما يعرف ((فرانسيس)) شيئا عنها؟
+
+@@ quests/bat.getbatinstrumentcomposite._namekeyloc
+منظر ساكن حار لستة ألوان
+
+@@ quests/bat.itemgiftquest._descriptionloc
+((أعطي)) داريا ((الآلة الموسيقية الغريبة)) في ((أوفربروك)).
+
+@@ quests/bat.leaveisland._descriptionloc
+تحدثي إلى داريا في ((أوفربروك)).
+
+@@ quests/bat.maininventoryquest._descriptionloc
+جدي طريقة لإيقاظ "المريضة الصعبة".
+
+@@ quests/bat.meetbat._descriptionloc
+((اعزفي)) اللحن الغريب في غرفة "المريضة الصعبة".
+
+@@ quests/bat.meetbatcomposite._flavortextloc
+لم يكن جاكي في مكانه المعتاد، فتمكنت من دخول غرفة "المريضة الصعبة". تبدو غير مستجيبة، لكن ربما أستطيع إخراجها من حالتها؟
+
+@@ quests/bat.meetbatcomposite._namekeyloc
+عازف الغيتار العجوز
+
+@@ quests/bat.mindpalace_breakroom._descriptionloc
+((اعزفي)) أغنية داريا في مكان ما قرب آلة البيع في ((أوفربروك)).
+
+@@ quests/bat.mindpalace_breakroom._flavortextloc
+صارت المنطقة حول آلة البيع في ((أوفربروك)) أجمل بكثير الآن. علي أن أجرب عزف أغنية داريا هناك.
+
+@@ quests/bat.mindpalace_breakroom._namekeyloc
+غرف على البحر
+
+@@ quests/bat.mindpalace_cafeteria._descriptionloc
+((اعزفي)) أغنية داريا في مكان ما داخل المقصف في ((أوفربروك)).
+
+@@ quests/bat.mindpalace_cafeteria._flavortextloc
+صارت المنطقة حول المقصف في ((أوفربروك)) أجمل بكثير الآن. علي أن أجرب عزف أغنية داريا هناك.
+
+@@ quests/bat.mindpalace_cafeteria._namekeyloc
+العشاء الأخير
+
+@@ quests/bat.mindpalace_ruins._descriptionloc
+((اعزفي)) أغنية داريا في مكان ما قرب محطة الكهرباء في ((أوفربروك)).
+
+@@ quests/bat.mindpalace_ruins._flavortextloc
+صارت المنطقة حول محطة الكهرباء في ((أوفربروك)) أجمل بكثير الآن. علي أن أجرب عزف أغنية داريا هناك.
+
+@@ quests/bat.mindpalace_ruins._namekeyloc
+الموجة العظيمة
+
+@@ quests/bat.mindpalace_tower._descriptionloc
+((اعزفي)) أغنية داريا خارج غرفة داريا في ((أوفربروك)).
+
+@@ quests/bat.mindpalace_tower._flavortextloc
+داريا، على عادتها، طلبت مني بغموض أن أعزف أغنيتها خارج غرفتها مباشرة. علي أن أجرب ذلك!
+
+@@ quests/bat.mindpalace_tower._namekeyloc
+طوف الميدوزا
+
+@@ quests/bat.releasebatcomposite._flavortextloc
+وصلتني رسالة من مشرف ((أوفربروك)). داريا تريد أن تراني. علي أن أسرع.
+
+@@ quests/bat.releasebatcomposite._namekeyloc
+انطباع، شروق الشمس
+
+@@ quests/bat.spiritprogressquest._descriptionloc
+أوصلي داريا إلى ((الباب الأبدي)).
+
+@@ quests/bat.spiritprogressquest._flavortextloc
+داريا مستعدة للرحيل إلى ((الباب الأبدي)). لا أظنها تحب القارب كثيرا، لذا علي أن أوصلها بسرعة.
+
+@@ quests/bat.talktobat._descriptionloc
+تحدثي إلى داريا في غرفتها في ((أوفربروك)).
+
+@@ quests/bat.talktobat._flavortextloc
+وصلتني رسالة من مشرف داريا. إنها ترغب في رؤيتي.
+
+@@ quests/bat.talktoonionmonkey._descriptionloc
+اسألي فرانسيس التاجر المتجول عن طلب داريا الغريب.
+
+## FILE quests/bull.txt
+
+@@ quests/bull.atshrine._descriptionloc
+تحدثي إلى بروس وميكي.
+
+@@ quests/bull.buildbullbuilding.flavortext
+يقولان إنهما يريدان قصرا ليعيشا فيه، لكن هذا يبدو مبالغا فيه بعض الشيء.
+
+@@ quests/bull.buildbullbuilding.name
+القصر الصغير
+
+@@ quests/bull.buildingquest._descriptionloc
+((ابني)) ((الكسارة)).
+
+@@ quests/bull.buildingquest._namekeyloc
+حطم! حطم!
+
+@@ quests/bull.bull._talktodescription
+تحدثي إلى بروس وميكي.
+
+@@ quests/bull.bulldecorations.flavortext
+إذن ظهرت الحقيقة أخيرا! يريدانني أن أجعله أكثر فخامة.
+
+@@ quests/bull.bulldecorations.name
+أسلوب حياة الأثرياء والمشاهير
+
+@@ quests/bull.bully._descriptionloc
+جدي عاملا لتخويفه.
+
+@@ quests/bull.bully._flavortextloc
+هذا يبدو خاطئا. ويبدو غير قانوني. سأوهمهم بأنني أتنمر عليهم، لكنني سأبقى لطيفة.
+
+@@ quests/bull.bully._namekeyloc
+التنمر للمبتدئين
+
+@@ quests/bull.buyadecoration-somethingbig.description
+((طوري)) بيتهما بإضافة شيء كبير.
+
+@@ quests/bull.buyadecoration-somethingflashy.description
+((طوري)) بيتهما بإضافة شيء لافت للأنظار.
+
+@@ quests/bull.buyadecoration-somethingloud.description
+((طوري)) بيتهما بإضافة شيء صاخب.
+
+@@ quests/bull.buybullhouse.description
+((ابني)) ((وكر بروس وميكي)).
+
+@@ quests/bull.compositequest._flavortextloc
+كل هذا الضجيج والعنف لا يمكن أن يكون جيدا لهما! أظن أن وجود ((كسارة)) قد يهدئهما.
+
+@@ quests/bull.compositequest._namekeyloc
+حطم! حطم!
+
+@@ quests/bull.crushsomething._descriptionloc
+((اسحقي)) ((صخرة)).
+
+@@ quests/bull.fallingstars._descriptionloc
+جدي أشعة النجوم النابضة.
+
+@@ quests/bull.fallingstars._flavortextloc
+عرض ضوئي في عرض البحر؟ هذا لا يفوتني!
+
+@@ quests/bull.fallingstars._namekeyloc
+إيقاع الليل
+
+@@ quests/bull.fancyfood.description
+((أعطي)) بروس ((لفافة الكركند)).
+
+@@ quests/bull.fedbruce.flavortext
+بروس وميكي يريدان مني أن أعد لهما الطعام. آمل ألا أفسد طلبهما.
+
+@@ quests/bull.fedbruce.name
+طعم البيت
+
+@@ quests/bull.gotoportal._descriptionloc
+أوصلي بروس وميكي إلى ((الباب الأبدي)).
+
+@@ quests/bull.gotoportal._flavortextloc
+يبدو أن بروس غير راض كثيرا عن عملي. أظن أن وقت توبيخه لي أو رحيله قد حان.
+
+@@ quests/bull.gotoportal._namekeyloc
+إخوة حتى النهاية
+
+@@ quests/bull.homyfood.description
+((أعطي)) بروس بعض ((الدجاج المقلي)).
+
+@@ quests/bull.impossible.flavortext
+مهمة كبيرة! وغنيمة كبيرة! ما الذي يخطط له هذان الفتيان على سفينتي؟
+
+@@ quests/bull.impossible.name
+اخلعا القناع
+
+@@ quests/bull.impossiblefruit._descriptionloc
+بروس يحتاج إلى ((الخوخ)) الآن.
+
+@@ quests/bull.impossibleveggie._descriptionloc
+بروس يحتاج إلى ((الجزر)).
+
+@@ quests/bull.vacation.flavortext
+العالم ليس واسعا بما يكفي لهذين الاثنين. يريدان الآن الذهاب في إجازة معي.
+
+@@ quests/bull.vacation.name
+التخييم في كاديلاك
+
+@@ quests/bull.visith2.description
+توجهي إلى ((قمم الضباب الرمادي)).
+
+@@ quests/bull.welcomebull.description
+رحبي براكبك الجديد.
+
+@@ quests/bull.welcomebull.flavortext
+يبدو أن أحدهم يريد الصعود على المتن.
+
+@@ quests/bull.welcomebull.name
+أهلا على المتن
+
+## FILE quests/butterflies.txt
+
+@@ quests/butterflies.butterflies._talktodescription
+تحدثي إلى ليلي.
+
+@@ quests/butterflies.memory1._descriptionloc
+قابلي ليلي عند ((مزار هامينغبرغ))، في ((الليل)).
+
+@@ quests/butterflies.memory1._flavortextloc
+أسمع صوت ليلي. إنها معي هنا، بطريقة ما. لنتوجه إلى ((هامينغبرغ)). أريد أن أسمع صوتها من جديد.
+
+@@ quests/butterflies.memory1._namekeyloc
+وقت في الغربة
+
+@@ quests/butterflies.memory2._descriptionloc
+قابلي ليلي عند ((مزار فوروغاوا))، في ((الليل)).
+
+@@ quests/butterflies.memory2._flavortextloc
+لا أتذكر كل هذه الأشياء. لقد مر وقت طويل. سماع صوت ليلي أشبه بأغنية حلوة.
+
+@@ quests/butterflies.memory2._namekeyloc
+شق طريقي وحدي
+
+@@ quests/butterflies.memory3._descriptionloc
+قابلي ليلي عند ((مزار أوكسبري))، في ((الليل)).
+
+@@ quests/butterflies.memory3._flavortextloc
+لا أريد أن أتوقف، حتى لو كان سماع هذه الأشياء مؤلما. ليلي، علينا أن نواصل.
+
+@@ quests/butterflies.memory3._namekeyloc
+روابط العائلة
+
+@@ quests/butterflies.memory4._descriptionloc
+قابلي ليلي عند ((مزار قمم الضباب الرمادي))، في ((الليل)).
+
+@@ quests/butterflies.memory4._flavortextloc
+آه يا ليلي. أعرف أن هذا مؤلم لك. لقد اقتربنا... معا.
+
+@@ quests/butterflies.memory4._namekeyloc
+إلى التندرا
+
+## FILE quests/deer.txt
+
+@@ quests/deer.3spiritswelcomed._descriptionloc
+جدي راكبا في ((جدول باركنزهايم)).
+
+@@ quests/deer.addloomupgrade._descriptionloc
+((طوري)) ((النول)).
+
+@@ quests/deer.anotherspirit._descriptionloc
+جدي راكبا في ((هامينغبرغ)) .
+
+@@ quests/deer.attheterrace.description
+تحدثي إلى غوين في ((فيلا ماجوري)).
+
+@@ quests/deer.basequest._descriptionloc
+تحدثي إلى غوين على قاربك.
+
+@@ quests/deer.boughtblueprints.description
+تحدثي إلى غوين.
+
+@@ quests/deer.buildfield._descriptionloc
+((ابني)) ((حقلا)).
+
+@@ quests/deer.buildguesthouse._descriptionloc
+((ابني)) ((بيت الضيافة)) بواسطة طاولة المخططات.
+
+@@ quests/deer.buildkitchen._descriptionloc
+((ابني)) ((المطبخ)).
+
+@@ quests/deer.buyadecoration.description
+((طوري)) ((كوخ غوين)) بتزيينه بالكامل.
+
+@@ quests/deer.buyadecoration.flavortext
+((كوخ غوين)) يبدو خاليا من كل شيء. ربما نستطيع أن نضفي عليه بعض الحيوية.
+
+@@ quests/deer.buyadecoration.name
+جميل من الداخل
+
+@@ quests/deer.buydeerblueprint.description
+اشتري بعض البذور ل((حقلك)) من التاجر.
+
+@@ quests/deer.buyloom.description
+أضيفي ((كوخ غوين)) إلى قاربك.
+
+@@ quests/deer.buyloom.flavortext
+أتذكر شقة غوين القديمة. كل شيء فيها كان يبدو إسكندنافيا. سيكون رؤيتها على القارب رجعة جميلة إلى الماضي.
+
+@@ quests/deer.buyloom.name
+يوسونيا 1
+
+@@ quests/deer.checkifloomisbuilt._descriptionloc
+((ابني)) ((النول)).
+
+@@ quests/deer.checkifloomisbuilt._flavortextloc
+أحبت غوين التطريز والنسيج دائما. لنحرص على أن تستمتع بهذا النول.
+
+@@ quests/deer.checkifloomisbuilt._namekeyloc
+من القماش نفسه
+
+@@ quests/deer.cleartrash._descriptionloc
+أزيلي القمامة عن قاربك من خلال وضع ((التعديل)).
+
+@@ quests/deer.collectmaterials.description
+غوين تحتاج إلى مواد لبناء بيتها على القارب.
+
+@@ quests/deer.collectmaterials.name
+مواد متينة
+
+@@ quests/deer.compositequest._flavortextloc
+صار بإمكاني الآن السفر حول العالم. يا لروعة ذلك!
+
+@@ quests/deer.compositequest._namekeyloc
+ارفعي الأشرعة أيتها القبطانة!
+
+@@ quests/deer.cooksomething.description
+((اطهي)) شيئا في ((المطبخ)).
+
+@@ quests/deer.craftthread._descriptionloc
+جربي ((النول)).
+
+@@ quests/deer.craftthread._flavortextloc
+على ما يبدو أن لهذا الجنون في النسيج أصولا. أنا واثقة أن غوين ستعلمني.
+
+@@ quests/deer.craftthread._namekeyloc
+الحركات الأساسية
+
+@@ quests/deer.decorations.flavortext
+((النول)) يحتاج إلى تجديد بسيط. لنر ما نستطيع فعله!
+
+@@ quests/deer.decorations.name
+أكثر مما تراه العين
+
+@@ quests/deer.deer._talktodescription
+تحدثي إلى غوين.
+
+@@ quests/deer.deerhug._descriptionloc
+((عانقي)) غوين.
+
+@@ quests/deer.deerhug._flavortextloc
+غوين بحاجة إلى لمسة حانية.
+
+@@ quests/deer.deerhug._namekeyloc
+صلة شخصية
+
+@@ quests/deer.deerlocked._descriptionloc
+انتظري حتى تشعر غوين بتحسن.
+
+@@ quests/deer.exploreblingmansion.description
+توجهي إلى ((فيلا ماجوري)).
+
+@@ quests/deer.exploreblingmansionagain.description
+اعرفي أين ذهبت غوين.
+
+@@ quests/deer.explorecanalisland.description
+توجهي إلى ((هامينغبرغ)).
+
+@@ quests/deer.exploreshipyard._descriptionloc
+توجهي إلى ((حوض ألبرت لبناء السفن)).
+
+@@ quests/deer.fedgwen.description
+((أطعمي)) غوين أي شيء.
+
+@@ quests/deer.findbr3._descriptionloc
+توجهي إلى ((خليج موستاين الصغير)).
+
+@@ quests/deer.findhouseblueprint._descriptionloc
+جدي تطوير ((النول)) في ((فيلا ماجوري)).
+
+@@ quests/deer.getblueprintstation._descriptionloc
+طوري ((محطة المخططات)).
+
+@@ quests/deer.getsomewoodbr3._descriptionloc
+اقطعي ((شجرة قيقب)) في ((خليج موستاين الصغير)).
+
+@@ quests/deer.givemusicbox._descriptionloc
+((أعطي)) ((صندوق الموسيقى)).
+
+@@ quests/deer.gobacktoboat._descriptionloc
+عودي إلى القارب.
+
+@@ quests/deer.gotoportal._descriptionloc
+أوصلي غوين إلى ((الباب الأبدي)).
+
+@@ quests/deer.gotoportal._flavortextloc
+تريد غوين أن نذهب إلى ((الباب الأبدي)). ربما تكون هذه آخر لحظاتنا معا.
+
+@@ quests/deer.gotoportal._namekeyloc
+مرة أخيرة
+
+@@ quests/deer.gotoshipyard.description
+توجهي إلى ((حوض ألبرت لبناء السفن)).
+
+@@ quests/deer.gwenishungry.description
+غوين جائعة.
+
+@@ quests/deer.gwenishungry.flavortext
+غوين تتضور جوعا. الأفضل أن أعد لها شيئا وأطعمها إياه.
+
+@@ quests/deer.gwenishungry.name
+أغضب حين أجوع
+
+@@ quests/deer.gwenismissing.description
+غوين مفقودة!
+
+@@ quests/deer.gwenismissing.flavortext
+أين غوين؟ لا أجدها على القارب.
+
+@@ quests/deer.gwenismissing.name
+يجب أن أمضي
+
+@@ quests/deer.housematerials._descriptionloc
+جدي المواد المناسبة ل((بناء)) ((كوخ غوين)).
+
+@@ quests/deer.hugatmansion._descriptionloc
+((عانقي)) غوين.
+
+@@ quests/deer.jellyfishevent._descriptionloc
+اذهبي لتصطادي بعض قناديل البحر.
+
+@@ quests/deer.morespirits._descriptionloc
+أضيفي ركابا جددا إلى سفينتك.
+
+@@ quests/deer.morespirits._flavortextloc
+غوين مقتنعة بأن هناك أرواحا تائهة أخرى في الخارج. لنذهب لنرى.
+
+@@ quests/deer.morespirits._namekeyloc
+كلما زاد العدد زادت البهجة
+
+@@ quests/deer.plantinfield._descriptionloc
+ازرعي أي بذرة في ((الحقل)).
+
+@@ quests/deer.purchaseloom.description
+((ابني)) ((كوخ غوين)).
+
+@@ quests/deer.raccoonlook.description
+تصفحي ما في المتجر.
+
+@@ quests/deer.raccoonshop.description
+تحدثي إلى غوين.
+
+@@ quests/deer.saddeer._flavortextloc
+غوين لا تشعر أنها بخير الآن. علي أن أتركها تلتقط أنفاسها قليلا.
+
+@@ quests/deer.saddeer._namekeyloc
+أخذ استراحة
+
+@@ quests/deer.shrine.description
+انظري إلى المزار في ساحة البلدة.
+
+@@ quests/deer.startboat._descriptionloc
+شغلي قاربك من مقصورة ستيلا.
+
+@@ quests/deer.terraceconfession.description
+تحدثي إلى غوين في ((فيلا ماجوري)).
+
+@@ quests/deer.transitionbetweenscene.description
+انتظري حتى تشعر غوين بتحسن.
+
+@@ quests/deer.tryupgradedloom.description
+جربي ((النول)) المطور.
+
+@@ quests/deer.upgradetheboat._descriptionloc
+غوين تريدك أن تكبري حجم سفينتك.
+
+@@ quests/deer.upgradetheboat._flavortextloc
+غوين تريد أن أوفر مساحة على قاربي. على ما يبدو أن ألبرت صانع السفن يستطيع المساعدة في ذلك.
+
+@@ quests/deer.upgradetheboat._namekeyloc
+مساحة شخصية
+
+@@ quests/deer.upgradeyoureverlight._descriptionloc
+اذهبي لتفعيل المزار في ((هامينغبرغ)).
+
+@@ quests/deer.upgradeyoureverlight._flavortextloc
+لدي ((أوبولان)). لنر ما سيحدث عندما أفعل ذلك المزار في ((هامينغبرغ)).
+
+@@ quests/deer.upgradeyoureverlight._namekeyloc
+أقدام نابضة
+
+@@ quests/deer.usingblueprintstation.description
+انظري إلى ((محطة المخططات)) فوق مقصورتك.
+
+@@ quests/deer.visitparentshouse.description
+تريد غوين زيارة قصر والديها.
+
+@@ quests/deer.visitparentshouse.flavortext
+تريد غوين أن تسير في دروب الذكريات بزيارة بيت والديها.
+
+@@ quests/deer.visitparentshouse.name
+العودة إلى الماضي
+
+@@ quests/deer.visitraccoonshop.description
+اتبعي غوين.
+
+@@ quests/deer.visitraccoonshop.flavortext
+تريد غوين أن أشتري بعض البذور من متجر في ((هامينغبرغ)).
+
+@@ quests/deer.visitraccoonshop.name
+بذور للمستقبل
+
+@@ quests/deer.visitshipyard._descriptionloc
+اذهبي إلى ((حوض ألبرت لبناء السفن)).
+
+## FILE quests/deershowfloor.txt
+
+@@ quests/deershowfloor.cerealfield.description
+اذهبي لزراعة بذرة في ((الحقل))
+
+@@ quests/deershowfloor.cerealfield.flavortext
+غوين تؤمن بحديقة وافرة الخيرات. ستيلا، هذا وقتك لتتألقي!
+
+@@ quests/deershowfloor.cerealfield.name
+حقل الأحلام
+
+## FILE quests/denizena1.txt
+
+@@ quests/denizena1.tourguide.description
+اتبعي مرشدك السياحي.
+
+@@ quests/denizena1.tourguide.flavortext
+جولة أخرى من هذه الجولات. لا يمكن أن يكون هذا نموذج عمل سليما.
+
+@@ quests/denizena1.tourguide.name
+تحيات من فوروغاوا!
+
+## FILE quests/denizenadrift.txt
+
+@@ quests/denizenadrift.adrift.flavortext
+هذا الصديق التائه في البحر يحتاج إلى بعض المساعدة. علينا أن نبحث في ((فوروغاوا)) عمن يعين.
+
+@@ quests/denizenadrift.adrift.name
+الخشب الطافي
+
+@@ quests/denizenadrift.sister.description
+جدي أخته في ((فوروغاوا)).
+
+@@ quests/denizenadrift.talktodenizen._descriptionloc
+تحدثي إلى سيمون عند ((58, -11)).
+
+## FILE quests/denizenar1.txt
+
+@@ quests/denizenar1.tourguide.description
+اتبعي مرشدك السياحي
+
+@@ quests/denizenar1.tourguide.flavortext
+جولة سياحية على جزيرة بهذا الصغر. غريب.
+
+@@ quests/denizenar1.tourguide.name
+تحيات من فوروغاوا!
+
+## FILE quests/denizenb2.txt
+
+@@ quests/denizenb2.lockeddoor._descriptionloc
+دعي هذا الرجل الغاضب يفعل ما يريد.
+
+@@ quests/denizenb2.lockeddoor._flavortextloc
+آمل ألا يطيل العمل على ذلك الباب.
+
+@@ quests/denizenb2.lockeddoor._namekeyloc
+هذا المخزن مخزني
+
+## FILE quests/denizenbl_producer.txt
+
+@@ quests/denizenbl_producer.flagquest._descriptionloc
+تحدثي إلى لاري في ((رصيف نوردسي)).
+
+@@ quests/denizenbl_producer.ingrid._descriptionloc
+تحدثي إلى إنغريد في ((الحي المركزي القديم)).
+
+@@ quests/denizenbl_producer.katherine._descriptionloc
+تحدثي إلى كاثرين في ((الظلة المعتمة)).
+
+@@ quests/denizenbl_producer.producer._flavortextloc
+أنا... نجمة سينمائية؟ يا لها من فكرة سخيفة! الأفضل أن أساعد هذا الرجل المسكين. لا بد أن رأسه اصطدم بشيء. إنه يرى النجوم في كل مكان.
+
+@@ quests/denizenbl_producer.producer._namekeyloc
+عبق النجاح الحلو
+
+## FILE quests/denizenbr4.txt
+
+@@ quests/denizenbr4.doublejump.description
+((اقفزي)) ضعف الارتفاع.
+
+@@ quests/denizenbr4.glide.description
+((حلقي)) في الهواء.
+
+@@ quests/denizenbr4.secretmine.flavortext
+حارس الأمن هذا يريدني أن أتدرب بجد أكبر وأطور قدراتي. ماذا عساه يكون في ذلك المنجم؟
+
+@@ quests/denizenbr4.secretmine.name
+عجلات التدريب
+
+@@ quests/denizenbr4.zipline.description
+((انزلقي)) على الحبال والأسلاك.
+
+## FILE quests/denizenc1_diceboys.txt
+
+@@ quests/denizenc1_diceboys.diceboys._flavortextloc
+فرقة الهيب هوب هذه تحتاج إلى دفعة في الشهرة. سأكون فريق ترويجهم الشخصي في الشوارع!
+
+@@ quests/denizenc1_diceboys.diceboys._namekeyloc
+فتية النرد يقدمون...
+
+@@ quests/denizenc1_diceboys.talktodiceleader._descriptionloc
+تحدثي إلى فتية النرد.
+
+@@ quests/denizenc1_diceboys.vinylone._descriptionloc
+تحدثي إلى أحد في ((هامينغبرغ)).
+
+@@ quests/denizenc1_diceboys.vinylthree._descriptionloc
+تحدثي إلى أحد في ((شركة بوتوم لاين)).
+
+@@ quests/denizenc1_diceboys.vinyltwo._descriptionloc
+تحدثي إلى أحد في ((فوروغاوا)).
+
+## FILE quests/denizenc1_lemonade.txt
+
+@@ quests/denizenc1_lemonade.courrier._descriptionloc
+تحدثي إلى موصل الطلبات في ((شركة بوتوم لاين)).
+
+@@ quests/denizenc1_lemonade.deliveryman._descriptionloc
+تحدثي إلى عامل التوصيل في ((أرصفة ساوثبوينت)).
+
+@@ quests/denizenc1_lemonade.lemonadestand._flavortextloc
+هذه الشركة الناشئة الشابة لبيع عصير الليمون تحتاج إلى مساعدتي. علي أن أجد لها ليمونا لذيذا.
+
+@@ quests/denizenc1_lemonade.lemonadestand._namekeyloc
+امتطي تنين الليمون
+
+@@ quests/denizenc1_lemonade.lemonperson._descriptionloc
+تحدثي إلى بائع عصير الليمون في ((أوكسبري)).
+
+@@ quests/denizenc1_lemonade.tomatoperson._descriptionloc
+تحدثي إلى بائع عصير الطماطم في ((أوكسبري)).
+
+@@ quests/denizenc1_lemonade.tomatostand._flavortextloc
+يا له من تحول! صاروا يبيعون عصير الطماطم الآن. أقسم أن الأمور تتحرك أسرع في المدينة الكبيرة.
+
+@@ quests/denizenc1_lemonade.tomatostand._namekeyloc
+شركة عصر الطماطم
+
+## FILE quests/denizenc3_gang.txt
+
+@@ quests/denizenc3_gang.flagquest._descriptionloc
+((اعزفي)) نهاية الخريف.
+
+@@ quests/denizenc3_gang.gangwar._flavortextloc
+هؤلاء الأشخاص يتقاتلون من أجل... لست متأكدة من أجل ماذا... أغنية ربما... على أي حال، لا أطيق صبرا لأرى إلى أين سيقود هذا.
+
+@@ quests/denizenc3_gang.gangwar._namekeyloc
+البولات ضد السيمونات
+
+@@ quests/denizenc3_gang.maininventorycountquest._descriptionloc
+جدي ((النوتة)) الموسيقية للمعركة في ((نوردفايلر)).
+
+## FILE quests/denizenc3_lizardking.txt
+
+@@ quests/denizenc3_lizardking.badsubject._descriptionloc
+تحدثي إلى ملك السحالي.
+
+@@ quests/denizenc3_lizardking.badsubject._flavortextloc
+أظنني أخطأت.
+
+@@ quests/denizenc3_lizardking.badsubject._namekeyloc
+تابع سيئ
+
+@@ quests/denizenc3_lizardking.carrots._descriptionloc
+جدي 20 ((جزرة)).
+
+@@ quests/denizenc3_lizardking.carrots._flavortextloc
+لم أسمع قط بملك السحالي هذا ولم أره. لست معجبة به، بصراحة.
+
+@@ quests/denizenc3_lizardking.carrots._namekeyloc
+تابع مخلص
+
+## FILE quests/denizendr4_berry.txt
+
+@@ quests/denizendr4_berry.berry._flavortextloc
+باري يريد بعض التوت. أتساءل كيف خطرت له هذه الفكرة؟
+
+@@ quests/denizendr4_berry.berry._namekeyloc
+ما أحلى التوت!
+
+@@ quests/denizendr4_berry.getblueberry._descriptionloc
+جدي 30 حبة ((توت أزرق)).
+
+@@ quests/denizendr4_berry.getraspberry._descriptionloc
+جدي 30 حبة ((توت العليق)).
+
+@@ quests/denizendr4_berry.getstrawberry._descriptionloc
+جدي 30 حبة ((فراولة)).
+
+@@ quests/denizendr4_berry.talktoberrydenizen._descriptionloc
+تحدثي إلى باري.
+
+## FILE quests/denizens.txt
+
+@@ quests/denizens._talktodescription
+تحدثي إلى هذا الشخص.
+
+## FILE quests/denizenx_hospital_caretaker.txt
+
+@@ quests/denizenx_hospital_caretaker.findstaff._flavortextloc
+هذا المستشفى يعاني نقصا قاسيا في الموظفين ويحتاج إلى عاملين مخلصين. حان وقت البحث عن أناس أكفاء!
+
+@@ quests/denizenx_hospital_caretaker.findstaff._namekeyloc
+ثلاثة يصنعون الجماعة
+
+@@ quests/denizenx_hospital_caretaker.kitchenstaffrecruited._descriptionloc
+وظفي طاهيا ل((أوفربروك)) في ((محجر هوسيكي)).
+
+@@ quests/denizenx_hospital_caretaker.maintenancestaffrecruited._descriptionloc
+وظفي بستانيا ل((أوفربروك)) في ((فيلا ماجوري)).
+
+@@ quests/denizenx_hospital_caretaker.medicalstaffrecruited._descriptionloc
+وظفي طبيبا ل((أوفربروك)) في ((الحي المركزي القديم)).
+
+@@ quests/denizenx_hospital_caretaker.talktoforeman._descriptionloc
+تحدثي إلى رئيس العمال في ((أرصفة ساوثبوينت)).
+
+@@ quests/denizenx_hospital_caretaker.upgradetheisland._descriptionloc
+اشتري أغراضا جديدة من ((آلة البيع)) في ((أوفربروك)).
+
+@@ quests/denizenx_hospital_caretaker.upgradetheisland._flavortextloc
+لست متأكدة كيف يساعد شراء الوجبات الخفيفة من ((آلة البيع)) ((أوفربروك)) وداريا، لكن لا ضرر من المحاولة!
+
+@@ quests/denizenx_hospital_caretaker.upgradetheisland._namekeyloc
+جولة تسوق مفيدة
+
+## FILE quests/denizenx_hospital_kitchen.txt
+
+@@ quests/denizenx_hospital_kitchen.betterfood._flavortextloc
+طاقم المطبخ في ((أوفربروك)) يواجه بعض المتاعب في معداته ومؤنه. لنر ما أستطيع فعله حيال ذلك!
+
+@@ quests/denizenx_hospital_kitchen.betterfood._namekeyloc
+نوع التوابل المناسب
+
+@@ quests/denizenx_hospital_kitchen.betteringredients._descriptionloc
+جدي المكونات للطاهي في ((أوفربروك)).
+
+@@ quests/denizenx_hospital_kitchen.flagquest._descriptionloc
+تحدثي إلى الطاهي في ((أوفربروك)).
+
+@@ quests/denizenx_hospital_kitchen.kitchen_findingredients._descriptionloc
+جدي المواد للطاهي في ((محجر هوسيكي)).
+
+@@ quests/denizenx_hospital_kitchen.kitchen_findingredients._flavortextloc
+في هذه المرحلة، أخشى أن أسأل أي نوع من الدمى سيصنعون!
+
+@@ quests/denizenx_hospital_kitchen.kitchen_findingredients._namekeyloc
+دمى عاملة
+
+@@ quests/denizenx_hospital_kitchen.maininventoryquest._descriptionloc
+جدي المواد للطاهي في ((أوفربروك)).
+
+@@ quests/denizenx_hospital_kitchen.maininventoryquest._flavortextloc
+طاقم المطبخ في ((أوفربروك)) يواجه بعض المتاعب في الحصول على مؤن جيدة. لنر ما أستطيع فعله حيال ذلك!
+
+@@ quests/denizenx_hospital_kitchen.maininventoryquest._namekeyloc
+البضاعة الجيدة
+
+## FILE quests/denizenx_hospital_maintenance.txt
+
+@@ quests/denizenx_hospital_maintenance.buybarfromvendingmachine._descriptionloc
+جدي ((تفاحة)) للبستاني قرب الأطلال في ((أوفربروك)).
+
+@@ quests/denizenx_hospital_maintenance.healthbar._flavortextloc
+يبدو أن هناك ضغينة بين الأطباء وطاقم الصيانة. الأفضل أن أذهب لأرى كيف أرأب هذا الصدع.
+
+@@ quests/denizenx_hospital_maintenance.healthbar._namekeyloc
+رحلة إلى اللب
+
+@@ quests/denizenx_hospital_maintenance.talktodoctor._descriptionloc
+تحدثي إلى كبير الأطباء على الشرفة في ((أوفربروك)).
+
+@@ quests/denizenx_hospital_maintenance.talktomaintenance._descriptionloc
+تحدثي إلى البستاني قرب الأطلال في ((أوفربروك)).
+
+## FILE quests/denizenx_hospital_medical.txt
+
+@@ quests/denizenx_hospital_medical.animalbabysitter._flavortextloc
+هناك الكثير مما يجب فعله لإبقاء هذه الطيور حية ونشيطة. الأفضل أن أبدأ العمل!
+
+@@ quests/denizenx_hospital_medical.buycrackerfromvendingmachine._descriptionloc
+جدي 5 حبات ((كرز)) لطيور الطبيب.
+
+@@ quests/denizenx_hospital_medical.buycrackerfromvendingmachine._flavortextloc
+((آلة الوجبات الخفيفة)) هذه فيها كل شيء حقا!
+
+@@ quests/denizenx_hospital_medical.compositequest._namekeyloc
+جليسة للحيوان الأليف
+
+@@ quests/denizenx_hospital_medical.currencyheldquest._descriptionloc
+ادفعي 10 000 ((لمعة)) للطبيب في ((الحي المركزي القديم)).
+
+@@ quests/denizenx_hospital_medical.findalotofglims._flavortextloc
+هذا الجراح يبدو فظا حقا. وإن كان يكلف كل هذا المبلغ فلا بد أنه بارع. أليس كذلك؟
+
+@@ quests/denizenx_hospital_medical.findalotofglims._namekeyloc
+الطبيب الصالح
+
+@@ quests/denizenx_hospital_medical.parrot._descriptionloc
+جدي جليسة للحيوانات في ((حارة إدجبورو)).
+
+@@ quests/denizenx_hospital_medical.parrot._flavortextloc
+علي أن ألقي نظرة في ((حارة إدجبورو)). على ما يبدو أن "ملك السحالي" يقدم خدمة رعاية الحيوانات.
+
+@@ quests/denizenx_hospital_medical.talktoperson._descriptionloc
+تحدثي إلى الطبيب على الشرفة في ((أوفربروك)).
+
+## FILE quests/denizenx_hospital_patients.txt
+
+@@ quests/denizenx_hospital_patients.brokenleg._descriptionloc
+أحضري بعض الإمدادات.
+
+@@ quests/denizenx_hospital_patients.brokenleg._flavortextloc
+يا لسوء الحظ: أن تكسر ساقك في المستشفى. لنر إن كنا نستطيع إيجاد ما يحتاج إليه، حتى لو بدا كل ذلك غريبا بعض الشيء.
+
+@@ quests/denizenx_hospital_patients.brokenleg._namekeyloc
+ذراع وساق
+
+@@ quests/denizenx_hospital_patients.escape._descriptionloc
+جدي بعض ((قماش الكتان)).
+
+@@ quests/denizenx_hospital_patients.escape._flavortextloc
+يبدو مصمما بشدة على الهرب من هذا المكان. ماذا أفعل؟ أجد له ((قماش الكتان)) أم أذهب لأتحدث إلى الأطباء؟
+
+@@ quests/denizenx_hospital_patients.escape._namekeyloc
+لعبة الحبل العالي
+
+@@ quests/denizenx_hospital_patients.findlightbulb._descriptionloc
+((اصطادي)) في مياه ((أوفربروك)).
+
+@@ quests/denizenx_hospital_patients.findlightbulb._flavortextloc
+مهلا! هل هناك ناقلو أرواح آخرون حول العالم؟ الأفضل أن أذهب وأصطاد ذلك النور الأبدي الضائع.
+
+@@ quests/denizenx_hospital_patients.findlightbulb._namekeyloc
+ناقل الأرواح الحقيقي
+
+## FILE quests/denizenxcleanup.txt
+
+@@ quests/denizenxcleanup.cleanup._flavortextloc
+حملة تنظيف. ولم لا! أحب أن تكون الأشياء نظيفة.
+
+@@ quests/denizenxcleanup.cleanup._namekeyloc
+جمعية حماية هامينغبرغ
+
+@@ quests/denizenxcleanup.destroycrates._descriptionloc
+تخلصي من تلك ((الصناديق الطافية)).
+
+@@ quests/denizenxcleanup.getglue._descriptionloc
+جدي ((غراء منزليا)).
+
+@@ quests/denizenxcleanup.getplanks._descriptionloc
+جدي ((ألواح البلوط)).
+
+@@ quests/denizenxcleanup.getthread._descriptionloc
+جدي ((خيوط الحرير)).
+
+@@ quests/denizenxcleanup.talktoleader._descriptionloc
+تحدثي إلى جاباري في ((ميناء ألت)).
+
+## FILE quests/dog.txt
+
+@@ quests/dog.builddogsbuilding._descriptionloc
+((ابني)) ((حجرة إيلينا)).
+
+@@ quests/dog.builddogsbuilding._flavortextloc
+وصفها لبيتها يبدو... محبطا.
+
+@@ quests/dog.builddogsbuilding.name
+أربعة جدران وسقف
+
+@@ quests/dog.checkmailbox._descriptionloc
+تفقدي صندوق البريد.
+
+@@ quests/dog.dailyquests._descriptionloc
+أنجزي مشاوير إيلينا مع فرانسيس.
+
+@@ quests/dog.dog._talktodescription
+تحدثي إلى إيلينا.
+
+@@ quests/dog.dogdharma._descriptionloc
+لدى إيلينا بعض المهام لك.
+
+@@ quests/dog.dogdharma._flavortextloc
+لدى إيلينا قائمة طويلة من الأمور عليك فعلها: قتال ((التنين الذهبي))، والتغلب على ((أشعة النجوم النابضة القاتلة))، والنجاة من ((عاصفة رعدية شديدة)). يا له من تحد!
+
+@@ quests/dog.dogdharma._namekeyloc
+دارما إيلينا
+
+@@ quests/dog.gotoportal._descriptionloc
+أوصلي إيلينا إلى ((الباب الأبدي)).
+
+@@ quests/dog.gotoportal._flavortextloc
+يبدو هذا الدرس سهلا. لا كلام، فقط إبحار نحو ((الباب الأبدي))... لكن كلمة سهل قد لا تكون في محلها هنا.
+
+@@ quests/dog.gotoportal._namekeyloc
+على بحر السكون
+
+@@ quests/dog.hard-dragon._descriptionloc
+أنهي مواجهة التنين الذهبي في أقل من 6 دقائق.
+
+@@ quests/dog.hard-fallingstars._descriptionloc
+التقطي أكثر من ثلث جميع أشعة النجوم النابضة القاتلة.
+
+@@ quests/dog.hard-thunderstorm._descriptionloc
+التقطي أكثر من ثلث جميع ضربات البرق الشديدة.
+
+@@ quests/dog.havedash._descriptionloc
+((احصلي على)) قدرة ((الاندفاع)).
+
+@@ quests/dog.havedash._flavortextloc
+تقول إيلينا إن مهاراتي ليست بمستوى المهمة. وتريدني أن أضيف مهارة أخرى إلى ترسانتي.
+
+@@ quests/dog.havedash._namekeyloc
+أوراق اعتماد ناقصة
+
+@@ quests/dog.post._descriptionloc
+لدى إيلينا بضع كلمات أخيرة لك.
+
+@@ quests/dog.post._namekeyloc
+ملحق
+
+@@ quests/dog.readletters._descriptionloc
+اقرئي إحدى رسائل إيلينا.
+
+@@ quests/dog.realchoice._descriptionloc
+((أعطي)) إيلينا أحد كنوزك المكتشفة حديثا.
+
+@@ quests/dog.recruitdog._descriptionloc
+تحدثي إلى الغريب.
+
+@@ quests/dog.recruitdog._flavortextloc
+أحدهم يطلب مساعدتي.
+
+@@ quests/dog.recruitdog._namekeyloc
+هامس الكلاب
+
+@@ quests/dog.releasedog.description
+تحدثي إلى إيلينا.
+
+@@ quests/dog.treasuremap-oldcoincollection._descriptionloc
+جدي كنزا ضائعا في البحر عند ((40, -50)).
+
+@@ quests/dog.treasuremap-ring._descriptionloc
+جدي كنزا غارقا في البحر عند ((34, 69)).
+
+@@ quests/dog.upgrade._descriptionloc
+((طوري)) محطاتك إلى أقصى إمكاناتها.
+
+@@ quests/dog.welcomedog.description
+رحبي براكبك الجديد.
+
+@@ quests/dog.welcomedog.flavortext
+هذه تبدو شديدة الصرامة.
+
+@@ quests/dog.welcomedog.name
+أهلا على المتن
+
+## FILE quests/frogshowfloor.txt
+
+@@ quests/frogshowfloor.cooking.description
+جربي حظك في الطهي في المطبخ
+
+@@ quests/frogshowfloor.cooking.flavortext
+أتول يثق بمهاراتي في الطهي. المطبخ في انتظاري.
+
+@@ quests/frogshowfloor.cooking.name
+الطاهي الماهر
+
+@@ quests/frogshowfloor.fishing.description
+اذهبي للصيد!
+
+@@ quests/frogshowfloor.fishing.flavortext
+أتول يريدني أن أجرب حظي في الصيد. ما الذي قد يسوء؟
+
+@@ quests/frogshowfloor.fishing.name
+صيدة رائعة!
+
+@@ quests/frogshowfloor.specialfood.description
+هل جربت أن تطعميني؟
+
+@@ quests/frogshowfloor.thunderstorm.name
+مهمة الراية
+
+## FILE quests/hedgehog.txt
+
+@@ quests/hedgehog.bringasecondsheep._descriptionloc
+جدي خروفا ثانيا وأعيديه إلى حظيرة ((جبل تورواياما)).
+
+@@ quests/hedgehog.bringsheeptoenclosure._descriptionloc
+أعيدي الخروف إلى حظيرته، قرب رصيف ((جبل تورواياما)).
+
+@@ quests/hedgehog.buildhouse.description
+((ابني)) كوخا دافئا لأليس.
+
+@@ quests/hedgehog.buildorchard.description
+((ابني)) ((بستانا)).
+
+@@ quests/hedgehog.buildorchardcomposite._flavortextloc
+لدى أليس ذكريات جميلة عن حياتها الماضية، حين كانت محاطة بعائلتها المحبة. تتحدث بشغف عن أشجار الفاكهة المختلفة التي اعتادوا زراعتها. ((البستان)) سيفرحها بلا شك!
+
+@@ quests/hedgehog.buildorchardcomposite._namekeyloc
+تفاح وبرتقال
+
+@@ quests/hedgehog.buildwardrobe.description
+((طوري)) مقصورة أليس بإضافة ((خزانة ملابس)).
+
+@@ quests/hedgehog.completeescortcycle._descriptionloc
+رافقي أليس إلى بيتها في المساء.
+
+@@ quests/hedgehog.confusedaboutcolor.description
+جدي طريقة لإخراج أليس من حيرتها.
+
+@@ quests/hedgehog.confusedaboutcolor.flavortext
+لا يبدو أن أليس تتعرف علي بعد الآن. أظنها تخاف أن تترك مقدمة القارب معي. كيف أخرجها من هناك؟
+
+@@ quests/hedgehog.confusedaboutcolor.name
+قبعة آني الضائعة
+
+@@ quests/hedgehog.confusedrequest.description
+ماذا قصدت أليس ب"صوفي القديم"... ربما بطانية؟ قطعة ((قماش))؟ علي أن أعرف و((أعطيها)) إياه.
+
+@@ quests/hedgehog.confusedrequest.flavortext
+طلبت مني أليس، وهي حائرة، أن أجد يوجين وأخبره بأن يحضر لها "صوفها القديم". ربما أستطيع معرفة ما تقصده، وأحضر لها شيئا آخر بدلا منه؟
+
+@@ quests/hedgehog.confusedrequest.name
+إدراك مرعب
+
+@@ quests/hedgehog.fashionshow.description
+بدلي ملابسك عبر ((خزانة الملابس)).
+
+@@ quests/hedgehog.fashionshow2._descriptionloc
+ارتدي ((زي الونكا)) من ((خزانة الملابس)).
+
+@@ quests/hedgehog.feedonesheep._descriptionloc
+اجعلي الخروف في ((جبل تورواياما)) يتبعك ب((إطعامه)).
+
+@@ quests/hedgehog.fourthstop.description
+اتبعي أليس.
+
+@@ quests/hedgehog.gethedgehoghousecomposite.flavortext
+تبدو أليس متلهفة للانضمام إلي في رحلاتي، لكنها لا تريد إزعاجي. ربما تقبل الدعوة إن بنيت لها مقصورة؟ لقد وصفت بيتا بشغف كبير.
+
+@@ quests/hedgehog.gethedgehoghousecomposite.name
+أدفأ كوخ
+
+@@ quests/hedgehog.getshurt.description
+اتبعي أليس.
+
+@@ quests/hedgehog.goback.description
+عودي إلى القارب
+
+@@ quests/hedgehog.goonatrip.flavortext
+سألتني أليس إن كنت سأرافقها في رحلة إلى ((نوردفايلر)). إنها متحمسة لرؤية القرية، فهي تذكرها بروايات الرومانسية السويدية التي تقرؤها.
+
+@@ quests/hedgehog.goonatrip.name
+إلى جحر الأرنب
+
+@@ quests/hedgehog.gotob3._descriptionloc
+سافري إلى ((نوردفايلر)).
+
+@@ quests/hedgehog.gotoportal._descriptionloc
+أوصلي أليس إلى ((الباب الأبدي))، وتحدثي إليها وأنت ترتدين ((زي آني)) مع ((قبعة حمراء)).
+
+@@ quests/hedgehog.growatree._descriptionloc
+ازرعي شجرة في ((البستان)).
+
+@@ quests/hedgehog.hedgehog._talktodescription
+تحدثي إلى أليس.
+
+@@ quests/hedgehog.movehousedown.description
+((انقلي)) بيت أليس إلى مستوى سطح القارب.
+
+@@ quests/hedgehog.movehousedowncomposite._flavortextloc
+قد تجد أليس صعوبة في النزول من بيتها إلى سطح القارب. يمكنني أن أخفض بيتها لتسهل عليها الحركة.
+
+@@ quests/hedgehog.movehousedowncomposite._namekeyloc
+سلوك الطريق السفلي
+
+@@ quests/hedgehog.reporttoalice._descriptionloc
+عودي وأخبري الساكن.
+
+@@ quests/hedgehog.returntoalice._descriptionloc
+أخبري أليس عن البيت الذي بنيته لها.
+
+@@ quests/hedgehog.secondstop.description
+انضمي إلى أليس في ((نوردفايلر)).
+
+@@ quests/hedgehog.shearsheep._descriptionloc
+((جزي)) صوف خروف.
+
+@@ quests/hedgehog.shearsheep._flavortextloc
+لدينا راكب جديد على المتن... خروف. تريد أليس مني أن ((أجز)) الصوف عن ظهره! لنضع مهاراتي في الحلاقة قيد العمل.
+
+@@ quests/hedgehog.shearsheep._namekeyloc
+معطف من الصوف
+
+@@ quests/hedgehog.sheepquest._flavortextloc
+طلب مني بعضهم المساعدة في إعادة بعض الخراف إلى حظيرتها في ((جبل تورواياما)).
+
+@@ quests/hedgehog.sheepquest._namekeyloc
+خروف واحد، خروفان
+
+@@ quests/hedgehog.talktoalice._descriptionloc
+اطمئني على أليس في الصباح.
+
+@@ quests/hedgehog.thirdstop.description
+اتبعي أليس.
+
+@@ quests/hedgehog.upgradekitchen.description
+((طوري)) ((المطبخ)) بموقد مطور.
+
+@@ quests/hedgehog.upgradekitchen.flavortext
+تود أليس أن تساعد في مهام الطهي، ولذلك نصحتني بأن ((أطور)) ((المطبخ)).
+
+@@ quests/hedgehog.upgradekitchen.name
+مكان للقدور
+
+@@ quests/hedgehog.wardrobecompositequest._flavortextloc
+طلبت مني أليس أن أضيف خزانة ملابس إلى بيتها، بل عرضت علي أن أستخدمها لحفظ أطقم ملابس إضافية. تبدو متحمسة جدا لهذه الفكرة.
+
+@@ quests/hedgehog.wardrobecompositequest._namekeyloc
+عن الثآليل والحبال
+
+## FILE quests/importantdocuments.txt
+
+@@ quests/importantdocuments.generic._flavortextloc
+رسالة في زجاجة تحدد إحداثيات كنز غامض.
+
+@@ quests/importantdocuments.generic._namekeyloc
+إحداثيات جديدة
+
+@@ quests/importantdocuments.gotsawmillupgrade._descriptionloc
+توجهي إلى ((85))، ((165)).
+
+@@ quests/importantdocuments.gotsmelterupgrade._descriptionloc
+توجهي إلى ((-58))، ((-52)).
+
+@@ quests/importantdocuments.hospitalbrochurecomposite._flavortextloc
+وصلني كتيب عن مكان اسمه ((أوفربروك)). علي أن أتفقده!
+
+@@ quests/importantdocuments.hospitalbrochurecomposite._namekeyloc
+إنها جزيرة يا زعيم
+
+@@ quests/importantdocuments.readhospitalbrochure._descriptionloc
+اقرئي ((كتيب أوفربروك)).
+
+@@ quests/importantdocuments.visitedh1._descriptionloc
+توجهي إلى ((220))، ((167)).
+
+@@ quests/importantdocuments.visitoverbrook._descriptionloc
+زوري ((أوفربروك)) عند ((213, 57)).
+
+## FILE quests/lion.txt
+
+@@ quests/lion.buildlounge.description
+((ابني)) ((الصالة))
+
+@@ quests/lion.buildlounge.flavortext
+((صالة)) فكرة جميلة فعلا. مكان هادئ للركاب. ربما يكفون عن طلب الأشياء مني طوال الوقت.
+
+@@ quests/lion.buildlounge.name
+مكان للغرباء
+
+@@ quests/lion.buymeat._descriptionloc
+جدي ((ورودا)) في ((حديقة أمبرتاون)).
+
+@@ quests/lion.buytea._descriptionloc
+((اشتري)) ((علبة شوكولاتة)) من المتجر في ((شركة بوتوم لاين)).
+
+@@ quests/lion.explorea1._descriptionloc
+توجهي إلى ((شركة بوتوم لاين)).
+
+@@ quests/lion.explorebl._descriptionloc
+توجهي إلى ((حديقة أمبرتاون)).
+
+@@ quests/lion.explorec1._descriptionloc
+توجهي إلى ((أوكسبري)).
+
+@@ quests/lion.givemeat._descriptionloc
+((أعطي)) جيوفاني ((ورودا)).
+
+@@ quests/lion.givetea._descriptionloc
+((أعطي)) جيوفاني ((علبة الشوكولاتة)).
+
+@@ quests/lion.gotoportal._descriptionloc
+أوصلي جيوفاني إلى ((الباب الأبدي)).
+
+@@ quests/lion.gotoportal._flavortextloc
+جيوفاني يحتاج إلى توصيلة. لا أشعر برغبة حقيقية في ذلك، لكنه يبدو متعبا.
+
+@@ quests/lion.gotoportal._namekeyloc
+كأس أخير قبل الرحيل
+
+@@ quests/lion.indiscreetmeeting._flavortextloc
+لماذا أتولى مهمة الجليسة دائما؟ حسنا، سأتبع جيوفاني أينما ذهب!
+
+@@ quests/lion.indiscreetmeeting._namekeyloc
+لقاء مريب
+
+@@ quests/lion.lion._talktodescription
+تحدثي إلى جيوفاني.
+
+@@ quests/lion.meetinglover._descriptionloc
+اتبعي جيوفاني في ((أوكسبري)).
+
+@@ quests/lion.moreshopping._flavortextloc
+ورود؟ يا لهذا الاهتمام الرقيق! ستفرح أستريد كثيرا!
+
+@@ quests/lion.moreshopping._namekeyloc
+تسوق مريب
+
+@@ quests/lion.recruit.description
+تحدثي إلى جيوفاني.
+
+@@ quests/lion.recruit.flavortext
+هذا العجوز يبدو مألوفا. لكن أين رأيته من قبل؟
+
+@@ quests/lion.recruit.name
+وجه مألوف
+
+@@ quests/lion.seetheworld._flavortextloc
+تسوق؟ حقا؟ إنه بالتأكيد أكثر رومانسية مما تخيلت!
+
+@@ quests/lion.seetheworld._namekeyloc
+تسوق مريب
+
+@@ quests/lion.talkonboat._descriptionloc
+تحدثي إلى جيوفاني على القارب.
+
+@@ quests/lion.welcomelion.description
+رحبي براكبك الجديد
+
+@@ quests/lion.welcomelion.name
+أهلا على المتن
+
+## FILE quests/lynx.txt
+
+@@ quests/lynx.buildlynxshouse.description
+((ابني)) ((بيت أستريد الريفي)).
+
+@@ quests/lynx.buildsmelter.description
+((ابني)) ((مسبكا)).
+
+@@ quests/lynx.checkiftier2unlocked._descriptionloc
+طوري محطة المخططات في ((حوض ألبرت لبناء السفن)).
+
+@@ quests/lynx.checkiftier2unlocked._flavortextloc
+تظن أستريد أن علي تطوير محطة المخططات. المزيد من المحطات إذن، على ما أظن.
+
+@@ quests/lynx.checkiftier2unlocked._namekeyloc
+المهندسة الصغيرة
+
+@@ quests/lynx.checkthemail._descriptionloc
+تفقدي البريد.
+
+@@ quests/lynx.checkthemailagain._descriptionloc
+تفقدي البريد.
+
+@@ quests/lynx.craftbars.description
+اصهري ((سبيكة)) في ((المسبك)).
+
+@@ quests/lynx.denizenar2.description
+اسألي عن جيوفاني على الجزيرة.
+
+@@ quests/lynx.denizenb3.description
+اسألي عن جيوفاني على الجزيرة.
+
+@@ quests/lynx.denizenc1.description
+تحدثي إلى جيوفاني.
+
+@@ quests/lynx.documentsopenedquest._descriptionloc
+اقرئي الرسالة الغامضة.
+
+@@ quests/lynx.doubts._flavortextloc
+هناك شيء مريب. ألا ينام جيوفاني في الليل؟ هل يغادر القارب ليلا؟ ربما علي أن أتبعه.
+
+@@ quests/lynx.doubts._namekeyloc
+لدي شكوكي
+
+@@ quests/lynx.fedlynx._descriptionloc
+((أطعمي)) أستريد شيئا.
+
+@@ quests/lynx.fedlynx._flavortextloc
+أستريد جائعة. علي أن أقدم لها بعض الطعام بسرعة.
+
+@@ quests/lynx.fedlynx._namekeyloc
+أطعمي كبارك
+
+@@ quests/lynx.findlynx._flavortextloc
+تصلني رسائل تلو رسائل. ربما علي أن أتفقد صندوق بريدي أكثر!
+
+@@ quests/lynx.findlynx._namekeyloc
+ما يستحق أن يكتب عنه إلى البيت
+
+@@ quests/lynx.flagquest._descriptionloc
+تحدثي إلى أستريد.
+
+@@ quests/lynx.giovanni.flavortext
+تلقت أستريد رسالة من أولغا تصف فيها بيتا جميلا قد يعجبها. ولم تصل أولغا أي أخبار عن جيوفاني الغامض.
+
+@@ quests/lynx.giovanni.name
+المسكن المتواضع
+
+@@ quests/lynx.gold.flavortext
+تظن أستريد أنه يجب أن يكون لدينا ((مسبك)) على القارب. وقالت إنها ستريني كيف أستخدمه.
+
+@@ quests/lynx.gold.name
+سبائك الذهب
+
+@@ quests/lynx.gotoportal._descriptionloc
+أوصلي أستريد إلى ((الباب الأبدي)).
+
+@@ quests/lynx.gotoportal._flavortextloc
+لم أكن أعلم أن أستريد تشتاق إلى جيوفاني حقا. كان بينهما توتر شديد. أظن أن المرء لا يجد حبه الحقيقي إلا مرة واحدة.
+
+@@ quests/lynx.gotoportal._namekeyloc
+عاشقان إلى الأبد
+
+@@ quests/lynx.gototurtleevent.description
+جدي صديقة أستريد القاطنة في البحر.
+
+@@ quests/lynx.gototurtleevent_1._descriptionloc
+جدي أخت أولغا، ماشا.
+
+@@ quests/lynx.happyonboat.description
+دعي أستريد تعيش أجمل أيامها.
+
+@@ quests/lynx.happyonboat.flavortext
+ربما علي أن أترك لأستريد بعض المساحة. إنها تتعامل مع أمور كثيرة.
+
+@@ quests/lynx.happyonboat.name
+نفس جديد
+
+@@ quests/lynx.kickedout.flavortext
+أوه، لا! علي أن أخبر جيوفاني ببعض الحقائق القاسية.
+
+@@ quests/lynx.kickedout.name
+تراجع
+
+@@ quests/lynx.lookforlion._descriptionloc
+اتبعي جيوفاني في الليل.
+
+@@ quests/lynx.lynx._talktodescription
+تحدثي إلى أستريد.
+
+@@ quests/lynx.maininventorycountquest._descriptionloc
+تفقدي بريدك.
+
+@@ quests/lynx.plantonturtle._descriptionloc
+((ازرعي)) بعض الموارد على صدفة أولغا.
+
+@@ quests/lynx.plantonturtle_1._descriptionloc
+((ازرعي)) بعض الموارد على صدفة ماشا.
+
+@@ quests/lynx.protest._flavortextloc
+أنا في قلب إضراب للعمال وأنا أحب ذلك.
+
+@@ quests/lynx.protest._namekeyloc
+اتحدوا!
+
+@@ quests/lynx.read2ndturtleletter._descriptionloc
+اقرئي الرسالة.
+
+@@ quests/lynx.readletter._descriptionloc
+اقرئي الرسالة.
+
+@@ quests/lynx.readletter_1._descriptionloc
+اقرئي رسائلك الجديدة.
+
+@@ quests/lynx.suspicious._descriptionloc
+تحدثي إلى أستريد في الصباح التالي.
+
+@@ quests/lynx.talktoboss1._descriptionloc
+تحدثي إلى المدير التنفيذي الجبان.
+
+@@ quests/lynx.talktoboss2._descriptionloc
+تحدثي إلى المدير التنفيذي السيئ مرة أخرى.
+
+@@ quests/lynx.talktoboss3._descriptionloc
+تحدثي إلى المدير التنفيذي البغيض مرة أخيرة.
+
+@@ quests/lynx.talktolion.description
+تحدثي إلى جيوفاني.
+
+@@ quests/lynx.talktolynx._descriptionloc
+تحدثي إلى قائد الاحتجاج.
+
+@@ quests/lynx.talktolynx_1._descriptionloc
+تحدثي إلى أستريد.
+
+@@ quests/lynx.talktolynx_2._descriptionloc
+تحدثي إلى أستريد.
+
+@@ quests/lynx.talktolynx_2_1._descriptionloc
+تحدثي إلى أستريد.
+
+@@ quests/lynx.talktoprotestleader1._descriptionloc
+تحدثي إلى قائد الاحتجاج.
+
+@@ quests/lynx.talktoprotestleader2._descriptionloc
+تحدثي إلى قائد الاحتجاج مرة أخرى.
+
+@@ quests/lynx.talktoprotestleader3._descriptionloc
+تحدثي إلى قائد الاحتجاج للمرة الأخيرة.
+
+@@ quests/lynx.turtle.flavortext
+تقول أستريد إن صديقة تنتظرنا. من يدري أي مفاجأة تنتظرنا!
+
+@@ quests/lynx.turtle.name
+الأخوات الثلاث
+
+@@ quests/lynx.turtleencounter.description
+تحدثي إلى أستريد أمام أولغا.
+
+@@ quests/lynx.turtleencounter2._descriptionloc
+تحدثي إلى أستريد أمام ماشا.
+
+@@ quests/lynx.visitar2.description
+زوري ((ريف إيواشيما)).
+
+@@ quests/lynx.visitb3.description
+زوري ((فوروغاوا)).
+
+@@ quests/lynx.visitc1.description
+زوري ((لونبرغ)).
+
+@@ quests/lynx.waitabit.description
+انتظري حتى تصبح أستريد مستعدة للتحدث إليك.
+
+@@ quests/lynx.welcomelynx.description
+رحبي براكبك الجديد.
+
+@@ quests/lynx.welcomelynx.name
+أهلا على المتن
+
+@@ quests/lynx.welcometogiovanni.description
+رحبي بجيوفاني على المتن.
+
+@@ quests/lynx.welcometogiovanni.flavortext
+حان وقت لم شمل كبير. آمل أن يسير على ما يرام.
+
+@@ quests/lynx.welcometogiovanni.name
+حبيبان من الماضي

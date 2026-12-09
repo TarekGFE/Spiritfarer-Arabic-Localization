@@ -1,0 +1,18 @@
+key: quests/denizenc1_diceboys.diceboys._flavortextloc 8884848581923365296 v1 Revised
+فرقة الهيب هوب هذه تحتاج إلى دفعة في الشهرة. سأكون فريق ترويجهم الشخصي في الشوارع!
+
+key: quests/denizenc1_diceboys.diceboys._namekeyloc -629370428240022139 v1 Revised
+فتية النرد يقدمون...
+
+key: quests/denizenc1_diceboys.talktodiceleader._descriptionloc 7271665958729533169 v1 Revised
+تحدثي إلى فتية النرد.
+
+key: quests/denizenc1_diceboys.vinylone._descriptionloc -4122616912505135132 v1 Revised
+تحدثي إلى أحد في ((هامينغبرغ)).
+
+key: quests/denizenc1_diceboys.vinylthree._descriptionloc 2435364359627162923 v1 Revised
+تحدثي إلى أحد في ((شركة بوتوم لاين)).
+
+key: quests/denizenc1_diceboys.vinyltwo._descriptionloc 7857568240646508494 v1 Revised
+تحدثي إلى أحد في ((فوروغاوا)).
+

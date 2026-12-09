@@ -1,0 +1,30 @@
+key: outfits/cat.dark._name 886023811857205808 v1 Revised
+غباري
+
+key: outfits/cat.default._name -3487807402046043454 v1 Revised
+فانيلا
+
+key: outfits/cat.eshe._name -5848078275034540647 v1 Revised
+كايتاغ
+
+key: outfits/cat.pastel._name 6838014014911158234 v1 Revised
+السيدة ماري آن
+
+key: outfits/cat.periwinkle._name -66791489265537731 v1 Revised
+الأميرة
+
+key: outfits/cat.purple._name 6026546595636438005 v1 Revised
+بودينغ
+
+key: outfits/cat.red._name 568907531266756951 v1 Revised
+غارفولد
+
+key: outfits/cat.specialaliceoutfit._name 1825050197955716859 v1 Revised
+توكس
+
+key: outfits/cat.thora._name -6321826547941125598 v1 Revised
+سكوغكات
+
+key: outfits/cat.yellow._name 2359108144552137120 v1 Revised
+سرخس
+

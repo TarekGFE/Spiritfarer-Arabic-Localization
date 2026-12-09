@@ -1,0 +1,78 @@
+key: quests/snakeshowfloor.bringbacktreasure.description -8149490120834451214 v1 Demo
+((أعطي)) سمر قلادتها
+
+key: quests/snakeshowfloor.canaltreasure._descriptionloc 7806274630341979329 v1 Demo
+اعثري على إرث عائلة سمر المفقود.
+
+key: quests/snakeshowfloor.composite.buildhouse.description 774647511436220214 v1 Demo
+سمر تريدك أن تبني لها بيتا جديدا
+
+key: quests/snakeshowfloor.composite.buildhouse.flavortext -2302484442598866995 v1 Demo
+لا تشعر سمر بأنها على ما يرام. ينبغي أن أتوجه إلى ((حوض بناء السفن)) وأبني لها بيتا جديدا جميلا.
+
+key: quests/snakeshowfloor.composite.buildhouse.name -8807622393290669099 v1 Demo
+البيت حيث القلب
+
+key: quests/snakeshowfloor.composite.lostheirloom.description -4724239311921175536 v1 Demo
+أعيدي إرث سمر المفقود
+
+key: quests/snakeshowfloor.composite.lostheirloom.flavortext 4942185619490945934 v1 Demo
+فقدت سمر إرثا عائليا في ((هامينغبرغ)) منذ زمن بعيد. ينبغي أن أساعدها على استعادته.
+
+key: quests/snakeshowfloor.composite.lostheirloom.name 4625708112281515624 v1 Demo
+قلادة الأمل
+
+key: quests/snakeshowfloor.explorecanalvillage.description 3079002530391765829 v1 Demo
+تفقدي معالم ((هامينغبرغ)): النافورة، والمتاجر، والناس!
+
+key: quests/snakeshowfloor.explorecanalvillage.flavortext 625009440815389594 v1 Demo
+قدمت لي سمر توصيات مثيرة للاهتمام عن ((هامينغبرغ)). أنا واثقة أنني أستطيع السؤال إن تهت!
+
+key: quests/snakeshowfloor.explorecanalvillage.name -6939080342570233379 v1 Demo
+أستطيع الارتفاع ضعف هذا!
+
+key: quests/snakeshowfloor.gobacktoboatcanal.description 945890690194061326 v1 Demo
+تحدثي إلى سمر على متن قاربك
+
+key: quests/snakeshowfloor.gobacktoboatshipyard.description 8805259152448615446 v1 Demo
+قابلي سمر مجددا على قاربك
+
+key: quests/snakeshowfloor.gotocanalvillage.description -4233649349210286342 v1 Demo
+توجهي إلى ((هامينغبرغ))
+
+key: quests/snakeshowfloor.intro.name 2542977465522675185 v1 Obsolete
+مهمة الراية
+
+key: quests/snakeshowfloor.mistguardian.description -5577109165423265255 v1 Demo
+شغلي قاربك من مقصورة ستيلا
+
+key: quests/snakeshowfloor.mistguardiancall.description 32199174268614588 v1 Demo
+بلغي وجهتك الأخيرة
+
+key: quests/snakeshowfloor.queststatusquest.name 5382892801221627376 v1 Obsolete
+مهمة حالة المهام
+
+key: quests/snakeshowfloor.snakeshowfloorconversation-canaltreasureskipconversation._independenttextbubbleloc -8110661225262911713 v1 Demo
+رائع!
+
+key: quests/snakeshowfloor.snakeshowfloorconversation-canaltreasureskipconversation.loctext -4834927053680873633 v1 Demo
+لقد وجدت قلادتي بالفعل.
+
+key: quests/snakeshowfloor.startboat.description 8610472294853776664 v1 Demo
+شغلي قاربك من مقصورة ستيلا
+
+key: quests/snakeshowfloor.summershouse.description -738177337881760966 v1 Demo
+ابني بيت سمر
+
+key: quests/snakeshowfloor.themistguardian.description -608872805323286595 v1 Demo
+شيء ما هناك ينتظر...
+
+key: quests/snakeshowfloor.themistguardian.flavortext 5081466611484803525 v1 Demo
+قوة غامضة في قلادة سمر تدعونا إلى وسط البحر. لنذهب ونستعيدها.
+
+key: quests/snakeshowfloor.themistguardian.name -8310520866456457817 v1 Demo
+حارس الضباب
+
+key: quests/snakeshowfloor.visitshipyard.description -7324386145139655797 v1 Demo
+اذهبي لزيارة ألبرت في ((حوض بناء السفن))
+

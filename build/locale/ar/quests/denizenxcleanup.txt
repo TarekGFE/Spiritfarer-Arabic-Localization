@@ -1,0 +1,21 @@
+key: quests/denizenxcleanup.cleanup._flavortextloc 9035103336287699241 v1 Revised
+حملة تنظيف. ولم لا! أحب أن تكون الأشياء نظيفة.
+
+key: quests/denizenxcleanup.cleanup._namekeyloc 8904839949810397590 v1 Revised
+جمعية حماية هامينغبرغ
+
+key: quests/denizenxcleanup.destroycrates._descriptionloc -4549977865994896243 v1 Revised
+تخلصي من تلك ((الصناديق الطافية)).
+
+key: quests/denizenxcleanup.getglue._descriptionloc 4056447270197881921 v1 Revised
+جدي ((غراء منزليا)).
+
+key: quests/denizenxcleanup.getplanks._descriptionloc -7178689243575722634 v1 Revised
+جدي ((ألواح البلوط)).
+
+key: quests/denizenxcleanup.getthread._descriptionloc -8459445989623255608 v1 Revised
+جدي ((خيوط الحرير)).
+
+key: quests/denizenxcleanup.talktoleader._descriptionloc -6045070976305648409 v1 Revised
+تحدثي إلى جاباري في ((ميناء ألت)).
+

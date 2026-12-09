@@ -1,0 +1,6 @@
+key: achievements/all_spirits_ecstatic.description 7275087405589750213 v1 Revised
+اجعلي جميع الأرواح تبلغ مزاج النشوة مرة واحدة على الأقل
+
+key: achievements/all_spirits_ecstatic.name -4636937284585015871 v1 Revised
+في قمة الحماس
+

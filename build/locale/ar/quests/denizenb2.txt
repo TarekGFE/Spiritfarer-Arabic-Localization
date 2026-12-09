@@ -1,0 +1,9 @@
+key: quests/denizenb2.lockeddoor._descriptionloc -5918058003652135221 v1 Revised
+دعي هذا الرجل الغاضب يفعل ما يريد.
+
+key: quests/denizenb2.lockeddoor._flavortextloc -8840314520255666154 v1 Revised
+آمل ألا يطيل العمل على ذلك الباب.
+
+key: quests/denizenb2.lockeddoor._namekeyloc -4867274586482114970 v1 Revised
+هذا المخزن مخزني
+

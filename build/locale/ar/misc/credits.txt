@@ -1,0 +1,252 @@
+key: misc/credits.endcredits.2dartist -2170628372771577508 v1 Revised
+فنان الرسوم ثنائية الأبعاد
+
+key: misc/credits.endcredits.addperformances -6259832625404004837 v1 Revised
+أداءات إضافية بواسطة
+
+key: misc/credits.endcredits.addperformances_harmonica -3218787250185860937 v1 Revised
+ليو بيركوف (Harmonica)
+
+key: misc/credits.endcredits.addperformances_violin -4088895728530560921 v1 Revised
+ماريا غريغوريفا (Violin)
+
+key: misc/credits.endcredits.addperformances_vocals 4952116927209274297 v1 Revised
+مود بلانت-هوساروك (Vocals)
+
+key: misc/credits.endcredits.animators 1990167121443844565 v1 Revised
+رسامو الحركة
+
+key: misc/credits.endcredits.animdirector 4457219294354510104 v1 Revised
+مدير الرسوم المتحركة
+
+key: misc/credits.endcredits.artdirector 8905955111496041180 v1 Revised
+المدير الفني
+
+key: misc/credits.endcredits.atypical_func_testers 1185437976870460352 v1 Revised
+مختبرو الأداء الوظيفي
+
+key: misc/credits.endcredits.atypical_qa_manager 2641246180263641376 v1 Revised
+مدير استوديو ضمان الجودة
+
+key: misc/credits.endcredits.ceo -5692288526184035603 v1 Revised
+الرئيس والمدير التنفيذي
+
+key: misc/credits.endcredits.commmanager 1830046548881956500 v1 Revised
+مدير المجتمع
+
+key: misc/credits.endcredits.copyeditor -7669490609382861492 v1 Revised
+محرر النصوص الإنجليزية
+
+key: misc/credits.endcredits.creativedirector -7360015961532744835 v1 Revised
+المدير الإبداعي وكاتب القصة الرئيسي
+
+key: misc/credits.endcredits.ep -1708808001365381674 v1 Revised
+المنتج التنفيذي
+
+key: misc/credits.endcredits.frenchloc 4096142882045886832 v1 Revised
+الترجمة إلى الفرنسية
+
+key: misc/credits.endcredits.gm_ass -6433849389449020117 v1 Revised
+مساعد تصميم اللعبة
+
+key: misc/credits.endcredits.gm_coor 583952574087213688 v1 Revised
+منسق تصميم اللعبة
+
+key: misc/credits.endcredits.inlovingmemory 453844937370926624 v1 Revised
+تخليدا لذكرى
+
+key: misc/credits.endcredits.japan_loc 2763575646195437559 v1 Revised
+الترجمة إلى اليابانية
+
+key: misc/credits.endcredits.japan_pub -372186424902264224 v1 Revised
+دعم النشر في اليابان
+
+key: misc/credits.endcredits.ld -7129458549789406496 v1 Revised
+مصمم المراحل
+
+key: misc/credits.endcredits.ld_writers -6050163029242226123 v1 Revised
+مصممو المراحل والكتاب
+
+key: misc/credits.endcredits.leadqa 4833931539897818426 v1 Revised
+كبير مختبري ضمان الجودة في التطوير
+
+key: misc/credits.endcredits.linguistteam -4912188993102116898 v1 Revised
+فريق اللغويين
+
+key: misc/credits.endcredits.locprojectmanager 8240568305046858702 v1 Revised
+مدير مشروع الترجمة
+
+key: misc/credits.endcredits.locservices -5782584729956609378 v1 Revised
+خدمات الترجمة
+
+key: misc/credits.endcredits.man_dir -3397308013237779760 v1 Revised
+المدير العام
+
+key: misc/credits.endcredits.markdirector -1372190581208011165 v1 Revised
+مدير التسويق
+
+key: misc/credits.endcredits.musicby -1651933825967517148 v1 Revised
+موسيقى
+
+key: misc/credits.endcredits.netflix_bis_man -8266180414845482944 v1 Revised
+مدير تطوير الأعمال
+
+key: misc/credits.endcredits.netflix_head_external -1000848031501539164 v1 Revised
+رئيس الألعاب الخارجية
+
+key: misc/credits.endcredits.netflix_vp 7279006396912434442 v1 Revised
+نائب الرئيس، الألعاب
+
+key: misc/credits.endcredits.originalsongs 4660314138425121366 v1 Revised
+أغان أصلية
+
+key: misc/credits.endcredits.originalsongs_performed1 1571243686992840749 v1 Revised
+أداء تيمبر سيربكي
+
+key: misc/credits.endcredits.originalsongs_performed2 1705225809074392865 v1 Revised
+أداء مود بلانت-هوساروك
+
+key: misc/credits.endcredits.originalsongs_songname1 9142675236640069955 v1 Revised
+"ماذا ستتركين خلفك (النسخة الأوركسترالية)"
+
+key: misc/credits.endcredits.originalsongs_songname2 1994505872681908734 v1 Revised
+"ماذا ستتركين خلفك (النسخة الأكوستيكية)"
+
+key: misc/credits.endcredits.originalsongs_writtenby1 3332224090217794471 v1 Revised
+تأليف ماكسيم لاكوست-لوبويس
+
+key: misc/credits.endcredits.originalsongs_writtenby2 799911652942231321 v1 Revised
+تأليف ماكسيم لاكوست-لوبويس
+
+key: misc/credits.endcredits.playdigious_assprod 5254443104971100861 v1 Revised
+منتج مساعد
+
+key: misc/credits.endcredits.playdigious_bdm 694174688145839092 v1 Revised
+مدير تطوير الأعمال
+
+key: misc/credits.endcredits.playdigious_co1 103975374196654632 v1 Revised
+شريك مؤسس
+
+key: misc/credits.endcredits.playdigious_comm -7823172838244740853 v1 Revised
+مدير الاتصال
+
+key: misc/credits.endcredits.playdigious_community_manager 2549052496407719659 v1 Revised
+مدير المجتمع
+
+key: misc/credits.endcredits.playdigious_da -6253216254799146191 v1 Revised
+المدير الفني
+
+key: misc/credits.endcredits.playdigious_dev 7095429998699538771 v1 Revised
+مطور
+
+key: misc/credits.endcredits.playdigious_dev_f -9011598009161234675 v1 Revised
+مطورة
+
+key: misc/credits.endcredits.playdigious_dev_m -2420001014967526874 v1 Revised
+مطور
+
+key: misc/credits.endcredits.playdigious_ext_dev -3228478384617927806 v1 Revised
+رئيس التطوير الخارجي
+
+key: misc/credits.endcredits.playdigious_int_dev 6640340000214462970 v1 Revised
+رئيس التطوير الداخلي
+
+key: misc/credits.endcredits.playdigious_lead_dev 2352309521060653294 v1 Revised
+كبير المطورين
+
+key: misc/credits.endcredits.playdigious_marketing 8452493220226317757 v1 Revised
+رئيس التسويق
+
+key: misc/credits.endcredits.playdigious_officemanager 5952419336413428439 v1 Revised
+مدير المكتب
+
+key: misc/credits.endcredits.playdigious_prod -9115333100677832192 v1 Revised
+رئيس الإنتاج
+
+key: misc/credits.endcredits.playdigious_qa -1183939276241618111 v1 Revised
+مختبر ضمان الجودة
+
+key: misc/credits.endcredits.playtesters -4970052366755115726 v1 Revised
+اختبارات اللعب
+
+key: misc/credits.endcredits.progdirector -529171045391259279 v1 Revised
+مدير البرمجة
+
+key: misc/credits.endcredits.programmers -8520525700648613093 v1 Revised
+المبرمجون
+
+key: misc/credits.endcredits.project_coor 8063527192722334523 v1 Revised
+منسق المشروع
+
+key: misc/credits.endcredits.prservices 3174764602512095867 v1 Revised
+خدمات الاتصالات والعلاقات العامة
+
+key: misc/credits.endcredits.psy -4185918748802460804 v1 Revised
+عالم نفس تنظيمي
+
+key: misc/credits.endcredits.qa -2215473432731697775 v1 Revised
+مختبرو ضمان الجودة
+
+key: misc/credits.endcredits.research 2908078428879523219 v1 Revised
+بناء العالم ودعم البحث
+
+key: misc/credits.endcredits.sound -6946966994084592039 v1 Revised
+تصميم الصوت ودمجه
+
+key: misc/credits.endcredits.sound_designer1 8618471988068707643 v1 Revised
+ماتيو بودي - مصمم صوت أول
+
+key: misc/credits.endcredits.sound_designer2 -4626503250194743782 v1 Revised
+أولريك كوربي تريدل - مصمم صوت أول
+
+key: misc/credits.endcredits.sound_designer3 714156854763077566 v1 Revised
+إيزابيل بوليو - مصممة صوت مبتدئة
+
+key: misc/credits.endcredits.sound_lead -187332827816343038 v1 Revised
+إريك شو - رئيس قسم الصوتيات
+
+key: misc/credits.endcredits.techart -3245502967289884222 v1 Revised
+فنان تقني
+
+key: misc/credits.endcredits.techdesigner -2705148305677451655 v1 Revised
+مصمم تقني أول
+
+key: misc/credits.endcredits.thanks 7643976611051862868 v1 Revised
+ما كانت Spiritfarer لتتحقق لولا:
+
+key: misc/credits.endcredits.thanks_alpha -2117801994229612286 v1 Revised
+شكر خاص لمختبرينا في المرحلة التجريبية الأولى:
+
+key: misc/credits.endcredits.thanks_beta -3014610850856832344 v1 Revised
+ولمختبرينا في المرحلة التجريبية الثانية:
+
+key: misc/credits.endcredits.thanks_corpo 1926359037245004176 v1 Revised
+ما كانت Spiritfarer لتتحقق لولا
+
+key: misc/credits.endcredits.thanks_demo 8769452167661230746 v1 Revised
+ولمختبري النسخة التجريبية:
+
+key: misc/credits.endcredits.thanks_friends 4188927719044627654 v1 Revised
+شكر خاص لأصدقائنا وعائلاتنا الذين يدعموننا بكل محبة!
+
+key: misc/credits.endcredits.thanks_tlgfans -6939047770421124907 v1 Revised
+وبالطبع، كل حبنا لمحبينا ثاندرلينغز في أنحاء العالم. أنتم رائعون، ولولا دعمكم لما كان لاستوديونا وجود.
+
+key: misc/credits.endcredits.thunderlotus -3904262332701835567 v1 Revised
+ثاندر لوتس
+
+key: misc/credits.endcredits.uiartist -6918155783636411821 v1 Revised
+فنان واجهات المستخدم
+
+key: misc/credits.endcredits.user_research_ass 3470641106466867287 v1 Revised
+مساعد أبحاث المستخدم
+
+key: misc/credits.endcredits.user_research_coor -2258561617540465025 v1 Revised
+منسق أبحاث المستخدم
+
+key: misc/credits.endcredits.viddirector 3576530253576839351 v1 Revised
+مدير الفيديو
+
+key: misc/credits.endcredits.xloc -4278549021186506155 v1 Revised
+أدوات الترجمة والدعم مقدمة من شركة إكس لوك
+

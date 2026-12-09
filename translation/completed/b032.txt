@@ -1,0 +1,322 @@
+## FILE quests/frog.txt
+
+@@ quests/frog.bigmeal.description
+يريد أتول تنظيم وليمة كبيرة.
+
+@@ quests/frog.bigmeal.flavortext
+عشاء عائلي كبير فكرة رائعة. كل ما في الأمر أن العمل كله سيقع علي الآن.
+
+@@ quests/frog.bigmeal.name
+على الطريقة العائلية
+
+@@ quests/frog.buildbuildings.description
+أضيفي ((منشرة)) لأتول على قاربك.
+
+@@ quests/frog.buildbuildings.flavortext
+يظن أتول أن قاربي خال من دون منشرة. كلما زاد العدد زادت البهجة، أليس كذلك؟
+
+@@ quests/frog.buildbuildings.name
+أعمال الخشب
+
+@@ quests/frog.buyadecoration-desk.description
+((حسني)) بيت أتول بإضافة ((مكتب)).
+
+@@ quests/frog.buyadecoration-frame.description
+((حسني)) بيت أتول بإضافة ((إطار صورة)).
+
+@@ quests/frog.buyadecoration-shower.description
+((حسني)) بيت أتول بإضافة ((دش)).
+
+@@ quests/frog.buyatulhouse.description
+((ابني)) بيتا لأتول.
+
+@@ quests/frog.buyatulhouse.flavortext
+حان وقت مساعدة عمي العجوز. معنويات القارب سيئة بسبب شخيره. قد يحل بيت عازل للصوت المشكلة.
+
+@@ quests/frog.buyatulhouse.name
+ورشة أتول
+
+@@ quests/frog.buyworkbench.description
+((ابني)) ((منشرة)).
+
+@@ quests/frog.compositequest._descriptionloc
+يشتهي أتول طبقا محددا جدا.
+
+@@ quests/frog.compositequest._flavortextloc
+الطعام مرة أخرى. ما التالي؟
+
+@@ quests/frog.compositequest._namekeyloc
+رحلة صيد
+
+@@ quests/frog.decorations.description
+((حسني)) بيت أتول.
+
+@@ quests/frog.decorations.flavortext
+يرى أتول أن علي أن أخصص بعض الوقت من أجل ((تحسين)) بيته.
+
+@@ quests/frog.decorations.name
+أضف بهجة لحياتك
+
+@@ quests/frog.dinnertime._descriptionloc
+اذهبي إلى عشائكم العائلي.
+
+@@ quests/frog.dinnertime._flavortextloc
+المائدة جاهزة وكل شيء معد لعشائنا.
+
+@@ quests/frog.dinnertime._namekeyloc
+أو بيه دو غرونوي
+
+@@ quests/frog.fedatul.description
+يشتهي أتول طبقا محددا جدا.
+
+@@ quests/frog.fedatul.flavortext
+أفهمه. أنا أيضا تنتابني شهوات الطعام.
+
+@@ quests/frog.fedatul.name
+ليلة السينما
+
+@@ quests/frog.fedatul2._descriptionloc
+يشتهي أتول طبقا محددا جدا.
+
+@@ quests/frog.fedatul2._flavortextloc
+مزيد من الطعام! أتول لا يشبع أبدا.
+
+@@ quests/frog.fedatul2._namekeyloc
+النقابة المحلية 2187
+
+@@ quests/frog.fedspirits._descriptionloc
+حضري طعام الجميع.
+
+@@ quests/frog.fedspirits._flavortextloc
+يبدو أن علي تحضير الطعام وتقديمه لأتول. يا له من يوم.
+
+@@ quests/frog.fedspirits._namekeyloc
+مساعدة الطاهي الاستثنائية
+
+@@ quests/frog.findlemon._descriptionloc
+استعيدي الليمونة التي أضاعها صديقك الجديد.
+
+@@ quests/frog.findlemon._flavortextloc
+هذا الرجل الغريب يريدني أن أقفز في بركة من أجل ليمونة.
+
+@@ quests/frog.findlemon._namekeyloc
+أصابع لزجة
+
+@@ quests/frog.fishingtime.description
+اصطادي السمك لعمك أتول.
+
+@@ quests/frog.fishingtime.flavortext
+بحسب عمي، كرسي الصيد عندي معطل. علي أن أجربه الآن.
+
+@@ quests/frog.fishingtime.name
+سيد البحر 2000
+
+@@ quests/frog.fishingtrip.description
+((أعطي)) أتول بعض ((الدجاج المقلي)).
+
+@@ quests/frog.flagquest._namekeyloc
+كاسحة الجليد
+
+@@ quests/frog.frog._talktodescription
+تحدثي إلى أتول.
+
+@@ quests/frog.gatherspirits.description
+ادعي الجميع إلى العشاء.
+
+@@ quests/frog.gotobr1._descriptionloc
+توجهي إلى ((هامينغبرغ)).
+
+@@ quests/frog.itemgiftquest._descriptionloc
+((أعطي)) ((القهوة السوداء)) لأتول.
+
+@@ quests/frog.itemgiftquest_1._descriptionloc
+((أعطي)) ((السلطة الخضراء)) لأتول.
+
+@@ quests/frog.itemgiftquest_1_1._descriptionloc
+((أعطي)) ((فطيرة التفاح)) لأتول.
+
+@@ quests/frog.itemgiftquest_1_1_1._descriptionloc
+((أعطي)) ((الدجاج المشوي)) لأتول.
+
+@@ quests/frog.itemgiftquest_1_1_1_1._descriptionloc
+((أعطي)) ((حساء المعكرونة)) لأتول.
+
+@@ quests/frog.itemgiftquest_1_1_2._descriptionloc
+((أعطي)) ((خبز الثوم)) لأتول.
+
+@@ quests/frog.itemgiftquest_1_2._descriptionloc
+((أعطي)) ((تاتاكي التونة)) لأتول.
+
+@@ quests/frog.itemgiftquest_1_2_1._descriptionloc
+((أعطي)) ((اللاكسا)) لأتول.
+
+@@ quests/frog.itemgiftquest_2._descriptionloc
+((أعطي)) ((الكسرول)) لأتول.
+
+@@ quests/frog.itemgiftquest_2_1._descriptionloc
+((أعطي)) ((الكورن دوغ)) لأتول.
+
+@@ quests/frog.itemgiftquest_2_1_1._descriptionloc
+((أعطي)) ((البويابيس)) لأتول.
+
+@@ quests/frog.itemgiftquest_2_2._descriptionloc
+((أعطي)) ((فطيرة الخضار)) لأتول.
+
+@@ quests/frog.itemgiftquest_3._descriptionloc
+((أعطي)) ((البطاطس المقلية)) لأتول.
+
+@@ quests/frog.itemgiftquest_3_1._descriptionloc
+((أعطي)) ((الشاي الحلو)) لأتول.
+
+@@ quests/frog.localunion.description
+((أعطي)) أتول بعض ((ريش لحم الخنزير)).
+
+@@ quests/frog.maininventoryquest._descriptionloc
+((اطبخي)) ((الكسرول)) لباك.
+
+@@ quests/frog.maininventoryquest_1._descriptionloc
+((اطبخي)) ((فطيرة التفاح)) لداريا.
+
+@@ quests/frog.maininventoryquest_1_1._descriptionloc
+((اطبخي)) ((الدجاج المشوي)) لتشو.
+
+@@ quests/frog.maininventoryquest_1_1_1._descriptionloc
+((اطبخي)) ((خبز الثوم)) لجاكي.
+
+@@ quests/frog.maininventoryquest_1_1_1_1._descriptionloc
+((اطبخي)) ((تاتاكي التونة)) لغوستاف.
+
+@@ quests/frog.maininventoryquest_1_1_1_1_1._descriptionloc
+((اطبخي)) ((اللاكسا)) لبيفرلي.
+
+@@ quests/frog.maininventoryquest_1_2._descriptionloc
+((اطبخي)) ((السلطة الخضراء)) لإيلينا.
+
+@@ quests/frog.maininventoryquest_1_2_1._descriptionloc
+((اطبخي)) ((حساء المعكرونة)) لأستريد.
+
+@@ quests/frog.maininventoryquest_2._descriptionloc
+((اطبخي)) ((الكورن دوغ)) لبروس وميكي.
+
+@@ quests/frog.maininventoryquest_2_1._descriptionloc
+((اطبخي)) ((فطيرة الخضار)) لأليس.
+
+@@ quests/frog.maininventoryquest_2_1_1._descriptionloc
+((اطبخي)) ((البطاطس المقلية)) لستانلي.
+
+@@ quests/frog.maininventoryquest_2_1_1_1._descriptionloc
+((اطبخي)) ((الشاي الحلو)) لسمر.
+
+@@ quests/frog.maininventoryquest_3._descriptionloc
+((اطبخي)) ((القهوة السوداء)) لغوين.
+
+@@ quests/frog.maininventoryquest_3_1._descriptionloc
+((اطبخي)) ((البويابيس)) لجيوفاني.
+
+@@ quests/frog.movienight.description
+((أعطي)) أتول بعض ((الفشار)).
+
+@@ quests/frog.openbottle._descriptionloc
+يريد أتول بشدة أن تفتحي زجاجة جاءت من البحر.
+
+@@ quests/frog.openbottle._flavortextloc
+زجاجة من البحر. رسالة من مكان بعيد. علي أن أفتحها.
+
+@@ quests/frog.openbottle._namekeyloc
+ساقي النبيذ
+
+@@ quests/frog.spiritprogressquest_1_1_1_1_1_1_1_1._descriptionloc
+اسألي بيفرلي عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_1_1_1_1_2_1._descriptionloc
+اسألي سمر عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_1_1_1_2_1_1._descriptionloc
+اسألي بروس وميكي عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_1_1_1_3_1._descriptionloc
+اسألي جاكي عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_1_1_2_1_1_1._descriptionloc
+اسألي تشو عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_1_1_2_2_1._descriptionloc
+اسألي جيوفاني عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_1_2_1_1_1._descriptionloc
+اسألي ستانلي عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_1_2_2_1_1._descriptionloc
+اسألي باك عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_1_2_3_1._descriptionloc
+اسألي إيلينا عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_2_1_1_1_1._descriptionloc
+اسألي غوستاف عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_2_1_2_1_1._descriptionloc
+اسألي داريا عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_2_1_3_1._descriptionloc
+اسألي أليس عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_3_1_1_1_1._descriptionloc
+اسألي غوين عن مكان أتول
+
+@@ quests/frog.spiritprogressquest_1_3_1_2_1._descriptionloc
+اسألي أستريد عن مكان أتول
+
+@@ quests/frog.toast.description
+نخب هذا العشاء الرائع!
+
+@@ quests/frog.unclegone._descriptionloc
+أتول مفقود من القارب.
+
+@@ quests/frog.unclegone._flavortextloc
+ربما علي أن أسأل من حولي إن كان أحد قد رأى عمي.
+
+@@ quests/frog.unclegone._namekeyloc
+هل اختفى العم؟
+
+@@ quests/frog.upgradeboatice._descriptionloc
+أضيفي تطوير ((كاسحة الجليد)) إلى قاربك.
+
+@@ quests/frog.upgradeboatice._flavortextloc
+يقول أتول إن بإمكاني تطوير قاربي في ((حوض ألبرت لبناء السفن)).
+
+@@ quests/frog.upgradekitchen._descriptionloc
+((حسني)) ((المطبخ)) بموقد مطور.
+
+@@ quests/frog.upgradekitchen._flavortextloc
+يرى أتول أن ((مطبخك)) ليس على المستوى المطلوب. عليك أن ترتقي بمهاراتك في الطبخ.
+
+@@ quests/frog.upgradekitchen._namekeyloc
+الموقد الكبير
+
+@@ quests/frog.upgradeworkbench.description
+جربي ((المنشرة)).
+
+@@ quests/frog.upgradeyourblueprintstation._descriptionloc
+((طوري)) محطة المخططات لديك مرة أخرى في ((حوض ألبرت لبناء السفن))
+
+@@ quests/frog.upgradeyourblueprintstation._flavortextloc
+يقول أتول إن بإمكاني تطوير قاربي في ((حوض ألبرت لبناء السفن)).
+
+@@ quests/frog.upgradeyourblueprintstation._namekeyloc
+لوح الرسم
+
+@@ quests/frog.welcomefrog.description
+رحبي براكبك الجديد.
+
+@@ quests/frog.welcomefrog.name
+أهلا على متن القارب
+
+@@ quests/frog.workbenchin.description
+يريد أتول أن يريك حيلة مع ((المنشرة))
+
+@@ quests/frog.workbenchin.flavortext
+قد لا تكتفي هذه المنشرة بإخراج نشارة الخشب بعد الآن.
+
+@@ quests/frog.workbenchin.name
+قس مرتين واقطع مرة

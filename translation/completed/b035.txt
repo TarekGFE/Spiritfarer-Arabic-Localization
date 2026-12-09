@@ -1,0 +1,134 @@
+## FILE raccoon/conversations.txt
+
+@@ raccoon/conversations.owl_talktoshopkeeper_validation.loctext
+أهلا وسهلا بزبونتنا العزيزة!
+ألم تعجبك تشكيلتنا؟
+أم أنك تبحثين عن بضائع... من نوع خاص؟
+{|Expression_Headnod}أوه، مطبوعة خشبية، تقولين؟
+{|Expression_Pensive}نعم، نعم، أعرفها. بقيت في مخزوني الخاص دهرا كاملا، ثم فجأة صار الجميع يبحث عنها!
+{|Expression_Pensive}في البداية جاءني شخص متحذلق. وقح جدا!
+والأسوأ أنه كان يساوم على كل شيء!
+{|Expression_Unhappy}لم أخبره بأمر المطبوعة أصلا. أعطيته بعض الخردة بدلا منها.
+{|Expression_Pensive}ثم بعد ذلك دخلت سيدة عملاقة من فصيلة الفظ، وطالبتني بأن أبيعها إياها.
+{|Expression_Pensive}خطر لي أن أفتح باب المزايدة عليها.
+{|Expression_Surprise}لكنها عرضت علي مبلغا محترما جدا.
+تلك السيدة، صدقيني، كانت <nobr>غ-ن-ي-ة ج-د-ا.</nobr>
+على أي حال، هذا كل ما أعرفه عنها.
+{|Expression_Headnod}لا أستطيع مساعدتك بشأن المطبوعة، لكن تفضلي وتجولي بين بضائعي!
+
+@@ raccoon/conversations.raccoonconversation-afterbargain.loctext
+اسمعي، لا أريد أي مشاكل.
+سمعت بما فعلته أنت وصديقك بزميلي.
+لست بحاجة إلى هذا التوتر.
+بيع البضائع مهنة شاقة.
+{|Expression_Headnod}ستعكس أسعاري دائما ولاءك لعلامة شركة الراكون التجارية.
+
+@@ raccoon/conversations.raccoonconversation-b4-welcomedefault.loctext
+ألقي نظرة على خرائطنا وكتيباتنا لتعرفي أحدث الجولات.
+{|Expression_Headnod}ستستكشفين العالم في لمح البصر!
+
+@@ raccoon/conversations.raccoonconversation-b4-welcomefurogawa.loctext
+أنت على موعد مع متعة حقيقية.
+أنت تقفين في الفرع الوحيد للمشروع المشترك بين شركة الراكون وجولات فوروغاوا.
+{|Expression_Happy}حيث العطلة تعني التسوق!
+لا تنسي أن تتصفحي أحدث كتيباتنا وخرائطنا لتستكشفي أرضنا العظيمة هذه.
+
+@@ raccoon/conversations.raccoonconversation-c3-couponbookwarning._commenttext
+لا!!!
+
+@@ raccoon/conversations.raccoonconversation-c3-couponbookwarning.loctext
+{Expression_Sad|Expression_Idle_Neutral}من أين حصلت على دفتر القسائم هذا؟
+{Expression_Sad|Expression_Idle_Neutral}+=قلت لابن أخي أن يكف عن توزيعها.=+
+والآن أنا ملزم بخصم مدى الحياة لكل زبون على وجه الأرض!
+{|Expression_Pensive}"راندي، لم لا تعطي كلود وظيفة؟"
+{|Expression_Pensive}هذه آخر مرة أستمع فيها إلى زوجة أخي!
+{Expression_Sad|Expression_Idle_Neutral}...
+{Expression_Sad|Expression_Idle_Neutral}حسنا، حسنا.
+{|Expression_Headnod}إن لم تخبري أحدا، فستحصلين على الخصم.
+على كل شيء.
+-=وكأن لدي خيارا في الحالتين.=-
+استمتعي بتجربة التسوق، يا زبونتنا الكريمة.
+{|Expression_Pensive}وتذكري دائما...
+{|Expression_Pensive}اسمي راندي، وبضاعتي لا تقهر.
+{|Expression_Pensive}-=إلا على يديك، على ما يبدو!=-
+
+@@ raccoon/conversations.raccoonconversation-c3-welcomedefault.loctext
+عدت لتشتري المزيد، أليس كذلك؟
+راندي في خدمتك!
+
+@@ raccoon/conversations.raccoonconversation-c3-welcomefirst._commenttext
+أنت، يا هذه.
+
+@@ raccoon/conversations.raccoonconversation-c3-welcomefirst.loctext
+{|Expression_Pensive}اسمي راندي.
+{|Expression_Pensive}أعرف، أعرف.
+{|Expression_Pensive}"أليس من المفترض أن يكون اسم كل التجار أمثالك ثيودور؟"
+{|Expression_Pensive}بلى.
+{|Expression_Surprise}لكن ليس إن توقفت عن دفع رسوم الامتياز إلى ((شركة الراكون)).
+اسمعي.
+أعيريني أذنك.
+أعرف ما الذي تفكرين فيه.
+هذا الرجل يبدو مشبوها.
+حسنا، أنت محقة.
+{|Expression_Unhappy}ولهذا أنا مستعد لأن أقطع ذراعي وساقي لأحصل لك على أفضل الأسعار.
+{|Expression_Unhappy}وليس أفضل الأسعار فحسب...
+بل أفضل البضائع.
+{|Expression_Pensive}ألقي نظرة وتذكري...
+{|Expression_Pensive}اسمي راندي، وبضاعتي لا تقهر.
+
+@@ raccoon/conversations.raccoonconversation-d1-gettingstocksoon.loctext
+شكرا لأنك حللت نزاعات العمال تلك.
+ثيودور لا يحب أن يكون عالقا في وسطها.
+ستصلني بضاعة قريبا.
+
+@@ raccoon/conversations.raccoonconversation-d1-nostock.loctext
+زبونتي الغالية!
+{Expression_Sad|Expression_Pensive}ليس لدي أي بضاعة.
+{Expression_Sad|Expression_Pensive}إنهم هؤلاء المحتجون اللعينون!
+{Expression_Sad|Expression_Pensive}إنهم يقطعون سلسلة إمداداتي!
+{Expression_Sad|Expression_Pensive}بل إن أحدهم نعتني بالخنزير الرأسمالي...
+{Expression_Sad|Expression_Pensive}أنا أحاول كسب رزقي فحسب، أتفهمين؟
+باختصار، ليس لدي ما أبيعه في الوقت الحالي.
+
+@@ raccoon/conversations.raccoonconversation-d1-nostockgeneric.loctext
+ليس لدي أي بضاعة.
+بسبب الاحتجاج هناك في الأعلى.
+
+@@ raccoon/conversations.raccoonconversation-d1-stockedup._commenttext
+عدت إلى العمل!
+
+@@ raccoon/conversations.raccoonconversation-d1-stockedup.loctext
+وصلتني شحنة جديدة تماما مؤخرا.
+{|Expression_Happy}الأحوال تتحسن لثيودور العجوز.
+تفضلي.
+ألقي نظرة.
+
+@@ raccoon/conversations.raccoonconversation-d1-welcomedefault.loctext
+مرحبا بك في شركة الراكون.
+نخدم ((شركة بوتوم لاين)) منذ الأزل.
+لديك ((اللمعات))، ولدي البضائع.
+{|Expression_Headnod}تقدمي، تفضلي!
+
+@@ raccoon/conversations.raccoonconversation-welcomecanal.loctext
+تقدمي، تفضلي، يا زبونتنا المحتملة!
+مرحبا بك في شركة الراكون.
+نخدم ((هامينغبرغ)) منذ الأزل.
+لديك ((اللمعات))، ولدي البضائع.
+لدي كل ما يلزم لأجعلك تنفقين ((لمعاتك)) التي تعبت في جمعها.
+{|Expression_Headnod}تقدمي، تفضلي!
+
+@@ raccoon/conversations.raccoonconversation-welcomedefault1.loctext
+أنت ستيلا، إن لم تخني الذاكرة؟
+أنا لا أنسى وجها أبدا، خاصة إن كان صاحبه يحمل ((لمعات)) براقة.
+{|Expression_Headnod}لا تخجلي، ألقي نظرة إن شئت.
+
+@@ raccoon/conversations.raccoonconversation-welcomedefault2.loctext
+البائع الممتاز يحمل دائما ما يحتاجه الزبون.
+إذن، يا زبونتي الميسورة... بماذا أخدمك، أو بالأحرى، بكم تخدمينني؟
+
+@@ raccoon/conversations.raccoonconversation-welcomeshirakawago.loctext
+مرحبا بالجميع.
+لقد جئتم إلى المكان الصحيح!
+أنتم في شركة الراكون، وتجارتنا هي البضائع.
+قد تكون ((فوروغاوا)) مكانا هادئا.
+{|Expression_Happy}لكن لا داعي لأن تكونوا هادئين وأنتم تتسوقون.

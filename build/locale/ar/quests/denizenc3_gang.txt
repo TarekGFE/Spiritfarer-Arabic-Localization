@@ -1,0 +1,12 @@
+key: quests/denizenc3_gang.flagquest._descriptionloc 1615584129523730476 v1 Revised
+((اعزفي)) نهاية الخريف.
+
+key: quests/denizenc3_gang.gangwar._flavortextloc 5175769786114742812 v1 Revised
+هؤلاء الأشخاص يتقاتلون من أجل... لست متأكدة من أجل ماذا... أغنية ربما... على أي حال، لا أطيق صبرا لأرى إلى أين سيقود هذا.
+
+key: quests/denizenc3_gang.gangwar._namekeyloc -9204619503052540650 v1 Revised
+آل بول ضد آل سيمون
+
+key: quests/denizenc3_gang.maininventorycountquest._descriptionloc -5196377125420128432 v1 Revised
+جدي ((النوتة)) الموسيقية للمعركة في ((نوردفايلر)).
+

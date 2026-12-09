@@ -1,0 +1,30 @@
+key: quests/denizenx_hospital_kitchen.betterfood._flavortextloc -1542591025289754305 v1 Revised
+طاقم المطبخ في ((أوفربروك)) يواجه بعض المتاعب في معداته ومؤنه. لنر ما أستطيع فعله حيال ذلك!
+
+key: quests/denizenx_hospital_kitchen.betterfood._namekeyloc -825031617159326223 v1 Revised
+نوع التوابل المناسب
+
+key: quests/denizenx_hospital_kitchen.betteringredients._descriptionloc -537199498891620235 v1 Revised
+جدي المكونات للطاهي في ((أوفربروك)).
+
+key: quests/denizenx_hospital_kitchen.flagquest._descriptionloc 8745062581584721038 v1 Revised
+تحدثي إلى الطاهي في ((أوفربروك)).
+
+key: quests/denizenx_hospital_kitchen.kitchen_findingredients._descriptionloc -7535137443392148567 v1 Revised
+جدي المواد للطاهي في ((محجر هوسيكي)).
+
+key: quests/denizenx_hospital_kitchen.kitchen_findingredients._flavortextloc -8612642459986949520 v1 Revised
+في هذه المرحلة، أخشى أن أسأل أي نوع من الدمى سيصنعون!
+
+key: quests/denizenx_hospital_kitchen.kitchen_findingredients._namekeyloc 7173545430170279255 v1 Revised
+دمى عاملة
+
+key: quests/denizenx_hospital_kitchen.maininventoryquest._descriptionloc 5450937733751322702 v1 Revised
+جدي المواد للطاهي في ((أوفربروك)).
+
+key: quests/denizenx_hospital_kitchen.maininventoryquest._flavortextloc 8038800021077287760 v1 Revised
+طاقم المطبخ في ((أوفربروك)) يواجه بعض المتاعب في الحصول على مؤن جيدة. لنر ما أستطيع فعله حيال ذلك!
+
+key: quests/denizenx_hospital_kitchen.maininventoryquest._namekeyloc -1097234123365819562 v1 Revised
+البضاعة الجيدة
+

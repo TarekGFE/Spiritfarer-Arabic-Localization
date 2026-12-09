@@ -1,0 +1,15 @@
+key: quests/denizenbl_producer.flagquest._descriptionloc 7441947809868568901 v1 Revised
+تحدثي إلى لاري في ((رصيف نوردسي)).
+
+key: quests/denizenbl_producer.ingrid._descriptionloc 3180226149332634858 v1 Revised
+تحدثي إلى إنغريد في ((الحي المركزي القديم)).
+
+key: quests/denizenbl_producer.katherine._descriptionloc 4960968533861313565 v1 Revised
+تحدثي إلى كاثرين في ((الظلة المعتمة)).
+
+key: quests/denizenbl_producer.producer._flavortextloc 8510202598927747035 v1 Revised
+أنا... نجمة سينمائية؟ يا لها من فكرة سخيفة! الأفضل أن أساعد هذا الرجل المسكين. لا بد أن رأسه اصطدم بشيء. إنه يرى النجوم في كل مكان.
+
+key: quests/denizenbl_producer.producer._namekeyloc -6122184347294819164 v1 Revised
+عبق النجاح الحلو
+

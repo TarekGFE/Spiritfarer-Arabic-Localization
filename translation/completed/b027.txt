@@ -1,0 +1,1906 @@
+## FILE misc/ui.txt
+
+@@ misc/ui.acetate_projector.acetate_choice_display_title
+الشرائح الشفافة
+
+@@ misc/ui.acetate_projector.filing_cabinet
+خزانة الملفات
+
+@@ misc/ui.acetate_projector.memories
+الذكريات
+
+@@ misc/ui.acetate_projector.treasure_map
+الخرائط الملاحية
+
+@@ misc/ui.acetate_projector.unknown_actetate_description
+لم تعثري على هذه الشريحة بعد.
+
+@@ misc/ui.acetate_projector.unknown_actetate_title
+شريحة مجهولة
+
+@@ misc/ui.acquire
+احصلي عليه
+
+@@ misc/ui.activity_log.request_completed
+اكتمل الطلب!
+
+@@ misc/ui.activity_messages.blueprint_unlocked
+حصلت على مخطط جديد!
+
+@@ misc/ui.activity_messages.destination_hinted_text
+تم تحديد الموقع على خريطتك!
+
+@@ misc/ui.activity_messages.destination_revealed
+تم كشف وجهة جديدة!
+
+@@ misc/ui.activity_messages.improvement_unlocked
+حصلت على تحسين جديد!
+
+@@ misc/ui.activity_messages.outfit_unlocked
+حصلت على زي جديد!
+
+@@ misc/ui.activity_messages.recipe_learned
+تعلمت وصفة جديدة!
+
+@@ misc/ui.activity_messages.request_advanced
+تقدم الطلب!
+
+@@ misc/ui.activity_messages.request_completed
+اكتمل الطلب!
+
+@@ misc/ui.activity_messages.request_started
+طلب جديد
+
+@@ misc/ui.add_prompt
+إضافة
+
+@@ misc/ui.assets_addresources
+نحتاج إلى موارد إضافية، يرجى الانتظار...
+
+@@ misc/ui.assets_completed
+مكتمل
+
+@@ misc/ui.assets_downloading
+جار التنزيل
+
+@@ misc/ui.assets_failed
+فشل
+
+@@ misc/ui.assets_notinstalled
+غير مثبت
+
+@@ misc/ui.assets_pending
+قيد الانتظار
+
+@@ misc/ui.assets_transferring
+جار النقل
+
+@@ misc/ui.auto_saves
+الحفظ التلقائي
+
+@@ misc/ui.back_prompt
+رجوع
+
+@@ misc/ui.blocker_ice
+كاسحة الجليد
+
+@@ misc/ui.blocker_mist
+منظف الضباب 1000
+
+@@ misc/ui.blocker_rock
+محطم الصخور
+
+@@ misc/ui.blueprint_library.title
+المخططات
+
+@@ misc/ui.blueprinttier0
+مبتدئ
+
+@@ misc/ui.blueprinttier1
+هاو
+
+@@ misc/ui.blueprinttier2
+حرفي
+
+@@ misc/ui.blueprinttier3
+خبير
+
+@@ misc/ui.blueprinttier4
+معلم
+
+@@ misc/ui.blueprinttier5
+نخبة
+
+@@ misc/ui.boathuge.displayname
+خروف البحر المغامر
+
+@@ misc/ui.boathuger.displayname
+الدلفين الباسل
+
+@@ misc/ui.boathuger_01.displayname
+كركدن البحر المشاكس
+
+@@ misc/ui.boathuger_02.displayname
+البيلوغا المثالية
+
+@@ misc/ui.boathuger_03.displayname
+الأوركا الصامتة
+
+@@ misc/ui.boathuger_04.displayname
+الحوت الجسور
+
+@@ misc/ui.boatlarge.displayname
+ثعلب الماء المقدام
+
+@@ misc/ui.boatsize_big
+خروف البحر المغامر
+
+@@ misc/ui.boatsize_huge
+الدلفين الباسل
+
+@@ misc/ui.boatsize_huge.description
+"خروف البحر المغامر" قارب ((كبير الحجم)) سيحملك إلى المياه المضطربة ويخرجك منها بسلام.
+
+@@ misc/ui.boatsize_huger.description
+"الدلفين الباسل" قارب ((ضخم الحجم)) لا يقهر.
+
+@@ misc/ui.boatsize_huger01
+كركدن البحر المشاكس
+
+@@ misc/ui.boatsize_huger01.description
+"كركدن البحر المشاكس" قارب ((عملاق الحجم)) يصارع الأمواج.
+
+@@ misc/ui.boatsize_huger02
+البيلوغا المثالية
+
+@@ misc/ui.boatsize_huger02.description
+"البيلوغا المثالية" قارب ((جبار الحجم)) لا ينام أبدا.
+
+@@ misc/ui.boatsize_huger03
+الأوركا الصامتة
+
+@@ misc/ui.boatsize_huger03.description
+"الأوركا الصامتة" قارب ((هائل الحجم)) أنيابه حادة حقا.
+
+@@ misc/ui.boatsize_huger04
+الحوت الجسور
+
+@@ misc/ui.boatsize_huger04.description
+"الحوت الجسور" قارب ((مهول الحجم)) هو قارب أحلامك.
+
+@@ misc/ui.boatsize_large.description
+"ثعلب الماء المقدام" قارب ((متوسط الحجم)) سيجعلك تنسلين بعيدا بأناقة.
+
+@@ misc/ui.boatsize_med
+ثعلب الماء المقدام
+
+@@ misc/ui.boatsize_small
+الكريل المستكشف
+
+@@ misc/ui.boatsize_small.description
+"الكريل المستكشف" قارب ((صغير الحجم)) سيوصلك دائما إلى حيث تريدين.
+
+@@ misc/ui.boatstartup.displayname
+الكريل المستكشف
+
+@@ misc/ui.bug_report.bug_location
+في أي مكان من اللعبة؟
+
+@@ misc/ui.bug_report.coop
+هل كنت تلعب في الوضع التعاوني؟
+
+@@ misc/ui.bug_report.describe
+يرجى وصف الخلل
+
+@@ misc/ui.bug_report.email
+بريدك الإلكتروني
+
+@@ misc/ui.bug_report.name
+اسمك
+
+@@ misc/ui.bug_report.subject
+الموضوع
+
+@@ misc/ui.bug_report.submit
+<font="Regular-Text" material="Regular-Text - Glow Map">إرسال
+
+@@ misc/ui.bug_report.subtitle
+هل واجهت مشكلة؟ أخبرنا بالمزيد من فضلك!
+سنبذل قصارى جهدنا للمساعدة، لكن يرجى العلم بأننا لا نتواصل
+إلا باللغة <b>الإنجليزية</b> أو <b>الفرنسية</b>
+
+@@ misc/ui.bug_report.title
+الإبلاغ عن خلل
+
+@@ misc/ui.build_mode.activities
+الأنشطة
+
+@@ misc/ui.build_mode.activities_description
+أنشطة ومساحات عمل لتكرير الموارد وتحويلها.
+
+@@ misc/ui.build_mode.already_built
+لا يمكنك بناء سوى واحد من هذا.
+
+@@ misc/ui.build_mode.build_action
+بناء
+
+@@ misc/ui.build_mode.build_prompt
+بناء
+
+@@ misc/ui.build_mode.built
+مبني
+
+@@ misc/ui.build_mode.decorate
+تحسين
+
+@@ misc/ui.build_mode.delete
+تفكيك
+
+@@ misc/ui.build_mode.find_blueprints
+ابحثي عن مخطط في العالم!
+
+@@ misc/ui.build_mode.free
+مجاني
+
+@@ misc/ui.build_mode.furnish
+وضع التحسين
+
+@@ misc/ui.build_mode.furnish_action
+تحسين
+
+@@ misc/ui.build_mode.houses
+المنازل
+
+@@ misc/ui.build_mode.houses_description
+مساكن دائمة ومؤقتة للأرواح، كبيرها وصغيرها.
+
+@@ misc/ui.build_mode.improvement
+تحسين
+
+@@ misc/ui.build_mode.missing_blueprint
+المخطط غير متوفر
+
+@@ misc/ui.build_mode.move_action
+تعديل
+
+@@ misc/ui.build_mode.move_building
+نقل المبنى
+
+@@ misc/ui.build_mode.move_cursor
+تحريك المؤشر
+
+@@ misc/ui.build_mode.others
+أخرى
+
+@@ misc/ui.build_mode.others_description
+لوازم وزينة ومتفرقات أخرى.
+
+@@ misc/ui.build_mode.pin_building_prompt
+تتبع
+
+@@ misc/ui.build_mode.pin_building_quest_description
+متطلبات البناء:
+
+@@ misc/ui.build_mode.pin_building_quest_description_improvement
+متطلبات التحسين:
+
+@@ misc/ui.build_mode.pinned_quest_name
+طاولة المخططات
+
+@@ misc/ui.build_mode.place_building
+وضع/تبديل
+
+@@ misc/ui.build_mode.required_materials
+المواد المطلوبة
+
+@@ misc/ui.build_mode.salvage_building
+تفكيك المبنى
+
+@@ misc/ui.build_mode.select_building
+اختيار
+
+@@ misc/ui.build_mode.subtitle
+بناء
+
+@@ misc/ui.build_mode.title
+وضع البناء
+
+@@ misc/ui.build_mode.unique
+فريد
+
+@@ misc/ui.build_mode.unknown
+مجهول
+
+@@ misc/ui.build_mode.unpin_building_prompt
+إلغاء التتبع
+
+@@ misc/ui.build_mode.unsalvageable
+غير قابل للتفكيك
+
+@@ misc/ui.build_mode.upgrade_action
+تطوير
+
+@@ misc/ui.build_mode.view_action
+عرض
+
+@@ misc/ui.cafeteria.claim
+استلام
+
+@@ misc/ui.cafeteria.menu
+قائمة الطعام
+
+@@ misc/ui.cafeteria.title
+الكافتيريا
+
+@@ misc/ui.cafeteria.todaysmenu
+قائمة اليوم
+
+@@ misc/ui.cafeteria.tomorrowsmenu
+قائمة الغد
+
+@@ misc/ui.cancel_prompt
+إلغاء
+
+@@ misc/ui.cereal_seeds
+بذور الحبوب
+
+@@ misc/ui.chicken_feeder
+المعلف
+
+@@ misc/ui.close_prompt
+إغلاق
+
+@@ misc/ui.collections.claim_reward
+استلام المكافأة
+
+@@ misc/ui.collections.collected
+تم جمعه
+
+@@ misc/ui.collections.finished
+اكتملت المجموعة!
+
+@@ misc/ui.collections.mystery_item
+غرض غامض
+
+@@ misc/ui.collections.next_reward
+المكافأة التالية
+
+@@ misc/ui.collections.not_collected
+لم يتم جمع هذا الغرض بعد.
+
+@@ misc/ui.collections.select_for_info
+اختاري غرضا لرؤية المزيد من المعلومات
+
+@@ misc/ui.collections.title
+المجموعات
+
+@@ misc/ui.comma
+،
+
+@@ misc/ui.cook_prompt
+طهي
+
+@@ misc/ui.cookingproperties.displayname.allrecipes
+كل الوصفات
+
+@@ misc/ui.cookingproperties.displayname.berry
+توت
+
+@@ misc/ui.cookingproperties.displayname.cephalopod
+رأسيات الأرجل
+
+@@ misc/ui.cookingproperties.displayname.cereal
+حبوب
+
+@@ misc/ui.cookingproperties.displayname.cheese
+جبن
+
+@@ misc/ui.cookingproperties.displayname.clam
+محار
+
+@@ misc/ui.cookingproperties.displayname.coffee
+قهوة
+
+@@ misc/ui.cookingproperties.displayname.crayfish
+قشريات
+
+@@ misc/ui.cookingproperties.displayname.dairy
+ألبان
+
+@@ misc/ui.cookingproperties.displayname.egg
+بيض
+
+@@ misc/ui.cookingproperties.displayname.fat
+دهون
+
+@@ misc/ui.cookingproperties.displayname.fish
+سمك
+
+@@ misc/ui.cookingproperties.displayname.flour
+طحين
+
+@@ misc/ui.cookingproperties.displayname.fruit
+فاكهة
+
+@@ misc/ui.cookingproperties.displayname.leafveggie
+خضار ورقية
+
+@@ misc/ui.cookingproperties.displayname.meat
+لحم
+
+@@ misc/ui.cookingproperties.displayname.mushroom
+فطر
+
+@@ misc/ui.cookingproperties.displayname.rootveggie
+خضار جذرية
+
+@@ misc/ui.cookingproperties.displayname.salmon
+سلمون
+
+@@ misc/ui.cookingproperties.displayname.sauerkraut
+مخلل الملفوف
+
+@@ misc/ui.cookingproperties.displayname.savouryveggie
+خضار مالحة
+
+@@ misc/ui.cookingproperties.displayname.seafood
+مأكولات بحرية
+
+@@ misc/ui.cookingproperties.displayname.shellfish
+محاريات
+
+@@ misc/ui.cookingproperties.displayname.shrimp
+روبيان
+
+@@ misc/ui.cookingproperties.displayname.sweetener
+محل
+
+@@ misc/ui.cookingproperties.displayname.tea
+شاي
+
+@@ misc/ui.cookingproperties.displayname.treefruit
+فاكهة الأشجار
+
+@@ misc/ui.cookingproperties.displayname.tuna
+تونة
+
+@@ misc/ui.cookingproperties.displayname.veggie
+خضار
+
+@@ misc/ui.cookingproperties.displayname.wood
+خشب
+
+@@ misc/ui.cookingproperties.displayname.yoghurt
+لبن زبادي
+
+@@ misc/ui.coop_feeder
+المعلف
+
+@@ misc/ui.cost
+التكلفة:
+
+@@ misc/ui.crush
+سحق
+
+@@ misc/ui.crushable
+قابل للسحق
+
+@@ misc/ui.crusher
+الكسارة
+
+@@ misc/ui.currency
+اللمعات
+
+@@ misc/ui.currencysuffix
+لمعة
+
+@@ misc/ui.dailyquests_title
+المهام اليومية
+
+@@ misc/ui.debug_saves
+ملفات حفظ تصحيح الأخطاء (Shift+R)
+
+@@ misc/ui.description_title
+الوصف
+
+@@ misc/ui.displaydailyquests
+المشاوير
+
+@@ misc/ui.experiment
+تجربة
+
+@@ misc/ui.finalize_prompt
+إنهاء
+
+@@ misc/ui.find_and_collect
+ابحثي واجمعي
+
+@@ misc/ui.food.acquiredtaste
+ذوق مكتسب
+
+@@ misc/ui.food.allergiccrayfish
+حساسية من جراد البحر
+
+@@ misc/ui.food.anythingfried
+أي شيء مقلي
+
+@@ misc/ui.food.breaksfast
+الفطور
+
+@@ misc/ui.food.carbs
+النشويات
+
+@@ misc/ui.food.comfortfood
+الطعام المريح
+
+@@ misc/ui.food.desserts
+الحلويات
+
+@@ misc/ui.food.eggs
+أي شيء فيه بيض
+
+@@ misc/ui.food.everything
+كل ما عدا ذلك
+
+@@ misc/ui.food.exoticfood
+الطعام الغريب
+
+@@ misc/ui.food.favoritefood
+الطعام المفضل:
+
+@@ misc/ui.food.finedining
+أطباق المطاعم الفاخرة
+
+@@ misc/ui.food.fooddislikes
+يكره:
+
+@@ misc/ui.food.foodlikes
+يحب:
+
+@@ misc/ui.food.freshfruit
+الفاكهة الطازجة
+
+@@ misc/ui.food.friedfood
+الطعام المقلي
+
+@@ misc/ui.food.fruit
+الفاكهة
+
+@@ misc/ui.food.healthyfood
+الطعام الصحي
+
+@@ misc/ui.food.lactoseintolerant
+عدم تحمل اللاكتوز
+
+@@ misc/ui.food.meat
+اللحم
+
+@@ misc/ui.food.nonvegan
+الطعام غير النباتي
+
+@@ misc/ui.food.oldfashioned
+الطعام التقليدي القديم
+
+@@ misc/ui.food.oneingredient
+الطعام ذو المكون الواحد
+
+@@ misc/ui.food.plainfood
+الطعام البسيط
+
+@@ misc/ui.food.pubfood
+طعام الحانات
+
+@@ misc/ui.food.salads
+السلطات
+
+@@ misc/ui.food.shellfish
+أي شيء فيه محاريات
+
+@@ misc/ui.food.soups
+الحساء
+
+@@ misc/ui.food.stimulants
+المنبهات
+
+@@ misc/ui.food.sugaryfood
+الطعام السكري
+
+@@ misc/ui.food.veggies
+الخضار
+
+@@ misc/ui.gamemanual.bounce
+على الأجسام النطاطة، اضغطي مع الاستمرار على $JUMP$ عند ملامسة السطح لتقفزي أعلى.
+
+@@ misc/ui.gamemanual.category.abilities
+القدرات
+
+@@ misc/ui.gamemanual.category.general
+عام
+
+@@ misc/ui.gamemanual.category.stations
+الألعاب المصغرة
+
+@@ misc/ui.gamemanual.cellar
+اضغطي $INTERACT$ لوضع الطعام في إحدى الحجرات الثلاث. مع مرور الوقت، سيعتق ويتخمر. احذري من تركه مدة أطول من اللازم.
+
+@@ misc/ui.gamemanual.climbingplatforms
+استمري في الضغط على $VERTICAL|+$ أثناء القفز لتتسلقي عبر المنصات.
+
+@@ misc/ui.gamemanual.coop
+داخل ((القن))، ضعي ((البيض)) من حقيبتك في الحاضنة وسيفقس. وخارج ((القن))، املئي الموزع ((بالبذور)) لإطعام الدجاج.
+
+@@ misc/ui.gamemanual.cow
+إطعام أبقارك يسعدها ويجعلها تنتج ((الحليب)) أسرع.
+
+@@ misc/ui.gamemanual.crusher
+اضغطي $INTERACT$ مرارا لتسحقي الملل وكل ما في الكسارة.
+
+@@ misc/ui.gamemanual.crusher_mobile
+اضغطي على الشاشة مرارا لتسحقي الملل وكل ما في الكسارة.
+
+@@ misc/ui.gamemanual.dash
+اضغطي $DASH$ لإطلاق طاقة النور الأبدي والاندفاع إلى الأمام.
+
+@@ misc/ui.gamemanual.diving
+استمري في الضغط على $VERTICAL|-$ واضغطي $JUMP$ للغوص.
+
+@@ misc/ui.gamemanual.doublejump
+وأنت في الهواء، اضغطي $JUMP$ مجددا لتقفزي قفزة مزدوجة.
+
+@@ misc/ui.gamemanual.fallingoffboat
+عندما تغادر ستيلا أو دافوديل القارب، يتوقف. وسيعاود الإبحار تلقائيا حين يعود الجميع على متنه.
+
+@@ misc/ui.gamemanual.fishing
+اضغطي مع الاستمرار على $INTERACT$ عندما تهتز العوامة لتبدئي سحب الخيط. وأفلتي $INTERACT$ بسرعة عندما يتحول النور الأبدي إلى الأحمر، وإلا فقد ينقطع الخيط وتهرب السمكة إلى الأبد.
+
+@@ misc/ui.gamemanual.fishing_mobile
+اضغطي بإصبعك مع الاستمرار على الشاشة عندما تهتز العوامة لتبدئي سحب الخيط. وارفعي إصبعك بسرعة عندما يتحول النور الأبدي إلى الأحمر، وإلا فقد ينقطع الخيط وتهرب السمكة إلى الأبد.
+
+@@ misc/ui.gamemanual.foundry
+اضغطي $INTERACT$ على كل منفاخ بالتناوب لتسخين الفرن. حافظي على الحرارة ضمن درجة الانصهار المحددة، وإلا فسيطلق ((المسبك)) تبريده الطارئ المزعج.
+
+@@ misc/ui.gamemanual.glide
+وأنت في الهواء، استمري في الضغط على $JUMP$ للتحليق الانسيابي.
+
+@@ misc/ui.gamemanual.header
+دليل اللعبة
+
+@@ misc/ui.gamemanual.improvedtools
+معزز للنور الأبدي يحسن التعدين وصيد السمك معا.
+
+@@ misc/ui.gamemanual.interact
+اضغطي $INTERACT$ للتفاعل مع ما يحيط به إطار متوهج.
+
+@@ misc/ui.gamemanual.jump
+اضغطي $JUMP$ للقفز. واستمري في الضغط على $JUMP$ لتقفزي أعلى.
+
+@@ misc/ui.gamemanual.kitchen
+يشير مؤقت ((المطبخ)) على يمين الفرن إلى الوقت المتبقي حتى ينضج الطبق. الضغط على $INTERACT$ عند الفرن والطبق لا يزال يطهى يزيل المكونات. إن رأيت دخانا فطبقك جاهز، وإن رأيت نارا فحاولي مجددا.
+
+@@ misc/ui.gamemanual.lightburst
+اضغطي $EXPAND_EVERLIGHT$ لإطلاق طاقة النور الأبدي في كل الاتجاهات من حولك.
+
+@@ misc/ui.gamemanual.loom
+اضغطي مع الاستمرار على $INTERACT$ لبدء النسج، ثم أفلتي $INTERACT$ عندما يكون المؤشر داخل حدود النسج، وأقرب ما يمكن إلى العلامة.
+
+@@ misc/ui.gamemanual.loom_mobile
+اضغطي بإصبعك مع الاستمرار على الشاشة لبدء النسج، ثم ارفعي إصبعك عندما يكون المؤشر داخل الحدود، وأقرب ما يمكن إلى العلامة.
+
+@@ misc/ui.gamemanual.mining
+اضغطي مع الاستمرار على $INTERACT$ لتعدين الصخور. كلما طال الضغط اشتدت الضربة، لكن احذري من شد النور الأبدي أكثر من اللازم.
+
+@@ misc/ui.gamemanual.mining_mobile
+المسي الشاشة بإصبعك مع الاستمرار لتعدين الصخور. كلما طال الضغط اشتدت الضربة، لكن احذري من شد النور الأبدي أكثر من اللازم.
+
+@@ misc/ui.gamemanual.music
+استمري في الضغط على $CONTEXTUAL_ACTION$ لعزف الغيتار.
+
+@@ misc/ui.gamemanual.name.bell
+الإيقاظ
+
+@@ misc/ui.gamemanual.name.climbingplatforms
+تسلق المنصات
+
+@@ misc/ui.gamemanual.name.cow
+البقرة
+
+@@ misc/ui.gamemanual.name.divingtreasure
+كنوز الغوص
+
+@@ misc/ui.gamemanual.name.interact
+التفاعل
+
+@@ misc/ui.gamemanual.name.jump
+القفز
+
+@@ misc/ui.gamemanual.name.mining
+التعدين
+
+@@ misc/ui.gamemanual.name.offboat
+السقوط من القارب
+
+@@ misc/ui.gamemanual.name.passthrough
+النزول عبر المنصات
+
+@@ misc/ui.gamemanual.name.planting
+الزراعة
+
+@@ misc/ui.gamemanual.name.questlog
+سجل المهام
+
+@@ misc/ui.gamemanual.name.safetravemode
+وضع الإبحار الآمن
+
+@@ misc/ui.gamemanual.name.sleep
+النوم
+
+@@ misc/ui.gamemanual.name.travel
+السفر
+
+@@ misc/ui.gamemanual.name.woodcutting
+قطع الأشجار
+
+@@ misc/ui.gamemanual.passthrough
+استمري في الضغط على $VERTICAL|-$ و$JUMP$ للنزول.
+
+@@ misc/ui.gamemanual.planting
+سقي نباتاتك يجعلها تنمو أسرع. اضغطي مع الاستمرار على $INTERACT$ لحصادها بعد أن تنضج.
+
+@@ misc/ui.gamemanual.planting_mobile
+سقي نباتاتك يجعلها تنمو أسرع. اضغطي بإصبعك مع الاستمرار على الشاشة لحصادها بعد أن تنضج.
+
+@@ misc/ui.gamemanual.questlog
+اضغطي $OPEN_REQUEST_LOG$ لمراجعة الطلبات النشطة.
+
+@@ misc/ui.gamemanual.safetravelmode
+فعلي ((وضع الإبحار الآمن)) أثناء فتح جهاز عرض الخريطة لتتخطي كل الأحداث في البحر.
+
+@@ misc/ui.gamemanual.sheep
+إطعام خرافك يجعلها تنمي ((الصوف)) أسرع، ولن تغريها محاصيلك فتلتهمها كلها.
+
+@@ misc/ui.gamemanual.sleep
+خلال ((الليل))، يمكنك دائما الذهاب إلى النوم في مقصورتك بالضغط على $INTERACT$ عند سريرك.
+
+@@ misc/ui.gamemanual.smithy
+حين تسخن المواد الأساسية بما يكفي في فرن ((الحدادة))، اضغطي مع الاستمرار على $INTERACT$ لتشكيل السبيكة. كلما طال الضغط اشتدت الضربة، لكن احذري من الضرب بقوة زائدة فتتجاوزي الهدف.
+
+@@ misc/ui.gamemanual.travel
+داخل مقصورة ستيلا، اضغطي $INTERACT$ عند جهاز العرض لتخطيط وجهتك التالية.
+
+@@ misc/ui.gamemanual.wakeuppassengers
+اقرعي الجرس المجاور لمقصورة ستيلا لإيقاظ ركابك.
+
+@@ misc/ui.gamemanual.windmill
+في ((الطاحونة))، اضغطي $INTERACT$ على الوعاء في الطابق الثالث لوضع ما يصل إلى خمس وحدات من نفس نوع ((الحبوب))، تعالج واحدة تلو الأخرى. ستعمل ((الطاحونة)) تلقائيا ما دام مؤشر الرياح في الطابق العلوي داخل نطاق الطحن. تتغير سرعة الرياح حسب الموقع ووقت اليوم والطقس، فانتبهي جيدا لأشرعة ((الطاحونة)).
+
+@@ misc/ui.gamemanual.woodcutting
+حركي المنشار ذهابا وإيابا باستخدام $HORIZONTAL|-$ و$HORIZONTAL|+$ لقطع الشجرة.
+
+@@ misc/ui.gamemanual.zipline
+استمري في الضغط على $VERTICAL|+$ للانزلاق على حبال وأسلاك معينة.
+
+@@ misc/ui.give_prompt
+إعطاء
+
+@@ misc/ui.interaction_menu.buy
+شراء
+
+@@ misc/ui.interaction_menu.construct
+تطوير
+
+@@ misc/ui.interaction_menu.cook
+طهي
+
+@@ misc/ui.interaction_menu.events
+بدء الحدث؟
+
+@@ misc/ui.interaction_menu.feed
+إطعام
+
+@@ misc/ui.interaction_menu.filing_cabinet
+الملفات
+
+@@ misc/ui.interaction_menu.food
+الطعام
+
+@@ misc/ui.interaction_menu.give
+إعطاء
+
+@@ misc/ui.interaction_menu.hug
+عناق
+
+@@ misc/ui.interaction_menu.milk
+حلب
+
+@@ misc/ui.interaction_menu.mood
+المزاج
+
+@@ misc/ui.interaction_menu.music
+موسيقى؟
+
+@@ misc/ui.interaction_menu.no
+لا
+
+@@ misc/ui.interaction_menu.projector
+عرض
+
+@@ misc/ui.interaction_menu.recipes
+الوصفات
+
+@@ misc/ui.interaction_menu.sell
+بيع
+
+@@ misc/ui.interaction_menu.shear
+جز الصوف
+
+@@ misc/ui.interaction_menu.sleep
+النوم حتى الصباح؟
+
+@@ misc/ui.interaction_menu.talk
+تحدث
+
+@@ misc/ui.interaction_menu.travel
+سفر
+
+@@ misc/ui.interaction_menu.yes
+نعم
+
+@@ misc/ui.inventory
+الحقيبة
+
+@@ misc/ui.inventory_confirm
+الحقيبة / تأكيد
+
+@@ misc/ui.inventory_empty
+لا توجد أغراض
+
+@@ misc/ui.joystick_option
+لوحة تحكم عائمة
+
+@@ misc/ui.load_prompt
+تحميل
+
+@@ misc/ui.loom
+النول
+
+@@ misc/ui.main_menu.apply
+تطبيق
+
+@@ misc/ui.main_menu.assign_players
+تعيين اللاعبين
+
+@@ misc/ui.main_menu.audio
+الصوت
+
+@@ misc/ui.main_menu.audio.ambience
+الأصوات المحيطة
+
+@@ misc/ui.main_menu.audio.master
+الصوت الرئيسي
+
+@@ misc/ui.main_menu.audio.music
+الموسيقى
+
+@@ misc/ui.main_menu.audio.sfx
+المؤثرات الصوتية
+
+@@ misc/ui.main_menu.auto_save
+تحميل الحفظ التلقائي
+
+@@ misc/ui.main_menu.bug_report
+خلل أو مشكلة تقنية؟
+
+@@ misc/ui.main_menu.character
+الشخصية
+
+@@ misc/ui.main_menu.character_cat
+دافوديل
+
+@@ misc/ui.main_menu.character_stella
+ستيلا
+
+@@ misc/ui.main_menu.continue
+متابعة
+
+@@ misc/ui.main_menu.controls
+التحكم
+
+@@ misc/ui.main_menu.controls.accept
+قبول (Menu)
+
+@@ misc/ui.main_menu.controls.assign
+تعيين
+
+@@ misc/ui.main_menu.controls.assign_controller
+تعيين أيادي التحكم
+
+@@ misc/ui.main_menu.controls.assignation.press_to_join
+اضغط $ACTION_ACCEPT$ للتعيين
+
+@@ misc/ui.main_menu.controls.cancel
+إلغاء
+
+@@ misc/ui.main_menu.controls.change_tab_left
+تبديل علامة تبويب القائمة لليسار
+
+@@ misc/ui.main_menu.controls.change_tab_right
+تبديل علامة تبويب القائمة لليمين
+
+@@ misc/ui.main_menu.controls.commit
+تأكيد
+
+@@ misc/ui.main_menu.controls.controller
+يد التحكم
+
+@@ misc/ui.main_menu.controls.gamepad
+أزرار يد التحكم
+
+@@ misc/ui.main_menu.controls.gamepad.custom
+تخصيص الأزرار
+
+@@ misc/ui.main_menu.controls.gamepad.default
+الأزرار الافتراضية
+
+@@ misc/ui.main_menu.controls.gamepad.how_to
+اختر الزر المراد تغييره، واضغط $UI_SUBMIT$، ثم اضغط الزر الذي تريد استبداله به.
+
+@@ misc/ui.main_menu.controls.input
+الإدخال
+
+@@ misc/ui.main_menu.controls.interact
+التفاعل
+
+@@ misc/ui.main_menu.controls.joystick
+يد التحكم
+
+@@ misc/ui.main_menu.controls.jump_glide
+القفز/الضغط المستمر للتحليق
+
+@@ misc/ui.main_menu.controls.keyboard
+لوحة المفاتيح
+
+@@ misc/ui.main_menu.controls.keyboard_mapping
+تخصيص لوحة المفاتيح
+
+@@ misc/ui.main_menu.controls.keyboard_mapping.how_to
+اختر مفتاحا واضغط مفتاح الإدخال، ثم اضغط المفتاح المطلوب لتعيينه.
+
+@@ misc/ui.main_menu.controls.move
+الحركة
+
+@@ misc/ui.main_menu.controls.move_down
+تحرك للأسفل
+
+@@ misc/ui.main_menu.controls.move_left
+تحرك لليسار
+
+@@ misc/ui.main_menu.controls.move_right
+تحرك لليمين
+
+@@ misc/ui.main_menu.controls.move_up
+تحرك للأعلى
+
+@@ misc/ui.main_menu.controls.no_controller
+لا شيء
+
+@@ misc/ui.main_menu.controls.pause_menu
+قائمة الإيقاف المؤقت
+
+@@ misc/ui.main_menu.controls.player1
+اللاعب 1
+
+@@ misc/ui.main_menu.controls.player2
+اللاعب 2
+
+@@ misc/ui.main_menu.controls.rebind
+إعادة تعيين
+
+@@ misc/ui.main_menu.controls.requests_menu
+الطلبات
+
+@@ misc/ui.main_menu.controls.requests_menu_cancel
+الطلبات / إلغاء
+
+@@ misc/ui.main_menu.controls.restore_default
+استعادة الافتراضي
+
+@@ misc/ui.main_menu.controls.switch_dual_joycon
+مقبض جوي-كون
+
+@@ misc/ui.main_menu.controls.switch_left_joycon
+جوي-كون™ (L)
+
+@@ misc/ui.main_menu.controls.switch_pro_controller
+يد التحكم الاحترافية
+
+@@ misc/ui.main_menu.controls.switch_right_joycon
+جوي-كون™ (R)
+
+@@ misc/ui.main_menu.controls.zoom_out
+مسار القارب والساعة
+
+@@ misc/ui.main_menu.coop_mode
+اللعب التعاوني المحلي
+
+@@ misc/ui.main_menu.debug_save
+تحميل حفظ تصحيح الأخطاء
+
+@@ misc/ui.main_menu.delete_save
+حذف
+
+@@ misc/ui.main_menu.delete_save_confirm
+هل أنت متأكد من رغبتك في مسح لعبتك الحالية؟
+
+@@ misc/ui.main_menu.disabled
+معطل
+
+@@ misc/ui.main_menu.enabled
+مفعل
+
+@@ misc/ui.main_menu.feedback
+نريد سماع رأيك!
+
+@@ misc/ui.main_menu.game_options
+اللعبة
+
+@@ misc/ui.main_menu.game_options.direct_input
+الإدخال المباشر
+
+@@ misc/ui.main_menu.game_options.inputsource
+مصدر الإدخال
+
+@@ misc/ui.main_menu.game_options.map_mouse_control
+تحريك الخريطة بالفأرة
+
+@@ misc/ui.main_menu.game_options.raw_input
+الإدخال الخام
+
+@@ misc/ui.main_menu.game_options.screenshake
+اهتزاز الشاشة
+
+@@ misc/ui.main_menu.keybboard_layout.keyboard_layout
+تخطيط لوحة المفاتيح
+
+@@ misc/ui.main_menu.language
+اللغة
+
+@@ misc/ui.main_menu.mailing_list.confirmation
+يرجى التأشير على المربع التالي لتأكيد أن عمرك 14 عاما على الأقل وأنك توافق على تلقي رسائلنا الإلكترونية.
+
+@@ misc/ui.main_menu.mailing_list.confirmation_error
+يرجى التأشير على المربع للموافقة على تلقي رسائلنا الإلكترونية ولتأكيد أن عمرك 14 عاما أو أكثر.
+
+@@ misc/ui.main_menu.mailing_list.descriptions
+ستستخدم Thunder Lotus المعلومات المقدمة لإرسال هديتك المجانية، إضافة إلى أخبار وعروض حصرية من حين لآخر (يمكنك إلغاء الاشتراك في أي وقت).
+
+@@ misc/ui.main_menu.mailing_list.email
+البريد الإلكتروني:
+
+@@ misc/ui.main_menu.mailing_list.first_name
+الاسم الأول:
+
+@@ misc/ui.main_menu.mailing_list.instructions
+اشترك في نشرتنا الإخبارية لتحصل على <b>كتيب رقمي مصغر مجاني من Spiritfarer</b> يعرفك بشخصيات اللعبة!
+
+@@ misc/ui.main_menu.mailing_list.internal_error
+خطأ داخلي في الخادم.
+
+@@ misc/ui.main_menu.mailing_list.invalid_email
+يرجى إدخال عنوان بريد إلكتروني صالح.
+
+@@ misc/ui.main_menu.mailing_list.join_us
+انضم إلى العائلة!
+
+@@ misc/ui.main_menu.mailing_list.no_email_or_name
+يرجى إدخال عنوان بريد إلكتروني واسم.
+
+@@ misc/ui.main_menu.mailing_list.no_internet
+لا يوجد اتصال بالإنترنت.
+
+@@ misc/ui.main_menu.mailing_list.success
+تم اشتراك المستخدم في القائمة البريدية بنجاح!
+
+@@ misc/ui.main_menu.mailing_list.suscribe
+اشتراك
+
+@@ misc/ui.main_menu.mailing_list.wait_response
+بانتظار رد الخادم.
+
+@@ misc/ui.main_menu.mailing_list_prompt
+انضم إلى عائلة Thunder Lotus!
+
+@@ misc/ui.main_menu.new_game
+لعبة جديدة
+
+@@ misc/ui.main_menu.new_game_confirm
+مرحبا! أهلا بك في النسخة التجريبية من Spiritfarer!
+
+يرجى العلم بأن هذه النسخة التجريبية مأخوذة من <b>إصدار قيد التطوير</b> ولا تعكس جودة المنتج النهائي الذي ما زلنا نعمل عليه بجد. نعتذر عن أي أخطاء قد تصادفها، ويرجى إخبارنا بها في منتديات Steam إن وجدت بعضها، كي نسحقها سحقا!
+
+استمتع!
+
+- فريق Spiritfarer
+
+@@ misc/ui.main_menu.new_game_confirm_erase
+أنت على وشك مسح لعبتك الحالية. هل أنت متأكد من رغبتك في بدء لعبة جديدة؟
+
+@@ misc/ui.main_menu.no
+لا
+
+@@ misc/ui.main_menu.options
+خيارات
+
+@@ misc/ui.main_menu.options.force_glyphs
+أيقونات الأزرار
+
+@@ misc/ui.main_menu.options.force_glyphs.dont_force
+تلقائي
+
+@@ misc/ui.main_menu.options.force_glyphs.nintendo
+نينتندو
+
+@@ misc/ui.main_menu.options.force_glyphs.sony
+سوني
+
+@@ misc/ui.main_menu.options.force_glyphs.xbox
+إكس بوكس
+
+@@ misc/ui.main_menu.options.text_size
+حجم فقاعات النص
+
+@@ misc/ui.main_menu.options.vibrations
+الاهتزاز
+
+@@ misc/ui.main_menu.play
+فهمت!
+
+@@ misc/ui.main_menu.privacy_policy
+سياسة الخصوصية
+
+@@ misc/ui.main_menu.privacy_policy.error
+حدث خطأ أثناء جلب سياسة الخصوصية.
+
+@@ misc/ui.main_menu.privacy_policy.fetching
+جار جلب سياسة الخصوصية.
+
+@@ misc/ui.main_menu.quit
+خروج
+
+@@ misc/ui.main_menu.repairsave
+إصلاح ملف الحفظ
+
+@@ misc/ui.main_menu.requests_completed
+الطلبات المكتملة
+
+@@ misc/ui.main_menu.save_and_quit
+حفظ وخروج
+
+@@ misc/ui.main_menu.single_player
+لاعب فردي
+
+@@ misc/ui.main_menu.skipintro
+تخطي المقدمة
+
+@@ misc/ui.main_menu.spirits_saved
+الأرواح
+
+@@ misc/ui.main_menu.thanks_for_playing
+شكرا لك على اللعب!
+
+@@ misc/ui.main_menu.video
+الفيديو
+
+@@ misc/ui.main_menu.video.1024_mb
+1024 ميغابايت
+
+@@ misc/ui.main_menu.video.120_fps
+120 إطارا في الثانية
+
+@@ misc/ui.main_menu.video.144_fps
+144 إطارا في الثانية
+
+@@ misc/ui.main_menu.video.1536_mb
+1536 ميغابايت
+
+@@ misc/ui.main_menu.video.2048_mb
+2048 ميغابايت
+
+@@ misc/ui.main_menu.video.30_fps
+30 إطارا في الثانية
+
+@@ misc/ui.main_menu.video.512_mb
+512 ميغابايت
+
+@@ misc/ui.main_menu.video.60_fps
+60 إطارا في الثانية
+
+@@ misc/ui.main_menu.video.framerate_cap
+معدل الإطارات المستهدف
+
+@@ misc/ui.main_menu.video.full_screen
+ملء الشاشة
+
+@@ misc/ui.main_menu.video.graphics_level
+مستوى الرسوميات
+
+@@ misc/ui.main_menu.video.high
+مرتفع
+
+@@ misc/ui.main_menu.video.low
+منخفض
+
+@@ misc/ui.main_menu.video.low_graphics
+رسوميات منخفضة
+
+@@ misc/ui.main_menu.video.memory_budget
+حصة الذاكرة
+
+@@ misc/ui.main_menu.video.resolution
+دقة الشاشة
+
+@@ misc/ui.main_menu.video.run_in_background
+التشغيل في الخلفية
+
+@@ misc/ui.main_menu.video.screen_mode
+وضع الشاشة
+
+@@ misc/ui.main_menu.video.texture_quality
+جودة الخامات
+
+@@ misc/ui.main_menu.video.texture_streaming
+بث الخامات
+
+@@ misc/ui.main_menu.video.vsync
+المزامنة العمودية
+
+@@ misc/ui.main_menu.video.windowed
+نافذة
+
+@@ misc/ui.main_menu.wishlist
+أضف اللعبة إلى قائمة أمنياتك وتابعنا!
+
+@@ misc/ui.main_menu.yes
+نعم
+
+@@ misc/ui.map.confirm_travel_prompt
+تأكيد السفر
+
+@@ misc/ui.map.event
+حدث
+
+@@ misc/ui.map.falling_stars
+أشعة النجم النابض
+
+@@ misc/ui.map.falling_stars_hard
+أشعة النجم النابض المميتة
+
+@@ misc/ui.map.ignore_events
+وضع الإبحار الآمن
+
+@@ misc/ui.map.meteor
+زخة شهب
+
+@@ misc/ui.map.resources_found
+الموارد المكتشفة
+
+@@ misc/ui.map.set_destination_prompt
+تحديد نقطة الوجهة
+
+@@ misc/ui.map.shop_specialities
+بضائع المتجر المميزة
+
+@@ misc/ui.map.storm
+عاصفة رعدية
+
+@@ misc/ui.map.storm_hard
+عاصفة رعدية عنيفة
+
+@@ misc/ui.map.untoggle_ignore_events
+تعطيل وضع الإبحار الآمن
+
+@@ misc/ui.map.zoomin
+تكبير
+
+@@ misc/ui.map.zoomout
+تصغير
+
+@@ misc/ui.menu.keyboard.backspace
+مفتاح الحذف للخلف
+
+@@ misc/ui.menu.keyboard.downarrow
+السهم السفلي
+
+@@ misc/ui.menu.keyboard.leftalt
+مفتاح البديل الأيسر
+
+@@ misc/ui.menu.keyboard.leftarrow
+السهم الأيسر
+
+@@ misc/ui.menu.keyboard.leftcontrol
+مفتاح التحكم الأيسر
+
+@@ misc/ui.menu.keyboard.leftshift
+مفتاح التبديل الأيسر
+
+@@ misc/ui.menu.keyboard.menu
+القائمة
+
+@@ misc/ui.menu.keyboard.pause
+الإيقاف المؤقت
+
+@@ misc/ui.menu.keyboard.return
+الإدخال
+
+@@ misc/ui.menu.keyboard.rightalt
+مفتاح البديل الأيمن
+
+@@ misc/ui.menu.keyboard.rightarrow
+السهم الأيمن
+
+@@ misc/ui.menu.keyboard.rightcontrol
+مفتاح التحكم الأيمن
+
+@@ misc/ui.menu.keyboard.rightshift
+مفتاح التبديل الأيمن
+
+@@ misc/ui.menu.keyboard.space
+مفتاح المسافة
+
+@@ misc/ui.menu.keyboard.tab
+مفتاح الجدولة
+
+@@ misc/ui.menu.keyboard.uparrow
+السهم العلوي
+
+@@ misc/ui.menu.mouse.leftmousebutton
+زر الفأرة الأيسر
+
+@@ misc/ui.menu.mouse.middlemousebutton
+زر الفأرة الأوسط
+
+@@ misc/ui.menu.mouse.mousewheelminus
+عجلة الفأرة -
+
+@@ misc/ui.menu.mouse.mousewheelplus
+عجلة الفأرة +
+
+@@ misc/ui.menu.mouse.rightmousebutton
+زر الفأرة الأيمن
+
+@@ misc/ui.mood-buff.addeddecorations1._displayname
+لديه منزل محسن.
+
+@@ misc/ui.mood-buff.addeddecorations1._displaynamefemale
+لديها منزل محسن.
+
+@@ misc/ui.mood-buff.addeddecorations2._displayname
+لديه منزل محسن جيدا.
+
+@@ misc/ui.mood-buff.addeddecorations2._displaynamefemale
+لديها منزل محسن جيدا.
+
+@@ misc/ui.mood-buff.addeddecorations3._displayname
+لديه منزل محسن بالكامل.
+
+@@ misc/ui.mood-buff.addeddecorations3._displaynamefemale
+لديها منزل محسن بالكامل.
+
+@@ misc/ui.mood-buff.alicebeingmean._displayname
+وبخته أليس.
+
+@@ misc/ui.mood-buff.alicebeingmean._displaynamefemale
+وبختها أليس.
+
+@@ misc/ui.mood-buff.atesushi._displayname
+تذوق سوشي غوستاف الشهي.
+
+@@ misc/ui.mood-buff.atesushi._displaynamefemale
+تذوقت سوشي غوستاف الشهي.
+
+@@ misc/ui.mood-buff.atulplayingmusic._displayname
+استمتع بالاستماع إلى ناي أتول
+
+@@ misc/ui.mood-buff.atulplayingmusic._displaynamefemale
+استمتعت بالاستماع إلى ناي أتول
+
+@@ misc/ui.mood-buff.baddecorations._displaynamefemale
+لديها منزل محسن بفخامة باذخة.
+
+@@ misc/ui.mood-buff.basiliskmasteradventurer._displayname
+نال لقب "المغامر الأعظم".
+
+@@ misc/ui.mood-buff.basiliskmasteradventurer._displaynamefemale
+نالت لقب "المغامرة العظمى".
+
+@@ misc/ui.mood-buff.builthouse._displayname
+لديه منزل جميل.
+
+@@ misc/ui.mood-buff.builthouse._displaynamefemale
+لديها منزل جميل.
+
+@@ misc/ui.mood-buff.builtloom._displaynamefemale
+يمكنها استخدام النول.
+
+@@ misc/ui.mood-buff.builtthegarden._displaynamefemale
+تستمتع بالحديقة الجميلة.
+
+@@ misc/ui.mood-buff.bullbeingmean._displayname
+يشعر بأن ميكي يتنمر عليه.
+
+@@ misc/ui.mood-buff.bullbeingmean._displaynamefemale
+تشعر بأن ميكي يتنمر عليها.
+
+@@ misc/ui.mood-buff.caredfor._displayname
+يشعر بأن هناك من يعتني به.
+
+@@ misc/ui.mood-buff.caredfor._displaynamefemale
+تشعر بأن هناك من يعتني بها.
+
+@@ misc/ui.mood-buff.cowersduringstorms._displayname
+لا يحب العاصفة.
+
+@@ misc/ui.mood-buff.dogwashuggedwhensad._displaynamefemale
+كادت تعانق مجددا.
+
+@@ misc/ui.mood-buff.drankatthelounge._displayname
+تناول مشروبا منعشا.
+
+@@ misc/ui.mood-buff.drankatthelounge._displaynamefemale
+تناولت مشروبا منعشا.
+
+@@ misc/ui.mood-buff.dreamtaboutthedragon._displaynamefemale
+تراودها أحلام مقلقة.
+
+@@ misc/ui.mood-buff.endsuppliesquest._displayname
+غاضب لأنني لم أستطع مساعدته في نشاطه غير القانوني.
+
+@@ misc/ui.mood-buff.fedamazingfood._displayname
+تناول وجبته المفضلة.
+
+@@ misc/ui.mood-buff.fedamazingfood._displaynamefemale
+تناولت وجبتها المفضلة.
+
+@@ misc/ui.mood-buff.fedbadfood._displayname
+تناول وجبة يكرهها.
+
+@@ misc/ui.mood-buff.fedbadfood._displaynamefemale
+تناولت وجبة تكرهها.
+
+@@ misc/ui.mood-buff.fedglue._displayname
+يشعر بالغثيان بعد أكل الغراء.
+
+@@ misc/ui.mood-buff.fedglue._displaynamefemale
+تشعر بالغثيان بعد أكل الغراء.
+
+@@ misc/ui.mood-buff.fedgoodfood._displayname
+تناول وجبة يحبها.
+
+@@ misc/ui.mood-buff.fedgoodfood._displaynamefemale
+تناولت وجبة تحبها.
+
+@@ misc/ui.mood-buff.fishingtrip._displayname
+تذكر ذكرى عزيزة من أيام أبوته.
+
+@@ misc/ui.mood-buff.foodconnoisseur._displayname
+استمتع بوجبة مميزة.
+
+@@ misc/ui.mood-buff.foundexocets._displayname
+متحمس بعد معركة جيدة.
+
+@@ misc/ui.mood-buff.happyalicemusic._displayname
+استمتع بهارمونيكا أليس.
+
+@@ misc/ui.mood-buff.happyalicemusic._displaynamefemale
+استمتعت بهارمونيكا أليس.
+
+@@ misc/ui.mood-buff.happyatuldoupboat._displayname
+استمتع بمهارة أتول اليدوية.
+
+@@ misc/ui.mood-buff.happyatuldoupboat._displaynamefemale
+استمتعت بمهارة أتول اليدوية.
+
+@@ misc/ui.mood-buff.happyhyenahelpingout._displayname
+ساعدته جاكي.
+
+@@ misc/ui.mood-buff.happyhyenahelpingout._displaynamefemale
+استاءت من غزل جيوفاني.
+
+@@ misc/ui.mood-buff.happyowlplayingmusic._displayname
+استمتع بالاستماع إلى كمان غوستاف.
+
+@@ misc/ui.mood-buff.happyowlplayingmusic._displaynamefemale
+استمتعت بالاستماع إلى كمان غوستاف.
+
+@@ misc/ui.mood-buff.hedgehog_closetokitchen._displaynamefemale
+تسكن قرب المطبخ.
+
+@@ misc/ui.mood-buff.hedgehog_closetoorchard._displaynamefemale
+تشم رائحة البستان من سريرها.
+
+@@ misc/ui.mood-buff.hedgehog_houseistoohigh._displaynamefemale
+لا تستطيع صعود السلالم المؤدية إلى منزلها.
+
+@@ misc/ui.mood-buff.hedgehog_manypassengers._displaynamefemale
+تقدر السفينة المفعمة بالحياة والمزدحمة.
+
+@@ misc/ui.mood-buff.hedgehog_spentnightoutside._displaynamefemale
+تركت في الخارج طوال الليل.
+
+@@ misc/ui.mood-buff.hedgehog_wentoutside._displaynamefemale
+استنشقت بعض الهواء النقي.
+
+@@ misc/ui.mood-buff.homiefood._displayname
+أكل طعاما "تماما كما كانت أمي تعده."
+
+@@ misc/ui.mood-buff.huggedwhenecstatic._displayname
+حظي بعناق مؤخرا.
+
+@@ misc/ui.mood-buff.huggedwhenecstatic._displaynamefemale
+حظيت بعناق مؤخرا.
+
+@@ misc/ui.mood-buff.hungry._displayname
+جائع.
+
+@@ misc/ui.mood-buff.hungry._displaynamefemale
+جائعة.
+
+@@ misc/ui.mood-buff.likesrain._displayname
+يحب ملمس المطر على جلده.
+
+@@ misc/ui.mood-buff.likesrain._displaynamefemale
+تحب ملمس المطر على جلدها.
+
+@@ misc/ui.mood-buff.liondidnttellsecret._displayname
+يشعر بالذنب لأنه آذى أحباءه.
+
+@@ misc/ui.mood-buff.lobsterroll._displayname
+أكل مأكولات بحرية ولم تعجبه.
+
+@@ misc/ui.mood-buff.lynxbeingmean._displayname
+تذمرت منه أستريد.
+
+@@ misc/ui.mood-buff.lynxbeingmean._displaynamefemale
+تذمرت منها أستريد.
+
+@@ misc/ui.mood-buff.lynxpainfulmemories._displaynamefemale
+تذكرت ذكريات مؤلمة
+
+@@ misc/ui.mood-buff.lynxtoldsecret._displaynamefemale
+تواجه حقيقة مغامرات جيوفاني العاطفية.
+
+@@ misc/ui.mood-buff.needshouse._displayname
+يحتاج إلى منزل.
+
+@@ misc/ui.mood-buff.needshouse._displaynamefemale
+تحتاج إلى منزل.
+
+@@ misc/ui.mood-buff.needsspace._displayname
+يحتاج إلى بعض الوقت بمفرده.
+
+@@ misc/ui.mood-buff.nothappyatuldoupboat._displayname
+لا يحب طرق أتول المزعج.
+
+@@ misc/ui.mood-buff.nothappyatuldoupboat._displaynamefemale
+لا تحب طرق أتول المزعج.
+
+@@ misc/ui.mood-buff.owlplayingsadmusic._displayname
+أحزنته موسيقى غوستاف الكئيبة.
+
+@@ misc/ui.mood-buff.owlplayingsadmusic._displaynamefemale
+أحزنتها موسيقى غوستاف الكئيبة.
+
+@@ misc/ui.mood-buff.proudofyourwork._displaynamefemale
+فخورة بتفانيك في العمل.
+
+@@ misc/ui.mood-buff.remembersoldstudent._displaynamefemale
+تفكر في تلميذتها القديمة، سيليست.
+
+@@ misc/ui.mood-buff.sadhyenabeingmean._displayname
+منزعج من سلوك جاكي السيئ.
+
+@@ misc/ui.mood-buff.sadhyenabeingmean._displaynamefemale
+منزعجة من سلوك جاكي السيئ.
+
+@@ misc/ui.mood-buff.sadlionbeingflirty._displayname
+استاء من غزل جيوفاني.
+
+@@ misc/ui.mood-buff.sadlionbeingflirty._displaynamefemale
+استاءت من غزل جيوفاني.
+
+@@ misc/ui.mood-buff.sadyousolddrawing._displayname
+حزين لأنني بعت إحدى رسوماته.
+
+@@ misc/ui.mood-buff.sawmill._displayname
+متحمس للمنشرة الجديدة.
+
+@@ misc/ui.mood-buff.sawnicearchitecture._displayname
+رأى مكانا جميلا.
+
+@@ misc/ui.mood-buff.sheepeatyourfood._displayname
+غاضب لأن الخراف تعيث فسادا.
+
+@@ misc/ui.mood-buff.sleepingoutside._displayname
+يكره النوم في الخارج.
+
+@@ misc/ui.mood-buff.sleepingoutside._displaynamefemale
+تكره النوم في الخارج.
+
+@@ misc/ui.mood-buff.starving._displayname
+يتضور جوعا.
+
+@@ misc/ui.mood-buff.starving._displaynamefemale
+تتضور جوعا.
+
+@@ misc/ui.mood-buff.stophavingfunwithbell._displayname
+غاضب لأنني أعبث بذلك الجرس.
+
+@@ misc/ui.mood-buff.stophavingfunwithbell._displaynamefemale
+غاضبة لأنني أعبث بذلك الجرس.
+
+@@ misc/ui.mood-buff.taughtloom._displaynamefemale
+سعيدة لأنها علمتني استخدام النول.
+
+@@ misc/ui.mood-buff.taughtsheepshear._displayname
+مبتهج لأن خروفا قد جز صوفه.
+
+@@ misc/ui.mood-buff.thinksoffamily._displayname
+يتذكر حياته العائلية السابقة.
+
+@@ misc/ui.mood-buff.unionpast._displayname
+فخور بعمله.
+
+@@ misc/ui.mood-buff.upgradedloom._displayname
+سعيد لأن النول قد طور.
+
+@@ misc/ui.mood-buff.veganoption._displaynamefemale
+قدمت لها وجبة غير نباتية.
+
+@@ misc/ui.mood-buff.visitedartgallery._displayname
+زار معرض غوستاف.
+
+@@ misc/ui.mood-buff.visitedartgallery._displaynamefemale
+زارت معرض غوستاف.
+
+@@ misc/ui.mood-buff.visitedparentshouse._displaynamefemale
+زارت منزل طفولتها.
+
+@@ misc/ui.mood-buff.visitedracoonshop._displaynamefemale
+تسوقت في شركة الراكون.
+
+@@ misc/ui.mood-buff.wasgivencrystal._displaynamefemale
+قدم لها حجر كريم.
+
+@@ misc/ui.mood-buff.welcomed._displayname
+متفائل برحلته الجديدة.
+
+@@ misc/ui.mood-buff.welcomed._displaynamefemale
+متفائلة برحلتها الجديدة.
+
+@@ misc/ui.mood-buff.witnessedthedragon._displaynamefemale
+رأت التنين من ماضيها.
+
+@@ misc/ui.mood-buff.wokenupbybell._displayname
+منزعج من جرس الصباح.
+
+@@ misc/ui.mood-buff.wokenupbybell._displaynamefemale
+منزعجة من جرس الصباح.
+
+@@ misc/ui.moodperk
+ميزة المزاج
+
+@@ misc/ui.move_prompt
+تحريك
+
+@@ misc/ui.newdestinationlabel
+جديد!
+
+@@ misc/ui.no_information_available
+لا تتوفر معلومات.
+
+@@ misc/ui.no_item_title
+اختاري غرضا لرؤية المزيد من المعلومات
+
+@@ misc/ui.open_prompt
+فتح
+
+@@ misc/ui.orchard_seeds
+بذور البستان
+
+@@ misc/ui.outfit_menu.closet
+الخزانة
+
+@@ misc/ui.outfit_menu.full_outfit
+الزي الكامل
+
+@@ misc/ui.outfit_menu.fur
+الفرو
+
+@@ misc/ui.outfit_menu.hair
+الشعر
+
+@@ misc/ui.outfit_menu.hats
+القبعات
+
+@@ misc/ui.outfit_menu.pants
+السراويل
+
+@@ misc/ui.outfit_menu.save_outfit
+حفظ الزي
+
+@@ misc/ui.outfit_menu.shoes
+الأحذية
+
+@@ misc/ui.outfit_menu.tops
+القمصان
+
+@@ misc/ui.oven
+المطبخ
+
+@@ misc/ui.pager
+جهاز النداء
+
+@@ misc/ui.pausescreen.back
+رجوع
+
+@@ misc/ui.pausescreen.interactconfirm
+تفاعل/تأكيد
+
+@@ misc/ui.pausescreen.inventory
+الحقيبة
+
+@@ misc/ui.pausescreen.jumpglide
+القفز/الضغط المستمر للتحليق
+
+@@ misc/ui.pausescreen.move
+الحركة
+
+@@ misc/ui.pausescreen.questlog
+سجل المهام
+
+@@ misc/ui.pausescreen.zoomout
+تصغير
+
+@@ misc/ui.plant_prompt
+زرع
+
+@@ misc/ui.purchase
+شراء
+
+@@ misc/ui.quest_log.selected_title
+الهدف الحالي
+
+@@ misc/ui.quest_log.title
+سجل الربان
+
+@@ misc/ui.quest_log.upgrade_title
+التطويرات
+
+@@ misc/ui.question_mark
+؟
+
+@@ misc/ui.quests.categories.miscellaneous
+مشاغبات
+
+@@ misc/ui.quests.categories.spirit_requests
+الطلبات
+
+@@ misc/ui.quests.categories.upgrades
+التطويرات
+
+@@ misc/ui.radio.play
+تشغيل
+
+@@ misc/ui.radio.turn_off
+إيقاف
+
+@@ misc/ui.radio_title
+اختيار الموسيقى
+
+@@ misc/ui.recipe_display.title
+الوصفات
+
+@@ misc/ui.remove_prompt
+إزالة
+
+@@ misc/ui.resourcedisplay.chestblueprint
+صندوق مخطط
+
+@@ misc/ui.resourcedisplay.chestrare
+صندوق نادر
+
+@@ misc/ui.resourcedisplay.mushrooms
+الفطر
+
+@@ misc/ui.resourcedisplay.ores
+الخامات
+
+@@ misc/ui.resourcedisplay.sheep
+الخراف
+
+@@ misc/ui.resourcedisplay.shop
+المتجر
+
+@@ misc/ui.resourcedisplay.shrine
+المزار
+
+@@ misc/ui.resourcedisplay.spirits
+روح
+
+@@ misc/ui.resourcedisplay.treasures
+الكنوز
+
+@@ misc/ui.resourcedisplay.unknown
+???
+
+@@ misc/ui.reward
+المكافأة
+
+@@ misc/ui.salvage.text
+هل أنت متأكدة من رغبتك في تفكيك هذا المبنى؟ ستستعيدين الموارد التالية:
+
+@@ misc/ui.select_prompt
+اختيار
+
+@@ misc/ui.shelf_prompt
+تخمير
+
+@@ misc/ui.shelf_remove
+إزالة الغرض؟
+
+@@ misc/ui.shop.buy
+شراء
+
+@@ misc/ui.shop.sell
+بيع
+
+@@ misc/ui.shrine.learn_ability
+تعلم القدرة
+
+@@ misc/ui.shrine.new_ability
+قدرة جديدة
+
+@@ misc/ui.shrine.title
+المزار
+
+@@ misc/ui.smithy_title
+الحدادة
+
+@@ misc/ui.stadia.disclaimer
+لا يقصد بذلك أي تأييد أو انتماء بين ستاديا والشركات المصنعة لأيادي التحكم أو الأجهزة التي لا تنتمي إلى ستاديا. إن ستاديا وشعار منارة ستاديا وغوغل والعلامات والشعارات ذات الصلة هي علامات تجارية مملوكة لشركة غوغل ذ.م.م. وجميع العلامات التجارية الأخرى ملك لأصحابها.
+
+@@ misc/ui.target_framerate
+الافتراضي
+
+@@ misc/ui.turtle.plant
+زرع
+
+@@ misc/ui.turtle.resources
+الموارد
+
+@@ misc/ui.veggie_sees
+بذور الخضار
+
+@@ misc/ui.vending_machine.no_item_requirements
+لا توجد مواد مطلوبة.
+
+@@ misc/ui.vending_machine.sold_out
+نفدت الكمية.
+
+@@ misc/ui.vending_machine.title
+آلة البيع
+
+@@ misc/ui.vending_machine.unknown_item
+غرض مجهول
+
+@@ misc/ui.vending_machine.unknown_item_description
+لم يكتشف هذا الغرض بعد.
+
+@@ misc/ui.weave
+نسج
+
+@@ misc/ui.xbox_message_command_1
+حسنا
+
+@@ misc/ui.xbox_message_user_disconnected
+انقطع اتصال المستخدم
+

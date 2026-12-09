@@ -1,0 +1,15 @@
+key: regions.00_deathportal.name -9127953374995225734 v1 Revised
+ما بين العوالم
+
+key: regions.a01_furogawa.name 8392006909420039334 v1 Revised
+منطقة فوروغاوا
+
+key: regions.b02_hummingberg.name 3851900925905344292 v1 Revised
+منطقة هامينغبرغ
+
+key: regions.c03_oxbury.name 7185763278527554789 v1 Revised
+منطقة أوكسبري
+
+key: regions.d04_crowsend.name 8373489203888918211 v1 Revised
+منطقة كروز إند
+

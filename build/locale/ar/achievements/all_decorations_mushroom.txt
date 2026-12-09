@@ -1,0 +1,6 @@
+key: achievements/all_decorations_mushroom.description 9196411867259403042 v1 Revised
+حسني غرفة ألعاب ستانلي بالكامل.
+
+key: achievements/all_decorations_mushroom.name 6787612176322015348 v1 Revised
+تحسين كامل: ستانلي
+

@@ -1,0 +1,973 @@
+## FILE snake/conversations.txt  — speaker: Summer (snake spirit)
+
+@@ snake/conversations._buildgardenintro._independenttextbubbleloc
+والآن، بخصوص الحديقة...
+
+@@ snake/conversations._buildgardenintro.loctext
+{|Expression_Idle_Neutral}أوه، ستيلا، ألا تشعرين أن قاربك يبدو حزينا بعض الشيء؟
+{|Expression_Pensive}لا شك أنه بحاجة إلى شيء من الخضرة.
+{|Expression_Pensive}وفوق ذلك، يمكن لحديقة صغيرة أن تكون فصلا دراسيا لطيفا!
+{|Expression_Pensive}فكرة التعليم هذه تراودني منذ مدة.
+{|Expression_Pensive}سيكون عنوان الدرس: "رعاية النباتات: من الألف إلى الياسمين".
+{|Expression_Idle_Neutral}همم، أجل، وقعه ليس جميلا حين يقال بصوت عال...
+{|Expression_Idle_Neutral}ربما علي أن أعمل على الاسم أكثر...
+
+@@ snake/conversations._buildgardenvalidation._independenttextbubbleloc
+نعم! رائع!
+
+@@ snake/conversations._buildgardenvalidation.loctext
+يا لها من حديقة صغيرة بديعة! لقد تفوقت على نفسك يا ستيلا!
+
+@@ snake/conversations._buildgardenvalidation_end._independenttextbubbleloc
+والآن، إلى درسنا...
+
+@@ snake/conversations._buildgardenvalidation_end.loctext
+حسنا إذن، أصبحنا تقريبا جاهزتين لبدء الدرس الأول.
+احرصي على وضع بعض البذور في هذه الأحواض، فستكون مهمة!
+
+@@ snake/conversations._buildgardenvalidation_skip._independenttextbubbleloc
+أوه، حديقة!
+
+@@ snake/conversations._buildgardenvalidation_skip.loctext
+{|Expression_Idle_Neutral}انظري إلي، أنا العجوز السخيفة!
+{|Expression_Idle_Neutral}كنت على وشك أن أعاتبك على خلو قاربك من الخضرة!
+{|Expression_Idle_Neutral}وإذا بك قد أنشأت حديقة صغيرة بديعة!
+{Expression_Happy}نعم، أشعر أنك ستكونين تلميذة ممتازة يا ستيلا!
+
+@@ snake/conversations._buildheaterintro._commenttext
+بدأ الجو يبرد...
+
+@@ snake/conversations._buildheaterintro.loctext
+{|Expression_Idle_Neutral}أشعر بالبرد فجأة.
+{|Expression_Idle_Neutral}أظنني بدأت أتعب قليلا.
+{|Expression_Idle_Neutral}ربما لم أنل قسطا كافيا من الراحة بعد؟
+{|Expression_Idle_Neutral}سآخذ بعض الوقت لنفسي، ثم نتابع درسنا.
+أنا متحمسة للخطوات القادمة!
+{Expression_Happy}إنك تحرزين تقدما مذهلا يا نحلتي الصغيرة!
+{|Expression_Headnod}لا تستسلمي!
+
+@@ snake/conversations._buildheatervalidation._independenttextbubbleloc
+ما زلت مشوشة...
+
+@@ snake/conversations._buildheatervalidation.loctext
+{|Expression_Idle_Neutral}أوه، ستيلا!
+{|Expression_Idle_Neutral}أظنني أطلت النوم قليلا...
+{|Expression_Idle_Neutral}كم من الوقت نمت؟
+{|Expression_Idle_Neutral}ماذا؟
+{|Expression_Idle_Neutral}كل هذا؟
+{|Expression_Idle_Neutral}سبات شتوي، تقولين؟
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}حسنا، أظن أن هذا كان سيحدث لا محالة.
+{|Expression_Idle_Neutral}ربما كنت أتجاهل ما يحاول جسدي أن يقوله لي.
+{|Expression_Idle_Neutral}عادة سيئة لدي.
+شكرا لك يا ستيلا على اعتنائك بي هكذا.
+
+@@ snake/conversations._buildsummershouseintro._independenttextbubbleloc
+كلمة من فضلك يا ستيلا؟
+
+@@ snake/conversations._buildsummershouseintro.loctext
+{|Expression_Surprise}لا أدري إن كنت لاحظت، لكنني متعبة جدا في الآونة الأخيرة.
+{|Expression_Empathy}ويؤسفني القول إن ذلك بدأ يثقل على معنوياتي.
+{|Expression_Idle_Neutral}لا أريد أن أبدو جاحدة، لكنني أظن أن بيت الضيافة، على جماله، قد لا يناسبني كثيرا.
+{|Expression_Idle_Neutral}إنه صاخب بعض الشيء وضيق جدا.
+{|Expression_Headnod}أكره أن أطلب هذا منك حقا، لكن هل يمكنك أن تدبري لي مكانا خاصا صغيرا على القارب؟
+أظن أنه سيساعدني كثيرا جدا.
+ثم يمكننا متابعة دروسنا!
+لكن لا أريد شيئا فاخرا!
+{Expression_Pensive|Expression_Blueprint}مجرد مكان للنوم والتأمل.
+{Expression_Pensive|Expression_Blueprint}مع خضرة وارفة ربما.
+{Expression_Pensive|Expression_Blueprint}أوه، وسأكون مسرورة جدا لو كانت فيه أحجار طبيعية!
+نعم، سيكون ذلك رائعا!
+شكرا لك مجددا يا ستيلا، من أعماق قلبي.
+
+@@ snake/conversations._buildsummershousevalidation._independenttextbubbleloc
+أوه، ما أروع هذا!
+
+@@ snake/conversations._buildsummershousevalidation.loctext
+{Expression_Happy}مذهل يا ستيلا!
+{Expression_Happy}خشب!
+{Expression_Happy}نباتات!
+{Expression_Happy}بل هناك حتى غرفة طبيعية بالكامل للتأمل!
+لقد تفوقت على نفسك حقا!
+ما أهنأ النوم الذي سأنعم به في ذلك السرير المعلق...
+نعم، سأستعيد عافيتي كاملة في وقت قصير جدا.
+وربما...
+...
+{|Expression_Headnod}اسمعي، لدي معروف أطلبه منك.
+{|Expression_Idle_Neutral}صار واضحا لي أنني بحاجة إلى الاعتناء بنفسي أكثر.
+{|Expression_Idle_Neutral}فليصغ الجسد إلى العقل.
+{|Expression_Idle_Neutral}ولهذا أحتاج إلى الصفاء.
+{|Expression_Idle_Neutral}أحتاج إلى القوة والطاقة.
+{|Expression_Idle_Neutral}المعادن الإيجابية هي ما ينقصني الآن.
+{|Expression_Idle_Neutral}الأحجار والبلورات متصلة بالعالم في أعمق مستوياته.
+{|Expression_Idle_Neutral}فكما يظلم القمر حين يحجب عن الشمس!
+{|Expression_Idle_Neutral}تذبل الكائنات الحية حين تنقطع صلتها بالأرض.
+{|Expression_Idle_Neutral}إذن يا ستيلا، ما رأيك؟
+{|Expression_Headnod}هل يمكنك أن تحضري لي بعض الأحجار الكريمة والمعادن لأملأ بها خزانتي؟
+{|Expression_Headnod}ثلاثة منها تكفي.
+{|Expression_Idle_Neutral}ولن يذهب ذلك سدى، سترين!
+{|Expression_Idle_Neutral}سأعلمك كل الخصائص المثيرة لكل حجر تحضرينه لي!
+
+@@ snake/conversations._findseedsvalidation._independenttextbubbleloc
+متألقة يا ستيلا!
+
+@@ snake/conversations._findseedsvalidation.loctext
+{Expression_Happy}أحسنت يا ستيلا!
+لقد أنجزت واجبك!
+من حسن حظي أن لدي تلميذة موهوبة ومجتهدة مثلك.
+فلنمض قدما إذن.
+{|Expression_Pensive}النباتات، كما أخبرتك من قبل، حساسة لبيئتها.
+{|Expression_Pensive}ومهما منحتها من حب، ستبقى بعض محاصيلك عاجزة عن النمو.
+{|Expression_Pensive}وقد يعني ذلك أن خطبا ما في محيطها.
+{|Expression_Pensive}لاحظي أن معظم النباتات تتسامح بعض الشيء.
+{|Expression_Pensive}لكن تلك التي طلبت منك جمعها لا تغفر شيئا.
+{|Expression_Pensive}فعباد الشمس، كما يوحي اسمه، عاشق للشمس.
+{|Expression_Pensive}ومن دون ضوء شمس كامل لا يحجبه شيء، يتوقف ببساطة عن النمو.
+{|Expression_Pensive}والبستاني الفطن يزرعه في الحقول الواسعة المفتوحة.
+{|Expression_Pensive}أما في وضعنا الغريب هذا، فيكفي حقل مكشوف لا يحجبه شيء.
+{|Expression_Pensive}وأما شجيرات الشاي، فهي كائنات أرضية.
+{|Expression_Pensive}تستمد طاقتها من التربة لتنمي أوراقها الرقيقة.
+{|Expression_Pensive}ضوء الشمس يعيق نموها، فتصبح أوراقها قاسية ومرة.
+{|Expression_Pensive}وكما تدركين بلا شك، لا يمكن لأحدهما أن ينمو بجوار الآخر.
+سأترك التدبير لك.
+
+@@ snake/conversations._gathercrystalsvalidation._independenttextbubbleloc
+ستيلا
+
+@@ snake/conversations._gathercrystalsvalidation.loctext
+{|Expression_Surprise}وبهذا الحجر الأخير، اكتملت خزانة أدويتي الأساسية!
+
+@@ snake/conversations._gathercrystalsvalidation_part2_hastable.loctext
+{|Expression_Surprise}وبما أن غرفة تأملي مجهزة أصلا بمذبح صغير جميل،
+{|Expression_Surprise_to_Idle}يمكنك المرور لتتأمليها متى شئت!
+
+@@ snake/conversations._gathercrystalsvalidation_part2_notable.loctext
+{|Expression_Idle_Neutral}ولو أضفت طاولة صغيرة أو مذبحا إلى غرفة تأملي...
+{|Expression_Idle_Neutral}حسنا، يمكنك حينها المرور لتتأمليها متى شئت!
+
+@@ snake/conversations._gathercrystalsvalidation_part3.loctext
+على أي حال، أنا ممتنة لك حقا على كل مساعدتك.
+لقد كنت دائما، في النهاية، حضورا مشعا.
+منارة من نور.
+{|Expression_Idle_Neutral}...
+{|Expression_Pensive}ستيلا، لم أخطط لهذا، لكنني أظن أن لدي شيئا أهم أعلمك إياه.
+{|Expression_Pensive}لكن درسنا القادم، حسنا... سيتعين علينا مغادرة القارب من أجله.
+{|Expression_Pensive_to_Idle}سمعت عن بقعة جميلة في ((جبل تورواياما))، على جرف يطل على الأفق.
+أظنها ستكون فصلا دراسيا رائعا.
+أنا جاهزة متى كنت جاهزة. ما عليك إلا أن تبحري.
+
+@@ snake/conversations._growfieldproduceintro._independenttextbubbleloc
+أين كانت تلك البذور...
+
+@@ snake/conversations._growfieldproduceintro.loctext
+حسنا يا ستيلا.
+لنتابع درسنا الثاني.
+هذه المرة، سيكون فصلنا هنا تماما، في هذا الحقل الصغير!
+{Expression_Pensive|Expression_Idle_Neutral}حين رأيته أول مرة، أعترف أنني كنت متشككة.
+{Expression_Pensive|Expression_Idle_Neutral}لم أصدق أن مساحة صغيرة كهذه تتسع لنباتات طويلة السيقان!
+{Expression_Happy}لكنني أجريت بعض التجارب، واقتنعت.
+{Expression_Happy}يا لبراعة تصاميم صانع السفن ذاك!
+{|Expression_Headnod}عليك أن تبلغيه إعجابي.
+لكنني أستطرد.
+تعلمت حتى الآن كيف تستجيب النباتات إيجابيا للحب الذي نظهره لها بالألحان.
+{|Expression_Pensive}لكن الحب وحده لا يوصلنا إلا إلى حد معين.
+{|Expression_Pensive}فالنباتات، كغيرها من الكائنات، تحتاج إلى بيئة تلبي حاجاتها.
+{|Expression_Pensive}وإلا فقد يتباطأ نموها، بل قد يتعطل.
+{|Expression_Pensive}هذا يصح على جميع النباتات، لكنني أود أن ننظر في نوعين بعينهما.
+{|Expression_Pensive}مهمتك الأولى أن تحصلي على نوعين من البذور.
+{|Expression_Pensive}بذور لشجيرة الشاي
+{|Expression_Pensive}وبذور لعباد الشمس.
+{|Expression_Headnod}ما إن تحصلي عليهما حتى نمضي قدما.
+
+@@ snake/conversations._growgardenproducefailure._commenttext
+لا تستسلمي!
+
+@@ snake/conversations._growgardenproducefailure.loctext
+{|Expression_Idle_Neutral}حاولي مجددا!
+
+@@ snake/conversations._growgardenproduceintro._independenttextbubbleloc
+لنر الآن...
+
+@@ snake/conversations._growgardenproduceintro.loctext
+في درسنا الأول، سنبدأ بشيء طالما تحمست لمشاركته.
+{|Expression_Headnod}لهذا العالم قواعد غريبة، كما لاحظت على الأرجح.
+{Expression_Happy|Expression_Idle_Neutral}لطالما دعوت إلى محبة جميع الكائنات الحية.
+{|Expression_Pensive}فالحديقة، كما ترين، وعاء لحبنا، ومرآة نرفعها أمام أنفسنا.
+{|Expression_Pensive}ويبدو هذا الآن أصدق من أي وقت مضى.
+{|Expression_Pensive}هناك في جزيرتي، حين كنت وحيدة، كنت أغني للأزهار.
+{|Expression_Surprise}وكما توقعت، نمت بحيوية أكبر بكثير!
+وبالتجربة والخطأ، تمكنت من تأليف أغنية صغيرة.
+يبدو أن النباتات تستجيب لها استجابة رائعة.
+أريد أن أختبر هذه الملاحظة معك أكثر.
+{|Expression_Headnod}ادخلي الحديقة، وجربي عزف تلك المقطوعة لمحاصيلك.
+
+@@ snake/conversations._growgardenproducevalidation._independenttextbubbleloc
+مذهل حقا!
+
+@@ snake/conversations._growgardenproducevalidation.loctext
+هل رأيت كيف تمايلت النباتات ونمت وأنت تطربينها؟
+{|Expression_Headnod}أليس هذا رائعا؟
+كما توقعت، المشاعر في هذا العالم تتجلى بوضوح أشد بكثير.
+حسنا، سأحرص على نشر خبر هذا الاكتشاف المدهش.
+ومن يدري؟
+ربما يعرف ركاب آخرون كيف يعزفون الموسيقى أيضا!
+{|Expression_Headnod}قد يساعدون، إن كان مزاجهم طيبا بما يكفي!
+وبالمناسبة، في خضم صخب الأيام الماضية، نسيت شيئا.
+تفضلي، هذا لك.
+هذه العملة الغريبة تدغدغني منذ وصلت إلى هنا.
+{|Expression_Idle_Neutral}يا للراحة، ظننتها إحدى نوبات حساسية حبوب اللقاح مجددا...
+
+@@ snake/conversations._growsunflowervalidation._independenttextbubbleloc
+متألقة يا ستيلا!
+
+@@ snake/conversations._growsunflowervalidation.loctext
+ما أروع هذا، لقد نجحت في زراعة عباد الشمس!
+رسل الشمس حقا.
+تجذب إلينا الطاقات النجمية.
+نباتات مدهشة، وإن كانت متقلبة.
+كلما تأملت زهرة عباد شمس، تذكرت طفولتي.
+...
+نشأت في مزرعة على الطراز القديم.
+كان أبي رجلا حكيما.
+ممتلئا حتى الحافة بأسرار خفية عن صنعته.
+معرفة قديمة تناقلتها الأجيال بعناية.
+{|Expression_Idle_Neutral}وددت لو أقول لك إنني أعلمك أسراره، لكنني للأسف لا أفعل.
+{|Expression_Idle_Neutral}كان أبي رجلا... صعبا.
+{|Expression_Idle_Neutral}لم يكن يرى الحب والجمال.
+{|Expression_Idle_Neutral}ليس كما أراهما أنا على الأقل.
+{|Expression_Idle_Neutral}ذات مرة، حين كنت مراهقة، زرعت عباد الشمس سرا في ركن بعيد من الحقل.
+{|Expression_Idle_Neutral}ظننت أنني سأفاجئه بها!
+{|Expression_Idle_Neutral}أردت أن أريه جمال الطبيعة!
+{|Expression_Idle_Neutral}ما وراء الحسابات القاسية ورتابة العمل اليومي.
+{|Expression_Idle_Neutral}لا حاجة إلى القول إنه حين اكتشفها، لم يكن سعيدا.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}...
+{|Expression_Unhappy}...
+{|Expression_Idle_Neutral}أوه!
+{|Expression_Idle_Neutral}يا لي من عجوز سخيفة، لقد شرد ذهني للحظة.
+{|Expression_Idle_Neutral}عباد الشمس، نعم!
+نباتات مدهشة!
+وتعطي بذورا مغذية أيضا!
+يمكنك إما أن تعيدي زراعتها، أو أن تعصريها لاستخراج الزيت.
+أليس هذا رائعا؟
+
+@@ snake/conversations._growteavalidation._independenttextbubbleloc
+أحسنت!
+
+@@ snake/conversations._growteavalidation.loctext
+{Expression_Happy|Expression_Happy}أوه، يا لها من أوراق رائعة!
+{Expression_Happy|Expression_Happy}كما تعلمين بلا شك، يمكن نقع أوراق الشاي اليافعة لصنع شراب منعش.
+{|Expression_Surprise_to_Idle}من مشروباتي المفضلة حقا.
+أليس مدهشا كيف تتفاعل شجرة الشاي مع ضوء الشمس؟
+إنه أمر غير منطقي، ويخالف كل الحكمة الزراعية المألوفة.
+{|Expression_Idle_Neutral}ومع ذلك، تزدهر هذه الأوراق الرقيقة اليشمية في الظل.
+{|Expression_Idle_Neutral}النباتات قادرة على أن تمنحنا بصيرة عميقة يا ستيلا.
+أحب أن أرى في شجرة الشاي دليلا على أن بعض العتمة ضروري لموازنة الدفء الساطع.
+{|Expression_Headnod}هيا، أعدي لنفسك كوبا يا ستيلا.
+فأنت وأنا نعلم أنك تستحقينه.
+
+@@ snake/conversations._learntomeditate_firstconversation.loctext
+[Init]{Meditate_Static|Meditate}التأمل يا ستيلا مسألة اكتمال.
+{Meditate_Static|Meditate_Static}اكتمال، وتوحد.
+{Meditate_Static|Meditate_Static}يعتقد كثير من المبتدئين، خطأ، أن التأمل سعي إلى عقل فارغ.
+{Meditate_Static|Meditate_Static}لكن العقل ليس فارغا يا ستيلا.
+{Meditate_Static|Meditate_Static}إنه وحش، متوحش جامح.
+{Meditate_Static|Meditate_Static}عنيف وحنون.
+{Meditate_Static|Meditate_Static}محب ومدمر.
+{Meditate_Static|Meditate_Static}حاقد، فضولي، خائف.
+{Meditate_Static|Meditate_Static}كتلة من أعصاب مشدودة.
+{Meditate_Static|Meditate_Static}وكالتنين تماما، لا يمكن السيطرة عليه.
+{Meditate_Static|Meditate_Static}بل يجب أن يترك حرا طليقا.
+[ZoomOut]{Meditate_Static|Meditate_Static}تنفسي بعمق يا ستيلا.
+
+@@ snake/conversations._learntomeditate_intro._independenttextbubbleloc
+سبقتك!
+
+@@ snake/conversations._learntomeditate_intro.loctext
+ها، لم أفقد مهارتي بعد، أليس كذلك؟
+{|Expression_Surprise}قد أكون عجوزا، لكن في جعبتي بعض الحيل!
+{|Expression_Unhappy}وهزيمة الصغار في سباقات التسلق كانت دائما من اختصاصي!
+{|Expression_Headnod}لكن كفى، لنركز على ما جئنا من أجله.
+هذا الدرس، كما خمنت على الأرجح، سيكون مميزا بعض الشيء.
+حتى الآن، ركزنا على العناية السليمة بالنباتات والمحاصيل.
+والآن، أظن أن الوقت قد حان للتركيز على العناية السليمة بالعقل.
+كان ضوء الشمس والموسيقى أداتي الأولى.
+{|Expression_Idle_Neutral}أما الثانية، فأداتنا فيها هي التأمل.
+{|Expression_Idle_Neutral}ولهذا بالتحديد أحضرتك إلى هنا.
+{|Expression_Idle_Neutral}أترين هذه الصخرة؟ لم تكرس عبثا.
+{|Expression_Idle_Neutral}طاقات روحية قوية تسري في هذه البقعة!
+{|Expression_Pensive}أعلم، أعلم، قد يبدو هذا غريبا.
+{|Expression_Pensive}بل غامضا وسحريا.
+{|Expression_Pensive_to_Idle}لكن جاريني فحسب.
+{Expression_Meditate}أولا وقبل كل شيء، اجلسي بجانبي، هكذا تماما!
+{Meditate_Static}حسنا، دورك!
+
+@@ snake/conversations._learntomeditate_onthepier._commenttext
+ها أنت ذي!
+
+@@ snake/conversations._learntomeditate_onthepier.loctext
+[start]يبدو أن درسي كان له أثر كبير!
+بقيت هناك في الأعلى لساعات!
+اضطررت إلى أن أمدد عضلاتي في وقت ما.
+{Expression_Pensive}أوه، ماذا تقولين؟
+{Expression_Pensive|Expression_Headnod}رؤيا؟
+{Expression_Happy}بالطبع!
+فأنت ناقلة الأرواح في النهاية.
+لا بد أن تؤثر فيك الطاقات الروحانية لهذا العالم بطرق غامضة.
+{Expression_Happy}أنا متأكدة أن هناك بقاعا أخرى مثلها تفيض بالقوة.
+إن وجدتها، فاحرصي على أن تأخذي وقتك في التأمل.
+لعل مزيدا من الرؤى ستنهمر على ذهنك!
+...
+{|Expression_Idle_Neutral}أتعلمين يا ستيلا، بينما كنت هناك في الأعلى، حاولت أن أفكر قليلا.
+{|Expression_Idle_Neutral}أردت أن أستعد لدرسنا القادم.
+{|Expression_Idle_Neutral}فما زال هناك الكثير لأعلمه!
+{|Expression_Idle_Neutral}لكنني لم أستطع التفكير.
+{|Expression_Idle_Neutral}كان ذهني مضطربا.
+{|Expression_Idle_Neutral}فأنا أيضا، كما ترين، رأيت رؤيا.
+{|Expression_Idle_Neutral}هدية من الكون.
+{|Expression_Surprise}إنه التنين يا ستيلا.
+{|Expression_Idle_Neutral}شعرت به يزحف نحوي ببطء.
+{|Expression_Idle_Neutral}ظننت أن أمامي غاية عظيمة علي تحقيقها قبل أن يبتلعني كاملة.
+{|Expression_Idle_Neutral}لكنني أدرك الآن أن التنين لم يزحف كثيرا في الحقيقة.
+{|Expression_Idle_Neutral}فقد ظل يجاريني منذ وقت طويل الآن.
+{|Expression_Idle_Neutral}وتجاهله لن يجديني نفعا.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}حسنا، لننطلق، أليس كذلك؟
+
+@@ snake/conversations._learntomeditate_onthepier_repeat.loctext
+لننطلق، أليس كذلك؟
+
+@@ snake/conversations._learntomeditate_onthepierfirst._independenttextbubbleloc
+وصلنا!
+
+@@ snake/conversations._learntomeditate_onthepierfirst.loctext
+{Expression_Happy|Expression_Idle_Neutral}يا له من مكان لطيف وساحر!
+{Expression_Happy|Expression_Idle_Neutral}أما المنظر، فلا يضاهى، أليس كذلك؟
+{|Expression_Idle_Neutral}نعم، سيكون هذا مثاليا.
+[lookleft]أرى نتوءا صخريا صغيرا أعلى ذلك الجرف، هناك.
+{|Expression_Idle_Neutral}تقدمي أنت، وسألحق بك هناك.
+{|Expression_Idle_Neutral}كيف سأصعد؟
+ها! لا تقلقي، سأجد طريقي إلى الأعلى زحفا وتلويا، فأنا أفعى في النهاية.
+
+@@ snake/conversations._learntomeditate_reminder.loctext
+هيا، اجلسي!
+
+@@ snake/conversations._learntomeditate_secondconversation.loctext
+[show]{Meditate_Static|Meditate_Static}أبي أيضا عاش مع هذا المخلوق المعذب.
+{Meditate_Static|Meditate_Static}من نوع مختلف، ربما.
+[hide]{Meditate_Static|Meditate_Static}...
+[show]{Meditate_Static|Meditate_Static}اختار أن يقاتله.
+{Meditate_Static|Meditate_Static}حاول أن يخضعه بالقوة.
+{Meditate_Static|Meditate_Static}أن يدمغه بختم العنف.
+{Meditate_Static|Meditate_Static}وفوق كل شيء، أن يسكته.
+{Meditate_Static|Meditate_Static}ظن أن العدم هو الحل.
+[hide]...
+[show]{Meditate_Static|Meditate_Static}لكن التنين لا يقهر.
+{Meditate_Static|Meditate_Static}وقد ترك القتال أبي رجلا محطما.
+[hide]{Meditate_Static|Meditate_Static}...
+[show]{Meditate_Static|Meditate_Static}دعي ذهنك يهيم يا ستيلا.
+{Meditate_Static|Meditate_Static}برفق، كما تفعلين مع هريرة خائفة.
+{Meditate_Static|Meditate_Static}دعيه يشم العشب.
+{Meditate_Static|Meditate_Static}دعيه يلاحظ الريح وهي تسري بين خصلات شعرك.
+{Meditate_Static|Meditate_Static}الحرارة المنبعثة من الحجر خلفك.
+{Meditate_Static|Meditate_Static}تكسر الأمواج الإيقاعي في الأسفل.
+{Meditate_Static|Meditate_Static}دعي روحك تنفذ في كل الأشياء، لا لتجعليها لك، بل لتجعلي نفسك لها.
+[hide]...
+[show]{Meditate_Static|Meditate_Static}كوني واحدة، وكوني كاملة.
+{Meditate_Static|Meditate_Static}لكن ابقي كائنة.
+[hide]...
+[FadeIn]...
+
+@@ snake/conversations._snakebigmealfoodintro.loctext
+أتول ينظم عشاء صغيرا؟
+{Expression_Happy|Expression_Idle_Neutral}سأحضر بالتأكيد.
+{|Expression_Idle_Neutral}إن كنتم ستقدمون طعاما، فلن آخذ شيئا فيه لحم.
+{|Expression_Idle_Neutral}ربما بعض ((الشاي الحلو)).
+{|Expression_Idle_Neutral}لا شيء معقدا.
+{|Expression_Headnod}شكرا جزيلا لك يا ستيلا.
+أتوق إلى فرصة لتبادل الأخبار مع رفاقنا الركاب.
+
+@@ snake/conversations.caringplants.loctext
+أعزف الموسيقى للنباتات.
+هل أتوقف؟
+
+@@ snake/conversations.caringplants-noanswer_conversation.loctext
+سأواصل العزف.
+
+@@ snake/conversations.caringplants-yesanswer_conversation.loctext
+أوقف الموسيقى.
+
+@@ snake/conversations.exceptionalharvestfailed._independenttextbubbleloc
+لنر...
+
+@@ snake/conversations.foodaccept.loctext
+أوه، شكرا لك! كنت جائعة جدا.
+
+@@ snake/conversations.foodaccept_dislike.loctext
+حسنا، هذا ليس طعامي المفضل.
+لكن من أنا لأرفض خيرات الأرض؟
+
+@@ snake/conversations.foodaccept_like.loctext
+يا له من طعام منعش تحضرينه لي!
+نعم، سيساعدني هذا على موازنة شاكراتي.
+
+@@ snake/conversations.foodaccept_love.loctext
+أوه، يا له من حصاد وفير!
+وجبتي ((المفضلة))!
+ستيلا، أنت تعرفينني جيدا!
+
+@@ snake/conversations.foodrefuse.loctext
+{|Expression_Idle_Neutral}أوه، شكرا لك، لكنني لست جائعة الآن.
+
+@@ snake/conversations.foodrefuse_inedible.loctext
+{|Expression_Idle_Neutral}أوه، لا، لا أستطيع أكل هذا.
+{|Expression_Idle_Neutral}لا أحد يستطيع أكل هذا!
+{|Expression_Idle_Neutral}أليس كذلك؟
+
+@@ snake/conversations.foodrefuse_same.loctext
+{|Expression_Idle_Neutral}لا أريد أن أبدو صعبة الإرضاء، لكنني أكلت هذا منذ وقت قريب جدا.
+{|Expression_Idle_Neutral}أليس لديك شيء آخر؟
+
+@@ snake/conversations.foodrefuse_same_fallback01.loctext
+{|Expression_Idle_Neutral}إن لم يكن في ذلك إزعاج، ربما شيئا مختلفا؟
+{|Expression_Idle_Neutral}فالإكثار من الشيء الطيب قد يفسده.
+
+@@ snake/conversations.foodrefuse_same_fallback02.loctext
+{|Expression_Idle_Neutral}أفضل شيئا آخر.
+{|Expression_Idle_Neutral}ما زلت أتذوق نكهات المرة الماضية!
+
+@@ snake/conversations.foodrefusenonvegan.loctext
+{Expression_Sad|Expression_Idle_Neutral}ستيلا، لقد أخبرتك من قبل.
+{Expression_Sad|Expression_Idle_Neutral}أنا لا أقبل استعباد الحيوانات.
+{Expression_Sad|Expression_Idle_Neutral}أرجوك، لا تحضري لي المزيد من هذا الطعام.
+
+@@ snake/conversations.foodrefusenonvegan02.loctext
+{Expression_Sad|Expression_Idle_Neutral}ألا تفكرين في الحيوانات يا ستيلا، أرجوك؟
+
+@@ snake/conversations.foodrefusenonveganfirst.loctext
+{|Expression_Idle_Neutral}أوه، لا.
+{|Expression_Idle_Neutral}لا، لا، لا.
+{|Expression_Idle_Neutral}ستيلا، ألا تتذكرين؟
+{|Expression_Idle_Neutral}أنا لا آكل أي منتج حيواني.
+{|Expression_Idle_Neutral}لا حليب أثداء، ولا بيوض.
+{|Expression_Idle_Neutral}فهي بالتأكيد لم تخلق لنستهلكها.
+{|Expression_Idle_Neutral}أما اللحم...
+{|Expression_Idle_Neutral}لا، لا.
+{|Expression_Idle_Neutral}آسفة، لن أفرض خياراتي على الآخرين، لكنني لا أستطيع أكل هذا.
+
+@@ snake/conversations.giveallfieldseeds.loctext
+إليك بعض بذور الحقل اشتريتها لك.
+
+@@ snake/conversations.giveallgardenseeds._commenttext
+شيء من أجلك!
+
+@@ snake/conversations.giveallgardenseeds.loctext
+إليك بعض ((البذور)) اشتريتها لحديقتك.
+
+@@ snake/conversations.giveallorchardseeds.loctext
+تفضلي.
+يمكنك أخذ هذه ((البذور)) من أجل ((البستان)).
+
+@@ snake/conversations.seedshopper.loctext
+أتصفح بعض ((البذور)).
+
+@@ snake/conversations.snake_giveamethyst.loctext
+جمشت!
+{Expression_Happy|Expression_Happy}يا لها من هدية!
+{|Expression_Happy_to_Idle}الجمشت حجر شفاء كما تعلمين!
+{|Expression_Idle_Neutral}العلل والمشكلات العاطفية والكوابيس وغيرها من البلايا، كلها يمكن شفاؤها بقوة الجمشت!
+{|Expression_Pensive}وهو ممتاز لموازنة الشاكرات أيضا!
+{|Expression_Pensive}وبالأخص شاكرا التاج.
+
+@@ snake/conversations.snake_givediamond.loctext
+{|Expression_Headnod}لا تقولي لي إنك وجدت ألماسة!
+{Expression_VeryHappy}مذهل!
+{Expression_VeryHappy}رائع!
+هذا الحجر البديع يجتذب الوفرة والقوة والسطوة!
+{|Expression_Idle_Neutral}وكذلك الشجاعة والجلد والإبداع والخيال والنقاء!
+{|Expression_Unhappy}ناهيك عن الانسجام!
+{|Expression_Unhappy}والوفاء!
+{|Expression_Unhappy}والبراءة!
+{|Expression_Unhappy}وتعزيز مشاعر احترام الذات والحب!
+{|Expression_Unhappy}وبالطبع، علاقات مفعمة بالحب الصافي!
+{|Expression_Idle_Neutral}بل يعتقد أن الألماس يملأ الفراغات السلبية في النفس بنقاء الحب.
+
+@@ snake/conversations.snake_givehematite.loctext
+{Expression_Happy}رائع!
+{Expression_Happy}هيماتيت!
+بلورات الهيماتيت تثبت طاقتك وتوازنها.
+{|Expression_Idle_Neutral}يقال إن طاقتها الحامية القوية تفيد النساء اللواتي تنقصهن الشجاعة.
+{|Expression_Idle_Neutral}وهي تنشط العقل أيضا، وتعزز الثقة بالنفس وقوة الإرادة وتقدير الذات.
+{|Expression_Idle_Neutral}أوه، وهي مشهورة بقدرتها على تسكين الألم.
+{|Expression_Unhappy}ناهيك عن أن رائحتها طيبة جدا!
+
+@@ snake/conversations.snake_giveopal.loctext
+{Expression_Happy}أوه، عقيق أبيض!
+{|Expression_Idle_Neutral}حجر متقد بالشغف والحب!
+{|Expression_Idle_Neutral}حجر الإغواء، الذي يتردد صداه مع الرغبات المتأججة، ويحرر من القيود.
+{|Expression_Idle_Neutral}لكنه يثبت المشاعر أيضا!
+{|Expression_Idle_Neutral}وفي سياقات أخرى، يجلب العقيق الأبيض الولاء والإخلاص كذلك.
+
+@@ snake/conversations.snake_givequartz.loctext
+{|Expression_Headnod}أوه، أهذه قطعة من السترين؟
+{|Expression_Idle_Neutral}أكنت تعلمين أن السترين يحفز الدافعية وينشط الإبداع؟
+{|Expression_Idle_Neutral}وسمعت أيضا أنه يشجع على التعبير عن الذات ويعزز التركيز.
+{|Expression_Idle_Neutral}حجر حقيقي لإنعاش العقل وموازنة المشاعر!
+
+@@ snake/conversations.snake_lastvoyage_tendersequence_a.loctext
+ظننت حقا أنني أستطيع مجاراته هذه المرة.
+التنين.
+كنت واثقة أنه بدأ يهدأ.
+كنت أشعر به يخرخر. بدفئه في صدري.
+
+@@ snake/conversations.snake_lastvoyage_tendersequence_b.loctext
+يبدو أنني كررت الأمر كله من جديد.
+تماما كأبي.
+التنين وحش.
+لا يقهر، إن كنت أذكر كلماتي جيدا.
+سواء اخترت أن ترعاه
+أو أن تسحقه.
+أوه، ما الذي كانت روز ستظنه بي؟
+أكانت ستفخر بي؟
+أكانت ستخجل مني؟
+لا يسعني إلا أن أتساءل ماذا كانت ستفعل لو كانت مكاني.
+لكنني أعرف.
+أعرف ما كانت ستقوله لي.
+كانت ستنظر في عيني مباشرة.
+وكانت نظرتها ستخترق ستار مظهري.
+لم تكن لتنطق بكلمة.
+كانت تعرف منذ البداية.
+كانت تعرف أن التنين سيأخذني بعيدا.
+كانت تعرف أنني سأحاول أن أحبه، لا أن أكرهه.
+أكانت ستحكم علي بسبب إخفاقي؟
+لم أستطع أن أحبه يا ستيلا.
+لم أستطع ببساطة.
+
+@@ snake/conversations.snake_lastvoyage_tendersequence_c.loctext
+مهما كرهته، فقد صار جزءا مني الآن.
+وسيبقى كذلك إلى الأبد.
+إن أردت أن أرحل بسلام وسكينة،
+فعلي أن أتقبله على ما هو عليه الآن…
+
+@@ snake/conversations.snake_lastvoyage_tendersequence_d.loctext
+كنت أتطلع إلى دروس أخرى كثيرة معك.
+لقد كنت تلميذة موهوبة جدا يا ستيلا.
+أنا فخورة بك جدا.
+فخورة جدا بقلبك.
+فخورة جدا بروحك وهي تتفتح.
+آسفة لأنني سأتركك.
+سيكون عليك أن تتعلمي وحدك.
+لا شك لدي أنك ستتخطين كل شيء.
+الدرس الوحيد الباقي لدي هو أن أريك مم صنعنا.
+من ضوء نجوم عابر.
+لسنا إلا بضع ذرات من الفكر على نهر الوعي الشاسع.
+هذا آخر ما أستطيع أن أعلمك إياه يا ستيلا.
+أن كل الأشياء تتغير، وأن كل الأشياء تنتهي.
+
+@@ snake/conversations.snake_lastvoyage_tendersequence_e.loctext
+أنا فخورة بك جدا يا ستيلا.
+وأعلم أن روز كانت ستفخر بك أيضا.
+
+@@ snake/conversations.snake_lastvoyage_tendersequence_f.loctext
+شكرا لك على كل شيء.
+
+@@ snake/conversations.snake_like_dessert.loctext
+أوه، لقد وجدت نقطة ضعفي الحلوة يا عزيزتي!
+لا أستطيع أن أرفض ((الحلوى)) أبدا!
+{Eat}كمال سكري لذيذ!
+شكرا جزيلا لك!
+
+@@ snake/conversations.snake_like_dessert_fallback01.loctext
+متعة أخرى!
+((الحلوى)) تبهجني دائما!
+{Eat}لكن لا تخبري أسناني.
+
+@@ snake/conversations.snake_like_dessert_fallback02.loctext
+{Eat}لا تكتمل الوجبة بالتأكيد من دون قليل من ((الحلوى))!
+
+@@ snake/conversations.snake_like_salad.loctext
+((السلطات)) رائعة ببساطة!
+منعشة، صحية، بسيطة، لذيذة...
+{Eat}أحبها كثيرا.
+شكرا لك.
+
+@@ snake/conversations.snake_like_salad_fallback01.loctext
+((السلطات)) لذيذة! طعم الطبيعة الطازج والبسيط.
+{Eat}وبخاصة تلك المصنوعة من محاصيل قطفت للتو.
+
+@@ snake/conversations.snake_like_salad_fallback02.loctext
+{Eat}أتشعرين كيف تطهرنا ((سلطة)) طازجة يا ستيلا؟
+أحبها!
+
+@@ snake/conversations.snake_love_cerealsalad_fallback01.loctext
+{Eat}أوه، طبق مشبع من ((سلطة الحبوب))؟
+{Expression_VeryHappy}يا لها من متعة!
+ما زالت من وجباتي ((المفضلة))!
+
+@@ snake/conversations.snake_love_cerealsalad_fallback02.loctext
+{Eat}بعض ((سلطة الحبوب)) التي تغذي الروح!
+إنها من ((المفضلة)) لدي بلا شك.
+
+@@ snake/conversations.snake_love_sweettea.loctext
+{Eat}أوه، ستيلا!
+هل على هذه الأرض ما هو أفضل من طبق من ((سلطة الحبوب))؟
+{Expression_VeryHappy}إنها ((المفضلة)) لدي بلا منازع!
+{Expression_VeryHappy}ستملؤني هذه بفرح لا حدود له.
+شكرا جزيلا لك يا عزيزتي!
+
+@@ snake/conversations.snake_readytoleave_accept.loctext
+[Start]{|Expression_Empathy}شكرا لك.
+
+@@ snake/conversations.snake_readytoleave_question._independenttextbubbleloc
+ستيلا...
+
+@@ snake/conversations.snake_readytoleave_question.loctext
+{|Expression_Empathy}هل أنت مستعدة للرحيل؟
+
+@@ snake/conversations.snake_readytoleave_refuse.loctext
+{|Expression_Empathy_to_Idle}حسنا...
+{|Expression_Idle_Neutral}سأحاول الصمود قليلا بعد إذن...
+
+@@ snake/conversations.snakeconversation-askaboutfrogvalidation.loctext
+{|Expression_Pensive}لم أر أتول اليوم.
+{|Expression_Pensive}لا أكف عن التفكير في تلك الوجبة اللطيفة التي تناولناها معا.
+{|Expression_Pensive}علي أن أشكره مجددا.
+{|Expression_Pensive_to_Idle}علي أن أجده أولا، على ما أظن.
+
+@@ snake/conversations.snakeconversation-askaboutplayvalidation.loctext
+{|Expression_Idle_Neutral}أوه.
+{|Expression_Idle_Neutral}حسنا...
+{|Expression_Idle_Neutral}سأحتفظ برأيي لنفسي.
+{|Expression_Idle_Neutral}شكرا جزيلا لك.
+{|Expression_Idle_Neutral}...
+{|Expression_Headnod}لكن يمكنك أن تخبريه أنها كانت جيدة، إن شئت.
+
+@@ snake/conversations.snakeconversation-bringbacktreasurereminder._independenttextbubbleloc
+لا تنسي!
+
+@@ snake/conversations.snakeconversation-bringbacktreasurereminder.loctext
+((أعطيني)) قلادتي فحسب يا نحلتي الصغيرة.
+
+@@ snake/conversations.snakeconversation-buildcerealfieldintro._independenttextbubbleloc
+ستيلا يا عزيزتي! تعالي لرؤيتي من فضلك.
+
+@@ snake/conversations.snakeconversation-buildcerealfieldintro.loctext
+ستيلا، لاحظت أنه لا توجد لديك مساحة لزراعة الحبوب والنباتات طويلة السيقان.
+
+تفضلي، لقد سمحت لنفسي برسم مخطط لحقل صغير.
+
+هل تبنينه؟
+
+يمكنني أن أريك كيف تزرعين أشياء رائعة جدا!
+
+@@ snake/conversations.snakeconversation-buildcerealfieldreminder.loctext
+هل بنيت الحقل بعد؟
+أنا متحمسة للبدء!
+
+@@ snake/conversations.snakeconversation-buildcerealfieldvalidation._independenttextbubbleloc
+أوه، نعم، هذا سيفي بالغرض.
+
+@@ snake/conversations.snakeconversation-buildcerealfieldvalidation.loctext
+انظري إلى هذا!
+نعم، سيفي بالغرض تماما.
+شكرا لك يا ستيلا.
+
+@@ snake/conversations.snakeconversation-buildhousereminder.loctext
+هل فكرت في بناء بيتي يا ستيلا؟
+
+@@ snake/conversations.snakeconversation-buildingintro._independenttextbubbleloc
+ستيلا يا عزيزتي.
+
+@@ snake/conversations.snakeconversation-buildingintro.loctext
+[CancelHint]كنت أنوي التحدث إليك.
+
+البحر، والأصدقاء، والمغامرات!
+
+هذا رائع حقا، وأقدر أنك سمحت لي بأن أكون جزءا منه.
+
+لكنني بدأت أشعر بشيء من الدوار.
+
+كأنني بلا مرساة، إن صح التعبير.
+
+{|Expression_Surprise}أظن أن الوقت قد حان لأقوم أخيرا بتلك الرحلة الطويلة التي طالما تحدثنا عنها.
+
+لكنني لست مستعدة تماما لمغادرة هذا العالم بعد.
+
+أحتاج إلى مساعدتك في هذه الخطوات الأخيرة من رحلتي الأخيرة.
+
+أول ما أحتاج إليه مكان أركز فيه طاقاتي.
+
+لنتوجه إلى ((حوض ألبرت لبناء السفن)) ونر ما يمكننا فعله بهذا الشأن.
+
+@@ snake/conversations.snakeconversation-buildingvalidation._independenttextbubbleloc
+أوه، ما أروع هذا!
+
+@@ snake/conversations.snakeconversation-buildingvalidation.loctext
+يا له من جمال!
+
+النباتات!
+
+نعم، هذا البيت الجميل سيفي بالغرض تماما.
+
+{|Expression_Happy}شكرا جزيلا لك يا ستيلا.
+
+لم تبق لدي إلا أمنية أخيرة قبل أن أمضي إلى المجهول.
+
+هل يمكننا أن نعرج قليلا على ((هامينغبرغ))؟
+
+ربما نتفرج على معالمها؟
+
+إنها مشهورة بمزارها المذهل في ساحة البلدة.
+
+والأهم من ذلك، أنني نسيت هناك إرثا عائليا ثمينا.
+
+كان في مكان ما قرب ذلك البيت القديم الذي أقمت فيه قبل بضع سنوات.
+
+أتذكر أنني كنت أجلس على سطح ذلك البيت، أتأمل لساعات.
+
+لنذهب ونستعده.
+
+اذهبي إلى مقصورتك في مؤخرة القارب وشغلي جهاز عرض الخريطة.
+
+ثم حددي مسارا نحو ((هامينغبرغ)).
+
+@@ snake/conversations.snakeconversation-call.loctext
+هنا يا صغيرتي!
+
+@@ snake/conversations.snakeconversation-canaltreasurereminder.loctext
+عليك أن تجدي طريقة للصعود إلى هناك.
+
+@@ snake/conversations.snakeconversation-canalvillageintro._independenttextbubbleloc
+آها!
+
+@@ snake/conversations.snakeconversation-canalvillageintro.loctext
+[Start]هذا كان بيتي القديم.
+كان ضوء العصر على السطح ساحرا.
+كانت الساعات تمر خاطفة حين أتأمل هناك في الأعلى.
+أنا متأكدة أنني تركت إرثي العائلي هناك.
+{|Expression_Pensive}لكن لا فكرة لدي عن كيفية الوصول إليه.
+ليتني أستطيع القفز إلى ذلك العلو.
+يمكنك أن تبحثي عمن يساعدك.
+ربما يمكنك رمي هذه العملة في ذلك المزار جلبا للحظ؟
+
+@@ snake/conversations.snakeconversation-canalvillagevalidation._independenttextbubbleloc
+هذه هي!
+
+@@ snake/conversations.snakeconversation-canalvillagevalidation.loctext
+والآن، لو ((تعطينني)) إياها فحسب، فسيكون ذلك رائعا.
+أستطيع أن أشعر بقوة القلادة المذهلة منذ الآن.
+
+@@ snake/conversations.snakeconversation-commentaboutplay01.loctext
+أوه، يا إلهي!
+
+@@ snake/conversations.snakeconversation-dragoncancel.loctext
+{|Expression_Idle_Neutral}أوه...
+{|Expression_Idle_Neutral}أفهم.
+{|Expression_Idle_Neutral}أنا أيضا يغلبني التنين أحيانا.
+{|Expression_Idle_Neutral}في وقت آخر إذن.
+
+@@ snake/conversations.snakeconversation-dragoncompositequestintroduction._independenttextbubbleloc
+علي أن أخبرك بشيء...
+
+@@ snake/conversations.snakeconversation-dragoncompositequestintroduction.loctext
+ستيلا، لم أرد أن أزعجك بهذا، لكن...
+{|Expression_Surprise}طوال الأسابيع الماضية، كانت تراودني أحلام غريبة.
+{|Expression_Surprise}أحلام عن أفعى عملاقة، وشعاب مرجانية منذرة بالخطر، وفاكهة متعفنة.
+{|Expression_Pensive}ومنذ انضممت إليك وإلى طاقمك، صارت أوضح بكثير.
+{|Expression_Pensive}أظنه هواء البحر! أو ربما الطاقات الروحانية للنور الأبدي.
+{|Expression_Idle_Neutral}على أي حال، صرت مقتنعة الآن بأن أحلامي كانت رؤى.
+{Expression_Pensive|Expression_Pensive}بل أظن أنها قد تكون آتية من... معرفتنا المشتركة.
+{Expression_Pensive|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}كنت أتفحص الخريطة في مقصورتك.
+{|Expression_Idle_Neutral}وظلت عيناي تنجذبان إلى بقعة بعينها، فوضعت عليها علامة.
+{|Expression_Headnod}أظن أن علينا زيارتها. لا جدوى من جعله ينتظر.
+
+@@ snake/conversations.snakeconversation-dragonconfirm.loctext
+حسنا. لنستعد لذلك.
+
+@@ snake/conversations.snakeconversation-dragonexplanation1.loctext
+{|Expression_Idle_Neutral}أترين الصخور على ظهره؟ كيف ترشح؟
+{|Expression_Idle_Neutral}تبدو فاسدة.
+{|Expression_Idle_Neutral}أظنها هي ما يؤذيه.
+{|Expression_Idle_Neutral}عليك أن تحطميها.
+
+@@ snake/conversations.snakeconversation-dragonexplanation2.loctext
+{|Expression_Idle_Neutral}احذري ذيله. إنه يتخبط في كل اتجاه كالمجنون.
+{|Expression_Idle_Neutral}لا أظنه يقصد ذلك.
+{|Expression_Idle_Neutral}الطبيعة هكذا أحيانا.
+
+@@ snake/conversations.snakeconversation-dragonintro._independenttextbubbleloc
+ألا تسمعينه؟
+
+@@ snake/conversations.snakeconversation-dragonintro.loctext
+هناك ألم يتعاظم في البحر.
+
+أحدهم ينادي.
+
+صوته عال جدا.
+
+خذيني، أرجوك.
+
+هذه القلادة ستساعدنا على استدعاء ما يبكي في البحر وشفائه.
+
+خذينا إلى هناك فحسب.
+
+@@ snake/conversations.snakeconversation-dragonintro-first._independenttextbubbleloc
+أوه، هذا...
+
+@@ snake/conversations.snakeconversation-dragonintro-first.loctext
+{|Expression_Surprise}[end]ظننت أنه قد يكون هو.
+
+@@ snake/conversations.snakeconversation-dragonintro-first_end.loctext
+{|Expression_Idle_Neutral}ومع ذلك، رغم كل الأذى الذي ألحقه بي، يبدو متألما جدا.
+{|Expression_Idle_Neutral}أليس كذلك؟
+{|Expression_Idle_Neutral}الصخور على ظهره تبدو راشحة بالفساد.
+{|Expression_Idle_Neutral}لعل تكسيرها شيئا فشيئا يهدئه؟
+{|Expression_Idle_Neutral}هيا يا ستيلا.
+{|Expression_Idle_Neutral}كل المخلوقات تستحق الحب والرعاية.
+{|Expression_Headnod}افعلي ما تجيدينه.
+
+@@ snake/conversations.snakeconversation-dragonintro-first_followup.loctext
+{|Expression_Surprise}التنين.
+{Expression_Pensive|Expression_Idle_Neutral}أظن أنه كان لا بد أن يكون هنا.
+{Expression_Pensive|Expression_Idle_Neutral}يلاحقني دائما، حتى في هذا العالم.
+{Expression_Pensive|Expression_Idle_Neutral}مصيرانا، حسنا، متشابكان، أليس كذلك؟
+{Expression_Pensive|Expression_Idle_Neutral}...
+
+@@ snake/conversations.snakeconversation-dragonintro-generic._independenttextbubbleloc
+مرة أخرى...
+
+@@ snake/conversations.snakeconversation-dragonintro-generic.loctext
+{|Expression_Idle_Neutral}لقد عاد التنين يا ستيلا.
+{|Expression_Idle_Neutral}هل نساعده؟
+
+@@ snake/conversations.snakeconversation-dragonintro-green._independenttextbubbleloc
+أوه، هذا...
+
+@@ snake/conversations.snakeconversation-dragonintro-green.loctext
+{|Expression_Empathy}[end]ثمة رائحة... مختلفة.
+ألا تظنين ذلك؟
+
+@@ snake/conversations.snakeconversation-dragonintro-green_end.loctext
+{|Expression_Idle_Neutral}فقط...
+فقط ساعديه يا ستيلا.
+
+@@ snake/conversations.snakeconversation-dragonintro-green_followup.loctext
+{|Expression_Surprise}أوه.
+{Expression_Pensive|Expression_Idle_Neutral}كما ظننت.
+{Expression_Pensive|Expression_Idle_Neutral}...
+
+@@ snake/conversations.snakeconversation-dragonintro-obligated_followup.loctext
+{|Expression_Idle_Neutral}ومع ذلك، رغم كل الأذى الذي ألحقه بي، يبدو متألما جدا.
+{|Expression_Idle_Neutral}أليس كذلك؟
+{|Expression_Idle_Neutral}هيا يا ستيلا. كل المخلوقات تستحق الحب والرعاية.
+{|Expression_Idle_Neutral}افعلي ما تجيدينه.
+{|Expression_Idle_Neutral}الصخور على ظهره تبدو راشحة بالفساد.
+{|Expression_Headnod}لعل تكسيرها شيئا فشيئا يهدئه؟
+
+@@ snake/conversations.snakeconversation-dragonoutro._independenttextbubbleloc
+أفضل؟
+
+@@ snake/conversations.snakeconversation-dragonoutro.loctext
+[start]{|Expression_Idle_Neutral}عملية أخرى أتقنت أداءها يا ستيلا.
+{|Expression_Idle_Neutral}التنين... سيعود.
+{|Expression_Idle_Neutral}فاسدا.
+{|Expression_Idle_Neutral}راشحا ومتخبطا.
+{|Expression_Headnod}لكن هذا ليس سببا للتخلي عن الأمل.
+فالأمل هو كل ما نملك، أليس كذلك؟
+
+@@ snake/conversations.snakeconversation-dragonoutro-first._independenttextbubbleloc
+مذهل...
+
+@@ snake/conversations.snakeconversation-dragonoutro-first.loctext
+[start]يبدو... مرتاحا، أليس كذلك؟
+{Expression_Pensive}ترى ماذا يعني ذلك...
+{|Expression_Headnod}إن قدر لنا أن نصادف هذا التنين مجددا، فأظن أن علينا مساعدته.
+مهما كان شعوري نحوه...
+أما الآن، فأحتاج إلى بعض الوقت لأستجمع أفكاري.
+{|Expression_Headnod}شكرا لك يا ستيلا، على كل شيء.
+
+@@ snake/conversations.snakeconversation-dragonoutro-green.loctext
+{|Expression_Idle_Neutral}ستيلا، التنين...
+{|Expression_Idle_Neutral}ظننته بدأ يروض.
+{|Expression_Idle_Neutral}بدا وكأننا تعلمنا أخيرا أن نتعايش.
+{|Expression_Idle_Neutral}أو أن ندبر أمرنا، على الأقل.
+{|Expression_Empathy}لكن...
+{|Expression_Idle_Neutral}...
+{|Expression_Headnod}إنه يزداد قوة حقا، أليس كذلك؟
+{|Expression_Idle_Neutral}...
+{|Expression_Headnod}حسنا، أنت تعرفين ما يعنيه ذلك، كما أعرفه أنا.
+{|Expression_Idle_Neutral}لقد حان وقت رحيلي.
+{|Expression_Idle_Neutral}أرجوك، حين تستطيعين،
+{|Expression_Headnod}خذيني إلى ((الباب الأبدي)).
+{|Expression_Idle_Neutral}سأكون بخير.
+
+@@ snake/conversations.snakeconversation-dragonoutro-green1._independenttextbubbleloc
+مذهل...
+
+@@ snake/conversations.snakeconversation-dragonoutro-green1.loctext
+{|Expression_Idle_Neutral}إنه...
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}أنا...
+{|Expression_Empathy}...
+{|Expression_Empathy}أحتاج إلى بعض الوقت.
+{|Expression_Idle_Neutral}آسفة.
+
+@@ snake/conversations.snakeconversation-dragonreminder.loctext
+علينا أن نجد مصدر ذلك الألم.
+إنه هناك في المحيط.
+
+@@ snake/conversations.snakeconversation-dragonvalidation._independenttextbubbleloc
+أوه، ما أروع هذا!
+
+@@ snake/conversations.snakeconversation-dragonvalidation.loctext
+لقد قمت بعمل مذهل.
+
+كان الألم المحيط بذلك المخلوق عميقا.
+
+كأنه هاديس نفسه.
+
+في المرة القادمة، لنحاول أن نكون أكثر حذرا.
+
+لكنك حصلت على قطعة كبيرة من الكوارتز في أثناء ذلك.
+
+وهذا يعطيني فكرة.
+
+البحر، والأصدقاء، والمغامرات!
+
+هذا رائع حقا، وأقدر أنك سمحت لي بأن أكون جزءا منه.
+
+لكنني بدأت أشعر بشيء من الدوار.
+
+كأنني بلا مرساة، إن صح التعبير.
+
+ما أحتاج إليه حقا مكان أركز فيه طاقاتي.
+
+حديقة جميلة فيها نباتات أسقيها كل يوم.
+
+لقد قلبت الفكرة في ذهني من قبل، وتوصلت إلى مخطط سيفي بالغرض.
+
+هلا تكرمت يا عزيزتي وبنيتها لي؟
+
+سأكون ممتنة جدا.
+
+بل يمكنني أن أريك كيف تزرعين بعض الخضروات الصحية.
+
+أولا، ستحتاجين إلى مواد لبناء قطعة أرضنا الجميلة.
+
+ثم عليك فقط زيارة ألبرت في أقرب ((حوض ألبرت لبناء السفن)).
+
+وبعدها يمكنك حتى إضافة ذلك الكوارتز إلى بيتي.
+
+يا لها من دوامة!!!
+
+@@ snake/conversations.snakeconversationfavouritefoodhint._independenttextbubbleloc
+ستيلا.
+
+@@ snake/conversations.snakeconversationfavouritefoodhint.loctext
+أتوق إلى شيء يملأ حياتي فرحا عظيما.
+أقصد الطعام بالطبع.
+أولا، شيء مشبع ومن خيرات الأرض.
+ربما طبق صغير لطيف من ((سلطة الحبوب)).
+{Expression_VeryHappy}مزيج مشبع لذيذ!
+{Expression_VeryHappy}لطالما كان من ((المفضلة)) لدي.

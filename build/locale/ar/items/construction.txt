@@ -1,0 +1,396 @@
+key: items/construction.alloy_brass.description 258581739210789985 v1 Revised
+صفيحة من النحاس الأصفر. سبيكة رائعة فعلا!
+
+key: items/construction.alloy_brass.displayname 5033015715425559354 v1 Revised
+صفيحة نحاس أصفر
+
+key: items/construction.alloy_bronze.description -7193741478776353353 v1 Revised
+صفيحة وصلت في المركز الثالث.
+
+key: items/construction.alloy_bronze.displayname -5230788704464558937 v1 Revised
+صفيحة برونز
+
+key: items/construction.alloy_celestial.description -107199959604188679 v1 Revised
+الكون بأكمله، وقد سطحوه.
+
+key: items/construction.alloy_celestial.displayname 6980618922287221986 v1 Revised
+صفيحة سماوية
+
+key: items/construction.alloy_copper.description -3028000071080408463 v1 Revised
+قطعة نحاس مسطحة ومعقدة.
+
+key: items/construction.alloy_copper.displayname -325422937352559571 v1 Revised
+صفيحة نحاس
+
+key: items/construction.alloy_crystalglass.description -3707858990955127134 v1 Revised
+لنكن حذرين. إنه ليس مجرد زجاج، بل زجاج كريستال.
+
+key: items/construction.alloy_crystalglass.displayname 5156971409103853992 v1 Revised
+صفيحة زجاج كريستال
+
+key: items/construction.alloy_electrum.description 3209738973364774490 v1 Revised
+الإلكتروم هو خليط الحفلات بين السبائك.
+
+key: items/construction.alloy_electrum.displayname 6801884478620082550 v1 Revised
+صفيحة إلكتروم
+
+key: items/construction.alloy_rosegold.description -4056529325581867569 v1 Revised
+ليست فراشا من الورود، لكنها جميلة المنظر مع ذلك.
+
+key: items/construction.alloy_rosegold.displayname -8240946909441337555 v1 Revised
+صفيحة ذهب وردي
+
+key: items/construction.alloy_sheetglass.description 3359855838479746115 v1 Revised
+سبيكة تصلح لأشهر مقالب الكوميديا الهزلية.
+
+key: items/construction.alloy_sheetglass.displayname -8949585100045366672 v1 Revised
+صفيحة زجاج شفاف
+
+key: items/construction.alloy_steel.description 3442931192633288264 v1 Revised
+الفولاذ في وضع الاستلقاء!
+
+key: items/construction.alloy_steel.displayname 7379713277480727063 v1 Revised
+صفيحة فولاذ
+
+key: items/construction.crystal_amethyst.description 6204551812814880102 v1 Revised
+حجر بنفسجي يخز يدك مهما أمسكته.
+
+key: items/construction.crystal_amethyst.displayname -3136678966376511173 v1 Revised
+جمشت
+
+key: items/construction.crystal_diamond.description -3293384025459752534 v1 Revised
+شديد الصفاء واللمعان، والعجيب أن له قيمة!
+
+key: items/construction.crystal_diamond.displayname 468150458432548424 v1 Revised
+ألماس
+
+key: items/construction.crystal_hematite.description -716082631406933742 v1 Revised
+الهيماتيت المصقول مرآة رائعة تشوه الصور.
+
+key: items/construction.crystal_hematite.displayname -3878848524684353863 v1 Revised
+هيماتيت
+
+key: items/construction.crystal_opal.description -7864494600448751231 v1 Revised
+تكون في مرحلة كان فيها باطن الأرض يتزين بالألوان المتداخلة.
+
+key: items/construction.crystal_opal.displayname 4108612216293387342 v1 Revised
+عقيق أبيض
+
+key: items/construction.crystal_quartz.description -8337141214325732000 v1 Revised
+دليل على أن الجمال لا يعني الغلاء.
+
+key: items/construction.crystal_quartz.displayname -5142535228035439042 v1 Revised
+سترين
+
+key: items/construction.fabric_cotton.description 2506819633285142425 v1 Revised
+خامة متينة، لكنها تسمح بمرور الهواء.
+
+key: items/construction.fabric_cotton.displayname 5582997996136104333 v1 Revised
+قماش قطن
+
+key: items/construction.fabric_linen.description -2964471119583851744 v1 Revised
+قماش قوي وثقيل.
+
+key: items/construction.fabric_linen.displayname -3239952197053987852 v1 Revised
+قماش كتان
+
+key: items/construction.fabric_nebula.description 5647313492666053160 v1 Revised
+وسائد درب التبانة مصنوعة من هذه المادة.
+
+key: items/construction.fabric_nebula.displayname -6886778937492273304 v1 Revised
+قماش السديم
+
+key: items/construction.fabric_silk.description -3396051602013518983 v1 Revised
+نسج بعناء شديد. قمة الترف.
+
+key: items/construction.fabric_silk.displayname 4015303965973129657 v1 Revised
+قماش حرير
+
+key: items/construction.fabric_wool.description -7311422537883675467 v1 Revised
+أدفأ الأقمشة وأكثرها زغبا وخشونة.
+
+key: items/construction.fabric_wool.displayname 4170306814705360374 v1 Revised
+قماش صوف
+
+key: items/construction.fiber_cotton.description 3811447423168322059 v1 Revised
+كتل صغيرة من غزل البنات الطبيعي تبدو شهية. لا تأكليها. انسجيها فقط.
+
+key: items/construction.fiber_cotton.displayname 2418653332936462029 v1 Revised
+ألياف قطن
+
+key: items/construction.fiber_linen.description -8829687785332074167 v1 Revised
+حزمة من سيقان خشنة من نبات الكتان. تنسج لتصير ((خيط كتان)) في ((النول)).
+
+key: items/construction.fiber_linen.displayname 593288694035968809 v1 Revised
+ألياف كتان
+
+key: items/construction.fiber_nebula.description -5455849519353204030 v1 Revised
+خصلة من مادة كونية خام تصنع أرق ((قماش)).
+
+key: items/construction.fiber_nebula.displayname -406163241774236382 v1 Revised
+ألياف السديم
+
+key: items/construction.fiber_silk.description -2596019546312195081 v1 Revised
+شرنقة تخلت عنها فراشة حرير. حظا سعيدا أيها الصغير! سأنسج لك شيئا ناعما.
+
+key: items/construction.fiber_silk.displayname -268271808787939415 v1 Revised
+ألياف حرير
+
+key: items/construction.fiber_wool.description -7187866898501039870 v1 Revised
+نسيت بعض الخراف هذا في غرفة المعاطف. علي أن أنسجه في ((النول)).
+
+key: items/construction.fiber_wool.displayname 4377424397998558924 v1 Revised
+ألياف صوف
+
+key: items/construction.glue_household.description 16415607651991094 v1 Revised
+لزج!
+
+key: items/construction.glue_household.displayname 7342411280561320984 v1 Revised
+غراء منزلي
+
+key: items/construction.log_ash.description 7773019365086223507 v1 Revised
+خشب الرماد صعب التشغيل، لكنه متعدد الاستعمالات. لنجرب حظنا في ((المنشرة)).
+
+key: items/construction.log_ash.displayname 1743803874124139498 v1 Revised
+جذع رماد
+
+key: items/construction.log_ebony.displayname 5404334720683133524 v1 Obsolete
+جذع آبنوس
+
+key: items/construction.log_maple.description -7632322509463268868 v1 Revised
+جذوع ثقيلة من شجرة القيقب. مادة بناء مفيدة جدا. لنر إن كانت ((المنشرة)) ستفي بالغرض.
+
+key: items/construction.log_maple.displayname 7934158793370119772 v1 Revised
+جذع قيقب
+
+key: items/construction.log_oak.description 119557590939872682 v1 Revised
+السنديان شجرة ضخمة، وخشبه قوي ومتين جدا. لنر إن كانت ((المنشرة)) ستفي بالغرض.
+
+key: items/construction.log_oak.displayname -9191753851885056577 v1 Revised
+جذع سنديان
+
+key: items/construction.log_pine.description -1335315821563845518 v1 Revised
+لأن الصنوبر لين، فهو خشب ممتاز للتشطيب. تبدو ((المنشرة)) المكان المثالي لهذه المهمة.
+
+key: items/construction.log_pine.displayname 7644813600730232425 v1 Revised
+جذع صنوبر
+
+key: items/construction.metal_copperrope.description 7934081333884095708 v1 Revised
+يمكن تعليقه بين عمودين.
+
+key: items/construction.metal_copperrope.displayname 8408688597117161505 v1 Revised
+حبل معدني
+
+key: items/construction.metal_rope.displayname 5065172004159886129 v1 Revised
+حبل معدني
+
+key: items/construction.metalingot_aluminium.description -9061608846643159788 v1 Revised
+أرى وجهي في هذه السبيكة!
+
+key: items/construction.metalingot_aluminium.displayname 7067217943141661950 v1 Revised
+سبيكة ألمنيوم
+
+key: items/construction.metalingot_copper.description -6609017274682228962 v1 Revised
+قد يعلوه الصدأ، لكنني أحب لونه!
+
+key: items/construction.metalingot_copper.displayname 1489921512864739056 v1 Revised
+سبيكة نحاس
+
+key: items/construction.metalingot_glass.description 768032661327528876 v1 Revised
+أتعرفين ما يقولون؟ سبع سنوات من النحس إن كسرته.
+
+key: items/construction.metalingot_glass.displayname -5484421104731503387 v1 Revised
+زجاج
+
+key: items/construction.metalingot_gold.description 7230983685329394468 v1 Revised
+من بين المعادن النقية، الذهب هو الأضعف حقا.
+
+key: items/construction.metalingot_gold.displayname -1120645319171518352 v1 Revised
+سبيكة ذهب
+
+key: items/construction.metalingot_iron.description -2328597997709364787 v1 Revised
+سبيكة حديد نقي. لا عيب فيها.
+
+key: items/construction.metalingot_iron.displayname 5694162794051671603 v1 Revised
+سبيكة حديد
+
+key: items/construction.metalingot_pulsar.description 4401758383793955797 v1 Revised
+صهر الخام جعله يلمع أكثر بكثير!
+
+key: items/construction.metalingot_pulsar.displayname -4326059095837901875 v1 Revised
+سبيكة النجم النابض
+
+key: items/construction.metalingot_silver.description -8300473066538864210 v1 Revised
+قد تعني الفضة المركز الثاني، لكنها الأولى في قلبي.
+
+key: items/construction.metalingot_silver.displayname 3106477305548283132 v1 Revised
+سبيكة فضة
+
+key: items/construction.metalingot_zinc.description 3573120909112944844 v1 Revised
+عالم كله زنك!
+
+key: items/construction.metalingot_zinc.displayname 160493898190982985 v1 Revised
+سبيكة زنك
+
+key: items/construction.ore_aluminium.description 6544855236889828596 v1 Revised
+قطعة بوكسيت غير مكررة. لنلقها في ((المسبك)) لنحصل على ((سبيكة ألمنيوم)) لامعة.
+
+key: items/construction.ore_aluminium.displayname -3410754037271864057 v1 Revised
+خام ألمنيوم
+
+key: items/construction.ore_copper.description 8194831378748796510 v1 Revised
+قطعة ملاكيت غير مكررة. يستطيع ((المسبك)) تحويلها إلى ((سبيكة نحاس)) صالحة للاستعمال.
+
+key: items/construction.ore_copper.displayname -3026134214180081003 v1 Revised
+خام نحاس
+
+key: items/construction.ore_gold.description -8666241307858768342 v1 Revised
+ذهب خام. يستطيع ((المسبك)) تحويله إلى ((سبيكة ذهب)) ثمينة.
+
+key: items/construction.ore_gold.displayname -5432422948064632626 v1 Revised
+خام ذهب
+
+key: items/construction.ore_iron.description -1966708234575669887 v1 Revised
+كتلة ضخمة قديمة من المغنتيت. يستطيع ((المسبك)) تحويلها إلى ((سبيكة حديد)) صالحة للاستعمال.
+
+key: items/construction.ore_iron.displayname -5272011092824510998 v1 Revised
+خام حديد
+
+key: items/construction.ore_pulsar.description -8084964379005824576 v1 Revised
+قطعة معدن أبدية من الكون. هل يقدر ((المسبك)) على صنع ((سبائك النجم النابض)) منها؟
+
+key: items/construction.ore_pulsar.displayname 7108189703930975661 v1 Revised
+خام النجم النابض
+
+key: items/construction.ore_silver.description 5847499502807709271 v1 Revised
+خام فضة. يستطيع ((المسبك)) سبكه في ((سبيكة فضة)).
+
+key: items/construction.ore_silver.displayname 4102987057325482563 v1 Revised
+خام فضة
+
+key: items/construction.ore_zinc.description -67184936864641863 v1 Revised
+كتلة ضخمة قديمة من السفاليريت. يستطيع ((المسبك)) تحويلها إلى ((سبيكة زنك)).
+
+key: items/construction.ore_zinc.displayname 1568179790800041577 v1 Revised
+خام زنك
+
+key: items/construction.plank_ash.description -3131911073355405308 v1 Revised
+لوح رماد متين جدا. ممتاز للأغراض الإنشائية.
+
+key: items/construction.plank_ash.displayname 4833332608443514478 v1 Revised
+لوح رماد
+
+key: items/construction.plank_maple.description 4212272619657327394 v1 Revised
+لوح كبير من القيقب. سليم جدا من الناحية الإنشائية.
+
+key: items/construction.plank_maple.displayname -6892184906629181993 v1 Revised
+لوح قيقب
+
+key: items/construction.plank_oak.description -6898808078557784313 v1 Revised
+لوح من السنديان. قوي ومتين دائما.
+
+key: items/construction.plank_oak.displayname 8380294133711674672 v1 Revised
+لوح سنديان
+
+key: items/construction.plank_pine.description -5023748077956203999 v1 Revised
+لوح من الصنوبر العطر لتشطيب أنيق.
+
+key: items/construction.plank_pine.displayname -896590711983476339 v1 Revised
+لوح صنوبر
+
+key: items/construction.plank_sawdust.description 4158114475544256969 v1 Revised
+خشن وفظ ومزعج، وينتشر في كل مكان.
+
+key: items/construction.plank_sawdust.displayname -8152038683256283455 v1 Revised
+نشارة الخشب
+
+key: items/construction.rock_coal.description -278991690729057199 v1 Revised
+يبدو أنك كنت شقية. معدن مفيد جدا يمد ((المسبك)) بالوقود، ويصبح ((مسحوق الكربون)) في ((الكسارة)).
+
+key: items/construction.rock_coal.displayname -5074500664085913731 v1 Revised
+فحم
+
+key: items/construction.rock_comet.description 7452330119255622881 v1 Revised
+هدية من النجوم! لكن كان يمكن أن يكون التوصيل ألطف. لنحطمها في ((الكسارة)).
+
+key: items/construction.rock_comet.displayname 5337416964883438933 v1 Revised
+صخرة مذنب
+
+key: items/construction.rock_limestone.description 3516573075838760678 v1 Revised
+قد توحي نعومة الحجر الجيري بأنه هش، لكنه في الواقع متين جدا. يمكن تفتيته إلى ((مسحوق الجير)) بأداة قوية خاصة هي ((الكسارة)).
+
+key: items/construction.rock_limestone.displayname -9183388646708396367 v1 Revised
+حجر جيري
+
+key: items/construction.rock_marble.description 1541886611105605438 v1 Revised
+معدن رائع. جنون خالص.
+
+key: items/construction.rock_marble.displayname 7971017150067649724 v1 Revised
+رخام
+
+key: items/construction.rock_quartz.description -3125741871678704238 v1 Revised
+متين ولامع. يمكن تفتيته إلى ((مسحوق السيليكا)) في ((الكسارة)).
+
+key: items/construction.rock_quartz.displayname -7167385470573998816 v1 Revised
+كوارتز
+
+key: items/construction.rock_slate.description -3442602829166245228 v1 Revised
+جميل وعملي. أبعديه عن الطباشير.
+
+key: items/construction.rock_slate.displayname 4950331526493834425 v1 Revised
+أردواز
+
+key: items/construction.sand_carbon.description -5881660465399363013 v1 Revised
+الكربون يخجل. فهو ليس فولاذا بلا حياء.
+
+key: items/construction.sand_carbon.displayname 1633550195939013709 v1 Revised
+مسحوق الكربون
+
+key: items/construction.sand_comet.description -4435690155768533584 v1 Revised
+تحويل هذه الأحجار التي لا تقدر بثمن إلى غبار يجعلها تتلألأ أكثر.
+
+key: items/construction.sand_comet.displayname 6860442416611483829 v1 Revised
+مسحوق المذنب
+
+key: items/construction.sand_limesand.description -7303548810686452747 v1 Revised
+الجير أكثر المساحيق لذعا وانتعاشا!
+
+key: items/construction.sand_limesand.displayname -2092192835760330901 v1 Revised
+مسحوق الجير
+
+key: items/construction.sand_silicia.description -4865055933291939832 v1 Revised
+رابطة أيونية أخرى انكسرت.
+
+key: items/construction.sand_silicia.displayname -9021631866166168736 v1 Revised
+مسحوق السيليكا
+
+key: items/construction.thread_cotton.description -4998638817859576857 v1 Revised
+ألياف القطن الممشطة تصنع خيطا متعدد الاستعمالات.
+
+key: items/construction.thread_cotton.displayname 4467476337714535555 v1 Revised
+خيط قطن
+
+key: items/construction.thread_linen.description 1602755644456093404 v1 Revised
+قوة الكتان تجعله ممتازا للاستعمالات الشاقة.
+
+key: items/construction.thread_linen.displayname 6542184718656337725 v1 Revised
+خيط كتان
+
+key: items/construction.thread_nebula.description 2595028352035021297 v1 Revised
+هل هذا ما يربطنا بالكون؟
+
+key: items/construction.thread_nebula.displayname 808344366269944635 v1 Revised
+خيط السديم
+
+key: items/construction.thread_silk.description 5254184443577712881 v1 Revised
+إن أردت حياة الترف، فالحرير هو الخيط المناسب لك.
+
+key: items/construction.thread_silk.displayname -1882006633357581774 v1 Revised
+خيط حرير
+
+key: items/construction.thread_wool.description 7996174701823915474 v1 Revised
+دافوديل لا يكف عن فك هذا الخيط.
+
+key: items/construction.thread_wool.displayname 9118533307557291996 v1 Revised
+خيط صوف
+

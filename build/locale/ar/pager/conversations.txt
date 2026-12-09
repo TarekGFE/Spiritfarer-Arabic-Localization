@@ -1,0 +1,38 @@
+key: pager/conversations.hyenaconversation-errand1introduction.loctext -1261631454178880582 v1 Revised
+()طوارئ بالمطبخ (1/3)
+[pause]-
+()[continue]أحتاج مساعدة حالا (2/3)
+[pause]-
+()[continue]أراك لاحقا (3/3)
+
+key: pager/conversations.hyenaconversation-errand2introduction.loctext -3433920784934837051 v1 Revised
+()أنا أنهار (1/3)
+[pause]-
+()[continue]ناس تائهون (2/3)
+[pause]-
+()[continue]ساعدوني رجاء (3/3)
+
+key: pager/conversations.hyenaconversation-errand3introduction.loctext -3521546350709476775 v1 Revised
+()لا شيء الآن(1/8)
+[pause]-
+()[continue]سآخذ غفوة (2/8)
+[pause]-
+()[continue]أختبئ من الحمقى (3/8)
+[pause]-
+()[continue]آسف رقم خاطء (4/8)
+[pause]-
+()[continue]رقم خاطي (5/8)
+[pause]-
+()[continue]رقم خاطئ* (6/8)
+[pause]-
+()[continue]ههه أمزح أمزح (7/8)
+[pause]-
+()[continue]ههههه (8/8)
+
+key: pager/conversations.hyenaconversation-errand4introduction.loctext 5888600430522537679 v1 Revised
+()انقطع التيار (1/3)
+[pause]-
+()[continue]مشغول عن الإصلاح (2/3)
+[pause]-
+()[continue]عاجل تعالوا رجاء (3/3)
+

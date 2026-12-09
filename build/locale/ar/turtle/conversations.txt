@@ -1,0 +1,108 @@
+key: turtle/conversations.turtlecall.loctext -7612577901029650913 v1 Revised
+من هنا!
+
+key: turtle/conversations.turtleconversation-endeventquestion.loctext -6358496990276654097 v1 Revised
+هل انتهيت بهذه السرعة؟
+
+key: turtle/conversations.turtleconversation-endeventquestioncall._independenttextbubbleloc -4060738796518744423 v1 Revised
+ستيلا!
+
+key: turtle/conversations.turtleconversation-endeventquestioncall.loctext -2382034566380123712 v1 Revised
+هل أنهيت كل شيء؟
+
+key: turtle/conversations.turtleconversation-endeventquestion-noanswer_conversation.loctext -2511054435492691532 v1 Revised
+إذن سأنتظر هنا قليلا بعد حتى تنتهي.
+
+key: turtle/conversations.turtleconversation-endeventquestion-yesanswer_conversation.loctext -7747407242364648939 v1 Revised
+حسنا.
+إلى اللقاء إذن!
+
+key: turtle/conversations.turtleconversation-irina-endeventquestion.loctext -2952829475392751571 v1 Revised
+هل انتهيت بهذه السرعة؟
+
+key: turtle/conversations.turtleconversation-irina-endeventquestioncall._independenttextbubbleloc -2037154880828794816 v1 Revised
+ستيلا!
+
+key: turtle/conversations.turtleconversation-irina-endeventquestioncall.loctext -6568040290469562258 v1 Revised
+هل أنهيت كل شيء؟
+
+key: turtle/conversations.turtleconversation-masha-endeventquestion.loctext 3762954989197081627 v1 Revised
+هذا كل شيء؟
+
+key: turtle/conversations.turtleconversation-masha-endeventquestioncall._independenttextbubbleloc -8829520013789207485 v1 Revised
+ستيلا!
+
+key: turtle/conversations.turtleconversation-masha-endeventquestioncall.loctext 1739346174909612912 v1 Revised
+لقد أخذت وقتك كاملا، أليس كذلك!
+هل انتهيت؟
+
+key: turtle/conversations.turtleconversation-olga-endeventquestion.loctext 7107747172316085198 v1 Revised
+هل انتهيت بهذه السرعة يا حلوتي؟
+
+key: turtle/conversations.turtleconversation-olga-endeventquestioncall._independenttextbubbleloc 6490470848853654494 v1 Revised
+ستيلا!
+
+key: turtle/conversations.turtleconversation-olga-endeventquestioncall.loctext 2392797196914315616 v1 Revised
+هل أنهيت كل شيء هناك؟
+
+key: turtle/conversations.turtleconversation-sisterone-donetrading.loctext 8998772200155976797 v1 Revised
+هل انتهيت؟
+
+key: turtle/conversations.turtleconversation-sisterone-donetradingcall._independenttextbubbleloc -5535064536783193319 v1 Revised
+ستيلا!
+
+key: turtle/conversations.turtleconversation-sisterone-donetradingcall.loctext -4718239064321704127 v1 Revised
+هل انتهيت؟
+
+key: turtle/conversations.turtleconversation-sisterone-donetrading-noanswer_conversation.loctext 8825390769990722231 v1 Revised
+خذي كل الوقت الذي تحتاجينه!
+
+key: turtle/conversations.turtleconversation-sisterone-donetrading-yesanswer_conversation.loctext 4115058201747884147 v1 Revised
+رائع!
+سأعود تحت الماء لبعض الوقت.
+لا تقلقي!
+سأظهر من جديد ما إن يصبح ما زرعته جاهزا للحصاد الكامل!
+وفي هذه الأثناء، اعتني بنفسك وبركابك يا ستيلا.
+وداعا الآن، نلتقي قريبا!
+
+key: turtle/conversations.turtleconversation-sisterone-greeting01._independenttextbubbleloc -3096409092697172817 v1 Revised
+يا صديقة.
+
+key: turtle/conversations.turtleconversation-sisterone-greeting01.loctext -3178716571175876613 v1 Revised
+أنا وأخواتي نجوب البحر منذ زمن طويل.
+أهل المحيط بأمس الحاجة إلى العون المالي.
+هل تعلمين أن الناس لا يدخرون شيئا؟
+إن انحزت إلينا فستربحين حتما أكثر مما يستطيع خيالك أن يتصور!
+نحن نتاجر في سوق الجذوع والخام.
+وفي وقت قصير سيتضاعف استثمارك، بل سيتضاعف ثلاث مرات.
+فقط اقفزي على ظهري.
+استثمري في مشروعنا البحري.
+
+key: turtle/conversations.turtleconversation-sisterthree-greeting01.loctext -2567040141766241758 v1 Revised
+اسمي ماشا.
+إن عملت بجد، نلت مكافأتك.
+وإن تكاسلت، فلن تنالي شيئا!
+بسيطة.
+لن أجمل لك الكلام!
+هيا الآن.
+أنت تعرفين ما عليك فعله يا عزيزتي.
+وقت الاستثمار هو الآن دائما.
+
+key: turtle/conversations.turtleconversation-sistertwo-talkintro._independenttextbubbleloc -7990786211423497527 v1 Revised
+مهلا...
+
+key: turtle/conversations.turtleconversation-sistertwo-talkintro.loctext -5640760201791802760 v1 Revised
+حسنا، حسنا...
+تبدين منهكة يا عزيزتي.
+هل رأيت إحدى أخواتي في الخارج؟
+يظنان أنهما ناضجتان جدا.
+سنريهما!
+أنا واثقة أنهما أذاقتاك الأمرين.
+حسنا، أنا إيرينا.
+ولا داعي للقلق، فأنا لا أعض.
+يمكنك الاستثمار معي بسلام.
+فقط اصعدي على ظهري.
+يمكنك أن تتركي معادن أو جذوعا.
+أعرف الصديقة حين أراها.
+سأعتني بك جيدا.
+

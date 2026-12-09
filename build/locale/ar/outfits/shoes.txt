@@ -1,0 +1,30 @@
+key: outfits/shoes.dark._name -1585307627968669816 v1 Revised
+حذاء رمادي
+
+key: outfits/shoes.default._name -6962742408933202611 v1 Revised
+حذاء أخضر
+
+key: outfits/shoes.eshe._name 4185299916883513818 v1 Revised
+شهتليهش
+
+key: outfits/shoes.pastel._name -3323026413600654261 v1 Revised
+حذاء وردي
+
+key: outfits/shoes.periwinkle._name 4086146377425165170 v1 Revised
+حذاء أرجواني فاتح
+
+key: outfits/shoes.purple._name -1349052402597717818 v1 Revised
+حذاء الأدميرال
+
+key: outfits/shoes.red._name -8787779270240023965 v1 Revised
+حذاء جينز
+
+key: outfits/shoes.specialaliceshoes._name -7921405133273637496 v1 Revised
+حذاء للمشي
+
+key: outfits/shoes.thora._name -3223398750728360540 v1 Revised
+حذاء جيرا
+
+key: outfits/shoes.yellow._name -4928508145818384103 v1 Revised
+حذاء مائي
+

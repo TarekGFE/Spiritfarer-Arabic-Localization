@@ -1,0 +1,18 @@
+key: quests/denizenc3_lizardking.badsubject._descriptionloc -1723073824587731198 v1 Revised
+تحدثي إلى ملك السحالي.
+
+key: quests/denizenc3_lizardking.badsubject._flavortextloc 2103702713538591763 v1 Revised
+أظنني أخطأت.
+
+key: quests/denizenc3_lizardking.badsubject._namekeyloc -6288996496344583874 v1 Revised
+تابع سيئ
+
+key: quests/denizenc3_lizardking.carrots._descriptionloc 6980587876081084912 v1 Revised
+جدي 20 ((جزرة)).
+
+key: quests/denizenc3_lizardking.carrots._flavortextloc 5508931772293167074 v1 Revised
+لم أسمع قط بملك السحالي هذا ولم أره. لست معجبة به، بصراحة.
+
+key: quests/denizenc3_lizardking.carrots._namekeyloc -1611487124120207199 v1 Revised
+تابع مخلص
+

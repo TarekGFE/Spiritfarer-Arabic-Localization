@@ -1,0 +1,777 @@
+key: items/documents.basilisk_document_adventurercard._locdocumenttext -2568723486661393815 v1 Revised
+شكرا لك أيها القارئ العزيز.
+أنت من سلالة نادرة من المغامرين، ومن القلائل الذين تجرؤوا على تحدي البحار واستعادة الكنوز الضائعة لشركة كروز إند. وتقديرا لتفانيك، إليك عضوية مدى الحياة في نقابة المغامرين البارعين الشهيرة. نرحب بك بأذرع مفتوحة.
+
+شكرا لدعمك الذي لا يتزعزع،
+- كاسبر كرايفورد *أملاها ولم يقرأها
+
+key: items/documents.basilisk_document_adventurercard.description -994764036828554757 v1 Revised
+مكتوب على الواجهة: "إلى المغامرة من الدرجة الأولى: ستيلا"
+
+key: items/documents.basilisk_document_adventurercard.displayname -5776810752897014165 v1 Revised
+من مكتب كاسبر كرايفورد
+
+key: items/documents.basilisk_document_treasuremap01._locdocumenttext 2058480542788101267 v1 Revised
+تقدم مجلة الناهبين الأدبية أول كنوز شركة كروز إند الضائعة. وتذكر... قد يكون الملح عدوا غادرا إن كنت مصنوعا من الجليد. انظر خريطة الملاحة المرفقة للاسترشاد.
+
+key: items/documents.basilisk_document_treasuremap01.description -2999296142924922231 v1 Revised
+مكتوب على الواجهة: "إلى المغامر من الدرجة الأولى: باك"
+
+key: items/documents.basilisk_document_treasuremap01.displayname -980121047925704196 v1 Revised
+مجلة الناهبين الأدبية
+
+key: items/documents.basilisk_document_treasuremap02._locdocumenttext 7438496392691345908 v1 Revised
+تقدم مجلة الناهبين الأدبية ثاني كنوز شركة كروز إند الضائعة. وتذكر... السفينة لا تتأخر أبدا، بل تصل دائما في موعدها. انظر خريطة الملاحة المرفقة للاسترشاد.
+
+key: items/documents.basilisk_document_treasuremap02.description 1661186012965438978 v1 Revised
+مكتوب على الواجهة: "إلى المغامر من الدرجة الأولى: باك"
+
+key: items/documents.basilisk_document_treasuremap02.displayname -3625962416606086502 v1 Revised
+مجلة الناهبين الأدبية
+
+key: items/documents.basilisk_document_treasuremap03._locdocumenttext -5908648084308578930 v1 Revised
+تقدم مجلة الناهبين الأدبية ثالث كنوز شركة كروز إند الضائعة. وتذكر... خير مكان للبدء هو البداية. مرفقة خريطة ملاحة للاسترشاد.
+
+key: items/documents.basilisk_document_treasuremap03.description 3187744614119231552 v1 Revised
+مكتوب على الواجهة: "إلى المغامر من الدرجة الأولى: باك"
+
+key: items/documents.basilisk_document_treasuremap03.displayname 3242081776460523145 v1 Revised
+مجلة الناهبين الأدبية
+
+key: items/documents.basilisk_document_treasuremap04._locdocumenttext -1636463534506802361 v1 Revised
+تقدم مجلة الناهبين الأدبية رابع كنوز شركة كروز إند الضائعة. وتذكر... التونة ليست مجرد سمكة، بل حالة ذهنية. ومن هنا جاءت كلمة "التناغم". انظر خريطة الملاحة المرفقة للاسترشاد.
+
+key: items/documents.basilisk_document_treasuremap04.description -3303871963956005964 v1 Revised
+مكتوب على الواجهة: "إلى المغامر من الدرجة الأولى: باك"
+
+key: items/documents.basilisk_document_treasuremap04.displayname 6176668433121895514 v1 Revised
+مجلة الناهبين الأدبية
+
+key: items/documents.basilisk_document_treasuremap05._locdocumenttext -2950132184729910239 v1 Revised
+تقدم مجلة الناهبين الأدبية خامس كنوز شركة كروز إند الضائعة. وتذكر... ما المطر إلا أسرع طريقة يسافر بها الماء. مرفقة خريطة ملاحة للاسترشاد.
+
+key: items/documents.basilisk_document_treasuremap05.description -6596098531928659081 v1 Revised
+مكتوب على الواجهة: "إلى المغامر من الدرجة الأولى: باك"
+
+key: items/documents.basilisk_document_treasuremap05.displayname 2268784455522192867 v1 Revised
+مجلة الناهبين الأدبية
+
+key: items/documents.basilisk_document_treasuremap06._locdocumenttext -4002508744617010271 v1 Revised
+تقدم مجلة الناهبين الأدبية سادس كنوز شركة كروز إند الضائعة. وتذكر... ليست كل الأضواء الساطعة بشائر مضيئة. انظر خريطة الملاحة المرفقة للاسترشاد.
+
+key: items/documents.basilisk_document_treasuremap06.description 7564219762392060058 v1 Revised
+مكتوب على الواجهة: "إلى المغامر من الدرجة الأولى: باك"
+
+key: items/documents.basilisk_document_treasuremap06.displayname -6270725636576057822 v1 Revised
+مجلة الناهبين الأدبية
+
+key: items/documents.bottle_adriftmessage._locdocumentopeneddescription 8951470770182514250 v1 Revised
+النجدة!
+
+key: items/documents.bottle_adriftmessage._locdocumentopenedtitle 8488440313716840038 v1 Revised
+النجدة!
+
+key: items/documents.bottle_adriftmessage._locdocumenttext 4766018157423591275 v1 Revised
+أنقذوني!
+أنا تائه في البحر.
+آمل أن تصل هذه الزجاجة إلى صديقك.
+هذا موقعي على الخريطة:
+((58, -11))
+
+key: items/documents.bottle_brochure01._locdocumentopeneddescription -5328329842990820565 v1 Revised
+كتيب سياحي لجولات فوروغاوا
+
+key: items/documents.bottle_brochure01._locdocumentopenedtitle 2789156615894211763 v1 Revised
+كتيب جولات فوروغاوا
+
+key: items/documents.bottle_brochure01._locdocumenttext 8823881716109838190 v1 Revised
+تحيات من فوروغاوا!
+عش روائع غابة ((السنديان)) العظيمة وسكينة حقول الأرز الخلابة!
+متوفرة الآن في ((حقول غورينو))!
+
+key: items/documents.bottle_denizenbr2_poetry._locdocumentopeneddescription -7778635184356115804 v1 Revised
+قصيدة
+
+key: items/documents.bottle_denizenbr2_poetry._locdocumentopenedtitle 6876007975940747678 v1 Revised
+أنشودة إلى فأس
+
+key: items/documents.bottle_denizenbr2_poetry._locdocumenttext 2180010882964272951 v1 Revised
+حطاب بلا فأس،
+يبكي وينتحب.
+والأشجار العتيقة لا تشعر بالقطع.
+قالت ضاحكة: سنشيخ نحن.
+
+key: items/documents.bulkitems_field.description -4107342710410323527 v1 Revised
+علبة عينات تضم كل ((بذور الحقل)) المفضلة لديك
+
+key: items/documents.bulkitems_field.displayname 6159288638053514427 v1 Revised
+علبة عينات بذور الحقل
+
+key: items/documents.bulkitems_garden.description 2968952538315521566 v1 Revised
+علبة عينات تضم كل ((بذور الحديقة)) المفضلة لديك
+
+key: items/documents.bulkitems_garden.displayname 1187516959644972450 v1 Revised
+علبة عينات بذور الحديقة
+
+key: items/documents.bulkitems_orchard.description -5388930043918711312 v1 Revised
+علبة عينات تضم كل ((بذور البستان)) المفضلة لديك
+
+key: items/documents.bulkitems_orchard.displayname -7111885115454160618 v1 Revised
+علبة عينات بذور البستان
+
+key: items/documents.denizena1_document_letter01._locdocumenttext 49283051607422473 v1 Revised
+سايمون،
+أخبرتني هذه الشابة بما حل بك من مصائب.
+فإما أنك أتعس إنسان حظا في العالم، وإما أنك حقا لا تريد رؤية عائلتك.
+أرفقت لك عنواني.
+لا تضل طريقك هذه المرة.
+
+أختك،
+
+- أغاثا
+
+key: items/documents.denizena1_document_letter01.description -1321870276381470302 v1 Revised
+مكتوب على الواجهة: "إلى سايمون، أيها الأحمق"
+
+key: items/documents.denizena1_document_letter01.displayname -3465929824888282460 v1 Revised
+رسالة من أختك
+
+key: items/documents.denizenar1_document_brochure01._locdocumenttext -2654836359183543652 v1 Revised
+تحيات من فوروغاوا!
+عش روائع الطبيعة الخلابة.
+يمكنك الآن القيام بجولة في المدينة.
+تجول بين المتاجر
+زر مزارنا.
+استمتع بالمعالم.
+متوفرة الآن في ((فوروغاوا)).
+
+key: items/documents.denizenar1_document_brochure01.description -723454916869501180 v1 Revised
+كتيب سياحي لجزيرة في فوروغاوا
+
+key: items/documents.denizenar1_document_brochure01.displayname 8729626457202394246 v1 Revised
+جولات فوروغاوا
+
+key: items/documents.denizenb1_document_fooddelivery_ceo._locdocumenttext 3658268748050885087 v1 Revised
+عزيزي عميل فيدوراما،
+نسعى نحن في فيدوراما إلى بلوغ آفاق جديدة في إعداد الطعام.
+ولهذا جددنا اشتراكك في خدمة التوصيل لدينا.
+سنرسل إليك وجبات جاهزة كل أسبوع.
+فلتدم بهجة الطعام!
+نتمنى لك كل الخير، ونأمل أن تنال استراتيجيتنا التسويقية الجديدة إعجابك،
+
+- آلن شيبلي، الرئيس التنفيذي لفيدوراما
+
+key: items/documents.denizenb1_document_fooddelivery_ceo.description 4101541442355884581 v1 Revised
+من آلن شيبلي، الرئيس التنفيذي لفيدوراما
+
+key: items/documents.denizenb1_document_fooddelivery_ceo.displayname -4259268570609116940 v1 Revised
+رسالة من فيدوراما
+
+key: items/documents.denizenb1_document_fooddelivery_generic01._locdocumenttext -4030211087539984135 v1 Revised
+عزيزي عميل فيدوراما،
+إليك طردك.
+
+موظف فيدوراما رقم 2322
+
+key: items/documents.denizenb1_document_fooddelivery_generic01.description -8317200106028571138 v1 Revised
+من المقر الرئيسي لفيدوراما
+
+key: items/documents.denizenb1_document_fooddelivery_generic01.displayname -9022496761285301417 v1 Revised
+طرد توصيل من فيدوراما
+
+key: items/documents.denizenb1_document_fooddelivery_generic02._locdocumenttext -9163446140181210622 v1 Revised
+عزيزي عميل فيدوراما،
+إليك طردك.
+
+موظف فيدوراما رقم 2322
+
+key: items/documents.denizenb1_document_fooddelivery_generic02.description -1686862783800165114 v1 Revised
+من المقر الرئيسي لفيدوراما
+
+key: items/documents.denizenb1_document_fooddelivery_generic02.displayname 485413056951236044 v1 Revised
+طرد توصيل من فيدوراما
+
+key: items/documents.denizenb1_document_fooddelivery_generic03._locdocumenttext -3183622582418749572 v1 Revised
+عزيزي عميل فيدوراما،
+إليك طردك.
+
+موظف فيدوراما رقم 2322
+
+key: items/documents.denizenb1_document_fooddelivery_generic03.description 6670936204620358643 v1 Revised
+من المقر الرئيسي لفيدوراما
+
+key: items/documents.denizenb1_document_fooddelivery_generic03.displayname -5266013238300291412 v1 Revised
+طرد توصيل من فيدوراما
+
+key: items/documents.denizenb1_document_fooddelivery1._locdocumenttext -7849123486487337201 v1 Revised
+أهلا بك يا ستيلا؛
+معك ماديسون من فيدوراما.
+هذا الأسبوع نهدي الحب والعناية لكل ما هو حلو.
+نمنحك نظرة حصرية على عالم الحلويات.
+بقليل من ((الطحين)) و((توت العليق))، ستحلقين إلى السماء.
+فطيرة توت لأصحاب القلوب الحلوة.
+نتمنى لك يوما بطعم التوت.
+
+key: items/documents.denizenb1_document_fooddelivery1.description 6413364442920450702 v1 Revised
+من ماديسون في فيدوراما.
+
+key: items/documents.denizenb1_document_fooddelivery1.displayname 1194917978621877395 v1 Revised
+طرد توصيل فيدوراما رقم 1
+
+key: items/documents.denizenb1_document_fooddelivery2._locdocumenttext -933539583585137733 v1 Revised
+ماديسون من فيدوراما.
+عدنا لأسبوع جديد مع طبق شهي من خيرات البحر.
+التناغم المثالي بين المذاق والنكهة.
+غوصوا في ((لفائف الكركند)) الجديدة لدينا.
+مزيج مثالي من ((الطحين)) و((الكركند)).
+إلى اللقاء قريبا يا عشاق الطعام.
+
+key: items/documents.denizenb1_document_fooddelivery2.description -4815027298298246982 v1 Revised
+من ماديسون في فيدوراما.
+
+key: items/documents.denizenb1_document_fooddelivery2.displayname 2269323148979759701 v1 Revised
+طرد توصيل فيدوراما رقم 2
+
+key: items/documents.denizenb1_document_fooddelivery3._locdocumenttext 5320667273688102863 v1 Revised
+أسبوع آخر، وطرد آخر من ماديسون في فيدوراما.
+قررنا هذا الأسبوع أن نبدأ يومك كما ينبغي.
+قليل من ((لحم الخنزير)) مع بعض ((البيض)).
+فطور تقليدي بنكهة قوية.
+استمتعوا بأسبوعكم!
+
+key: items/documents.denizenb1_document_fooddelivery3.description -1973820732394477005 v1 Revised
+من ماديسون في فيدوراما.
+
+key: items/documents.denizenb1_document_fooddelivery3.displayname 1706232586105463765 v1 Revised
+طرد توصيل فيدوراما رقم 3
+
+key: items/documents.denizenb1_document_fooddelivery4._locdocumenttext -2626809940025025024 v1 Revised
+معكم ماديسون يا جماعة.
+نغير الأجواء هذا الأسبوع في فيدوراما.
+لدينا الوجبة المثالية للعشاق.
+أرسلنا إليكم ((الحليب)) و((الأرز)).
+ومعا يصنعان أشهى ((بودينغ الأرز)) على الإطلاق.
+اجعلوه حلوى يومكم.
+
+key: items/documents.denizenb1_document_fooddelivery4.description -3697810433892823449 v1 Revised
+من ماديسون في فيدوراما.
+
+key: items/documents.denizenb1_document_fooddelivery4.displayname 1554587060002435436 v1 Revised
+طرد توصيل فيدوراما رقم 4
+
+key: items/documents.denizenb1_document_fooddelivery5._locdocumenttext -4222497252305324072 v1 Revised
+إنها صديقتك ماديسون!
+بما أن اليوم هو آخر أيامي، فهذا وداعي الأخير.
+لكنني أتركك في أيد أمينة.
+فالقائمون على فيدوراما يجربون شيئا غريبا تماما.
+وقد وعدوني بأن هذا الصندوق الغامض هو صيحة الموسم.
+جربيه بنفسك.
+يا لها من هدية وداع رائعة.
+
+key: items/documents.denizenb1_document_fooddelivery5.description -6154442084358285665 v1 Revised
+من ماديسون في فيدوراما.
+
+key: items/documents.denizenb1_document_fooddelivery5.displayname 2052254648368672027 v1 Revised
+طرد توصيل فيدوراما رقم 5
+
+key: items/documents.denizenb1_document_fooddeliveryreminder._locdocumenttext -1098250894793363915 v1 Revised
+عزيزي العميل المستقبلي،
+معك ماديسون من فيدوراما.
+نقدم حاليا عرضا ترويجيا لخدمة توصيل الطعام الجديدة لدينا.
+مر على ((هامينغبرغ)) لتعرف كل التفاصيل.
+مندوب مبيعات في انتظارك.
+
+مع التحية،
+
+ماديسون
+
+key: items/documents.denizenb1_document_fooddeliveryreminder.description 3950075794321804532 v1 Revised
+من الطيبين في فيدوراما.
+
+key: items/documents.denizenb1_document_fooddeliveryreminder.displayname 8378238782105996195 v1 Revised
+منشور فيدوراما الإعلاني
+
+key: items/documents.dog_document_letter01._locdocumenttext 3952048335530994994 v1 Revised
+ستيلا،
+أظن أنك نلت ما يكفي من الراحة.
+حددت لك بعض المهام لتقومي بها.
+سيزودك فرانسيس بالتفاصيل.
+
+- إيلينا
+
+key: items/documents.dog_document_letter01.description 1777522557446182595 v1 Revised
+مكتوب على الواجهة: "إلى ستيلا"
+
+key: items/documents.dog_document_letter01.displayname -5389169840618893864 v1 Revised
+رسالة من إيلينا
+
+key: items/documents.dog_document_letter02._locdocumenttext -8632229589800898082 v1 Revised
+ستيلا،
+ما زال أمامك القليل.
+أظن أنك قادرة على تطوير محطاتك.
+
+- إيلينا
+
+key: items/documents.dog_document_letter02.description 2172691297280553474 v1 Revised
+مكتوب على الواجهة: "إلى ستيلا"
+
+key: items/documents.dog_document_letter02.displayname -5696506522063163217 v1 Revised
+رسالة من إيلينا
+
+key: items/documents.hospital_brochure._locdocumenttext -8600286066782477318 v1 Revised
+أنت هناك!
+هل أنت مصاب؟
+هل أنت مريض؟
+هل أنت ثري؟
+إذن تعال إلى ((أوفربروك))، وجهتك الوحيدة لكل احتياجاتك الصحية!
+نقدم لك طاقما طبيا خبيرا وأحدث التجهيزات، وأطباقا فاخرة من مقصفنا العصري!
+نراك قريبا!
+
+key: items/documents.hospital_brochure.description -1076945673702843304 v1 Revised
+كتيب من نوع ما، اصفرت أوراقه من القدم.
+
+key: items/documents.hospital_brochure.displayname 6587739361415847315 v1 Revised
+كتيب أوفربروك
+
+key: items/documents.hyena_document_letter01._locdocumenttext 1350783615040253130 v1 Revised
+إلى من يهمه الأمر،
+بالنيابة عن بنك الضراط في ضراطوبوليس، الذي تعد من أبرز المساهمين فيه، يرجى قبول أرباح الضراط المرفقة.
+
+هذه ليست رسالة من البنك حقا. إنها من جاكي. وقد ضرطت في الظرف. خدعتك! أردت فقط أن أخبرك بأن آلة البيع أعيد ملؤها أخيرا. تعالي وألقي نظرة!
+
+key: items/documents.hyena_document_letter01.description 159752806601507873 v1 Revised
+مكتوبة على ورق رسمي لمستشفى أوفربروك.
+
+key: items/documents.hyena_document_letter01.displayname -343650388505229717 v1 Revised
+رسالة من جاكي
+
+key: items/documents.hyena_document_lettertodaria01._locdocumenttext 3680190652252510176 v1 Revised
+مرحبا يا داريا!
+ما أخبارك؟ سمعت أن حالك تحسن منذ أن تولت ستيلا الأمر بدلا مني. سعدت كثيرا بسماع ذلك. لقد
+<i>[بقية الرسالة فارغة.]</i>
+
+key: items/documents.hyena_document_lettertodaria01.description -8908065428356876072 v1 Revised
+رسالة مجعدة بخط جاكي.
+
+key: items/documents.hyena_document_lettertodaria01.displayname 2288958271698250788 v1 Revised
+رسالة مجعدة من جاكي
+
+key: items/documents.hyena_document_lettertodaria02._locdocumenttext -1580783283633983547 v1 Revised
+عزيزتي داريا،
+أقرأ حاليا كتابا عن التعامل مع مشاكل الغضب. يقول إن أول خطوة نحو التحسن هي طلب الصفح ممن آذيتهم. أعرف أن هذا يبدو سخيفا، لكن هل يمكنك
+<i>[الرسالة ممزقة هنا.]</i>
+
+key: items/documents.hyena_document_lettertodaria02.description -2109095405510924715 v1 Revised
+رسالة ممزقة بخط جاكي. ما زالت بعض أجزائها مقروءة.
+
+key: items/documents.hyena_document_lettertodaria02.displayname 3900733350073750488 v1 Revised
+رسالة ممزقة من جاكي
+
+key: items/documents.hyena_document_lettertodaria03._locdocumenttext -7610552341638508511 v1 Revised
+<s>أعرف أنني آذيتك.</s>
+لقد <s>كنت أفكر.</s>
+أشعر بالسوء الشديد.
+آمل <s>أن تستطيعي </s>أن تسامحيني.
+<s>آمل أن تستطيعي النسيان</s>
+<s>أنا</s> آسفة.
+
+key: items/documents.hyena_document_lettertodaria03.description -8232057934375518754 v1 Revised
+رسالة بخط جاكي. معظم جملها مقروءة رغم كثرة الشطب عليها.
+
+key: items/documents.hyena_document_lettertodaria03.displayname 3463149731516431034 v1 Revised
+رسالة مشطوبة من جاكي
+
+key: items/documents.lion_document_letter01._locdocumenttext 2441833026686624595 v1 Revised
+جيوفاني يا عزيزي،
+أتحرق شوقا إلى زئيرك.
+كل يوم من دونك عذاب.
+قابلني عند الغسق.
+سأنتظرك في بيتي في ((أوكسبري)).
+
+- حبيبتك الوحيدة، جينيفر
+
+key: items/documents.lion_document_letter01.description 182901765617975601 v1 Revised
+مكتوب على الواجهة: "إلى جيوفاني"
+
+key: items/documents.lion_document_letter01.displayname -6123849183065052989 v1 Revised
+رسالة من جينيفر
+
+key: items/documents.lynx_document_letter01._locdocumenttext 1299827168243794184 v1 Revised
+"يا عمال العالم، اتحدوا!
+كفاكم أجورا ظالمة!
+كفاكم استغلالا لمصلحة الطبقة العليا!
+قولوا لا للظلم الرأسمالي!
+انضموا إلى قضيتنا في ((شركة بوتوم لاين))!
+اتحاد السكان العاملين"
+
+key: items/documents.lynx_document_letter01.description 2577588226469436594 v1 Revised
+منشور مكتوب بخط أحمر صارخ.
+
+key: items/documents.lynx_document_letter01.displayname -1691862095201517674 v1 Revised
+منشور احتجاجي
+
+key: items/documents.lynx_document_letter02._locdocumenttext 2192453156651305333 v1 Revised
+عزيزي العميل،
+بسبب نقص غير متوقع في الإمدادات في مستودعنا في ((شركة بوتوم لاين))، لن تتمكن شركة الراكون بعد الآن من تطبيق برنامج الخصم الخاص بعملائنا الدائمين.
+يؤسفنا بالغ الأسف أن نحيطك علما بهذا الوضع، وكن على ثقة، أيها العميل العزيز، بأننا نبذل جهودا متواصلة لتحسينه.
+
+شركة الراكون، التجارة اسم عائلتنا!
+
+key: items/documents.lynx_document_letter02.description 4117663264703687283 v1 Revised
+يبدو أنه منشور إعلاني من شركة الراكون.
+
+key: items/documents.lynx_document_letter02.displayname 224094573569818206 v1 Revised
+منشور شركة الراكون
+
+key: items/documents.shark_document_blocker_fog._locdocumenttext 1910200001658607547 v1 Revised
+عزيزي العميل،
+يمكنك الآن إضافة ملحق قيم جديد إلى مقدمة قاربك.
+هذا الملحق سيبدد الضباب لتواصل رحلاتك بلا عناء.
+
+- ألبرت، صانع السفن في حيك
+
+key: items/documents.shark_document_blocker_fog.description -6309516106951126961 v1 Revised
+مكتوب على الواجهة: "مهرجان ملحقات القوارب".
+
+key: items/documents.shark_document_blocker_fog.displayname 4752124368359427821 v1 Revised
+رسالة من ألبرت
+
+key: items/documents.shark_document_blocker_heat._locdocumenttext -1272148012156731465 v1 Revised
+مرحبا أيها العميل؛
+يمكنك الآن إضافة ملحق آخر إلى مقدمة قاربك.
+
+هذا الملحق سيصد الحر إلى الأبد. يا لحظك.
+
+- ألبرت، صانع السفن في حيك
+
+key: items/documents.shark_document_blocker_heat.description -7085498240769843632 v1 Revised
+مكتوب على الواجهة: "مهرجان ملحقات القوارب".
+
+key: items/documents.shark_document_blocker_heat.displayname -6626123832981454334 v1 Revised
+رسالة من ألبرت
+
+key: items/documents.shark_document_blocker_ice._locdocumenttext -6557243997850555524 v1 Revised
+عزيزي العميل،
+بفضل إنجاز ثوري في تكنولوجيا السفن،
+يمكنك الآن إضافة ملحقات قيمة إلى مقدمة قاربك.
+وهي ما يسميه البحارة المحترفون: الحيزوم.
+هذا الملحق سيكسر الجليد أثناء رحلاتك.
+
+- ألبرت، صانع السفن في حيك
+
+key: items/documents.shark_document_blocker_ice.description -3223250447409264671 v1 Revised
+مكتوب على الواجهة: "مهرجان ملحقات القوارب".
+
+key: items/documents.shark_document_blocker_ice.displayname -5321782717738113555 v1 Revised
+رسالة من ألبرت
+
+key: items/documents.shark_document_blueprint_airdraft._locdocumenttext 6870199220137542000 v1 Revised
+عزيزي العميل الكريم،
+لدينا عرض ترويجي خاص.
+مرفق نوع جديد من المباني.
+وهو جزء من سلسلتنا الجديدة "المرح الخارق".
+جهاز ((المنطاد)).
+نتمنى لك وقتا ممتعا وأنت تحلق في الهواء.
+
+- ألبرت، صانع السفن في حيك
+
+key: items/documents.shark_document_blueprint_airdraft.description 5074879064020317335 v1 Revised
+مكتوب على الواجهة: "هدية خاصة".
+
+key: items/documents.shark_document_blueprint_airdraft.displayname -2091994011368595586 v1 Revised
+رسالة من ألبرت
+
+key: items/documents.shark_document_blueprint_bounce._locdocumenttext -3232646062801653203 v1 Revised
+عزيزي العميل الكريم،
+لدينا عرض ترويجي خاص.
+مرفق أحد مبانينا الجديدة.
+وهو جزء من سلسلتنا الجديدة "المرح الخارق".
+منصة ((ارتداد)).
+نتمنى لك وقتا ممتعا في الهواء.
+
+- ألبرت، صانع السفن في حيك
+
+key: items/documents.shark_document_blueprint_bounce.description 3345518814226409894 v1 Revised
+مكتوب على الواجهة: "هدية خاصة".
+
+key: items/documents.shark_document_blueprint_bounce.displayname -1644611551001453713 v1 Revised
+رسالة من ألبرت
+
+key: items/documents.shark_document_blueprint_zipline._locdocumenttext 8831395910723824645 v1 Revised
+عزيزي العميل الكريم،
+لفترة خاصة، لدينا عرض ترويجي خاص.
+مرفق ((مخطط)) خاص.
+وهو جزء من سلسلتنا الجديدة "المرح الخارق".
+عمود ((الحبل المنزلق)).
+انطلق عبر الهواء كطائر مهيب.
+
+- ألبرت، صانع السفن في حيك
+
+key: items/documents.shark_document_blueprint_zipline.description -1051589839597234135 v1 Revised
+مكتوب على الواجهة: "هدية المرح الخارق الخاصة".
+
+key: items/documents.shark_document_blueprint_zipline.displayname 6464323662453143040 v1 Revised
+رسالة من ألبرت
+
+key: items/documents.shark_document_blueprintstation_tier3._locdocumenttext -7818458778591348972 v1 Revised
+هل سئمت طاولة المخططات القديمة؟
+إذن تعال إلى ((حوض ألبرت لبناء السفن))!
+لدينا طراز جديد من طاولات المخططات في انتظارك!
+طراز "الخبير" سيبهرك حتما.
+
+- ألبرت، صانع السفن في حيك
+
+key: items/documents.shark_document_blueprintstation_tier3.description 2311919617901571427 v1 Revised
+مكتوب على الواجهة: "تطوير طاولة المخططات"!
+
+key: items/documents.shark_document_blueprintstation_tier3.displayname -8193427336518664624 v1 Revised
+رسالة من ألبرت
+
+key: items/documents.shark_document_blueprintstation_tier4._locdocumenttext -6074272373781207864 v1 Revised
+تعال إلى ((حوض ألبرت لبناء السفن)).
+وصلتنا طاولة مخططات جديدة.
+طراز "المعلم" مجهز بالكامل.
+طراز "المعلم" لن يخذلك.
+"المعلم" هو أنت.
+
+- ألبرت، صانع السفن في حيك
+
+key: items/documents.shark_document_blueprintstation_tier4.description -3402259214181598602 v1 Revised
+مكتوب على الواجهة: "تطوير طاولة المخططات"!
+
+key: items/documents.shark_document_blueprintstation_tier4.displayname -4651659329776792641 v1 Revised
+رسالة من ألبرت
+
+key: items/documents.shark_document_letter01._locdocumenttext -8436837803659443851 v1 Revised
+ستيلا،
+احرصي على تغيير عنوانك بشكل دائم.
+ستصلك رسائل أخرى قريبا.
+واحرصي على المواظبة على الكتابة.
+أصدقاء المراسلة هم خير الأصدقاء.
+الجميع يعرف ذلك.
+
+- ألبرت، صانع السفن في حيك
+
+key: items/documents.shark_document_letter01.description 2771559323801793713 v1 Revised
+مكتوب على الواجهة: "إلى ستيلا"
+
+key: items/documents.shark_document_letter01.displayname 8375140400986075265 v1 Revised
+رسالة من ألبرت
+
+key: items/documents.shark_document_upgrade_boathuge._locdocumenttext -2432617925713678554 v1 Revised
+عزيزي العميل الكريم،
+يسرك أن تعلم أن خبرتنا قد اتسعت.
+أصبح بإمكاننا الآن توسيع سفينتك مقابل رسوم زهيدة إلى حد السخافة!
+كفاك اختناقا في حوض أسماكك الضيق!
+وسع آفاقك!
+وسع مساحة سفينتك!
+
+- ألبرت، صانع السفن في حيك
+
+key: items/documents.shark_document_upgrade_boathuge.description -7424666261697746852 v1 Revised
+مكتوب على الواجهة: "عرض خاص للقوارب".
+
+key: items/documents.shark_document_upgrade_boathuge.displayname 376803553933306889 v1 Revised
+رسالة من ألبرت
+
+key: items/documents.shark_document_upgrade_boathuger._locdocumenttext 2370937829520955898 v1 Revised
+عزيزي العميل،
+أخبار مثيرة أخرى من ((حوض ألبرت لبناء السفن)).
+طور سفينتك مجددا مقابل رسوم.
+
+- ألبرت، صانع السفن في حيك
+
+key: items/documents.shark_document_upgrade_boathuger.description -635870180387323501 v1 Revised
+مكتوب على الواجهة: "عرض خاص للقوارب".
+
+key: items/documents.shark_document_upgrade_boathuger.displayname -3517132865183624839 v1 Revised
+رسالة من ألبرت
+
+key: items/documents.shark_document_upgrade_sawmill._locdocumenttext 7242973541006958952 v1 Revised
+ستيلا،
+سعدت بلقاء عمك أتول. يا له من رجل!
+أعطاني بعض النصائح بشأن الحوض.
+فأردت أن أرد له الجميل.
+وجد رجالي هذا عند أرصفتنا.
+ربما تجدين هناك شيئا مفيدا.
+على أي حال، أبلغي عمك تحياتي!
+
+- ألبرت، صانع السفن في حيك
+
+key: items/documents.shark_document_upgrade_sawmill.description 3810228638410770951 v1 Revised
+مكتوب على الواجهة: "إلى ستيلا"
+
+key: items/documents.shark_document_upgrade_sawmill.displayname -185332548878011157 v1 Revised
+رسالة من ألبرت
+
+key: items/documents.shop_bulkseeds._locdocumentopeneddescription -7216030354726292120 v1 Revised
+كتيب سياحي لجولات فوروغاوا
+
+key: items/documents.shop_bulkseeds._locdocumentopenedtitle -4887646695406393954 v1 Revised
+كتيب جولات فوروغاوا
+
+key: items/documents.stan_drawing_01.description 6288063583230961424 v1 Revised
+يبدو صارما! أظن أنه لم يترك انطباعا جيدا.
+
+key: items/documents.stan_drawing_01.displayname 1048368504404508271 v1 Revised
+رسم لغوستاف
+
+key: items/documents.stan_drawing_02.description 6206820534030240083 v1 Revised
+هذه أنا! ومعي... معول؟ ليت لدينا ثلاجة الآن...
+
+key: items/documents.stan_drawing_02.displayname -2353804646770076837 v1 Revised
+رسم لستيلا
+
+key: items/documents.stan_drawing_03.description 1240980062701723614 v1 Revised
+لطالما عرف أتول كيف يتعامل مع الأطفال.
+
+key: items/documents.stan_drawing_03.displayname 5132783699361984880 v1 Revised
+رسم لأتول
+
+key: items/documents.stan_drawing_04.description 6733439957509141048 v1 Revised
+ماذا؟ ستانلي لم يلتق غوين قط... كيف رسم هذا؟
+
+key: items/documents.stan_drawing_04.displayname -6966969423001159432 v1 Revised
+رسم لغوين
+
+key: items/documents.stan_drawing_05.description 5887398070903528558 v1 Revised
+أتقن ستانلي رسم العيون حقا. الغضب، والألم...
+
+key: items/documents.stan_drawing_05.displayname -5867755904398808366 v1 Revised
+رسم لبروس وميكي
+
+key: items/documents.stan_drawing_06.description -7283491288724293224 v1 Revised
+ما زلت أشم رائحة الحلوى التي كانت أليس تعدها له.
+
+key: items/documents.stan_drawing_06.displayname 2332824023840203824 v1 Revised
+رسم لأليس
+
+key: items/documents.stan_drawing_07.description -2967923462943229405 v1 Revised
+القارب، والماء، والنسيم، وطيور النورس. منظر مثالي.
+
+key: items/documents.stan_drawing_07.displayname -2701193120526981830 v1 Revised
+رسم للقارب
+
+key: items/documents.stan_drawing_08.description 5255655306827651883 v1 Revised
+لا شك أن ستانلي يجيد رسم صورته الذاتية.
+
+key: items/documents.stan_drawing_08.displayname 1638465503066351783 v1 Revised
+رسم لستانلي
+
+key: items/documents.stan_drawing_09.description 2206506764684857342 v1 Revised
+ستانلي يعشق جيوفاني عشقا. يمكنه قضاء ساعات وهو يصغي إلى حديثه.
+
+key: items/documents.stan_drawing_09.displayname -8492819507366825361 v1 Revised
+رسم لجيوفاني
+
+key: items/documents.stan_drawing_10.description -3815303876107741677 v1 Revised
+لا يبدو أن أستريد تكترث لستانلي أدنى اكتراث.
+
+key: items/documents.stan_drawing_10.displayname 8209579733959946342 v1 Revised
+رسم لأستريد
+
+key: items/documents.stan_drawing_11.description -3641770261672264001 v1 Revised
+تظهر سمر في هذا الرسم شخصية إيجابية تبعث على السكينة.
+
+key: items/documents.stan_drawing_11.displayname 3296299818716504722 v1 Revised
+رسم لسمر
+
+key: items/documents.stan_drawing_12.description -5065948327720872893 v1 Revised
+لا يبخل باك أبدا بوقته في المزاح مع ستانلي.
+
+key: items/documents.stan_drawing_12.displayname 2486938185276848539 v1 Revised
+رسم لباك
+
+key: items/documents.stan_drawing_13.description 2938280388834412579 v1 Revised
+تكاد تشعر بنظرات إيلينا الناقدة تخترقك من ذلك الرسم.
+
+key: items/documents.stan_drawing_13.displayname -6555743335642299300 v1 Revised
+رسم لإيلينا
+
+key: items/documents.tinyowl_document_letter._locdocumenttext 5224783489406275904 v1 Revised
+مرحبا يا حلوتي،
+
+حين يتسنى لك الوقت، هلا مررت بشقتي في ((أوكسبري))؟ لدي بعض الأسئلة أود طرحها عليك.
+
+- بيف
+
+key: items/documents.tinyowl_document_letter.description 965586559751292163 v1 Revised
+مكتوب على الواجهة: "إلى ستيلا"
+
+key: items/documents.tinyowl_document_letter.displayname 5044328150739434688 v1 Revised
+رسالة من بيفرلي
+
+key: items/documents.treasuremap_coincollection._locdocumenttext -9050115971977327142 v1 Revised
+الموقع على الخريطة: 40، -50
+
+key: items/documents.treasuremap_coincollection.description -1751253085901397392 v1 Revised
+خريطة كنز تقود إلى غنيمة ضائعة.
+
+key: items/documents.treasuremap_coincollection.displayname -5154586171119140784 v1 Revised
+خريطة الكنز
+
+key: items/documents.treasuremap_h1position._locdocumenttext -6460609275392798857 v1 Revised
+الموقع على الخريطة: 220، 167
+
+key: items/documents.treasuremap_orchardupgrade._locdocumentopeneddescription 5301565108893389106 v1 Revised
+خريطة كنز تقود إلى غنيمة ضائعة.
+
+key: items/documents.treasuremap_orchardupgrade._locdocumentopenedtitle -7640054105652456164 v1 Revised
+خريطة الكنز
+
+key: items/documents.treasuremap_ring._locdocumenttext 8274419387748609712 v1 Revised
+الموقع على الخريطة: 34، 69
+
+key: items/documents.treasuremap_ring.description -2757262382609425315 v1 Revised
+خريطة كنز تقود إلى غنيمة ضائعة.
+
+key: items/documents.treasuremap_ring.displayname 122266859040350263 v1 Revised
+خريطة الكنز
+
+key: items/documents.treasuremap_sawmillupgrade._locdocumentopeneddescription -6495953548366145899 v1 Revised
+خريطة كنز تقود إلى غنيمة ضائعة.
+
+key: items/documents.treasuremap_sawmillupgrade._locdocumentopenedtitle -3231306013009942815 v1 Revised
+خريطة الكنز
+
+key: items/documents.treasuremap_sawmillupgrade._locdocumenttext 2504975072695458274 v1 Revised
+الموقع على الخريطة: 85، 165
+
+key: items/documents.treasuremap_smelterupgrade._locdocumenttext 7001940462488931223 v1 Revised
+الموقع على الخريطة: -58، -52
+
+key: items/documents.turtle_document_letter01._locdocumenttext 3465812036397304821 v1 Revised
+أستريد،
+بينما كنا منشغلتين بآخر الأخبار والثرثرة، نسيت أن أعطيك شيئا.
+وجدته وأنا أقلب صفحات المجلات.
+وقد ذكرني بك!
+إنه يناسب ذوقك وأناقتك تماما!
+وسمعت أيضا شائعة بأن زوجك قد يكون في ((ريف إيواشيما)).
+قد يستحق الأمر أن تتحققي منه.
+سأواصل السؤال، تحسبا لأي شيء.
+
+صديقتك القديمة،
+
+- أولغا
+
+key: items/documents.turtle_document_letter01.description 3168596498340649873 v1 Revised
+مكتوب على الواجهة: "إلى أستريد"
+
+key: items/documents.turtle_document_letter01.displayname -2012702820426902181 v1 Revised
+رسالة من أولغا
+
+key: items/documents.turtle_document_letter02._locdocumenttext -4579884319234706091 v1 Revised
+أستريد،
+خبر مهم!
+يسرك أن تعلمي أن مصادري أثمرت أخيرا.
+سمعت أن أختي ماشا قد تعرف شيئا عن مكان زوجك.
+عليك أن تزوريها.
+
+- أولغا
+
+key: items/documents.turtle_document_letter02.description 4423081625052361675 v1 Revised
+مكتوب على الواجهة: "إلى أستريد"
+
+key: items/documents.turtle_document_letter02.displayname 864625562754805337 v1 Revised
+رسالة من أولغا
+

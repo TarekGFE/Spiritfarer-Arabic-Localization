@@ -1,0 +1,9 @@
+key: quests/stella.stellareleased._descriptionloc -2487954417156914063 v1 Revised
+اصحبي ستيلا ودافوديل إلى ((الباب الأبدي)).
+
+key: quests/stella.stellareleased._flavortextloc -195728214507904207 v1 Revised
+حان وقتي. لم أعد وحدي. ليلي وأمي معي، تمسكان بيدي، في مكان ما هناك.
+
+key: quests/stella.stellareleased._namekeyloc 1755117122107348472 v1 Revised
+رحلة ستيلا الأخيرة
+

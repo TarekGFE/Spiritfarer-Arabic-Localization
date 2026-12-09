@@ -1,0 +1,194 @@
+## FILE quests/hyena.txt
+
+@@ quests/hyena.basequest._descriptionloc
+اتبعي جاكي.
+
+@@ quests/hyena.buildbeehive._descriptionloc
+((حسني)) ((الحقل)) ببناء ((خلية نحل)).
+
+@@ quests/hyena.buildbeehivecomposite._flavortextloc
+لدى جاكي شيء يريد أن يريني إياه في ((الحقل)). يبدو متحمسا جدا له!
+
+@@ quests/hyena.buildbeehivecomposite._namekeyloc
+طنين في الأجواء
+
+@@ quests/hyena.buildhyenahouse._descriptionloc
+ابني ((غرفة المناوبة الخاصة بجاكي)).
+
+@@ quests/hyena.buildhyenahousecomposite._flavortextloc
+يريد جاكي غرفة خاصة به ليتمكن من مساعدتي في مهامي على القارب بشكل أفضل.
+
+@@ quests/hyena.buildhyenahousecomposite._namekeyloc
+مرحبا، اسمي جاكي
+
+@@ quests/hyena.building01._descriptionloc
+اتبعي جاكي في أرجاء ((مستشفى أوفربروك)).
+
+@@ quests/hyena.building02._descriptionloc
+اتبعي جاكي في أرجاء ((أوفربروك)).
+
+@@ quests/hyena.buyfromvendingmachine._flavortextloc
+التقيت زميلي القديم جاكي في ((مستشفى أوفربروك)). طلب مني أن أجلب له وجبة خفيفة من آلة الوجبات الخفيفة في المستشفى.
+
+@@ quests/hyena.buyfromvendingmachine._namekeyloc
+هجوم الوجبات الخفيفة
+
+@@ quests/hyena.cafeteria._descriptionloc
+اتبعي جاكي في أرجاء ((مستشفى أوفربروك)).
+
+@@ quests/hyena.chocoblasterz._descriptionloc
+استخدمي ((آلة البيع)) في ((أوفربروك)) لشراء لوح حلوى ((شوكوبلاسترز)) لجاكي.
+
+@@ quests/hyena.dariastower._descriptionloc
+اتبعي جاكي في أرجاء ((مستشفى أوفربروك)).
+
+@@ quests/hyena.errand1._flavortextloc
+أرسل لي جاكي رسالة عبر جهاز النداء. يبدو أن هناك حالة طوارئ في المطبخ في ((مستشفى أوفربروك)).
+
+@@ quests/hyena.errand1._namekeyloc
+زلة في الطبيخ
+
+@@ quests/hyena.errand2._flavortextloc
+أرسل لي جاكي رسالة عبر جهاز النداء. يبدو أنه "أضاع بعض الناس" وأنه "في حالة هلع" في ((مستشفى أوفربروك)).
+
+@@ quests/hyena.errand2._namekeyloc
+الغميضة
+
+@@ quests/hyena.errand3._flavortextloc
+أرسل لي جاكي سلسلة من الرسائل الغريبة عبر جهاز النداء. لا أعرف ما الذي يحدث، لكن علي أن أطمئن عليه في ((مستشفى أوفربروك)).
+
+@@ quests/hyena.errand3._namekeyloc
+زيارة طبية
+
+@@ quests/hyena.errand4._flavortextloc
+أرسل لي جاكي رسالة عبر جهاز النداء. يبدو أن هناك مشاكل في الكهرباء في ((مستشفى أوفربروك)).
+
+@@ quests/hyena.errand4._namekeyloc
+الهندسة للمبتدئين 101
+
+@@ quests/hyena.findhyenasquatting_questlog._flavortextloc
+اشتكى أحد الركاب من ضجيج في ساعات متأخرة من الليل، لكنني لا أعرف مصدره. علي أن أتفقد القارب.
+
+@@ quests/hyena.findhyenasquatting_questlog._namekeyloc
+جولة تفقد
+
+@@ quests/hyena.findlostdenizens._descriptionloc
+اعثري على المرضى الثلاثة الذين يبدون "مختبئين أو ضائعين أو في غير مكانهم" في ((مستشفى أوفربروك)).
+
+@@ quests/hyena.fixpowerstation._descriptionloc
+أصلحي صندوق الفيوزات في أعلى المصعد في الجهة الشرقية من ((أوفربروك)).
+
+@@ quests/hyena.flagquest._descriptionloc
+وزعي طعام الكافتيريا على ثلاثة من مرضى ((مستشفى أوفربروك)).
+
+@@ quests/hyena.gameeventquest._descriptionloc
+ألقي نظرة على البضاعة الجديدة في آلة البيع في ((مستشفى أوفربروك)).
+
+@@ quests/hyena.gameeventquest_1._descriptionloc
+اشتري لوح البروتين ((رجال الخيش المقرمشون)) من آلة البيع في ((مستشفى أوفربروك)) مقابل ((أوبول)).
+
+@@ quests/hyena.getcaughttalkingwithdaria._descriptionloc
+اذهبي إلى ((مستشفى أوفربروك)) واعرفي ماذا كان يريد جاكي.
+
+@@ quests/hyena.getcaughttalkingwithdariaoutro._descriptionloc
+اعرفي ماذا كان يريد جاكي.
+
+@@ quests/hyena.getslopfromthekitchen._descriptionloc
+أحضري الطعام من الكافتيريا في ((مستشفى أوفربروك)).
+
+@@ quests/hyena.hyena._talktodescription
+تحدثي إلى جاكي.
+
+@@ quests/hyena.hyenadeco1._descriptionloc
+((حسني)) غرفة المناوبة الخاصة بجاكي بإضافة ((ملصقات تحفيزية)).
+
+@@ quests/hyena.hyenadeco1composite._flavortextloc
+أخبرني جاكي أن الجدران العارية في غرفته تصيبه بالكآبة قليلا، وطلب مني أن أحضر له بعض الملصقات.
+
+@@ quests/hyena.hyenadeco1composite._namekeyloc
+تماسك أيها الهيكل!
+
+@@ quests/hyena.hyenadeco2._descriptionloc
+((حسني)) غرفة المناوبة الخاصة بجاكي بإضافة ((حديقة زن)).
+
+@@ quests/hyena.hyenadeco2composite._flavortextloc
+لم ترق الملصقات التحفيزية لجاكي كثيرا. وهو يظن أن حديقة رملية ستمنحه سلاما أكبر.
+
+@@ quests/hyena.hyenadeco2composite._namekeyloc
+صحراء بحجم قلب
+
+@@ quests/hyena.hyenadeco3._descriptionloc
+((حسني)) غرفة المناوبة الخاصة بجاكي بإضافة ((كتب تطوير الذات)).
+
+@@ quests/hyena.hyenadeco3composite._flavortextloc
+بعد أن فشل كل شيء آخر، حمل جاكي قلة تعليمه مسؤولية مشاكله. وهو متحمس الآن لتحسين نفسه بالقراءة.
+
+@@ quests/hyena.hyenadeco3composite._namekeyloc
+التخلي عن الهموم للمبتدئين
+
+@@ quests/hyena.hyenagivecereal._descriptionloc
+أحضري خمسة أكياس من ((الأرز)) إلى جاكي.
+
+@@ quests/hyena.hyenagivecereal._flavortextloc
+نفدت المؤن من الكافتيريا في ((مستشفى أوفربروك)). وقد طلب مني جاكي بعضا منها.
+
+@@ quests/hyena.hyenagivecereal._namekeyloc
+دكان الطبيخ
+
+@@ quests/hyena.hyenarumor._descriptionloc
+تفقدي القارب بحثا عن أي شيء في غير مكانه.
+
+@@ quests/hyena.maininventoryquest._descriptionloc
+اشتري لوح البروتين ((رجال الخيش المقرمشون)) من آلة البيع في ((مستشفى أوفربروك)) مقابل ((أوبول)).
+
+@@ quests/hyena.openletter._descriptionloc
+اقرئي ((رسالة من جاكي)).
+
+@@ quests/hyena.openletter._flavortextloc
+وصلتني رسالة من جاكي. علي أن أقرأها!
+
+@@ quests/hyena.openletter._namekeyloc
+ويلز فارتغو وشركاه
+
+@@ quests/hyena.questlog-impossible._descriptionloc
+تحري مصدر الرائحة داخل ((كوخ غوين)).
+
+@@ quests/hyena.releasehyena._descriptionloc
+اصطحبي جاكي إلى ((الباب الأبدي)).
+
+@@ quests/hyena.releasehyenacomposite._flavortextloc
+لا يرغب جاكي في البقاء على القارب بعد الآن. علي أن أحترم رغبته وأرافقه بكرامة إلى رحيله.
+
+@@ quests/hyena.releasehyenacomposite._namekeyloc
+أعماق الحفرة
+
+@@ quests/hyena.talktojackie._descriptionloc
+اذهبي إلى ((مستشفى أوفربروك)) واسألي جاكي عن "طوارئ المطبخ".
+
+@@ quests/hyena.talktojackie_1._descriptionloc
+اذهبي إلى ((مستشفى أوفربروك)) واسألي جاكي عن "الناس الضائعين".
+
+@@ quests/hyena.talktojackie_2._descriptionloc
+اذهبي إلى ((مستشفى أوفربروك)) واستفسري من جاكي عن "انقطاع الكهرباء".
+
+@@ quests/hyena.talktojackie_hurt._descriptionloc
+اطمئني على جاكي في ((مستشفى أوفربروك)).
+
+@@ quests/hyena.thedariaincident._flavortextloc
+أرسل لي جاكي رسالة عبر جهاز النداء. بدا غاضبا جدا جدا. ربما علي أن أتوجه إلى ((أوفربروك)) فورا.
+
+@@ quests/hyena.thedariaincident._namekeyloc
+الحادثة
+
+@@ quests/hyena.tourofthehospitalcomposite._flavortextloc
+دعاني جاكي إلى جولة في مكان عمله، ((مستشفى أوفربروك)). علي أن أتبعه.
+
+@@ quests/hyena.tourofthehospitalcomposite._namekeyloc
+أول يوم عمل
+
+@@ quests/hyena.upgradesnackmachinecomposite._flavortextloc
+أخبرني جاكي أن ((آلة البيع)) في ((مستشفى أوفربروك)) قد أعيد ملؤها بالبضاعة. علي أن أعود وألقي نظرة!
+
+@@ quests/hyena.upgradesnackmachinecomposite._namekeyloc
+علم الوجبات الخفيفة المتقدم
+

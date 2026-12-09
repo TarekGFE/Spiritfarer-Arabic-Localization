@@ -1,0 +1,84 @@
+key: seal/conversations.seaconversation-always.loctext -7317010471263074341 v1 Revised
+إلى أين تريدين الذهاب هذه المرة؟
+
+key: seal/conversations.seaconversation-default.loctext 683541491516793123 v1 Revised
+اسمي أليكس وأنا سائق حافلتك!
+إلى أين تريدين الذهاب؟
+
+key: seal/conversations.sealconversation-firsttravelintroduction._independenttextbubbleloc 4174045559336105442 v1 Revised
+مسافرة!
+
+key: seal/conversations.sealconversation-firsttravelintroduction.loctext 994052136195724510 v1 Revised
+[start]أهلا بك في إحدى محطات حافلاتي الشهيرة!
+{|Expression_Surprise}لقد وجدتها، إنها لي.
+{|Expression_Surprise}كلها لي!
+اسمي أليكس.
+{|Expression_Headnod}إنه اسم جميل.
+أفضل اسم!
+{|Expression_Surprise}لكن +=إياك=+ أن تناديني ألكسندر.
+يع!
+إنه اسم قمامة.
+{|Expression_Unhappy}اسم قمامة، لأناس قمامة.
+{|Expression_Unhappy}...
+أين وصلت؟
+أوه! أجل!
+أنا أليكس، وسأكون سائق حافلتك.
+لم أكن سائق حافلة دائما.
+{|Expression_Pensive}كنت محاسبا في السابق.
+{|Expression_Pensive}كانت الأرقام مصدر عاري،
+وإيصالك إلى وجهتك هو مضماري!
+{|Expression_Surprise}تشو! تشو!
+...
+لا، مهلا، هذا صوت القطار.
+هذه محطة حافلات، وأنا سائقك.
+{|Expression_Happy}هل تريدين الذهاب إلى مكان ما؟
+
+key: seal/conversations.sealconversation-togglemusicoff.loctext -7220076168538084131 v1 Revised
+[TurnOffMusic]أنت.. أنت لا تحبين موسيقاي؟ حقا؟
+هل تريدين حقا أن أوقف موسيقاي الرائعة؟
+
+key: seal/conversations.sealconversation-togglemusicoff-noanswer_conversation.loctext 3506531686080781406 v1 Revised
+هل...
+هل يعني هذا...
+[TurnOnMusic]ها!
++=كانت مجرد مزحة!=+
++=مقلب رائع!=+
+
+key: seal/conversations.sealconversation-togglemusicoff-yesanswer_conversation.loctext 6868340657148193141 v1 Revised
++=أووووووووه...=+
+-=أوووووه...=-
+-=اهدأ يا أليكس=-
+-=اذهب إلى مكانك السعيد.=-
+-=تذكر ما قالته لك ماما عن المتنمرين.=-
+حسنا. سأضع سماعات الرأس الخفية هذه.
+وعندها لن تستطيع كلماتك أن تؤذيني بعد الآن.
+
+key: seal/conversations.sealconversation-togglemusicon.loctext 1851196529191822450 v1 Revised
+حسنا، حسنا، حسنا.
++=حسنا، حسنا.=+
++=حسنا.=+
+لقد غيرت رأيك، أليس كذلك؟
+تعودين زاحفة على ركبتيك، تستجدين أليكس المسكين قطعة صغيرة من الموسيقى؟
+هل أنهكتك رتابة الصمت؟
+هل تشعرين به يا ستيلا؟ يتصاعد، ويتصاعد، ويتصاعد.
+كنهر يفيض خلف سد؟
+هذا الطنين الذي لا يغرقه إلا أقوى السوناتات!
+حسنا، من حسن حظك يا ستيلا أنني كريم النفس.
+ما عليك إلا أن تطلبي وسأعطيك:
+هل تريدين سماع موسيقاي الخلابة مرة أخرى؟
+
+key: seal/conversations.sealconversation-togglemusicon-noanswer_conversation.loctext 7612491135085554835 v1 Revised
++=ماذا؟=+
++=آسف، لا أسمعك.=+
++=السماعات الخفية، تذكرين؟=+
++=حسنا، وداعا.=+
+
+key: seal/conversations.sealconversation-togglemusicon-yesanswer_conversation.loctext -4756093209790198686 v1 Revised
+رائع!
+مذهل!
+إذن لنكف عن الكلام.
+لأنه...
++=حان=+
++=وقت=+
+[TurnOnMusic]+=الحفلة!=+
+

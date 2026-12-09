@@ -1,0 +1,27 @@
+key: quests/denizenx_hospital_caretaker.findstaff._flavortextloc 2784381124152281081 v1 Revised
+هذا المستشفى يعاني نقصا قاسيا في الموظفين ويحتاج إلى عاملين مخلصين. حان وقت البحث عن أناس أكفاء!
+
+key: quests/denizenx_hospital_caretaker.findstaff._namekeyloc 7090350587291600960 v1 Revised
+ثلاثة يصنعون الجماعة
+
+key: quests/denizenx_hospital_caretaker.kitchenstaffrecruited._descriptionloc -8498245132016238434 v1 Revised
+وظفي طاهيا ل((أوفربروك)) في ((محجر هوسيكي)).
+
+key: quests/denizenx_hospital_caretaker.maintenancestaffrecruited._descriptionloc 6426458972514044220 v1 Revised
+وظفي بستانيا ل((أوفربروك)) في ((فيلا ماجوري)).
+
+key: quests/denizenx_hospital_caretaker.medicalstaffrecruited._descriptionloc 615987072619044860 v1 Revised
+وظفي طبيبا ل((أوفربروك)) في ((الحي المركزي القديم)).
+
+key: quests/denizenx_hospital_caretaker.talktoforeman._descriptionloc -3238778053412600085 v1 Revised
+تحدثي إلى رئيس العمال في ((أرصفة ساوثبوينت)).
+
+key: quests/denizenx_hospital_caretaker.upgradetheisland._descriptionloc 1784102728306904810 v1 Revised
+اشتري أغراضا جديدة من ((آلة البيع)) في ((أوفربروك)).
+
+key: quests/denizenx_hospital_caretaker.upgradetheisland._flavortextloc -919733814487303559 v1 Revised
+لست متأكدة كيف يساعد شراء الوجبات الخفيفة من ((آلة البيع)) ((أوفربروك)) وداريا، لكن لا ضرر من المحاولة!
+
+key: quests/denizenx_hospital_caretaker.upgradetheisland._namekeyloc 8436086544022570466 v1 Revised
+جولة تسوق مفيدة
+

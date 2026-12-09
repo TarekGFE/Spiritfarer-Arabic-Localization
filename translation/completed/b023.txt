@@ -1,0 +1,472 @@
+## FILE items/misc.txt
+
+@@ items/misc.acetate_souvenir01.description
+أول نسخة تجريبية من أول أسطوانة قصيرة لفتية النرد، تحذير: كلب مقدس.
+
+@@ items/misc.acetate_souvenir01.displayname
+أسطوانة فتية النرد الأولى
+
+@@ items/misc.acetate_souvenir02.description
+هذا ما يحدث حين لا تعرف إلى أين أنت ذاهب.
+
+@@ items/misc.acetate_souvenir02.displayname
+التائه في البحر
+
+@@ items/misc.acetate_souvenir03.description
+إعلان للمصلحة العامة: أطعم أغنامك دائما.
+
+@@ items/misc.acetate_souvenir03.displayname
+الخروف المخيف
+
+@@ items/misc.acetate_souvenir04.description
+تذكر الأصدقاء الذين التقيتهم في الطريق.
+
+@@ items/misc.acetate_souvenir04.displayname
+منتصف الليل الميت
+
+@@ items/misc.acetate_souvenir05.description
+حان الوقت لأن يبدأ أحدهم بحماية هذه الأشجار.
+
+@@ items/misc.acetate_souvenir05.displayname
+الحياة السرية للأشجار
+
+@@ items/misc.acetate_tinyowl_quest1.description
+معادلة رياضية رسمها ديفيد، زوج بيفرلي.
+
+@@ items/misc.acetate_tinyowl_quest1.displayname
+رياضيات 116 - ملاحظات المحاضرة
+
+@@ items/misc.acetate_tinyowl_quest2.description
+صورة لبيفرلي وهي تحيك الصوف على كرسي.
+
+@@ items/misc.acetate_tinyowl_quest2.displayname
+هنري، عمره 8 سنوات
+
+@@ items/misc.acetate_tinyowl_quest3.description
+البيوت التي ما زالت قائمة في ستراسبورغ التي مزقتها الحرب.
+
+@@ items/misc.acetate_tinyowl_quest3.displayname
+ستراسبورغ، 1944
+
+@@ items/misc.acetate_treasuremap01.description
+خريطة تحدد موقع كنز سري للغوص
+
+@@ items/misc.acetate_treasuremap01.displayname
+خريطة ملاحية من مجلة اللصوص الأدبية رقم 1
+
+@@ items/misc.acetate_treasuremap02.displayname
+خريطة ملاحية من مجلة اللصوص الأدبية رقم 2
+
+@@ items/misc.acetate_treasuremap03.displayname
+خريطة ملاحية من مجلة اللصوص الأدبية رقم 3
+
+@@ items/misc.acetate_treasuremap04.displayname
+خريطة ملاحية من مجلة اللصوص الأدبية رقم 4
+
+@@ items/misc.acetate_treasuremap05.displayname
+خريطة ملاحية من مجلة اللصوص الأدبية رقم 5
+
+@@ items/misc.acetate_treasuremap06.displayname
+خريطة ملاحية من مجلة اللصوص الأدبية رقم 6
+
+@@ items/misc.eventitem_dustbunnies.description
+شبح مخيف محبوس في زجاجة.
+
+@@ items/misc.eventitem_dustbunnies.displayname
+سائل شبحي في زجاجة
+
+@@ items/misc.eventitem_jellyfish.description
+مادة غريبة لا تصلح لدهن الخبز المحمص.
+
+@@ items/misc.eventitem_jellyfish.displayname
+هلام لامع
+
+@@ items/misc.eventitem_meteors.description
+أثر عابر لظاهرة غريبة مرت من هنا.
+
+@@ items/misc.eventitem_meteors.displayname
+غبار المذنبات
+
+@@ items/misc.eventitem_peekaboos.description
+قد ترتفع بها مستوى. من يدري؟
+
+@@ items/misc.eventitem_peekaboos.displayname
+جرعة نقاط الخبرة
+
+@@ items/misc.eventitem_rabbits.description
+ملفات متوهجة من عالم آخر.
+
+@@ items/misc.eventitem_rabbits.displayname
+نابض متألق
+
+@@ items/misc.eventitem_thunderstorm.description
+صاعقة من السماء حبستها في زجاجة.
+
+@@ items/misc.eventitem_thunderstorm.displayname
+برق في زجاجة
+
+@@ items/misc.heirloom_deer.description
+ولاعة قديمة لم يبق فيها سوى القليل من الوقود. كانت محبوسة في صندوق موسيقى غوين.
+
+@@ items/misc.heirloom_deer.displayname
+ولاعة
+
+@@ items/misc.heirloom_deer_unknown.description
+لست متأكدة ما هذا، لكنه يبدو مهما!
+
+@@ items/misc.heirloom_deer_unknown.displayname
+غرض مجهول
+
+@@ items/misc.key_a1_sidea.description
+هذا المفتاح يفتح بيت عامل المنجم الملول في ((فوروغاوا)).
+
+@@ items/misc.key_a1_sidea.displayname
+مفتاح بيت فوروغاوا
+
+@@ items/misc.key_a2_sideb.description
+هذا المفتاح يفتح باب البيت الموحش في ((جبل تورواياما)).
+
+@@ items/misc.key_a2_sideb.displayname
+مفتاح بيت جبل تورواياما
+
+@@ items/misc.key_al.description
+هذا المفتاح يفتح باب ((منارة هيكاريشيما)).
+
+@@ items/misc.key_al.displayname
+مفتاح منارة هيكاريشيما
+
+@@ items/misc.key_b.description
+هذا المفتاح يفتح باب المنجم المهجور في ((مناجم كالتشتاين)).
+
+@@ items/misc.key_b.displayname
+مفتاح مناجم كالتشتاين
+
+@@ items/misc.key_b1_canalcity.description
+هذا المفتاح يفتح الباب المجاور للسلم المكسور في ((هامينغبرغ)).
+
+@@ items/misc.key_b1_canalcity.displayname
+مفتاح هامينغبرغ
+
+@@ items/misc.key_b1_canalcity_tinyowl.description
+هذا المفتاح يفتح الباب المجاور للسلم المكسور في ((هامينغبرغ)).
+
+@@ items/misc.key_b1_canalcity_tinyowl.displayname
+مفتاح هامينغبرغ
+
+@@ items/misc.key_b3.description
+هذا المفتاح يفتح باب أحد البيوت في ((نوردفايلر)).
+
+@@ items/misc.key_b3.displayname
+مفتاح بيت نوردفايلر
+
+@@ items/misc.key_br4_mine.description
+هذا المفتاح يفتح باب المنجم المهجور في ((مناجم كالتشتاين)).
+
+@@ items/misc.key_br4_mine.displayname
+مفتاح مناجم كالتشتاين
+
+@@ items/misc.key_c1.description
+هذا المفتاح الرئيسي يفتح كل باب في ((أوكسبري)).
+
+@@ items/misc.key_c1.displayname
+مفتاح أوكسبري
+
+@@ items/misc.key_d1.description
+هذا المفتاح يفتح باب مكتب المدير التنفيذي في ((شركة بوتوم لاين)).
+
+@@ items/misc.key_d1.displayname
+مفتاح شركة بوتوم لاين
+
+@@ items/misc.key_e_elevator.description
+مفتاح للرافعة التي تتحكم بالمصعد عند أقصى الطرف الشرقي من ((أوفربروك)).
+
+@@ items/misc.key_e_elevator.displayname
+مفتاح مصعد أوفربروك
+
+@@ items/misc.key_manor.description
+هذا المفتاح يفتح الباب في ((فيلا ماجوري))
+
+@@ items/misc.key_manor.displayname
+مفتاح فيلا ماجوري
+
+@@ items/misc.key_stellahouse.description
+هذا المفتاح يفتح باب كوخ ستيلا.
+
+@@ items/misc.key_stellahouse.displayname
+مفتاح كوخ ستيلا
+
+@@ items/misc.necklace_summersnecklace.description
+يبدو ثمينا وقديما.
+
+@@ items/misc.necklace_summersnecklace.displayname
+قلادة سمر المفقودة
+
+@@ items/misc.obol.description
+علامة عبور دفع ثمنه كاملا.
+
+@@ items/misc.obol.displayname
+أوبول
+
+@@ items/misc.paper_warpedpaper.description
+الفنون والحرف 101
+
+@@ items/misc.paper_warpedpaper.displayname
+ورق صنع يدويا
+
+@@ items/misc.quest_adventurercard.description
+دليل على جدارتك كمغامر. معتمدة من مجلة اللصوص الأدبية.
+
+@@ items/misc.quest_adventurercard.displayname
+بطاقة عضوية المغامر الأعظم
+
+@@ items/misc.quest_bouquet.description
+كل تلك الورود التي في الحديقة.
+
+@@ items/misc.quest_bouquet.displayname
+باقة ورود
+
+@@ items/misc.quest_chocolatebox.description
+مليئة بأشهى أنواع الشوكولاتة.
+
+@@ items/misc.quest_chocolatebox.displayname
+علبة شوكولاتة
+
+@@ items/misc.quest_couponbook.description
+العروض! والتوفير! كل شيء في مكان واحد مريح. قسائم لمنتجاتك المفضلة من شركة الراكون.
+
+@@ items/misc.quest_couponbook.displayname
+دفتر التوفير الخارق
+
+@@ items/misc.quest_figurine_01.description
+تمثال صغير ريفي جدا.
+
+@@ items/misc.quest_figurine_01.displayname
+تمثال خزفي
+
+@@ items/misc.quest_figurine_02.description
+تمثال صغير رقيق جدا.
+
+@@ items/misc.quest_figurine_02.displayname
+تمثال خزفي
+
+@@ items/misc.quest_figurine_03.description
+تمثال صغير فخم جدا.
+
+@@ items/misc.quest_figurine_03.displayname
+تمثال خزفي
+
+@@ items/misc.quest_figurine_04.description
+تمثال صغير سام جدا.
+
+@@ items/misc.quest_figurine_04.displayname
+تمثال خزفي
+
+@@ items/misc.quest_japaneseprint.description
+ورقة مختومة بتصميم... مثير للاهتمام.
+
+@@ items/misc.quest_japaneseprint.displayname
+مطبوعة خشبية
+
+@@ items/misc.quest_lemon.description
+عن قرب تكتشف أنه مصنوع من البلاستيك.
+
+@@ items/misc.quest_lemon.displayname
+ليمونة
+
+@@ items/misc.quest_lightbulb.description
+سيسطع مثل النور الأبدي!
+
+@@ items/misc.quest_lightbulb.displayname
+مصباح كهربائي
+
+@@ items/misc.quest_musicbox.description
+صندوق الموسيقى القديم المغبر هذا مقفل.
+
+@@ items/misc.quest_musicbox.displayname
+صندوق موسيقى
+
+@@ items/misc.quest_pager.description
+جهاز نداء قديم يستقبل رسائل قصيرة. أعطتني إياه جاكي.
+
+@@ items/misc.quest_pager.displayname
+جهاز نداء
+
+@@ items/misc.quest_scorebook.description
+مؤثرة جدا إن استطعت قراءة النوتة الباهتة.
+
+@@ items/misc.quest_scorebook.displayname
+السيمفونية التاسعة لهايدينسكي
+
+@@ items/misc.quest_strangeinstrument.description
+آلة غريبة مجمعة من قضبان زجاجية طويلة ومرنانات فولاذية. طلبت داريا واحدة منها.
+
+@@ items/misc.quest_strangeinstrument.displayname
+آلة غريبة
+
+@@ items/misc.quest_tomato.description
+هذه طماطم مزيفة. مصنوعة من البلاستيك.
+
+@@ items/misc.quest_tomato.displayname
+طماطم
+
+@@ items/misc.quest_vinylrecord.description
+أسطوانتهم الجديدة تحذير: كلاب مقدسة.
+
+@@ items/misc.quest_vinylrecord.displayname
+أسطوانة فتية النرد
+
+@@ items/misc.questitem_marriagering.description
+كان يوما رمزا لوعد. أما الآن فهو مجرد خاتم ضائع.
+
+@@ items/misc.questitem_marriagering.displayname
+خاتم الزواج
+
+@@ items/misc.questitem_rarecoincollection.description
+مجموعة عملات نادرة صدئة. لا بد أنها ثمينة، ولكن من يدري!
+
+@@ items/misc.questitem_rarecoincollection.displayname
+مجموعة عملات نادرة
+
+@@ items/misc.score_bat.description
+نوتة لقطعة غريبة. وجدتها في غرفة أحد المرضى في ((أوفربروك)).
+
+@@ items/misc.score_bat.displayname
+لحن غريب
+
+@@ items/misc.score_fightsong.description
+نوتة لأغنية مثالية لحين تتساقط الأوراق.
+
+@@ items/misc.score_fightsong.displayname
+نهاية الخريف
+
+@@ items/misc.score_gardening.description
+نوتة لأغنية صممت خصيصا لتسريع نمو النباتات.
+
+@@ items/misc.score_gardening.displayname
+بلانتاسيا فانتاستيكا
+
+@@ items/misc.spirit_mushroom.displayname
+فطريات مجهولة
+
+@@ items/misc.spirit_stanley.displayname
+ستانلي
+
+@@ items/misc.spiritflower.name
+زهرة الروح
+
+@@ items/misc.spiritflower_bat.description
+هذه ((زهرة الروح)) الخاصة بداريا، زعفران لافت. يمكن استخدامها لتطوير قاربك.
+
+@@ items/misc.spiritflower_bullsparrow.description
+زهرة شمر، ((زهرة الروح)) الخاصة ببروس. يمكن استخدامها لتطوير قاربك.
+
+@@ items/misc.spiritflower_deer.description
+زهرة أسفوديل رقيقة، ((زهرة الروح)) الخاصة بغوين. يمكن استخدامها لتطوير قاربك.
+
+@@ items/misc.spiritflower_dog.description
+غصن سرو خشن، ((زهرة الروح)) الخاصة بإيلينا. يمكن استخدامه لتطوير قاربك.
+
+@@ items/misc.spiritflower_frog.description
+زنبقة بيضاء متواضعة، ((زهرة الروح)) الخاصة بأتول. يمكن استخدامها لتطوير قاربك.
+
+@@ items/misc.spiritflower_hedgehog.description
+هذه ((زهرة الروح)) الخاصة بأليس، زنبقة سلام جميلة. يمكن استخدامها لتطوير قاربك.
+
+@@ items/misc.spiritflower_hyena.description
+هذه ((زهرة الروح)) الخاصة بجاكي، داليا حمراء. يمكن استخدامها لتطوير قاربك.
+
+@@ items/misc.spiritflower_lion.description
+((زهرة الروح)) الخاصة بجيوفاني، زهرة لسان الثور أو زهرة النجمة. يمكن استخدامها لتطوير قاربك.
+
+@@ items/misc.spiritflower_lynx.description
+زهرة خبيزة ساطعة، ((زهرة الروح)) الخاصة بأستريد. يمكن استخدامها لتطوير قاربك.
+
+@@ items/misc.spiritflower_mushroom.description
+هذه ((زهرة الروح)) الخاصة بستانلي. يمكن استخدامها لتطوير قاربك.
+
+@@ items/misc.spiritflower_owl.description
+((زهرة الروح)) الخاصة بغوستاف، شقيق نعمان أحمر. يمكن استخدامها لتطوير قاربك.
+
+@@ items/misc.spiritflower_snake.description
+أقحوانة بسيطة، ((زهرة الروح)) الخاصة بسمر. يمكن استخدامها لتطوير قاربك.
+
+@@ items/misc.spiritflower_tinyowl.description
+شقيقة نعمان حمراء رقيقة، ((زهرة الروح)) الخاصة ببيفرلي. يمكن استخدامها لتطوير قاربك.
+
+@@ items/misc.tchotchke_antiquebust.description
+منحوتة كلاسيكية رائعة. قد تلاحقك عيناها وأنت تمر بجانبها. يجب بيعها.
+
+@@ items/misc.tchotchke_antiquebust.displayname
+تمثال نصفي أثري
+
+@@ items/misc.tchotchke_ceramicbowl.description
+وعاء بديع، أثمن من أن يوضع فيه أي شيء. يجب بيعه.
+
+@@ items/misc.tchotchke_ceramicbowl.displayname
+وعاء خزفي
+
+@@ items/misc.tchotchke_crystalchandelier.description
+قطعة لامعة لكنها متباهية. كابوس كل من ينقل الأثاث. يجب بيعها.
+
+@@ items/misc.tchotchke_crystalchandelier.displayname
+ثريا كريستال
+
+@@ items/misc.tchotchke_fancyvase.description
+قطعة رائعة. وللعلم، تنطق مزهرية بفخامة لا بتواضع. يجب بيعها.
+
+@@ items/misc.tchotchke_fancyvase.displayname
+مزهرية فاخرة
+
+@@ items/misc.tchotchke_miniaturediorama.description
+مليئة بالتفاصيل الدقيقة وتعابير الوجوه المجهرية. يجب بيعها.
+
+@@ items/misc.tchotchke_miniaturediorama.displayname
+مجسم مصغر
+
+@@ items/misc.tchotchke_mintcollectiblecard.description
+السحر: اللقاء، الطبعة الأولى. لنأمل أنها لوتس الرعد الأسود. يجب بيعها.
+
+@@ items/misc.tchotchke_mintcollectiblecard.displayname
+بطاقة تجميعية بحالة ممتازة
+
+@@ items/misc.tchotchke_oldcarpet.description
+مغبرة لكنها ثمينة رغم ذلك. تصيبك بالدوار قليلا إن أطلت النظر إليها. يجب بيعها.
+
+@@ items/misc.tchotchke_oldcarpet.displayname
+سجادة قديمة
+
+@@ items/misc.tchotchke_oldcoincollection.description
+حلم كل هاو محترم لجمع العملات القديمة. نعم، للكلمة وجود في اللغة. يجب بيعها.
+
+@@ items/misc.tchotchke_oldcoincollection.displayname
+مجموعة عملات قديمة
+
+@@ items/misc.tchotchke_oldpainting.description
+زيت على قماش، توقيع شبه مقروء، وإتقان بارع للتباين بين الضوء والظل وتدرجه الدخاني. يجب بيعها.
+
+@@ items/misc.tchotchke_oldpainting.displayname
+لوحة قديمة
+
+@@ items/misc.tchotchke_signedvintageposter.description
+موكب السحر والغموض، 1967. من الكلاسيكيات. يجب بيعه.
+
+@@ items/misc.tchotchke_signedvintageposter.displayname
+ملصق عتيق موقع
+
+@@ items/misc.tchotchke_valuablenecklace.description
+جوهرة رفيعة من أرقى الأصول. يجب بيعها.
+
+@@ items/misc.tchotchke_valuablenecklace.displayname
+قلادة ثمينة
+
+@@ items/misc.tchotchke_valuablering.description
+نموذج جميل للخاتم الواحد. لكن هذا الخاتم لا يحكم شيئا سوى محفظتك. يجب بيعه.
+
+@@ items/misc.tchotchke_valuablering.displayname
+خاتم ثمين
+
+@@ items/misc.tchotchke_vibrantnecklace.description
+كان يستخدم للعثور على الحراس في حياة أخرى. لم يعد له أي نفع. يجب بيعه.
+
+@@ items/misc.tchotchke_vibrantnecklace.displayname
+قلادة نابضة

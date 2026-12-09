@@ -1,0 +1,1232 @@
+## FILE items/food.txt
+
+@@ items/food.aloogobi.description
+متعة نباتية بنكهة لا تقاوم.
+
+@@ items/food.aloogobi.displayname
+ألو جوبي
+
+@@ items/food.applepie.description
+أشهر فطيرة بين كل الفطائر.
+
+@@ items/food.applepie.displayname
+فطيرة التفاح
+
+@@ items/food.baconandeggs.description
+إفطار الأبطال.
+
+@@ items/food.baconandeggs.displayname
+لحم مقدد وبيض
+
+@@ items/food.balancedmeal.displayname
+وجبة متوازنة
+
+@@ items/food.beeffondue.description
+من كان يعلم أن اللحم البقري يمكن أن يقلى؟
+
+@@ items/food.beeffondue.displayname
+فوندو اللحم البقري
+
+@@ items/food.berrypie.description
+المفضلة عند رواد المطاعم الشعبية.
+
+@@ items/food.berrypie.displayname
+فطيرة التوت
+
+@@ items/food.bisque.description
+أرقى حساء بطعم البحر.
+
+@@ items/food.bisque.displayname
+بيسك
+
+@@ items/food.blackcoffee.description
+أسود كمنتصف الليل في ليلة بلا قمر.
+
+@@ items/food.blackcoffee.displayname
+قهوة سوداء
+
+@@ items/food.bouillabaisse.description
+طبق بحري ممتع. يقدم على أفضل وجه مع لكنة مضحكة.
+
+@@ items/food.bouillabaisse.displayname
+بويابيس
+
+@@ items/food.bread.description
+شريحة يومية من البهجة الطرية.
+
+@@ items/food.bread.displayname
+خبز
+
+@@ items/food.burntfood.description
+حسنا، على الأقل بذلت قصارى جهدك.
+
+@@ items/food.burntfood.displayname
+طعام محروق
+
+@@ items/food.cake.description
+يمكنك أن تأكلي الكعك على الإفطار أيضا!
+
+@@ items/food.cake.displayname
+كعكة
+
+@@ items/food.calamarirings.description
+لذيذ إلى حد أنك لا تستطيعين التوقف عن أكله. إنه فخ!
+
+@@ items/food.calamarirings.displayname
+حلقات الكالاماري
+
+@@ items/food.candy.displayname
+حلوى
+
+@@ items/food.casserole.description
+أكثر أطباق الفرن دفئا وراحة.
+
+@@ items/food.casserole.displayname
+طاجن
+
+@@ items/food.cereal_corn.description
+الذرة ((حبوب)) ذهبية لها استعمالات كثيرة مختلفة. وهي أحيانا مبتذلة. يمكن طحنها إلى ((طحين الذرة)) في ((الطاحونة)).
+
+@@ items/food.cereal_corn.displayname
+ذرة
+
+@@ items/food.cereal_cornflour.description
+((طحين)) سهل لتكثيف أي صلصة.
+
+@@ items/food.cereal_cornflour.displayname
+طحين الذرة
+
+@@ items/food.cereal_rice.description
+عند الحاجة، زيدي كمية وصفتك بالأرز العادي، فهو ((حبوب)) مفيدة. يمكن طحنه إلى ((طحين الأرز)) في ((الطاحونة)).
+
+@@ items/food.cereal_rice.displayname
+أرز
+
+@@ items/food.cereal_riceflour.description
+هذا ((الطحين)) كان أرزا. وما زال أرزا، لكنه صار صغيرا جدا.
+
+@@ items/food.cereal_riceflour.displayname
+طحين الأرز
+
+@@ items/food.cereal_wheat.description
+القمح هو ((الحبوب)) التي تدخل في كل شيء تقريبا. يمكن طحنه إلى ((طحين القمح)) في ((الطاحونة)).
+
+@@ items/food.cereal_wheat.displayname
+قمح
+
+@@ items/food.cereal_wheatflour.description
+عندما أطحن قمحي، يتحول إلى ((طحين)) القمح.
+
+@@ items/food.cereal_wheatflour.displayname
+طحين القمح
+
+@@ items/food.cerealbowl.description
+لا توجد طريقة أفضل من هذه لبدء اليوم!
+
+@@ items/food.cerealbowl.displayname
+وعاء حبوب
+
+@@ items/food.cerealsalad.description
+خليط من الحبوب والخضار ليكون يومك أجمل.
+
+@@ items/food.cerealsalad.displayname
+سلطة الحبوب
+
+@@ items/food.chailatte.description
+مشروب حار الطعم لأيام البرد والحر.
+
+@@ items/food.chailatte.displayname
+شاي لاتيه
+
+@@ items/food.cheesefondue.description
+ما الذي يمنح الراحة أكثر من الجبن الساخن الذائب؟
+
+@@ items/food.cheesefondue.displayname
+فوندو الجبن
+
+@@ items/food.cheesesticks.description
+ممتعة ومالحة وعلكية. وتأتي دائما بكميات كبيرة.
+
+@@ items/food.cheesesticks.displayname
+أصابع الجبن
+
+@@ items/food.cherrypie.description
+لا بد أن هذا هو المكان الذي تذهب إليه الفطائر عندما تموت.
+
+@@ items/food.cherrypie.displayname
+فطيرة الكرز
+
+@@ items/food.chilaquiles.description
+طبق ((إفطار)) كلاسيكي لمن يعرفون الأصول.
+
+@@ items/food.chilaquiles.displayname
+تشيلاكيليس
+
+@@ items/food.clamcake.description
+عكس ما يوحي به اسمها، يمكن أن تحتوي على أنواع مختلفة من المحار.
+
+@@ items/food.clamcake.displayname
+كعكة المحار
+
+@@ items/food.clamchowder.description
+مزيج لذيذ وغير معقول من الألبان والمحار. ويصلح أيضا ككلمة سر.
+
+@@ items/food.clamchowder.displayname
+شاودر المحار
+
+@@ items/food.cornbread.description
+طري إلى حد أنك تستطيعين صنع وسادة منه. وسادة يمكنك أكلها أيضا!
+
+@@ items/food.cornbread.displayname
+خبز الذرة
+
+@@ items/food.corndog.description
+لا يؤكل إلا على عود. لا تسأليني لماذا.
+
+@@ items/food.corndog.displayname
+كورن دوغ
+
+@@ items/food.coughdrops.description
+تحرق الحلق السليم، وتطفئ الحلق الملتهب. يا له من لغز!
+
+@@ items/food.coughdrops.displayname
+أقراص السعال
+
+@@ items/food.cow_voucher.description
+صالحة لشراء 1 ((بقرة)) بحالة ممتازة.
+
+@@ items/food.cow_voucher.displayname
+رخصة بقر
+
+@@ items/food.crabcake.description
+هل هو سلطعون؟ هل هو شيء آخر؟ من يهتم! إنه لذيذ!
+
+@@ items/food.crabcake.displayname
+كعكة السلطعون
+
+@@ items/food.cremebrulee.description
+يجب كسر القشرة العليا برفق بالملعقة.
+
+@@ items/food.cremebrulee.displayname
+كريم بروليه
+
+@@ items/food.crepes.description
+لفيها، اطويها، اقلبيها، وكليها.
+
+@@ items/food.crepes.displayname
+كريب
+
+@@ items/food.cupoftea.description
+إنه وقت الشاي!
+
+@@ items/food.cupoftea.displayname
+كوب شاي
+
+@@ items/food.dairy_butter.description
+الزبدة أفضل. المزيد من ((الدهون)) من فضلك.
+
+@@ items/food.dairy_butter.displayname
+زبدة
+
+@@ items/food.dairy_cheese.description
+حادا كان أم معتدلا، لا شيء يعبر عن النكهة مثل الجبن.
+
+@@ items/food.dairy_cheese.displayname
+جبن
+
+@@ items/food.dairy_cream.description
+حلم من ((الألبان)).
+
+@@ items/food.dairy_cream.displayname
+قشدة
+
+@@ items/food.dairy_milk.description
+أفضل صديق للحبوب بين ((الألبان)). يمكن تعتيقه إلى ((زبادي)) في ((القبو)).
+
+@@ items/food.dairy_milk.displayname
+حليب
+
+@@ items/food.dairy_yoghurt.description
+لو استطاع الزبادي الكلام لبدا مثقفا حقا.
+
+@@ items/food.dairy_yoghurt.displayname
+زبادي
+
+@@ items/food.dakgangjeong.description
+حلو ومقرمش وحار. ثلاث كلمات لذيذة!
+
+@@ items/food.dakgangjeong.displayname
+داكغانغجونغ
+
+@@ items/food.eggsalad.description
+سلطة دسمة. تفوح منها رائحة غريبة بعد ليلة في الثلاجة.
+
+@@ items/food.eggsalad.displayname
+سلطة البيض
+
+@@ items/food.eggssunnysideup.description
+من السهل أن تفشلي فيه بشكل مدهش.
+
+@@ items/food.eggssunnysideup.displayname
+بيض عيون
+
+@@ items/food.englishtea.description
+إنه وقت الشاي مرة أخرى!
+
+@@ items/food.englishtea.displayname
+شاي إنجليزي
+
+@@ items/food.expiredfood.description
+الطعام يفسد فعلا، أتعلمين؟!
+
+@@ items/food.expiredfood.displayname
+طعام منتهي الصلاحية
+
+@@ items/food.failedexperiment_crusher.description
+أحيانا، لا تجري الأمور كما نشتهي!
+
+@@ items/food.failedexperiment_crusher.displayname
+تجربة فاشلة
+
+@@ items/food.failedexperiment_loom.description
+أحيانا، لا تجري الأمور كما نشتهي!
+
+@@ items/food.failedexperiment_loom.displayname
+تجربة فاشلة
+
+@@ items/food.failedexperiment_smelter.description
+أحيانا، لا تجري الأمور كما نشتهي!
+
+@@ items/food.failedexperiment_smelter.displayname
+تجربة فاشلة
+
+@@ items/food.fish_albacoretuna.description
+كل شيء نسبي. تونة الألباكور هذه وحش ((ضخم)). صغيرة بين أسماك التونة، كبيرة بين ((الأسماك)).
+
+@@ items/food.fish_albacoretuna.displayname
+تونة الألباكور
+
+@@ items/food.fish_anchovy.description
+قد تكون الأنشوجة ((سمكة)) ((صغيرة))، لكنها تحمل نكهة قوية بلا شك.
+
+@@ items/food.fish_anchovy.displayname
+أنشوجة
+
+@@ items/food.fish_bayshrimp.description
+روبيان الخليج من ((القشريات)) اللذيذة، وإن كان شرسا بشكل مدهش بالنسبة لحجمه ((الصغير)).
+
+@@ items/food.fish_bayshrimp.displayname
+روبيان الخليج
+
+@@ items/food.fish_blacktigershrimp.description
+الروبيان النمري الأسود ملكة كل أنواع الروبيان. هذا ((القشري)) الرائع ((متوسط)) الحجم، ومقاتل لا يستهان به.
+
+@@ items/food.fish_blacktigershrimp.displayname
+روبيان نمري أسود
+
+@@ items/food.fish_bluefintuna.description
+هذه التونة ذات الزعنفة الزرقاء ((الضخمة)) تفزعني حتى النخاع. أفضل أن أرى هذه ((السمكة)) على طبق سوشي.
+
+@@ items/food.fish_bluefintuna.displayname
+تونة زرقاء الزعنفة
+
+@@ items/food.fish_bluesalmon.description
+السلمون الأزرق ((سمكة)) ((متوسطة)) الحجم، يزداد طعمها لذة كلما فكرت في نوع آخر من السمك.
+
+@@ items/food.fish_bluesalmon.displayname
+سلمون أزرق
+
+@@ items/food.fish_char.description
+قد يكون الشار ((سمكة)) ((كبيرة))، لكنه يبدو لطيفا جدا ويغري بالعناق.
+
+@@ items/food.fish_char.displayname
+سمك الشار
+
+@@ items/food.fish_clam.description
+المحارة ((الصغيرة)) من ((ذوات الصدف)) الغريبة ذات المذاق المضحك.
+
+@@ items/food.fish_clam.displayname
+محارة
+
+@@ items/food.fish_cobia.description
+الكوبيا ((سمكة)) ((كبيرة))، وهي حقا من الأطايب حين تؤكل طازجة ونيئة.
+
+@@ items/food.fish_cobia.displayname
+كوبيا
+
+@@ items/food.fish_cod.description
+القد ((سمكة)) ((كبيرة)) لها لحية صغيرة لطيفة.
+
+@@ items/food.fish_cod.displayname
+سمك القد
+
+@@ items/food.fish_cuttlefish.description
+الحبار الأسود من ((رأسيات الأرجل)) ((الصغيرة))، وله من الشخصية والجرأة ما يناسبه.
+
+@@ items/food.fish_cuttlefish.displayname
+حبار أسود
+
+@@ items/food.fish_eel.description
+الأنقليس ((سمكة)) ((متوسطة)) الحجم، متموجة ولامعة. وباردة قليلا أيضا.
+
+@@ items/food.fish_eel.displayname
+أنقليس
+
+@@ items/food.fish_emptyshell.description
+تكلس بحري مقزز نوعا ما. شائع جدا على بدن السفن البحرية. وما زالت رائحته كريهة جدا.
+
+@@ items/food.fish_emptyshell.displayname
+صدفة فارغة
+
+@@ items/food.fish_flounder.description
+سمك موسى ((سمكة)) ((متوسطة)) الحجم تبدو كأن عجلة دهستها.
+
+@@ items/food.fish_flounder.displayname
+سمك موسى
+
+@@ items/food.fish_giantscallop.description
+الإسكالوب العملاق من ((ذوات الصدف)) ((الكبيرة)). يمكنني أن أدخل رأسي كله فيه.
+
+@@ items/food.fish_giantscallop.displayname
+إسكالوب عملاق
+
+@@ items/food.fish_haddock.description
+الحدوق ((سمكة)) ((كبيرة)). وهي خياري الدائم لطبق السمك والبطاطا.
+
+@@ items/food.fish_haddock.displayname
+سمك الحدوق
+
+@@ items/food.fish_halibut.description
+من أكثر الأسماك تسطحا، الهلبوت ((سمكة)) ((كبيرة)) ذات لحم أبيض رقيق حقا.
+
+@@ items/food.fish_halibut.displayname
+هلبوت
+
+@@ items/food.fish_hardshellclam.description
+المحارة الصلبة من ((ذوات الصدف)) ((الصغيرة)) ذات قشرة قاسية.
+
+@@ items/food.fish_hardshellclam.displayname
+محارة صلبة القشرة
+
+@@ items/food.fish_herring.description
+الرنجة ((سمكة)) ((صغيرة)) بلا طموح. يقال إنها تؤكل مخمرة، على غرابة ذلك...
+
+@@ items/food.fish_herring.displayname
+رنجة
+
+@@ items/food.fish_kingsalmon.description
+للسلمون الملكي اسم يوحي بالفخامة ل((سمكة)) ((كبيرة)) كهذه.
+
+@@ items/food.fish_kingsalmon.displayname
+سلمون ملكي
+
+@@ items/food.fish_lobster.description
+أفضل صديق للزبدة، هذا ((القشري)) ((المتوسط)) الحجم لا يبادلها هذه الصداقة.
+
+@@ items/food.fish_lobster.displayname
+كركند
+
+@@ items/food.fish_mackerel.description
+قد يكون الماكريل ((سمكة)) ((متوسطة)) الحجم، لكنه شديد التجارية بالنسبة لي.
+
+@@ items/food.fish_mackerel.displayname
+ماكريل
+
+@@ items/food.fish_mahimahi.description
+سمكة ماهي ماهي ((الكبيرة)) اسمها الأول والأخير متطابقان. غريب على إنسان، لكنه ليس غريبا على ((سمكة)).
+
+@@ items/food.fish_mahimahi.displayname
+ماهي ماهي
+
+@@ items/food.fish_mussel.description
+بلح البحر من ((ذوات الصدف)) ((الصغيرة)) اللذيذة، ويليق دائما مع البطاطا المقلية.
+
+@@ items/food.fish_mussel.displayname
+بلح البحر
+
+@@ items/food.fish_octopus.description
+الأخطبوط من ((رأسيات الأرجل)) ((المتوسطة)) ويكتب بخط جميل. هل كنت تعلمين ذلك؟
+
+@@ items/food.fish_octopus.displayname
+أخطبوط
+
+@@ items/food.fish_oldshoe.description
+مبتل وكريه الرائحة.
+
+@@ items/food.fish_oldshoe.displayname
+حذاء قديم
+
+@@ items/food.fish_oyster.description
+هذه المحارة ((الصغيرة)) من ((ذوات الصدف)) اللذيذة. فقط لا تفكري فيها كثيرا حين تأكلينها!
+
+@@ items/food.fish_oyster.displayname
+محار
+
+@@ items/food.fish_scallop.description
+الإسكالوب من ((ذوات الصدف)) ((المتوسطة)) الحجم. وصدفته تصلح كطفاية سجائر جميلة.
+
+@@ items/food.fish_scallop.displayname
+إسكالوب
+
+@@ items/food.fish_snowcrab.description
+بوصفه من ((القشريات))، يستطيع سلطعون الثلج ((الكبير)) تحمل أقسى الشتاءات. احذري على أصابعك!
+
+@@ items/food.fish_snowcrab.displayname
+سلطعون الثلج
+
+@@ items/food.fish_sockeyesalmon.description
+السلمون الأحمر ((المتوسط)) عاشق لا يعرف الخوف. بالنسبة ل((سمكة))، سيفعل أي شيء من أجل الحب.
+
+@@ items/food.fish_sockeyesalmon.displayname
+سلمون أحمر
+
+@@ items/food.fish_sole.description
+سمك موسى الأحمر ((سمكة)) ((متوسطة)) الحجم، مسطحة ولذيذة.
+
+@@ items/food.fish_sole.displayname
+سمك موسى أحمر
+
+@@ items/food.fish_squid.description
+الحبار من ((رأسيات الأرجل)) ((الصغيرة))، مشهور بتنوع مذاقه وبأخ أكبر عدائي.
+
+@@ items/food.fish_squid.displayname
+حبار
+
+@@ items/food.fish_urchin.description
+قنفذ البحر من ((ذوات الصدف)). إنه مدبب جدا!
+
+@@ items/food.fish_urchin.displayname
+قنفذ البحر
+
+@@ items/food.fish_yellowfintuna.description
+التونة صفراء الزعنفة مخلوق ((ضخم)). شريحة ((سمك)) جميلة لقطعة ساشيمي رائعة.
+
+@@ items/food.fish_yellowfintuna.displayname
+تونة صفراء الزعنفة
+
+@@ items/food.fishcurry.description
+رائحته رائعة تماما. ولساعات طويلة أيضا!
+
+@@ items/food.fishcurry.displayname
+كاري السمك
+
+@@ items/food.fishermanspie.description
+وجبة تقليدية تماما. ولا، لا يأكلها الصيادون وحدهم.
+
+@@ items/food.fishermanspie.displayname
+فطيرة الصياد
+
+@@ items/food.fishsticks.description
+بسيطة ولذيذة. يوم الأربعاء هو يوم أصابع السمك.
+
+@@ items/food.fishsticks.displayname
+أصابع السمك
+
+@@ items/food.focaccia.description
+أكثر من خبز، وأقل من بيتزا.
+
+@@ items/food.focaccia.displayname
+فوكاتشيا
+
+@@ items/food.frenchfries.description
+بطاطا، من النوع المقلي!
+
+@@ items/food.frenchfries.displayname
+بطاطا مقلية
+
+@@ items/food.friedchicken.description
+يؤكل بالدلو.
+
+@@ items/food.friedchicken.displayname
+دجاج مقلي
+
+@@ items/food.friedcrawfish.description
+يمكن طهيه بأي نوع من القشريات في الواقع. ويبقى لذيذا بالقدر نفسه.
+
+@@ items/food.friedcrawfish.displayname
+جراد البحر المقلي
+
+@@ items/food.friedmushroom.description
+يكسب في المذاق ما يخسره في الفائدة الصحية.
+
+@@ items/food.friedmushroom.displayname
+فطر مقلي
+
+@@ items/food.friedrice.description
+أفضل طريقة لإضفاء النكهة على أبسط الأطباق!
+
+@@ items/food.friedrice.displayname
+أرز مقلي
+
+@@ items/food.friedsurf.description
+طبق كلاسيكي في مطاعم الواجهة البحرية. تلك التي تعلق فيها كرات زجاجية داخل شباك الصيد.
+
+@@ items/food.friedsurf.displayname
+مقليات البحر
+
+@@ items/food.fritata.description
+بيض مخفوق مقلي بلمسة حارة.
+
+@@ items/food.fritata.displayname
+فريتاتا
+
+@@ items/food.fruit_apple.description
+تفاحة في اليوم تغنيك عن الطبيب. وفي الطبخ، يعد التفاح من ((فاكهة الأشجار)).
+
+@@ items/food.fruit_apple.displayname
+تفاح
+
+@@ items/food.fruit_blueberry.description
+يمكن أكل العنب البري نيئا وطازجا. وفي المطبخ، يعد من ((التوت)) ((الصغير)).
+
+@@ items/food.fruit_blueberry.displayname
+عنب بري
+
+@@ items/food.fruit_cherry.description
+طعم الكرز رائع، لكن قشرته غريبة. وهو من ((فاكهة الأشجار)) في الطبخ.
+
+@@ items/food.fruit_cherry.displayname
+كرز
+
+@@ items/food.fruit_peach.description
+ما أنعمه! يعد الخوخ من ((فاكهة الأشجار)) في المطبخ. لم أر خوخا بهذا الحجم من قبل...
+
+@@ items/food.fruit_peach.displayname
+خوخ
+
+@@ items/food.fruit_pear.description
+الكمثرى مملة. لكنها لذيذة مع ذلك! تستعمل الكمثرى في الطبخ بوصفها من ((فاكهة الأشجار)) ((المتوسطة)).
+
+@@ items/food.fruit_pear.displayname
+كمثرى
+
+@@ items/food.fruit_raspberry.description
+يمكنني أن آكل توت العليق طوال اليوم، كل يوم من حياتي.
+في الطبخ، يعد توت العليق من ((التوت)) ((الصغير))، لكن يمكن أكله طازجا.
+
+@@ items/food.fruit_raspberry.displayname
+توت العليق
+
+@@ items/food.fruit_strawberry.description
+أتذكر قطف الفراولة في الصيف. في الطبخ، تعد الفراولة من ((التوت)) ((الصغير))، لكنها لذيذة أيضا نيئة وطازجة.
+
+@@ items/food.fruit_strawberry.displayname
+فراولة
+
+@@ items/food.fruitcandy.description
+لا أظنها تعد فاكهة بعد الآن...
+
+@@ items/food.fruitcandy.displayname
+حلوى الفاكهة
+
+@@ items/food.fruitsalad.displayname
+سلطة فواكه
+
+@@ items/food.garlicbread.description
+خبز مطور ومحسن. لا تكلمي أصدقاءك من مسافة قريبة بعده.
+
+@@ items/food.garlicbread.displayname
+خبز الثوم
+
+@@ items/food.glazedcarrots.description
+غني وشهي. طبق جانبي مترف ومشبع.
+
+@@ items/food.glazedcarrots.displayname
+جزر مكرمل
+
+@@ items/food.greensalad.description
+أبسط سلطة على الإطلاق. مثالية لحياة صحية.
+
+@@ items/food.greensalad.displayname
+سلطة خضراء
+
+@@ items/food.grilledchicken.description
+أكثر أنواع اللحوم صحة للشواء.
+
+@@ items/food.grilledchicken.displayname
+دجاج مشوي
+
+@@ items/food.grilledfish.description
+طازج من المحيط ومباشرة إلى الفرن!
+
+@@ items/food.grilledfish.displayname
+سمك مشوي
+
+@@ items/food.grilledmushrooms.description
+لذيذ ولن يجعلك تكبرين في الحجم.
+
+@@ items/food.grilledmushrooms.displayname
+فطر مشوي
+
+@@ items/food.grilledoctopus.description
+من أطايب الشاطئ اللذيذة.
+
+@@ items/food.grilledoctopus.displayname
+أخطبوط مشوي
+
+@@ items/food.grilledsteak.description
+عندما تكونين شابة، يكون كل شيء شريحة فيليه.
+
+@@ items/food.grilledsteak.displayname
+شريحة لحم مشوية
+
+@@ items/food.grilledveggie.description
+لا أمانع بعض الاحتراق في خضاري.
+
+@@ items/food.grilledveggie.displayname
+خضار مشوي
+
+@@ items/food.hardcandy.description
+احذري أن تفقدي سنا بسببها!
+
+@@ items/food.hardcandy.displayname
+حلوى
+
+@@ items/food.heattreatedcrab.description
+سلطعون ثلج فاخر ولذيذ، طهي بأبسط أساليب الطهي.
+
+@@ items/food.heattreatedcrab.displayname
+سلطعون معالج بالحرارة
+
+@@ items/food.honeyham.description
+طبق كلاسيكي للأعياد من زمن مضى! يحمل الحنين لدى بعضهم.
+
+@@ items/food.honeyham.displayname
+لحم خنزير بالعسل
+
+@@ items/food.honeysquares.displayname
+مربعات العسل
+
+@@ items/food.hotmilk.description
+بسيط ومريح ومهدئ.
+
+@@ items/food.hotmilk.displayname
+حليب ساخن
+
+@@ items/food.ingredient_coffeebeans.description
+رائحتها طيبة حقا عند تحميصها. مكون غريب، فهو ليس من ((الخضار)) ولا من ((الحبوب)).
+
+@@ items/food.ingredient_coffeebeans.displayname
+حبوب القهوة
+
+@@ items/food.ingredient_egg.description
+قشرة صلبة. ولب طري. إنها ((بيضة)) بلا شك.
+
+@@ items/food.ingredient_egg.displayname
+بيضة
+
+@@ items/food.ingredient_honey.description
+فلنحم النحل لأنني لا أستطيع العيش من دون هذا ((المحلي)).
+
+@@ items/food.ingredient_honey.displayname
+عسل
+
+@@ items/food.ingredient_maplesyrup.description
+قد يكون هذا ((المحلي)) أشهى المحليات كلها.
+
+@@ items/food.ingredient_maplesyrup.displayname
+شراب القيقب
+
+@@ items/food.ingredient_mushroom.description
+فطر طيب المذاق يشبه الفاكهة ويليق مع أي شيء تقريبا. يعد من ((الخضار)) عند استعماله في المطبخ.
+
+@@ items/food.ingredient_mushroom.displayname
+فطر
+
+@@ items/food.ingredient_oliveoil.description
+((دهن)) أساسي مستخلص من الزيتون.
+
+@@ items/food.ingredient_oliveoil.displayname
+زيت الزيتون
+
+@@ items/food.ingredient_sugar.description
+((محلي)) أساسي لكل من يطمح أن يصبح طاهي حلويات.
+
+@@ items/food.ingredient_sugar.displayname
+سكر
+
+@@ items/food.ingredient_sugarcane.description
+هذا القصب سيتحول حتما إلى حلوى! يعطي ((السكر)) إذا وضع في ((الكسارة)).
+
+@@ items/food.ingredient_sugarcane.displayname
+قصب السكر
+
+@@ items/food.ingredient_sunfloweroil.description
+مسكينة بذور عباد الشمس. من الذي يعصرك ليأخذ ((دهنك))؟
+
+@@ items/food.ingredient_sunfloweroil.displayname
+زيت عباد الشمس
+
+@@ items/food.ingredient_tealeaves.description
+لا تدعيها تنقع معا.
+
+@@ items/food.ingredient_tealeaves.displayname
+أوراق الشاي
+
+@@ items/food.laksa.description
+حساء نودلز حار ولذيذ يشفي من أي زكام.
+
+@@ items/food.laksa.displayname
+لاكسا
+
+@@ items/food.latte.description
+مزيج رائع بأفضل حرارة. هدف كل صانع قهوة.
+
+@@ items/food.latte.displayname
+لاتيه
+
+@@ items/food.lobstergerminal.description
+أسهل في الإعداد من كركند ثيرميدور، ولذيذ مثله تماما.
+
+@@ items/food.lobstergerminal.displayname
+كركند جيرمينال
+
+@@ items/food.lobsterroll.description
+شائع جدا وفاخر جدا في آن واحد.
+
+@@ items/food.lobsterroll.displayname
+لفافة الكركند
+
+@@ items/food.lokma.description
+كرات دونات طرية كالوسائد، مغمورة بشراب عسل لذيذ.
+
+@@ items/food.lokma.displayname
+لقمة
+
+@@ items/food.lollipop.description
+إنها مصاصة نحلة رعاة البقر. هل وصلت المزحة؟
+
+@@ items/food.lollipop.displayname
+مصاصة
+
+@@ items/food.maplesalmon.description
+يمكنك إضافة شراب القيقب إلى أي شيء!
+
+@@ items/food.maplesalmon.displayname
+سلمون بالقيقب
+
+@@ items/food.meat_beef.description
+هذه ليست غلطة في الشريحة. إنه النوع المناسب من ((اللحم)) بالنسبة لي.
+
+@@ items/food.meat_beef.displayname
+لحم بقري
+
+@@ items/food.meat_chicken.description
+هذا ((اللحم)) طعمه كطعم كل شيء. أم أن كل شيء طعمه كطعم الدجاج؟
+
+@@ items/food.meat_chicken.displayname
+دجاج
+
+@@ items/food.meat_pork.description
+لحم الخنزير ((لحم)) غني، مليء بالمرق الثمين.
+
+@@ items/food.meat_pork.displayname
+لحم خنزير
+
+@@ items/food.meatpie.description
+أسهل من بيف ويلينغتون، ولذيذة مثله. ومن المستحيل ألا تطبخي منها كمية زائدة.
+
+@@ items/food.meatpie.displayname
+فطيرة اللحم
+
+@@ items/food.meatstew.description
+يمكن طهيه ساعات وساعات، ومع ذلك يكون أطيب حين يعاد تسخينه.
+
+@@ items/food.meatstew.displayname
+يخنة اللحم
+
+@@ items/food.milquetoast.description
+إنه مجرد خبز مبلل.
+
+@@ items/food.milquetoast.displayname
+ميلكتوست
+
+@@ items/food.mixedsalad.displayname
+سلطة مشكلة
+
+@@ items/food.mockgruel.description
+قريب جدا من الأصلي.
+
+@@ items/food.mockgruel.displayname
+عصيدة مزيفة
+
+@@ items/food.muesli.description
+أفضل إفطار للحفاظ على الرشاقة. أو للتظاهر بذلك.
+
+@@ items/food.muesli.displayname
+موسلي
+
+@@ items/food.mushroomsalad.description
+سلطة الغابة.
+
+@@ items/food.mushroomsalad.displayname
+سلطة الفطر
+
+@@ items/food.noodlesoup.description
+أطيب بكثير وهو طازج!
+
+@@ items/food.noodlesoup.displayname
+حساء النودلز
+
+@@ items/food.omelette.description
+يمكنك أن تضعي فيها حرفيا أي شيء تريدينه. لكن هذه لا تحتوي على أي منها.
+
+@@ items/food.omelette.displayname
+عجة
+
+@@ items/food.onionrings.description
+فقط واحدة أخرى.
+
+@@ items/food.onionrings.displayname
+حلقات البصل
+
+@@ items/food.paella.description
+شهي بقدر ما هو فاخر. ولونه الذهبي دائما مبهج.
+
+@@ items/food.paella.displayname
+بايلا
+
+@@ items/food.pancakes.description
+ليس فاخرا مثل الكريب، لكنه أكثر طراوة بكثير.
+
+@@ items/food.pancakes.displayname
+فطائر البان كيك
+
+@@ items/food.peachcobbler.description
+لا شيء يضاهي الخوخ مع القشدة.
+
+@@ items/food.peachcobbler.displayname
+كوبلر الخوخ
+
+@@ items/food.peartartlet.description
+ألطف فطيرة كمثرى صغيرة.
+
+@@ items/food.peartartlet.displayname
+تارت الكمثرى
+
+@@ items/food.plainrice.description
+وعاء عادي من الأرز المطبوخ.
+
+@@ items/food.plainrice.displayname
+أرز سادة
+
+@@ items/food.poachedfruit.description
+أكثر إشباعا قليلا من الفاكهة النيئة، وأسهل في المضغ. أبسط حلوى على الإطلاق.
+
+@@ items/food.poachedfruit.displayname
+فاكهة مسلوقة
+
+@@ items/food.popcorn.description
+فرقع! ذرة! فرقع! ذرة!
+
+@@ items/food.popcorn.displayname
+فشار
+
+@@ items/food.porkchops.description
+ادهني الشمع، امسحي الشمع.
+
+@@ items/food.porkchops.displayname
+قطع لحم الخنزير
+
+@@ items/food.questionablemeal.description
+أف.
+
+@@ items/food.questionablemeal.displayname
+وجبة مشكوك فيها
+
+@@ items/food.ricepudding.description
+أرز، لكن على هيئة وحل.
+
+@@ items/food.ricepudding.displayname
+بودينغ الأرز
+
+@@ items/food.sauerkraut.description
+مذاقه غريب كرائحته.
+
+@@ items/food.sauerkraut.displayname
+ملفوف مخمر
+
+@@ items/food.sauerkrautmeal.description
+مزيج مثير للاهتمام. للجائعين أصحاب الأذواق الخاصة.
+
+@@ items/food.sauerkrautmeal.displayname
+وجبة الملفوف المخمر
+
+@@ items/food.schnitzel.description
+شريحة من جنة اللحم المغطى بالبقسماط.
+
+@@ items/food.schnitzel.displayname
+شنيتزل
+
+@@ items/food.scrambledeggs.description
+اخفقي بقوة.
+
+@@ items/food.scrambledeggs.displayname
+بيض مخفوق
+
+@@ items/food.seafoodmeal.description
+السمك والحبوب هما دائما أدفأ رفيقين.
+
+@@ items/food.seafoodmeal.displayname
+وجبة المأكولات البحرية
+
+@@ items/food.seafoodplatter.description
+أرى الأشياء مضاعفة! ما أكثر الأسماك!
+
+@@ items/food.seafoodplatter.displayname
+طبق المأكولات البحرية
+
+@@ items/food.shellfishstew.description
+تفوح منه رائحة غريبة أثناء الطهي، لكن مذاقه رائع.
+
+@@ items/food.shellfishstew.displayname
+يخنة ذوات الصدف
+
+@@ items/food.shrimpcocktail.description
+روبيان أنيق يسبح في بركة مليئة بصلصة فاخرة.
+
+@@ items/food.shrimpcocktail.displayname
+كوكتيل الروبيان
+
+@@ items/food.shrimptempura.description
+أكثر روبيان مقرمش على الإطلاق.
+
+@@ items/food.shrimptempura.displayname
+روبيان التمبورا
+
+@@ items/food.slop01.description
+تخصص مقصف أوفربروك. لا ينصح به للأطفال.
+
+@@ items/food.slop01.displayname
+"عصيدة" مغذية
+
+@@ items/food.slop02.description
+مصنوعة من أطزج عصيدة الأمس. للاستعمال الخارجي فقط.
+
+@@ items/food.slop02.displayname
+"عصيدة" لذيذة
+
+@@ items/food.slop03.description
+تحتوي كل ما يحتاجه الجسد ليبقى حيا بالكاد. استشيري طبيبك قبل تناولها.
+
+@@ items/food.slop03.displayname
+"عصيدة" صحية
+
+@@ items/food.southernboil.description
+وليمة جراد جنوبية. متبلة على أكمل وجه.
+
+@@ items/food.southernboil.displayname
+مسلوقة الجنوب
+
+@@ items/food.spaghetti.displayname
+سباغيتي
+
+@@ items/food.spicychips.description
+بعد كيس من هؤلاء الأشقياء، لن تشعري بوجهك حتى.
+
+@@ items/food.spicychips.displayname
+فلامين فايربيردز
+
+@@ items/food.squidskewer.description
+بروشيت على طريقة الحبار. أفخم من معظم الأطباق البحرية.
+
+@@ items/food.squidskewer.displayname
+سيخ الحبار
+
+@@ items/food.steamedcrayfish.description
+إنه بمثابة ساونا للروبيان.
+
+@@ items/food.steamedcrayfish.displayname
+جراد البحر المطهو على البخار
+
+@@ items/food.steamedshellfish.description
+وجبة ذوات صدف بسيطة لكنها لذيذة، لأرقى الأذواق.
+
+@@ items/food.steamedshellfish.displayname
+ذوات الصدف المطهوة على البخار
+
+@@ items/food.surfandturf.description
+تسمية فاخرة للأرض والمحيط. لكنها بالتأكيد أفضل من "الطين والزبد".
+
+@@ items/food.surfandturf.displayname
+بر وبحر
+
+@@ items/food.surstromming.description
+من أطايب الأعياد. لا أحد متأكد حقا من أنه صالح للأكل.
+
+@@ items/food.surstromming.displayname
+سورستروميغ
+
+@@ items/food.sushi.description
+الجميع يحبون السوشي.
+
+@@ items/food.sushi.displayname
+سوشي
+
+@@ items/food.sweetcoffee.description
+قهوة أدفأ وأريح لأصحاب القلوب الرقيقة.
+
+@@ items/food.sweetcoffee.displayname
+قهوة حلوة
+
+@@ items/food.sweettea.description
+ليس لعشاق النقاء التام، لكن مذاقه لذيذ مع ذلك.
+
+@@ items/food.sweettea.displayname
+شاي حلو
+
+@@ items/food.sweetyoghurt.description
+يقول بعضهم إن لديهم أفضل أنواع الزبادي! يمكن تعتيقه إلى ((جبن)) إذا وضع برفق في ((القبو)).
+
+@@ items/food.sweetyoghurt.displayname
+زبادي حلو
+
+@@ items/food.toffee.description
+حلوى بسيطة لكنها خالدة.
+
+@@ items/food.toffee.displayname
+توفي
+
+@@ items/food.tomatopizza.description
+بيتزا بسيطة مخبوزة في الفرن بصلصة طماطم لذيذة.
+
+@@ items/food.tomatopizza.displayname
+بيتزا الطماطم
+
+@@ items/food.tunatataki.description
+طبق نادر ولذيذ يصعب تنفيذه كما ينبغي.
+
+@@ items/food.tunatataki.displayname
+تونة تاتاكي
+
+@@ items/food.vegetablestirfry.description
+كرنفال خضار ملون لا يجلب إلا الفرح والرضا.
+
+@@ items/food.vegetablestirfry.displayname
+خضار مقلية سريعا
+
+@@ items/food.veggie_cabbage.description
+الملفوف ((خضار ورقية)) مذهلة. ما أكثر طبقاته! يمكن أن يصبح ((ملفوفا مخمرا)) مكبوسا في ((القبو))
+
+@@ items/food.veggie_cabbage.displayname
+ملفوف
+
+@@ items/food.veggie_carrot.description
+الجزر من ((الخضار)) ((الجذرية)) الممتازة مقطعا ومطبوخا في حساء، من بين استعمالات كثيرة أخرى.
+
+@@ items/food.veggie_carrot.displayname
+جزر
+
+@@ items/food.veggie_celery.description
+بوصفه من ((الخضار الورقية))، يبرز الكرفس حقا من بين الحزمة.
+
+@@ items/food.veggie_celery.displayname
+كرفس
+
+@@ items/food.veggie_fireglow.description
+لا ينبغي أن آكل ((خضارا)) كهذا. يبدو خطيرا.
+
+@@ items/food.veggie_fireglow.displayname
+جمر الوهج
+
+@@ items/food.veggie_garlic.description
+الثوم من ((الخضار المنكهة))، لا غنى عنه في كل وجبة تقريبا. ويحميك أيضا من مصاصي الدماء.
+
+@@ items/food.veggie_garlic.displayname
+ثوم
+
+@@ items/food.veggie_leek.description
+الكراث من ((الخضار الجذرية)) اللذيذة. تدوير الكراث من الكلاسيكيات، وقد يستمر ساعات.
+
+@@ items/food.veggie_leek.displayname
+كراث
+
+@@ items/food.veggie_lettuce.description
+قد يكون الخس من ((الخضار الورقية)) الشائعة، لكنه يضيف دائما قرمشة إضافية للوجبة.
+
+@@ items/food.veggie_lettuce.displayname
+خس
+
+@@ items/food.veggie_olive.description
+الزيتون ((خضار منكهة)) مذهلة. ضعي فلفلا في وسطه وستحصلين على حفلة. يمكن أن ينتج ((زيت الزيتون)) إذا وضع في ((الكسارة)).
+
+@@ items/food.veggie_olive.displayname
+زيتون
+
+@@ items/food.veggie_onion.description
+هذا النوع من ((الخضار المنكهة)) قد يبكيك. فليحذر أصحاب الطبع الحساس.
+
+@@ items/food.veggie_onion.displayname
+بصل
+
+@@ items/food.veggie_potato.description
+البطاطا إضافة كلاسيكية لكل مناسبة. ((خضار جذرية)) لا تحتاج إلى دعوة.
+
+@@ items/food.veggie_potato.displayname
+بطاطا
+
+@@ items/food.veggie_tomato.description
+قد تقول الطماطم إنها من ((الخضار المنكهة))، لكننا نعلم أنها مجرد فاكهة.
+
+@@ items/food.veggie_tomato.displayname
+طماطم
+
+@@ items/food.veggie_turnip.description
+اللفت أهم ((الخضار الجذرية)) في اليوم.
+
+@@ items/food.veggie_turnip.displayname
+لفت
+
+@@ items/food.veggiepotpie.description
+نوع الفطائر الذي يمكنك أن ترمي فيه كل شيء وأي شيء.
+
+@@ items/food.veggiepotpie.displayname
+فطيرة قدر الخضار
+
+@@ items/food.vendingmachine_01.description
+لوح الجرانولا الوحيد الذي يصرخ "صحي".
+
+@@ items/food.vendingmachine_01.displayname
+مكسرات الصحة
+
+@@ items/food.vendingmachine_02.description
+تبدو كأنها كيس توابل مشكلة.
+
+@@ items/food.vendingmachine_02.displayname
+توابل سائبة
+
+@@ items/food.vendingmachine_03.description
+هذا البسكويت المخصص للحيوانات على شكل حيوانات. حيوانات تأكل حيوانات. يا للغرابة.
+
+@@ items/food.vendingmachine_03.displayname
+بسكويت للحيوانات
+
+@@ items/food.vendingmachine_04.description
+تحذير: قلب من الشوكولاتة السائلة عالية الضغط.
+
+@@ items/food.vendingmachine_04.displayname
+شوكوبلاسترز
+
+@@ items/food.vendingmachine_05.description
+لوح بروتين مليء بالقرمشة ببساطة.
+
+@@ items/food.vendingmachine_05.displayname
+رجال الخيش المقرمشون
+
+@@ items/food.vendingmachine_06.description
+"التوفي الوحيد فائق القوة الذي يقطع الزجاج" تقول العبوة الزاهية.
+
+@@ items/food.vendingmachine_06.displayname
+توفي موريل اللزج
+
+@@ items/food.vendingmachine_07.description
+جربي ألوان الكون على هيئة عصا.
+
+@@ items/food.vendingmachine_07.displayname
+عصي الفضاء
+
+@@ items/food.wontonsoup.description
+التقاط الونتون الزلق بعيدان الطعام تحد دائم.
+
+@@ items/food.wontonsoup.displayname
+حساء الونتون

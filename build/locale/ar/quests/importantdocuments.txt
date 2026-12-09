@@ -1,0 +1,27 @@
+key: quests/importantdocuments.generic._flavortextloc -2447183531383908481 v1 Revised
+رسالة في زجاجة تحدد إحداثيات كنز غامض.
+
+key: quests/importantdocuments.generic._namekeyloc -2469671852019793851 v1 Revised
+إحداثيات جديدة
+
+key: quests/importantdocuments.gotsawmillupgrade._descriptionloc -5712515306593302680 v1 Revised
+توجهي إلى ((85))، ((165)).
+
+key: quests/importantdocuments.gotsmelterupgrade._descriptionloc -5460409868103383526 v1 Revised
+توجهي إلى ((-58))، ((-52)).
+
+key: quests/importantdocuments.hospitalbrochurecomposite._flavortextloc 3764705364471507445 v1 Revised
+وصلني كتيب عن مكان اسمه ((أوفربروك)). علي أن ألقي نظرة عليه!
+
+key: quests/importantdocuments.hospitalbrochurecomposite._namekeyloc -7166159966328630323 v1 Revised
+إنها جزيرة يا زعيم
+
+key: quests/importantdocuments.readhospitalbrochure._descriptionloc 1344335008177739808 v1 Revised
+اقرئي ((كتيب أوفربروك)).
+
+key: quests/importantdocuments.visitedh1._descriptionloc 3110513650588893911 v1 Revised
+توجهي إلى ((220))، ((167)).
+
+key: quests/importantdocuments.visitoverbrook._descriptionloc -141124715389503316 v1 Revised
+زوري ((أوفربروك)) عند ((213, 57)).
+

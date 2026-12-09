@@ -1,0 +1,901 @@
+## FILE dog/conversations.txt  — speaker: Elena (dog spirit)
+
+@@ dog/conversations.dog_frog_lastvoyagecomment_atlocation._independenttextbubbleloc
+أتول!
+
+@@ dog/conversations.dog_lastvoyage_1_doghouse._independenttextbubbleloc
+انظري إلى هذا.
+
+@@ dog/conversations.dog_lastvoyage_1_doghouse.loctext
+{|Expression_Idle_Neutral}ليس سوى بناء.
+{|Expression_Idle_Neutral}بيتك يجب أن يكون ملاذا.
+{|Expression_Idle_Neutral}العالم مصدر تشتيت يا ستيلا.
+{|Expression_Idle_Neutral}تذكري ذلك.
+{|Expression_Idle_Neutral}حين تدخلين بيتك، تحتاجين إلى السكينة.
+{|Expression_Idle_Neutral}إلى راحة من صخب الخارج ومثيراته.
+
+@@ dog/conversations.dog_lastvoyage_2_events._independenttextbubbleloc
+نتيجتك.
+
+@@ dog/conversations.dog_lastvoyage_7_giveitem._independenttextbubbleloc
+أمر أخير.
+
+@@ dog/conversations.dog_lastvoyage_7_giveitem.loctext
+إذن، كنت أول تلميذة لي في هذا... المكان.
+لا أظن أنك تستحقين درجة النجاح.
+لن ألوم نفسي على ذلك.
+ولا ينبغي أن تلومي نفسك أنت أيضا.
+وهذا درس عليك أن تتعلميه مما جرى:
+إن كانت الحياة قاسية عليك، فلا تقسي أنت عليها.
+الناس قادرون على التغير.
+وأنت قادرة على التغير.
+بوسعك أن تصوغي نفسك كما تريدين أن تكوني.
+...
+أعلم أن هناك عادة تتبع أحيانا في مثل هذا الموقف.
+توريث شيء ما.
+تذكار في النهاية.
+إرث عائلي.
+شيء يذكرك بالوقت الذي قضيته هنا.
+لا أرغب في أن أعطيك شيئا كهذا.
+لكنني أعددت لك ما هو أعظم.
+مهام وطلبات من العالم الآخر.
+ستصلك تباعا.
+الشيء عديم النفع لن يجعلك تفكرين بي، أما الدروس فستفعل.
+
+@@ dog/conversations.dog_lastvoyage_fallback1.loctext
+{|Expression_Idle_Neutral}ليس لدي ما أضيفه في الوقت الحالي.
+
+@@ dog/conversations.dog_lastvoyage_fallback2.loctext
+{|Expression_Idle_Neutral}الهدوء الآن، من فضلك.
+
+@@ dog/conversations.dog_lastvoyage_intender._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dog_lastvoyage_intender.loctext
+هل أنت مستعدة؟
+
+@@ dog/conversations.dog_lastvoyage_intender_no.loctext
+أوه...
+
+@@ dog/conversations.dog_lastvoyage_intender_yes.loctext
+لنتحرك إذن...
+
+@@ dog/conversations.dog_lastvoyage_tendersequence_a.loctext
+آمل أن ينتهي كل هذا قريبا.
+
+@@ dog/conversations.dog_lastvoyage_tendersequence_b.loctext
+دعيني أفكر في شيء أقوله.
+
+@@ dog/conversations.dog_lastvoyage_tendersequence_c.loctext
+حسنا
+...
+سأقولها وحسب.
+أريد فقط أن أقول.
+بصدق.
+من معلمة إلى تلميذتها، أنا فخورة بك.
+لقد أحسنت العمل.
+
+@@ dog/conversations.dog_lastvoyage_tendersequence_d.loctext
+كنت أفكر.
+حين نصل إلى هناك.
+ربما، ربما فقط.
+يمكننا أن نتعانق.
+سنرى كيف سأشعر حينها.
+
+@@ dog/conversations.dog_lastvoyage_tendersequence_e.loctext
+هذه هي المرة الوحيدة التي سأسمح لك فيها بذلك.
+
+@@ dog/conversations.dog_lastvoyage_tendersequence_f.loctext
+هيا، تعالي.
+
+@@ dog/conversations.dog_like_healthy.loctext
+{Eat}هذا جيد.
+{Eat}هذا طعام ((صحي)).
+
+@@ dog/conversations.dog_like_healthy_fallback01.loctext
+{Eat}كلي طعاما ((صحيا)) من أجل جسدك وعقلك.
+
+@@ dog/conversations.dog_like_healthy_fallback02.loctext
+{Eat}سأظل دائما آكل طعاما ((صحيا)).
+
+@@ dog/conversations.dog_like_plain.loctext
+{Eat}قد لا يكون الطعام ((العادي)) مثيرا.
+{Eat}لكنه يمنحك ما تحتاجينه من غذاء يومي، وكفى.
+
+@@ dog/conversations.dog_like_plain_fallback01.loctext
+{Eat}هذا الغذاء ((العادي)) يكفيني.
+
+@@ dog/conversations.dog_like_plain_fallback02.loctext
+{Eat}هذا الطبق ((العادي)) مشبع.
+
+@@ dog/conversations.dog_love_greensalad.loctext
+{Expression_Happy}جيد جدا.
+{Expression_Happy}لا شيء يضاهي ((سلطة خضراء)).
+{Eat}هذا كل ما يحتاجه المرء.
+
+@@ dog/conversations.dog_love_greensalad_fallback01.loctext
+{Expression_Happy}إن كان لديك المزيد من هذه ((السلطة الخضراء))...
+{Eat}فأنت تعرفين أين تجدينني.
+
+@@ dog/conversations.dog_love_greensalad_fallback02.loctext
+{Eat}هذه ((السلطة الخضراء)) طبقي ((المفضل)). ولا نقاش في ذلك.
+
+@@ dog/conversations.dog_readytoleave_accept.loctext
+[Start]شكرا لك.
+
+@@ dog/conversations.dog_readytoleave_question._independenttextbubbleloc
+ستيلا.
+
+@@ dog/conversations.dog_readytoleave_question.loctext
+[Particles]لقد وصلنا.
+...
+أعلم أنني أرهقتك بالعمل في الآونة الأخيرة.
+وآمل أن تتفهمي ذلك.
+كل إنسان يحتاج إلى قليل من الانضباط في حياته.
+بالنسبة لمن تنقل الآخرين إلى الحياة الآخرة، فأنت صامدة على نحو مدهش.
+لدي طلب أخير منك.
+ولن يكون سهلا، بالنظر إلى ما كنا نتحدث عنه.
+هل سترافقينني في هذه الرحلة؟
+
+@@ dog/conversations.dog_readytoleave_refuse.loctext
+بوسعي أن أنتظر.
+
+@@ dog/conversations.dog_refuse_finedining.loctext
+{|Expression_Idle_Neutral}لا، شكرا.
+{|Expression_Idle_Neutral}لم أعتد على هذا ((الطعام الفاخر)).
+{|Expression_Idle_Neutral}أحتاج إلى شيء بسيط.
+
+@@ dog/conversations.dog_refuse_finedining_fallback01.loctext
+{|Expression_Idle_Neutral}إنك تحرجين نفسك.
+{|Expression_Idle_Neutral}لا يستهويني ((الطعام الفاخر)).
+
+@@ dog/conversations.dog_refuse_finedining_fallback02.loctext
+{|Expression_Idle_Neutral}أظن أن لديك انطباعا خاطئا عني.
+{|Expression_Idle_Neutral}((الطعام الفاخر)) يفوق إمكاناتي.
+
+@@ dog/conversations.dog_refuse_fried.loctext
+{|Expression_Idle_Neutral}الأطباق ((المقلية)) تصيبك بالخمول.
+{|Expression_Idle_Neutral}إنها تفقدك تركيزك.
+
+@@ dog/conversations.dog_refuse_fried_fallback01.loctext
+{|Expression_Idle_Neutral}لا أوافق على الأطعمة ((المقلية)).
+{|Expression_Idle_Neutral}ليس في هذا الفصل.
+
+@@ dog/conversations.dog_refuse_fried_fallback02.loctext
+{|Expression_Idle_Neutral}كل ما هو ((مقلي)) لضعاف العقول.
+
+@@ dog/conversations.dog_refuse_meat.loctext
+{|Expression_Idle_Neutral}أرجوك.
+{Expression_Angry|Expression_Idle_Neutral}لا ((لحم))!
+{|Expression_Idle_Neutral}أبدا.
+
+@@ dog/conversations.dog_refuse_meat_fallback01.loctext
+{Expression_Angry|Expression_Idle_Neutral}اللحم لا يناسبني.
+{|Expression_Idle_Neutral}كان عليك أن تعرفي هذا من قبل.
+
+@@ dog/conversations.dog_refuse_meat_fallback02.loctext
+{Expression_Angry|Expression_Idle_Neutral}لو أردت لحما، لطلبته.
+
+@@ dog/conversations.dogcall.loctext
+أسرعي.
+
+@@ dog/conversations.dogconversation-askaboutfrogvalidation.loctext
+{|Expression_Idle_Neutral}أتول؟
+{|Expression_Idle_Neutral}نعم، نعم.
+{|Expression_Idle_Neutral}لم أره.
+
+@@ dog/conversations.dogconversation-askaboutplayvalidation.loctext
+{|Expression_Idle_Neutral}لا تخبري ذلك الطفل، لكنه ليس مستعدا للأضواء.
+{|Expression_Idle_Neutral}ولهذا لا أدرس الأطفال.
+{|Expression_Idle_Neutral}يتذمرون ويصرخون ويظنون أنهم بارعون في كل شيء.
+{|Expression_Idle_Neutral}وهم ليسوا كذلك.
+{|Expression_Idle_Neutral}لكن مصارحتهم بذلك ستحطمهم، لذا أتجنب التعامل معهم ببساطة.
+
+@@ dog/conversations.dogconversation-builddogsbuildingintroduction._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-builddogsbuildingintroduction.loctext
+{|Expression_Idle_Neutral}أعلي أن أفعل كل شيء نيابة عنك؟
+{|Expression_Idle_Neutral}لم تجهزي لي مسكنا.
+{|Expression_Idle_Neutral}دوني هذا، بسرعة.
+{|Expression_Blueprint}شيء متقشف.
+{|Expression_Blueprint}بلا زخارف.
+{|Expression_Blueprint_to_Idle}وأحتاجه على وجه السرعة.
+{|Expression_Idle_Neutral}اذهبي الآن.
+
+@@ dog/conversations.dogconversation-builddogsbuildingskipconversation._independenttextbubbleloc
+حسنا، حسنا...
+
+@@ dog/conversations.dogconversation-builddogsbuildingskipconversation.loctext
+{|Expression_Idle_Neutral}سبقتني بخطوة.
+أقدر هذا.
+
+@@ dog/conversations.dogconversation-builddogsbuildingvalidation._independenttextbubbleloc
+عجبا!
+
+@@ dog/conversations.dogconversation-builddogsbuildingvalidation.loctext
+{Expression_Angry|Expression_Surprise}هذا يفي بالغرض.
+{Expression_Angry|Expression_Surprise}يفي بالغرض تماما.
+{|Expression_Idle_Neutral}لكن دعيني أحذرك.
+{|Expression_Idle_Neutral}أحتاج إلى الحد الأدنى فقط.
+{|Expression_Unhappy}أرجو ألا تضيفي أي شيء إلى هذا المسكن.
+{|Expression_Unhappy}ولا حتى قطعة زينة واحدة.
+
+@@ dog/conversations.dogconversationcall-storm01._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversationcall-storm01.loctext
+[CancelTimer]عاصفة رعدية عنيفة!
+عليك أن تلتقطي البرق.
+ركزي.
+{Expression_Angry}أسرعي!!
+ولا تنسي استخدام قدرة ((الاندفاع)).
+الوقت ثمين.
+ما قولك؟
+
+@@ dog/conversations.dogconversationcall-storm02._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversationcall-storm02.loctext
+[CancelTimer]انظري إلى ذلك.
+عاصفة رعدية عنيفة قد حلت.
+سيلتقط نورك الأبدي ومضات الضوء تلك.
+وستثبت قدرة ((الاندفاع)) أنها مفيدة جدا.
+أتقبلين التحدي؟
+
+@@ dog/conversations.dogconversationcall-stormgeneric._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversationcall-stormgeneric.loctext
+[CancelTimer]لقد هبت عاصفة رعدية.
+أمستعدة للتحدي؟
+
+@@ dog/conversations.dogconversationcall-stormquest._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversationcall-stormquest.loctext
+[CancelTimer]{|Expression_Unhappy}تحد آخر.
+وهذا تحد سهل.
+قليل من المطر والرعد.
+لن أقول هذا كثيرا...
+{|Expression_Idle_Neutral}احتمالات نجاتك مرتفعة إلى حد ما.
+{|Expression_Unhappy}فقط لا تتهاوني في حذرك.
+{|Expression_Unhappy}ولن ينتهي بك الأمر كدجاجة مشوية.
+{|Expression_Idle_Neutral}تذكري: استخدمي قدرة ((الاندفاع)) هناك.
+{|Expression_Idle_Neutral}ستحتاجين إلى التحرك بسرعة كبيرة.
+{|Expression_Unhappy}انتبهي، الرعد قد وصل!
+
+@@ dog/conversations.dogconversationcall-stormtutorialno.loctext
+خاب ظني.
+
+@@ dog/conversations.dogconversationcall-stormtutorialyes.loctext
+جيد.
+كل ضربة ستحتسب.
+
+@@ dog/conversations.dogconversation-commentaboutplay01.loctext
+سخافة.
+
+@@ dog/conversations.dogconversation-darkdragonmakeeasier-no.loctext
+جيد. هذا هو الالتزام.
+أوافق على ذلك.
+
+@@ dog/conversations.dogconversation-darkdragonmakeeasier-yes.loctext
+فهمت.
+سأحاول أن أعد ببطء أكبر.
+
+@@ dog/conversations.dogconversation-dogbigmealfoodintroduction.loctext
+{|Expression_Idle_Neutral}همم..
+{|Expression_Idle_Neutral}عشاء.
+{|Expression_Idle_Neutral}يبدو أمرا غير مثمر.
+{|Expression_Idle_Neutral}إن كان لا بد من ذلك.
+{|Expression_Idle_Neutral}سآخذ ((سلطة خضراء)).
+
+@@ dog/conversations.dogconversation-dragon-askmakeeasier.loctext
+لكنني في مزاج كريم اليوم.
+يمكنني أن أمنحك بعض الوقت الإضافي.
+متنفسا صغيرا.
+ما قولك؟
+
+@@ dog/conversations.dogconversation-dragoncancel.loctext
+{|Expression_Idle_Neutral}أوه.
+{|Expression_Idle_Neutral}حسنا.
+{|Expression_Idle_Neutral}لا بد أن تتدربي يوما ما.
+
+@@ dog/conversations.dogconversation-dragonconfirm.loctext
+{Expression_Angry|Expression_Idle_Neutral}انطلقي!
+{|Expression_Idle_Neutral}كل الأنظار عليك.
+
+@@ dog/conversations.dogconversation-dragon-failedvalidation._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-dragon-failedvalidation.loctext
+{|Expression_Idle_Neutral}لقد خيبت ظني.
+{|Expression_Idle_Neutral}أنا أحسب وقتك.
+{|Expression_Idle_Neutral}عليك أن تقهري هذا المخلوق في زمن قياسي!
+{|Expression_Idle_Neutral}لا تستطيعين حتى إنجاز مهمة بسيطة.
+{|Expression_Idle_Neutral}عليك أن تحاولي مجددا.
+{|Expression_Idle_Neutral}وبسرعة أكبر هذه المرة.
+
+@@ dog/conversations.dogconversation-dragon-failedvalidation-chainconversation.loctext
+ومع ذلك...
+
+@@ dog/conversations.dogconversation-dragonintrogeneric._independenttextbubbleloc
+حسنا، حسنا...
+
+@@ dog/conversations.dogconversation-dragonintrogeneric.loctext
+{|Expression_Idle_Neutral}ألم تكتفي بعد؟
+{|Expression_Idle_Neutral}فما الذي تنتظرينه إذن؟
+
+@@ dog/conversations.dogconversation-dragonintro-quest._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-dragonintro-quest.loctext
+{|Expression_Idle_Neutral}مهمة جديدة.
+{|Expression_Idle_Neutral}هذا المخلوق يتألم.
+{Expression_Angry|Expression_Idle_Neutral}سيتخبط ويقاتل!!
+{|Expression_Idle_Neutral}سيكون تحديا لائقا بك.
+{|Expression_Idle_Neutral}ما دمت لا تنسين استخدام قدرة ((الاندفاع)).
+اذهبي.
+سأحسب وقتك بالطبع.
+
+@@ dog/conversations.dogconversation-dragonoutro-generic._independenttextbubbleloc
+نشعر بتحسن، أليس كذلك؟
+
+@@ dog/conversations.dogconversation-dragonoutro-generic.loctext
+[start]{|Expression_Idle_Neutral}يبدو راضيا حقا!
+{|Expression_Idle_Neutral}لقد أنجزت المهمة التي طلبت منك.
+
+@@ dog/conversations.dogconversation-dragonoutro-quest._independenttextbubbleloc
+لا بأس.
+
+@@ dog/conversations.dogconversation-dragonoutro-quest.loctext
+[start]{|Expression_Idle_Neutral}لكنه ليس جيدا.
+{|Expression_Idle_Neutral}واصلي المحاولة.
+{|Expression_Idle_Neutral}لن أخبرك بوقتك.
+{|Expression_Idle_Neutral}فقد يصيبك الغرور.
+{|Expression_Idle_Neutral}إلى التالي.
+
+@@ dog/conversations.dogconversation-fallingstars-askmakeeasier.loctext
+لكن إن شعرت أن الحظ ليس في صالحك...
+يمكنني أن آخذ تفانيك وإصرارك بعين الاعتبار حين أقيمك.
+هل يبدو هذا عادلا؟
+
+@@ dog/conversations.dogconversation-fallingstars-failedvalidation._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-fallingstars-failedvalidation.loctext
+{|Expression_Idle_Neutral}يا للبؤس.
+{|Expression_Idle_Neutral}ما التقطته أقل بكثير مما يكفي.
+{|Expression_Idle_Neutral}عليك أن تضاعفي جهودك.
+{|Expression_Idle_Neutral}لا تستطيعين حتى تلبية طلب سهل.
+{|Expression_Idle_Neutral}لقد رسبت في هذه المهمة.
+{|Expression_Idle_Neutral}خذي لحظة وحاولي مجددا لاحقا.
+
+@@ dog/conversations.dogconversationfavouritefoodhint._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversationfavouritefoodhint.loctext
+عليك أن تجدي ((سلطة خضراء)) وأن ((تعطيني)) إياها الآن.
+من لا يتحدثون بصراحة ومباشرة يضيعون وقتك.
+قليل من الزيت وأي ورقة خضراء.
+في عمرك هذا، يجب أن تعرفي كيف تعدين سلطة.
+
+@@ dog/conversations.dogconversation-hard-dragonvalidation._independenttextbubbleloc
+مثير للاهتمام!
+
+@@ dog/conversations.dogconversation-hard-dragonvalidation.loctext
+أنت تبشرين بالخير.
+...
+{Expression_Angry|Expression_Idle_Neutral}ما الذي تنتظرينه؟
+{|Expression_Idle_Neutral}هيا الآن، أيتها التلميذة.
+
+@@ dog/conversations.dogconversation-hardfallingstarsmakeeasier-no.loctext
+حسنا.
+هنيئا لك.
+
+@@ dog/conversations.dogconversation-hardfallingstarsmakeeasier-yes.loctext
+سآخذ ذلك بعين الاعتبار.
+في المرة القادمة، قد تكون صعوبة التحدي أنسب لك.
+لمستوى مهارتك.
+
+@@ dog/conversations.dogconversation-hard-fallingstarsvalidation._independenttextbubbleloc
+أفضل.
+
+@@ dog/conversations.dogconversation-hard-fallingstarsvalidation.loctext
+أرى أنك تتعرقين قليلا.
+جيد.
+{Expression_Angry|Expression_Idle_Neutral}هذه التحديات يفترض أن تكون +=صعبة=+!
+{|Expression_Idle_Neutral}لقد استحققت جزرة.
+{|Expression_Idle_Neutral}ليست جزرة حقيقية، بل مكافأة.
+{|Expression_Idle_Neutral}ها هي.
+{|Expression_Idle_Neutral}لكنها تأتي على هيئة تحد.
+{|Expression_Idle_Neutral}ليس لدي ما أقوله لك أكثر.
+{|Expression_Unhappy}انتهى التقييم.
+
+@@ dog/conversations.dogconversation-hardstormmakeeasier-no.loctext
+أرى أنك لا تحبين أن تكوني موضع سخرية.
+في المرة القادمة... كوني أذكى وأسرع!
+
+@@ dog/conversations.dogconversation-hardstormmakeeasier-yes.loctext
+واقعية!
+هذه طريقة جيدة للنظر إلى هذا العالم.
+قد تسير الأمور بسلاسة أكبر في المرة القادمة.
+
+@@ dog/conversations.dogconversation-hard-thunderstormvalidation._independenttextbubbleloc
+انتهى الوقت.
+
+@@ dog/conversations.dogconversation-hard-thunderstormvalidation.loctext
+لا بأس.
+{|Expression_Idle_Neutral}لن أضع وقتك في لوحة الصدارة، ولن أضعك على منصة التتويج.
+{|Expression_Idle_Neutral}لكن لديك بعض الموهبة.
+{|Expression_Idle_Neutral}يفترض أن تكون هذه مكافأة جيدة لك.
+{|Expression_Idle_Neutral}ليس لدي شيء آخر.
+{|Expression_Idle_Neutral}انصرفي.
+
+@@ dog/conversations.dogconversation-havedashintroduction._independenttextbubbleloc
+مهلا لحظة!
+
+@@ dog/conversations.dogconversation-havedashintroduction.loctext
+{|Expression_Unhappy}مهاراتك ناقصة.
+{|Expression_Idle_Neutral}لا يمكنك خوض هذه التحديات بعد.
+{|Expression_Idle_Neutral}عليك أن تدربي نفسك أكثر.
+{|Expression_Idle_Neutral}عليك أن تكوني قادرة على التحرك بحرية.
+{|Expression_Idle_Neutral}وأن تدفعي نفسك بقوة في أي اتجاه.
+{|Expression_Idle_Neutral}عليك أن تتقني ((الاندفاع)).
+{|Expression_Idle_Neutral}لن أكرر هذا مرة أخرى.
+
+@@ dog/conversations.dogconversation-havedashskipconversation._independenttextbubbleloc
+حسنا إذن!
+
+@@ dog/conversations.dogconversation-havedashskipconversation.loctext
+جيد!
+
+@@ dog/conversations.dogconversation-havedashvalidation._independenttextbubbleloc
+جيد!
+
+@@ dog/conversations.dogconversation-havedashvalidation.loctext
+يبدو أنك في أفضل حالاتك البدنية!
+{Expression_Angry|Expression_Idle_Neutral}الآن، يمكن للتحدي الحقيقي أن يبدأ!
+{|Expression_Idle_Neutral}لقد حددت بعض المواقع على خريطتك.
+{|Expression_Idle_Neutral}عليك أن تعثري على هذه التحديات وتتغلبي عليها.
+{|Expression_Idle_Neutral}سأراقبك.
+{|Expression_Idle_Neutral}وأحلل كل حركة تقومين بها.
+{|Expression_Idle_Neutral}اذهبي الآن.
+
+@@ dog/conversations.dogconversationhungry01.loctext
+{|Expression_Idle_Neutral}أنا جائعة.
+
+@@ dog/conversations.dogconversationhungry02.loctext
+{|Expression_Idle_Neutral}أحتاج إلى وجبة.
+
+@@ dog/conversations.dogconversationhungry03.loctext
+{|Expression_Unhappy}أحافظ على طاقتي بالتنفس البطيء، لكنني أحتاج إلى الطعام مع ذلك.
+
+@@ dog/conversations.dogconversationhungrymaster._commenttext
+توقفي!
+
+@@ dog/conversations.dogconversation-invitedogintroduction.loctext
+{|Expression_Idle_Neutral}مستحيل ولو بعد مليون عام.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}أوه، ولم لا.
+{|Expression_Idle_Neutral}والآن، انصرفي!
+
+@@ dog/conversations.dogconversation-islandnarrative_bl_default.loctext
+يا للأسف!
+من الصعب العثور على مقاول جيد هذه الأيام.
+
+@@ dog/conversations.dogconversation-islandnarrative_bl_main._commenttext
+انظري إلى هذا!
+
+@@ dog/conversations.dogconversation-islandnarrative_bl_main.loctext
+هذا هنا!
+{Expression_Angry}هذه صنعة رديئة.
+{Expression_Angry}حين تعملين على شيء، يجب أن تكوني منضبطة.
+{Expression_Angry}يجب أن تكوني دقيقة.
+{Expression_Angry}كل من يعمل بهذه الطريقة إنما يتخلى عن نفسه.
+ربما لا أستطيع تركيب الألواح الجصية.
+لكنني أعرف تماما كيف يجب أن يتم ذلك.
+
+@@ dog/conversations.dogconversation-movingobjects01._independenttextbubbleloc
+حسنا.
+
+@@ dog/conversations.dogconversation-movingobjects01.loctext
+[CancelTimer]{|Expression_Idle_Neutral}العناصر تطاردك.
+{Expression_Angry|Expression_Idle_Neutral}عليك أن تخافي كي تقهريها!!
+{|Expression_Idle_Neutral}مستعدة الآن؟
+
+@@ dog/conversations.dogconversation-movingobjectsgeneric._independenttextbubbleloc
+حسنا.
+
+@@ dog/conversations.dogconversation-movingobjectsgeneric.loctext
+[CancelTimer]{|Expression_Idle_Neutral}العناصر تطاردك.
+{Expression_Angry|Expression_Idle_Neutral}عليك أن تخافي كي تقهريها!!
+{|Expression_Idle_Neutral}مستعدة الآن؟
+
+@@ dog/conversations.dogconversation-movingobjectsquest._independenttextbubbleloc
+لنفعلها!
+
+@@ dog/conversations.dogconversation-movingobjectsquest.loctext
+[CancelTimer]{|Expression_Idle_Neutral}هل أنت مستعدة لتحد آخر؟
+{|Expression_Idle_Neutral}ستأتي من كل الاتجاهات.
+{Expression_Angry|Expression_Idle_Neutral}شدي عزيمتك!
+{Expression_Angry|Expression_Idle_Neutral}تصوري أنماط حركتها!
+{Expression_Angry|Expression_Idle_Neutral}استخدمي قدرتي ((الاندفاع)) و((انفجار الضوء))!
+{|Expression_Idle_Neutral}ثم تحركي!
+
+@@ dog/conversations.dogconversation-mullingoverthings01.loctext
+كان ذلك أداء جيدا هناك.
+{|Expression_Idle_Neutral}أنا أعيد التفكير في بعض الأمور.
+{|Expression_Idle_Neutral}واصلي على هذا النحو.
+
+@@ dog/conversations.dogconversation-mullingoverthings02.loctext
+ربما انتهى دوري هنا.
+
+@@ dog/conversations.dogconversation-mullingoverthings03.loctext
+سيكون لدي جواب لك قريبا.
+
+@@ dog/conversations.dogconversation-narrativemoment_three_1introduction._commenttext
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-narrativemoment_three_1introduction.loctext
+{|Expression_Idle_Neutral}أدرس الشيء نفسه كل عام.
+{|Expression_Idle_Neutral}الكلمات نفسها.
+{|Expression_Idle_Neutral}اللغة نفسها.
+{|Expression_Idle_Neutral}المعرفة لا تنكسر.
+{|Expression_Idle_Neutral}لا يمكنك أن تمحي شيئا تعلمته بعدما غزا عقلك.
+{|Expression_Idle_Neutral}كل ما عليك هو أن تبقي منفتحة على الاحتمالات.
+{|Expression_Idle_Neutral}ستيلا.
+{|Expression_Idle_Neutral}في كل مرة نجري فيها هذه التدريبات، أو أراك تساعدين طاقمك، أتذكر أول تلميذة ساعدتها.
+{|Expression_Idle_Neutral}كانت سيليست طفلة لامعة.
+{|Expression_Idle_Neutral}فقدت أمها، وكانت تجد صعوبة في التركيز.
+{|Expression_Idle_Neutral}كانت معاناتها اليومية هائلة.
+{|Expression_Idle_Neutral}لكنها كانت مصممة.
+{|Expression_Idle_Neutral}كانت تريد تلك المنحة الدراسية المرموقة.
+{|Expression_Idle_Neutral}تطلب الأمر تدريبا ودروسا بعد المدرسة ومكالمات مع والدها.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}لم تحصل على تلك المنحة.
+{|Expression_Idle_Neutral}لم تكن لديها أي فرصة.
+{|Expression_Idle_Neutral}تعلمت أنك حتى حين تجتهد، قد يكون سقوطك أشد.
+{|Expression_Idle_Neutral}كما قلت، إنها لعبة أرقام.
+{|Expression_Idle_Neutral}لم تعد كما كانت أبدا.
+{|Expression_Idle_Neutral}ولا أنا.
+
+@@ dog/conversations.dogconversation-narrativemoment_threeintroduction._commenttext
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-narrativemoment_threeintroduction.loctext
+{|Expression_Idle_Neutral}بين الحين والآخر...
+{|Expression_Idle_Neutral}يبرز واحد منهم عن البقية.
+{|Expression_Idle_Neutral}إنها لعبة أرقام.
+{|Expression_Idle_Neutral}ستكسرين بعض البيض.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}ثم تفقس إحداها في النهاية.
+
+@@ dog/conversations.dogconversation-narrativemoment_two_1introduction._commenttext
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-narrativemoment_two_1introduction.loctext
+{|Expression_Idle_Neutral}لم يكن الأمر نزهة للموهوبين أيضا.
+{|Expression_Idle_Neutral}كانت لهم تحدياتهم الخاصة.
+{|Expression_Idle_Neutral}كل ما في الأمر أنهم كانوا منفتحين على الاختبار.
+{|Expression_Idle_Neutral}وقد كوفئوا بسخاء على تفانيهم.
+{|Expression_Idle_Neutral}الضعفاء، مثلهم مثل الموهوبين، كان عليهم ترويض وحش.
+{|Expression_Idle_Neutral}وذلك الوحش كان أنا.
+{|Expression_Idle_Neutral}أنا العدو الذي سيتذكرونه.
+{|Expression_Idle_Neutral}أنا التنين الذي كان عليهم أن يصرعوه.
+{|Expression_Idle_Neutral}بالعمل الجاد.
+{|Expression_Idle_Neutral}والتفاني التام.
+{|Expression_Idle_Neutral}أو كان بوسعهم أن يتذمروا ويستسلموا.
+{|Expression_Idle_Neutral}ويغربوا عن وجهي إلى الأبد.
+
+@@ dog/conversations.dogconversation-narrativemoment_twointroduction._commenttext
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-narrativemoment_twointroduction.loctext
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}لم أشعر قط أنني ذات نفع حين كنت أدرس الموهوبين.
+{|Expression_Idle_Neutral}ولا كنت أستمتع بكسر عزائم الضعفاء.
+{|Expression_Idle_Neutral}وأنا أراهم يتخبطون فحسب.
+{|Expression_Idle_Neutral}لا يعرفون لماذا فرضت عليهم هذه التحديات.
+{|Expression_Idle_Neutral}لقد جنوا ذلك على أنفسهم.
+{|Expression_Idle_Neutral}كان عليهم أن يكونوا هناك، في الفصل.
+{|Expression_Idle_Neutral}كانت لديهم مهمة واحدة: أن يصغوا.
+{|Expression_Idle_Neutral}وبالكاد استطاعوا فعل ذلك.
+{|Expression_Idle_Neutral}وقد استمتعت بكل لحظة من ذلك.
+{|Expression_Idle_Neutral}لأنهم بالمشقة سيتعلمون.
+{|Expression_Idle_Neutral}يتعلمون كيف ينجون
+{|Expression_Idle_Neutral}يتعلمون كيف يصبحون أفضل.
+{|Expression_Idle_Neutral}يتعلمون كيف يكفون عن أن يكونوا عبئا، ويصبحون قادة.
+
+@@ dog/conversations.dogconversation-narrativemoment-one_1introduction._commenttext
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-narrativemoment-one_1introduction.loctext
+{|Expression_Idle_Neutral}لدي ذكرى واحدة أعتز بها على نحو خاص.
+{|Expression_Idle_Neutral}كان ذلك ذات يوم بعد حصة رياضة صاخبة على نحو خاص.
+{|Expression_Idle_Neutral}عادوا إلى صفي.
+{|Expression_Idle_Neutral}يغلون بالهرمونات واليأس.
+{|Expression_Idle_Neutral}كانت إحدى سنواتي الأولى في الوظيفة.
+{|Expression_Idle_Neutral}"تشكيل عقول الشباب"، هكذا قالوا لي.
+{|Expression_Idle_Neutral}على أي حال، لم أستطع السيطرة على أي منهم.
+{|Expression_Idle_Neutral}لم يكونوا يثبتون في أماكنهم ولو لثانية.
+{|Expression_Idle_Neutral}لم أكن أشكل أي شيء ذلك اليوم.
+{|Expression_Idle_Neutral}فقدت أعصابي.
+{|Expression_Idle_Neutral}بدأت أصرخ.
+{|Expression_Idle_Neutral}كان ذلك الشيء الوحيد الذي يفهمه أولئك الوحوش.
+{|Expression_Idle_Neutral}قلت لهم حقائق لن تتكشف لهم إلا لاحقا في حياتهم.
+{|Expression_Idle_Neutral}حين تفقد أحد والديك.
+{|Expression_Idle_Neutral}حين تفقد أعز أصدقائك.
+{|Expression_Idle_Neutral}حين تفقد عملك.
+{|Expression_Idle_Neutral}حين تبدأ بالتداعي من الداخل حقا.
+{|Expression_Idle_Neutral}بعد حادثة كتلك، كان ينبغي أن أتعلم درسا.
+{|Expression_Idle_Neutral}لكنني لم أفعل.
+{|Expression_Idle_Neutral}أقسمت أن أركز على الموهبة والتميز.
+{|Expression_Idle_Neutral}أقسمت ألا أفلت زمام نفسي مجددا، وشددت عزيمتي.
+
+@@ dog/conversations.dogconversation-narrativemoment-oneintroduction._commenttext
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-narrativemoment-oneintroduction.loctext
+{|Expression_Idle_Neutral}كنت معلمة.
+{|Expression_Idle_Neutral}وما زلت كذلك.
+{|Expression_Idle_Neutral}في ذلك الوقت، كان لدي فصل دراسي.
+{|Expression_Idle_Neutral}في نوع من المدارس يحرص على أن ينجح كل طالب.
+{|Expression_Idle_Neutral}نوع من المدارس يعلم أن "المال يشتري كل شيء"
+{|Expression_Idle_Neutral}وفي كل سبتمبر، كان يمتلئ بطلاب مستعدين للتعلم.
+{|Expression_Idle_Neutral}لكنهم في كل عام كانوا يخفقون في إبهاري.
+{|Expression_Idle_Neutral}يثرثرون فيما بينهم.
+{|Expression_Idle_Neutral}يتبادلون النظرات.
+{|Expression_Idle_Neutral}يغلقون آذانهم وعقولهم أمام دروسي.
+{|Expression_Idle_Neutral}أوغاد صغار طائشون.
+{|Expression_Idle_Neutral}جميعهم.
+
+@@ dog/conversations.dogconversation-realchoiceintroduction._independenttextbubbleloc
+غنيمة جيدة، أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-realchoiceintroduction.loctext
+لقد وفيت بوعدك وعثرت على هذه النفائس.
+أعلم أنها تعيد إليك ذكريات.
+{|Expression_Idle_Neutral}خاتمك من زواج سابق.
+{|Expression_Idle_Neutral}وتلك العملات... من أخيك، كما تقولين.
+{|Expression_Idle_Neutral}عليك أن تكفي عن التفكير في أمور كهذه.
+{|Expression_Idle_Neutral}ماضيك سيجلب لك العار دائما.
+{|Expression_Idle_Neutral}ماضيك سيثقلك ويحبطك.
+{|Expression_Idle_Neutral}قلبك هو من يجب أن يقودك إلى الأمام.
+{|Expression_Idle_Neutral}أريد منك أن تفعلي شيئا صعبا.
+{|Expression_Idle_Neutral}ربما مستحيلا في حالتك الراهنة.
+{|Expression_Surprise}أحتاج إلى واحدة من تلك النفائس.
+{|Expression_Surprise}خذي وقتك في الاختيار.
+{|Expression_Idle_Neutral}ثم يمكنك أن ((تعطيني)) إياها.
+
+@@ dog/conversations.dogconversation-realchoicemanualconversation._independenttextbubbleloc
+ها نحن ذا.
+
+@@ dog/conversations.dogconversation-realchoicemanualconversation.loctext
+{|Expression_Idle_Neutral}لا بد أن ذلك كان صعبا.
+{|Expression_Idle_Neutral}هكذا هي الحياة.
+{|Expression_Idle_Neutral}تعيشين.
+{|Expression_Idle_Neutral}وتخسرين.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}هل كنت تنتظرين شيئا في المقابل؟
+{|Expression_Surprise}سأتركك تختلين بنفسك بعض الوقت الآن، أيتها التلميذة.
+
+@@ dog/conversations.dogconversation-realchoicereminder._commenttext
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-realchoicereminder.loctext
+ما زال عليك أن ((تعطيني)) واحدة من تلك النفائس.
+
+@@ dog/conversations.dogconversation-recruitdogintroduction._independenttextbubbleloc
+يا صغيرة.
+
+@@ dog/conversations.dogconversation-recruitdogintroduction.loctext
+تبدين تائهة يا صغيرة.
+يمكنني أن أريك ما كان ينقصك طوال هذا الوقت.
+دعيني أصعد على متن قاربك.
+دروسي تبدأ الآن.
+
+@@ dog/conversations.dogconversation-releasedogvalidation._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-releasedogvalidation.loctext
+{|Expression_Idle_Neutral}لدي درس آخر لك.
+{|Expression_Idle_Neutral}وأنت قوية بما يكفي كي لا تنكسري.
+{|Expression_Idle_Neutral}...
+{|Expression_Surprise}أريدك أن تأخذيني إلى ((الباب الأبدي)).
+{|Expression_Empathy}أنت مؤهلة لذلك الآن.
+{|Expression_Empathy}لا داعي لأن نقول المزيد حتى نصل إلى هناك.
+{|Expression_Empathy}سكينة.
+{|Expression_Empathy}هدوء.
+{|Expression_Empathy}هذا تمرين جيد.
+{|Expression_Empathy}يبدأ الآن.
+
+@@ dog/conversations.dogconversation-sleepingoutside.loctext
+لماذا لا يوجد سقف فوق رأسي في الليل، أيتها التلميذة؟
+
+@@ dog/conversations.dogconversationstarving01.loctext
+{|Expression_Idle_Neutral}أنا.
+{|Expression_Idle_Neutral}أحتاج.
+{|Expression_Idle_Neutral}طعاما.
+
+@@ dog/conversations.dogconversationstarving02.loctext
+{|Expression_Idle_Neutral}أطعميني الآن!
+
+@@ dog/conversations.dogconversationstarving03.loctext
+{|Expression_Idle_Neutral}هل علي أن أذهب إلى المطبخ بنفسي؟
+{|Expression_Idle_Neutral}أطعميني!
+
+@@ dog/conversations.dogconversationstarvingmaster._commenttext
+توقفي!
+
+@@ dog/conversations.dogconversationstarvingmaster._independenttextbubbleloc
+ستيلا!
+
+@@ dog/conversations.dogconversation-storm-askmakeeasier.loctext
+ومن ناحية أخرى... ربما لست بارعة في هذا ببساطة!
+ربما لو سهلت الأمور، لفهمت حدودك على نحو أفضل.
+ما قولك؟
+
+@@ dog/conversations.dogconversation-storm-failedvalidation._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-storm-failedvalidation.loctext
+{|Expression_Idle_Neutral}يا له من انعدام موهبة مزر.
+{|Expression_Idle_Neutral}هذا يثير غثياني.
+{|Expression_Idle_Neutral}عليك أن تلتقطي ومضات البرق تلك.
+{|Expression_Idle_Neutral}عليك أن تلتقطي المزيد.
+{|Expression_Idle_Neutral}أحسني الأداء في المرة القادمة.
+
+@@ dog/conversations.dogconversation-talktodogabouttinyowlintroduction.loctext
+أتحدث عن بيفرلي؟
+أنا؟
+{|Expression_Pensive}ربما؟
+أقول ما يدور في ذهني!
+أنا مباشرة ودقيقة.
+كان عليك أن تعرفي ذلك من قبل، أيتها التلميذة.
+في هذه الحالة.
+...
+{|Expression_Pensive}لا أظن أنني انتقدت بيفرلي.
+{|Expression_Pensive}بالكاد لاحظت وجودها.
+
+@@ dog/conversations.dogconversation-threespiritsreleasedreminder01._commenttext
+آه...
+
+@@ dog/conversations.dogconversation-threespiritsreleasedreminder01.loctext
+أرجوك لا تضيعي وقتي بأمورك الصبيانية.
+
+@@ dog/conversations.dogconversation-threespiritsreleasedreminder02._commenttext
+أنت هناك.
+
+@@ dog/conversations.dogconversation-threespiritsreleasedreminder02.loctext
+{|Expression_Idle_Neutral}لست مستعدة بعد.
+{|Expression_Idle_Neutral}عودي في وقت آخر.
+{|Expression_Idle_Neutral}لا تزعجيني.
+
+@@ dog/conversations.dogconversation-toastreminder.loctext
+لقد بذلت بعض الجهد.
+أحسنت.
+
+@@ dog/conversations.dogconversation-wearingperiwinklevalidation._independenttextbubbleloc
+أيتها التلميذة!
+
+@@ dog/conversations.dogconversation-wearingperiwinklevalidation.loctext
+{Expression_Shouts|Expression_Unhappy}ما الذي ترتدينه؟
+{|Expression_Unhappy}عليك أن تعتزي بالملابس التي ترتدينها.
+{|Expression_Unhappy}طريقة لباسك ستبقى دائما أول انطباع يأخذه العالم عنك.
+{|Expression_Unhappy}سيحكم العالم على كتابك من غلافه القبيح بلون الونكا.
+{|Expression_Unhappy}إن ارتديت ذلك... حسنا... أخشى أنك تعلنين أن ذوقك رديء.
+{Expression_Shouts|Expression_Unhappy}لديك ((خزانة ملابس))؛ فلا داعي لارتداء هذه البشاعة بالذات.
+{|Expression_Unhappy}فليكن هذا درسا لك.
+{|Expression_Unhappy}درسا كان يجب أن تكوني قد تعلمته من قبل.
+{|Expression_Unhappy}سأنصرف الآن.
+{|Expression_Unhappy}لا أظن أنني أستطيع أن آخذك على محمل الجد وأنت تبدين هكذا.
+
+@@ dog/conversations.dogconversation-welcomedogreminder._commenttext
+تعالي إلى هنا!
+
+@@ dog/conversations.dogconversation-welcomedogreminder.loctext
+لا وقت نضيعه.
+الواجب ينتظر.
+
+@@ dog/conversations.dogconversation-welcomenewspirit01.loctext
+الكلمة هي الانضباط.
+
+@@ dog/conversations.dogconversation-welcomenewspirit02.loctext
+وقفتك غير صحيحة.
+
+@@ dog/conversations.dogfoodsame.loctext
+{|Expression_Idle_Neutral}لن آكل الشيء نفسه مرتين.
+
+@@ dog/conversations.dog-gossipmean1._commenttext
+قفي باستقامة!
+
+@@ dog/conversations.dog-gossipmean2._commenttext
+انتبهي لوقفتك!
+
+@@ dog/conversations.dog-gossipmean3._commenttext
+قليل من الانضباط!
+
+@@ dog/conversations.doghugaccept.loctext
+حسنا.
+
+@@ dog/conversations.doghughappy01.loctext
+لا بأس.
+
+@@ dog/conversations.doghughappy02.loctext
+جيد جدا.
+
+@@ dog/conversations.doghugrefuse.loctext
+{|Expression_Idle_Neutral}لا حاجة إلى التلامس الجسدي.
+
+@@ dog/conversations.doghugrefuse01.loctext
+{|Expression_Idle_Neutral}حافظي على المسافة.
+
+@@ dog/conversations.doghugrefuse02.loctext
+{|Expression_Idle_Neutral}لا تلمسيني.
+
+@@ dog/conversations.dogwelcome.loctext
+{|Expression_Idle_Neutral}انظري في عيني.
+{|Expression_Idle_Neutral}هذا أمر جاد.
+
+@@ dog/conversations.dogwelcomeend.loctext
+{|Expression_Idle_Neutral}تدريبك معي يبدأ اليوم.
+{|Expression_Idle_Neutral}أستطيع أن أرى ذلك في عينيك.
+{|Expression_Idle_Neutral}أنت مثقلة بأعباء هذه المهمة.
+{|Expression_Idle_Neutral}تحتاجين إلى توجيه.
+{|Expression_Idle_Neutral}إلى توازن.
+{|Expression_Idle_Neutral}إلى قوة.
+{|Expression_Idle_Neutral}إلى مهارات جديدة.
+{|Expression_Idle_Neutral}إلى من يعلمك.
+{|Expression_Idle_Neutral}وأنا من سيعلمك.
+{|Expression_Idle_Neutral}من الآن فصاعدا، لا تراجع.
+{|Expression_Idle_Neutral}ولا تلامس جسدي كذلك.
+{|Expression_Idle_Neutral}أريد إخلاصك التام وتعاونك الكامل.
+{|Expression_Idle_Neutral}سأشد عزيمتك وأقوي شجاعتك.
+{|Expression_Idle_Neutral}ولكن فقط...
+{|Expression_Idle_Neutral}إن...
+{|Expression_Idle_Neutral}أنت...
+{|Expression_Idle_Neutral}فعلت ما أقوله.
+{|Expression_Idle_Neutral}ولم تشككي في أساليبي أبدا.
+{|Expression_Idle_Neutral}والآن أصغي جيدا، أيتها التلميذة.
+{|Expression_Idle_Neutral}ستختبرين.
+{|Expression_Idle_Neutral}وستقيمين.
+{|Expression_Idle_Neutral}وستبكين.
+{|Expression_Idle_Neutral}وفي النهاية...
+{|Expression_Idle_Neutral}ستنجحين.
+{|Expression_Idle_Neutral}حسنا، يكفي هذا.
+{|Expression_Idle_Neutral}لنر من أي معدن أنت.
+{|Expression_Idle_Neutral}تحد حقيقي في انتظارك.
+{|Expression_Idle_Neutral}انهضي!
+{|Expression_Idle_Neutral}بسرعة!
+
+@@ dog/conversations.foodaccept.loctext
+{Eat}شكرا لك على الوجبة.
+
+@@ dog/conversations.foodaccept_dislike.loctext
+{Eat}لا آكل هذا إلا للضرورة.
+
+@@ dog/conversations.foodaccept_like.loctext
+{Eat}هذا يفي بالغرض!
+
+@@ dog/conversations.foodaccept_love.loctext
+{Eat}لهذا الطبق عمق ونكهة مذهلان. شكرا لك.
+
+@@ dog/conversations.foodrefuse.loctext
+لست جائعة كثيرا في الوقت الحالي.
+
+@@ dog/conversations.foodrefuse_inedible.loctext
+هذا لا يعد طعاما بالمعنى الدقيق.
+
+@@ dog/conversations.foodrefuse_same.loctext
+أليس هذا ما قدمته لي في المرة السابقة.
+لا بد أن لديك شيئا آخر؟
+
+@@ dog/conversations.foodrefuse_same_fallback01.loctext
+هل تذكرين آخر شيء أعطيتني إياه؟
+أنا أذكره جيدا، ولا أريده مرة أخرى.
+
+@@ dog/conversations.foodrefuse_same_fallback02.loctext
+أرجو أن تتذكري...
+{|Expression_Idle_Neutral}أنا أقدر التعلم والنمو.
+{|Expression_Idle_Neutral}ونسيانك أنك أعطيتني هذا الطبق للتو أمر لا يغتفر.

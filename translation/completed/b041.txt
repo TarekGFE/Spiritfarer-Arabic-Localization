@@ -1,0 +1,246 @@
+## FILE walrus/conversations.txt  — speaker: Susan the Collector
+
+@@ walrus/conversations.dishescollection-completeconversation.loctext
+أصرت طاهية بارعة الآن؟
+{|Expression_Unhappy}ألديك كتاب طبخ في المكتبات الآن؟
+{|Expression_Unhappy}وما عساه يكون عنوانه؟
+{|Expression_Unhappy}"ستيلا، الطاهية السحرية"؟
+{|Expression_Unhappy}"كيف تطبخ بالنور الأبدي"؟
+{|Expression_Unhappy}"نقل الأرواح: طريقك إلى وجبة لائقة في منتصف الأسبوع"؟
+{|Expression_Pensive}...
+{|Expression_Pensive_to_Idle}كانت كلها عناوين من تأليفي!
+{|Expression_Unhappy}وحقوقها محفوظة.
+{|Expression_Unhappy}فلا تخطر لك أي أفكار، مفهوم؟
+{|Expression_Unhappy}حسنا، كانت رحلة صاخبة تدور حول الأطباق.
+{|Expression_Unhappy}أنت... بالكاد تطبخين.
+{|Expression_Unhappy}وأنا... أؤدي عملا شريفا.
+{Buy_1|Expression_Unhappy}لن أفتقد أحاديثنا الصغيرة عن الطعام.
+
+@@ walrus/conversations.dishescollection-halfconversation.loctext
++=انظري إلى نفسك=+.
+{|Expression_Idle_Neutral}ما زلت تصنعين ((الأطباق)).
+{|Expression_Idle_Neutral}أحسنت.
+{|Expression_Unhappy}لا تستسلمي أبدا، حتى حين يقول الناس إنك فاشلة في ذلك.
+{|Expression_Unhappy}وصدقيني.
+{|Expression_Unhappy}الناس يتحدثون عن طبخك الرديء.
+{Buy_1|Expression_Unhappy}وداعا.
+
+@@ walrus/conversations.dishescollection-quarterconversation.loctext
+ما الذي لدينا هنا؟
+{|Expression_Unhappy}أهذا طعام؟
+{|Expression_Unhappy}أهذا ((طبق))؟
+{|Expression_Unhappy}أتحاولين طبخ شيء على قاربك ذاك؟
+{|Expression_Unhappy}أأنت طاهية؟
+{|Expression_Unhappy}أتملكين كتاب طبخ واحدا أصلا؟
+{|Expression_Pensive}...
+{|Expression_Pensive_to_Idle}"النور الأبدي يفعل كل شيء عني!"
+{|Expression_Idle_Neutral}هذا جوابك عن كل شيء!
+{|Expression_Idle_Neutral}أنتم يا ناقلي الأرواح طينة عجيبة من البشر!
+{|Expression_Idle_Neutral}لمجرد أنكم تحملون ذلك النور الأبدي، تظنون أنفسكم عظماء.
+{|Expression_Idle_Neutral}لا تعرفون معنى العمل الحقيقي!
+{|Expression_Idle_Neutral}لماذا أهدر وقتي الثمين في الحديث معك أصلا؟
+{Buy_2|Expression_Idle_Neutral}تفضلي.
+{|Expression_Idle_Neutral}وتذكري، التمرين يصنع الإتقان.
+{|Expression_Idle_Neutral}لا أن هذا شيء قد تعرفينه يوما!
+
+@@ walrus/conversations.dishescollection-threequartersconversation.loctext
+{|Expression_Idle_Neutral} المزيد من ((الأطباق)).
+{|Expression_Idle_Neutral}هذا مذهل.
+{|Expression_Idle_Neutral}لا يكف ناقلو الأرواح الجدد عن إدهاشي.
+{|Expression_Idle_Neutral}يعتمدون دائما على ذلك النور الأبدي!
+{Buy_2|Expression_Idle_Neutral}يا لها من حياة تلك التي تعيشينها.
+
+@@ walrus/conversations.figurinecollection-completeconversation.loctext
+{|Expression_Idle_Neutral}حسنا، حسنا.
+{|Expression_Unhappy}عدت مع... +=دماك=+ المخيفة!
+{|Expression_Unhappy}هذه الأشياء مسكونة بالأرواح حتما، أنت تعرفين ذلك، صحيح؟
+{|Expression_Unhappy}بل إنك تبدين ملعونة أنت أيضا.
+{|Expression_Unhappy}أرى ذلك في عينيك.
+{|Expression_Unhappy}لقد رأت هاتان العينان أشياء.
+{|Expression_Unhappy}أشياء من خارج هذا العالم.
+{|Expression_Unhappy_To_Idle}أشياء من أعماق الهاوية.
+{|Expression_Idle_Neutral}عليك حقا أن تقلعي عن عادة جمع هذه الأغراض الغريبة.
+{|Expression_Idle_Neutral}سيصفو ذهنك.
+{|Expression_Idle_Neutral}بل سأنال أنا أيضا شيئا من راحة البال.
+{Buy_2|Expression_Idle_Neutral}خذي هذا.
+{|Expression_Unhappy}واغربي عن وجهي فحسب.
+
+@@ walrus/conversations.figurinecollection-quartercomplete.loctext
+{|Expression_Idle_Neutral}حسنا، لنر، ما الذي جلبته الآن؟
+{|Expression_Idle_Neutral}يبدو أنه نوع من...
+{|Expression_Idle_Neutral}...
+{|Expression_Surprise}+=لماذا.=+
+{|Expression_Idle_Neutral}لماذا، باسم كل ما هو مقدس وجميل، تحملين هذا الشيء البشع معك؟
+{|Expression_Idle_Neutral}إنه لا يؤذي عيني فحسب، بل يجرح جوهر روحي ذاته.
+{|Expression_Idle_Neutral}لكن... مهلا... إنني أعرف هذا.
+{|Expression_Idle_Neutral}أوه.
+{Buy_2|Expression_Idle_Neutral}+=أوه، لا.=+
+{|Expression_Idle_Neutral}كان علي أن أعرف منذ البداية!
+{|Expression_Idle_Neutral}إنه +=ذلك الرجل=+، أليس كذلك، هو من أرسلك!
+{|Expression_Unhappy}ذلك المحتال السطحي المادي التافه الذي يدعي الثقافة!
+{|Expression_Idle_Neutral}+=هو=+ من أرسلك إلى هنا، أليس كذلك؟
+{|Expression_Unhappy}يا له من ابن عرس ملتو غدار!
+{|Expression_Unhappy}إنه غاضب لأنه خسر مطبوعته الخشبية الصغيرة الثمينة، أليس كذلك؟
+{|Expression_Unhappy}حسنا، لن يراها مجددا أبدا، أضمن لك ذلك!
+{|Expression_Unhappy}لعله يتعلم شيئا أو اثنين عن الزهد!
+{|Expression_Idle_Neutral}أما عن هذه المجموعة السخيفة إلى حد العبث، ف"مكافأتك" هي، لنر...
+{Buy_2|Expression_Idle_Neutral}...
+{Buy_2|Expression_Idle_Neutral}لا.
+{|Expression_Idle_Neutral}هذا مستحيل.
+{|Expression_Idle_Neutral}لا، لا يمكن أن تكون الأقدار بهذه القسوة.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}حسنا، لا بأس!
+{Buy_1|Expression_Idle_Neutral}خذيها فحسب! خذي تلك المطبوعة الخشبية اللعينة! وعودي إلى ذلك الأحمق الثرثار!
+{|Expression_Idle_Neutral}فقط...
+{Buy_1|Expression_Idle_Neutral}خذي ما شئت، واغربي عن وجهي!
+
+@@ walrus/conversations.fishcollection-complete.loctext
+{|Expression_Unhappy}المحيطات خاوية الآن.
+{|Expression_Unhappy}يا لها من هدية جلبتها لي!
+{|Expression_Unhappy}لا تجد ناقلة الأرواح ((سمكة)) إلا واصطادتها.
+{|Expression_Unhappy}أتدركين أن الماء بيتها؟
+{|Expression_Unhappy}أنت تنتزعينها من بيوتها.
+{|Expression_Unhappy}عار عليك...
+{Expression_Unhappy}لحسن حظي وحظ الأسماك، يمكنك التوقف الآن.
+{|Expression_Unhappy}اكتملت هذه المجموعة.
+{Buy_1|Expression_Unhappy_to_Idle}وفي الوقت المناسب تماما.
+
+@@ walrus/conversations.fishcollection-halfcomplete.loctext
++=تهانينا=+!
+{|Expression_Unhappy}لقد قطعت نصف الطريق في صيد وخنق نصف أنواع ((الأسماك)) في هذا العالم!
+{|Expression_Idle_Neutral}وهل تطبخينها بعد ذلك أيضا؟
+{|Expression_Idle_Neutral}وتقدمينها لركابك؟
+{|Expression_Idle_Neutral}هذا...
+{Buy_2|Expression_Idle_Neutral}أف، لا أريد أن أفكر في هذا.
+{Buy_1|Expression_Idle_Neutral}خذي هذا وارحلي.
+
+@@ walrus/conversations.fishcollection-quartercomplete.loctext
+{|Expression_Idle_Neutral}+=يا للإثارة=+.
+{|Expression_Idle_Neutral}بدأت "تجمعين" نوعا جديدا من الخردة.
+{Buy_2|Expression_Idle_Neutral}هذه المرة، إنها ((الأسماك)).
+{|Expression_Unhappy}رائحتها كريهة وكلها قبيحة بشكل مريع، ومع ذلك لا تستطيعين مقاومة اصطيادها كلها، أليس كذلك؟
+{|Expression_Unhappy}لحسن حظي، لن تتمكني على الأرجح من إكمال هذه المجموعة.
+{|Expression_Unhappy}إنها ملاعين صغيرة زلقة.
+
+@@ walrus/conversations.fishcollection-threequartercomplete.loctext
++=أوه، رائع=+!
+{|Expression_Unhappy}بينما كنت تفتكين ب((الأسماك)) يمينا ويسارا، كنت أنا أفعل شيئا مهما.
+{|Expression_Idle_Neutral}لا، لن أخبرك.
+{|Expression_Idle_Neutral}فذلك سيحنث بقسمي المقدس بصفتي الجامعة.
+{|Expression_Idle_Neutral}وواجبي أن آخذ هذا السر معي إلى العالم الآخر.
+{Buy_2|Expression_Idle_Neutral}غادري جزيرتي؛ لدي أمور أهم أنشغل بها.
+
+@@ walrus/conversations.gemcollection-complete.loctext
++=أحسنت صنعا=+.
+{|Expression_Unhappy}ما نحن إلا فانون في حضرتك.
+{|Expression_Unhappy}أخبرينا، يا ناقلة الأرواح العظيمة!
+{|Expression_Unhappy}ما الذي يمكنني أن أعطيك إياه ليروي شهيتك الهائلة؟
+{|Expression_Unhappy}حسنا...
+{|Expression_Unhappy}بهذا تنتهي الملحمة المشوقة لعدد ((الجواهر)) التي تستطيعين جلبها إلي!
+{Buy_2|Expression_Unhappy}لا تنسي ألا تراسليني.
+{Buy_1|Expression_Unhappy_to_Idle}-=متعجرفة تدعي معرفة كل شيء=-.
+
+@@ walrus/conversations.gemcollection-halfcomplete.loctext
+أوه، واو.
+{|Expression_Unhappy}قطعت نصف الطريق، يا جامعة الحجارة اللامعة.
+{|Expression_Unhappy}لا بد أنك تعشقين منظرها.
+{|Expression_Idle_Neutral}تسليك هذه الأشياء الفانية.
+{|Expression_Idle_Neutral}هذا متوقع.
+{Buy_2|Expression_Idle_Neutral}حسنا، لن أعطلك.
+{|Expression_Idle_Neutral}اذهبي.
+
+@@ walrus/conversations.gemcollection-quartercomplete.loctext
+{|Expression_Idle_Neutral}+=حجارة لامعة مكسورة=+.
+{|Expression_Idle_Neutral}يا للبهجة!
+{|Expression_Idle_Neutral}حسنا، ينتظرك يوم طويل.
+{Buy_2|Expression_Unhappy}اسمعي، لا تدعيني أعطلك يا ناقلة الأرواح.
+{|Expression_Unhappy}لديك وظيفتان الآن: إيجاد ((الجواهر)) وإيجاد الأرواح.
+{|Expression_Unhappy}وبالمناسبة...
+{|Expression_Unhappy}من ذا الذي اخترع اسما سخيف الوقع ك"ناقلة الأرواح"؟
+{|Expression_Unhappy}وقعه فظيع ولا ينساب على اللسان كاسمي.
+{|Expression_Unhappy}-=سوزان. سو-زان.=-
+{|Expression_Unhappy}+=سوزان الجامعة للتحف.=+
+
+@@ walrus/conversations.gemcollection-threequarterscomplete.loctext
+أوه، يا للروعة!
+{|Expression_Unhappy}لقد نهبت تقريبا كل ((الجواهر)) الثمينة من حولنا.
+{|Expression_Idle_Neutral}يا لحظ هذا العالم!
+{|Expression_Idle_Neutral}أيتها المدمرة العظيمة، أرينا سبلك.
+{|Expression_Idle_Neutral}أيتها العظيمة...
+{|Expression_Idle_Neutral}حسنا، من الواضح أنك لا تصغين أصلا.
+{Buy_1|Expression_Idle_Neutral}خذي هذا وارحلي.
+
+@@ walrus/conversations.metalcollection-completeconversation.loctext
+{|Expression_Idle_Neutral}+=ها نحن أولاء=+!
+{|Expression_Idle_Neutral}+=مجددا=+!
+{|Expression_Idle_Neutral}ما زلت ماضية بقوة مع السبائك؟
+{|Expression_Idle_Neutral}مهنتي تكبل يدي حرفيا.
+{|Expression_Idle_Neutral}علي أن أقبل القمامة التي تجلبينها لي.
+{|Expression_Idle_Neutral}ما الأمر هذه المرة؟
+{|Expression_Idle_Neutral}جيوبك ممتلئة ب((السبائك)).
+{|Expression_Unhappy}تذكري أن تخرجيها قبل أن تذهبي للسباحة.
+{Buy_1|Expression_Unhappy}إليك شيئا صغيرا لأريك أنني أهتم.
+{|Expression_Unhappy}لا بك، بل بفعل إظهار الاهتمام.
+
+@@ walrus/conversations.metalcollection-halfconversation.loctext
+{|Expression_Idle_Neutral}قطعت نصف الطريق نحو صهر عقلي حتى يصير عجينة بكل هذه ((السبائك)).
+{Buy_1|Expression_Idle_Neutral}خذي هذا وانصرفي، لا أستطيع التفكير وأنت أمامي.
+
+@@ walrus/conversations.metalcollection-quarterconversation.loctext
+{|Expression_Idle_Neutral}ماذا تريدين؟
+{|Expression_Idle_Neutral}صارت ((السبائك)) الآن.
+{|Expression_Unhappy}أوه، هذا رائع حقا.
+{|Expression_Unhappy_to_Idle}لا أطيق صبرا حتى تصهري ((سبائك)) جديدة.
+{|Expression_Unhappy}أمزح!
+{|Expression_Unhappy}لا يهمني الأمر ولو لثانية.
+{|Expression_Unhappy}ليتك تصهرين قاربك ذاك بدلا منها.
+{Buy_2|Expression_Unhappy}انصرفي الآن. خذي هذا.
+
+@@ walrus/conversations.metalcollection-threequartersconversation.loctext
+{|Expression_Idle_Neutral}المزيد من ((السبائك))!
+{|Expression_Idle_Neutral}أين وصلنا الآن؟
+{|Expression_Pensive}...
+{|Expression_Pensive_to_Idle}معك حق، لا يهم.
+{|Expression_Unhappy}كل شيء بلا جدوى معك.
+{Buy_2|Expression_Unhappy}إليك شيئا.
+{|Expression_Unhappy}اعتبريه عربون ثقتي بك.
+{|Expression_Unhappy}ليس بالشيء الكثير!
+
+@@ walrus/conversations.walrus_firstconversation._commenttext
+أوه، رائع، لقد وجدتني.
+
+@@ walrus/conversations.walrus_firstconversation.loctext
+{Buy_2|Expression_Idle_Neutral}أوه، +=رائع=+.
+{Buy_2|Expression_Idle_Neutral}مدهش حقا.
+{Buy_2|Expression_Idle_Neutral}ناقلة الأرواح هنا.
+{|Expression_Idle_Neutral}على هذه الصخرة التي هجرتها الآلهة.
+{|Expression_Idle_Neutral}في وسط المحيط.
+{|Expression_Idle_Neutral}قطعت كل هذه المسافة إلى هنا.
+{|Expression_Idle_Neutral}رأت سطح الجرف البارد شديد الانحدار في الأسفل، بسلمه المكسور.
+{|Expression_Idle_Neutral}رأت كل ذلك وقالت في نفسها: "نعم، كم هو مغر، لا شك أنني مرحب بي هنا!"
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}حسنا، لقد وجدتني، ولا فائدة من الهرب بعد الآن.
+{|Expression_Idle_Neutral}دعيني أعيد لك الأسطوانة القديمة.
+{|Expression_Idle_Neutral}احم.
+{|Expression_Idle_Neutral}يا ناقلة الأرواح التي لا أعرف اسمها ولا يهمني أن أعرفه، أنا الجامعة، المعروفة أيضا باسم سوزان.
+{|Expression_Idle_Neutral}لقد لعبت بي الآلهة، بكل غطرستها المادية، لعبة قاسية.
+{|Expression_Idle_Neutral}فكما ترين، لست الجامعة باختياري، بل بحكم الواجب.
+{|Expression_Idle_Neutral}فبنهبك الذي لا يتوقف لعجائب هذا العالم المحدودة جدا،
+{|Expression_Idle_Neutral}ستكدسين دون شك مجموعة من الخردة تضاهي أعظم مكبات النفايات في التاريخ.
+{|Expression_Idle_Neutral}وواجبي أن "أكافئ" هذا السلوك الشائن بمزيد من الخردة، طبعا.
+{|Expression_Idle_Neutral}يا للمفارقة، أليس كذلك؟
+{|Expression_Idle_Neutral}كان أسلافي يطلبون الحزم المتراكمة أجرا لهم، ليفعلوا بها ما لا يعلمه أحد.
+{|Expression_Idle_Neutral}لكن الوصف الوظيفي لا يذكر شيئا عن ذلك، ولا رغبة لي إطلاقا في قذارتك.
+{|Expression_Idle_Neutral}لذا حين يحين الوقت، أريني أي تشكيلات وحشية تمكنت من جمعها،
+{|Expression_Idle_Neutral}وخذي مكافأتك التافهة،
+{|Expression_Idle_Neutral}وارحلي.
+{|Expression_Unhappy}بسرعة.
+{Buy_1|Expression_Unhappy}ونظفي ما تخلفينه وراءك.
+
+@@ walrus/conversations.welcome.loctext
+{|Expression_Unhappy}ماذا تريدين؟ هيا أنجزي ما جئت له!
+
+@@ walrus/conversations.welcome1.loctext
+{|Expression_Idle_Neutral}أتعرفين، أحب حسائي كما أحب جزيرتي.
+{|Expression_Unhappy}خاليا من ناقلات الأرواح.
+{Buy_1|Expression_Unhappy}انصرفي.

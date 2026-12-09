@@ -1,0 +1,138 @@
+key: quests/owl.builddesk._descriptionloc -6933478029509012812 v1 Revised
+((حسني)) معرض غوستاف بإضافة ((مكتب حداثي عتيق)).
+
+key: quests/owl.buildforge._descriptionloc 4152001156868793931 v1 Revised
+((ابني)) ((حدادة)).
+
+key: quests/owl.buildforge._flavortextloc -8724045309425623070 v1 Revised
+اقترح غوستاف إضافة ((حدادة)) إلى القارب، ملمحا إلى أننا قد نحتاج إليها لاحقا.
+
+key: quests/owl.buildforge._namekeyloc 8781366174651195809 v1 Revised
+الحداد البارع
+
+key: quests/owl.buildloom._descriptionloc 3706712219299529537 v1 Revised
+((ابني)) ((نولا)).
+
+key: quests/owl.buildmailbox._descriptionloc -2193914830540838674 v1 Revised
+((طوري)) القارب بإضافة ((صندوق بريد)).
+
+key: quests/owl.buildoffice._descriptionloc -4612649923947929280 v1 Revised
+((ابني)) ((معرض غوستاف)).
+
+key: quests/owl.buildoffice._flavortextloc -8781705560130547924 v1 Revised
+ما هي المنطقة متعددة الأغراض؟ ولماذا يحتاج غوستاف إلى واحدة؟ يبدو هذا عملا كبيرا لشخص واحد! آمل حقا أن تبعث المرح في أجواء القارب.
+
+key: quests/owl.buildoffice._namekeyloc -7461194458113914702 v1 Revised
+بيت باو
+
+key: quests/owl.buildowlsbuilding.description -8198439337773572098 v1 Revised
+((ابني)) ((الصالة)).
+
+key: quests/owl.buildsawmill._descriptionloc 8372557844463661289 v1 Revised
+((ابني)) ((منشرة)).
+
+key: quests/owl.buildsmelter._descriptionloc 4979963452881497626 v1 Revised
+((ابني)) ((مسبكا)).
+
+key: quests/owl.clock._descriptionloc -8676171404599894335 v1 Revised
+((حسني)) معرض غوستاف بإضافة ((ساعة التقشف المفرط)).
+
+key: quests/owl.compositequest._flavortextloc -6739470051356651163 v1 Revised
+بعد أن انتهى معرضه، يقول غوستاف إنه مستعد للرحيل، وطلب مني أن أصحبه إلى ((الباب الأبدي)).
+
+key: quests/owl.compositequest._namekeyloc -7368011703947193744 v1 Revised
+عازف الكمان العجوز
+
+key: quests/owl.deskquest._flavortextloc 22335643639748003 v1 Revised
+يحتاج غوستاف إلى طاولة مكتب لغرفة عمله. سمع عن نجار ماهر يعيش في ((أوكسبري))، لكنه لم يستطع التواصل معه. ربما تستطيع شريكته، التي تعمل في مقهى هناك، أن تساعدنا؟
+
+key: quests/owl.deskquest._namekeyloc -7445896717997985642 v1 Revised
+البحث عن إريش ديسكمان
+
+key: quests/owl.equiptheboat._flavortextloc 6685494974072777710 v1 Revised
+كلفني غوستاف بتهيئة الأساس لمعرضه الذي يخطط له. ولهذه الغاية، يحتاج مني أن أجهز القارب بمجموعة متنوعة من المحطات.
+
+key: quests/owl.equiptheboat._namekeyloc -5228034668194426752 v1 Revised
+جاهزون للانطلاق
+
+key: quests/owl.feedaveragefood._descriptionloc -8324885042224527061 v1 Revised
+اجلبي ((طاجنا)) إلى النجار.
+
+key: quests/owl.feedbadfood._descriptionloc -1772255415669829593 v1 Revised
+اجلبي ((سمكا مشويا)) إلى النجار.
+
+key: quests/owl.feedgoodfood._descriptionloc -6829722892012184659 v1 Revised
+اجلبي طبق ((بر وبحر)) إلى النجار.
+
+key: quests/owl.fireplace._descriptionloc -7562440112447016692 v1 Revised
+((حسني)) معرض غوستاف بإضافة ((مدفأة نوردية كلاسيكية جديدة)).
+
+key: quests/owl.flagquest._descriptionloc -2357131047046901280 v1 Revised
+((طوري)) القارب بإضافة ((تمثال مقدمة)).
+
+key: quests/owl.flagquest._flavortextloc 7889624614096791049 v1 Revised
+عندما انضم غوستاف إلى الطاقم، علق على "كآبة" مقدمة القارب. وسيسره تمثال مقدمة كثيرا.
+
+key: quests/owl.flagquest._namekeyloc 3646577271125794151 v1 Revised
+منحوت من الذهب الخالص
+
+key: quests/owl.flagquest_1._descriptionloc -2856919064488570152 v1 Revised
+سافري إلى ((الباب الأبدي)).
+
+key: quests/owl.fullyfurnishhouse._flavortextloc -8132318699977420572 v1 Revised
+بعد أن أصبح معرض غوستاف يعمل بالكامل، صار غوستاف مستعدا لبدء ملئه بالقطع. ومع أنه قادر على فعل كل شيء بنفسه، طلب مني أن أبقى متأهبة لأي من القطع الكبيرة التي قد يلزم صنعها في المكان.
+
+key: quests/owl.fullyfurnishhouse._namekeyloc -5739980716020856380 v1 Revised
+مكتمل التجهيز
+
+key: quests/owl.gotocollectorsisland._descriptionloc 5349292774464832697 v1 Revised
+سافري إلى ((متحف سوزان)) عند الإحداثيات <nobr>((-150، 150))</nobr>.
+
+key: quests/owl.hoursaboardquest_2._descriptionloc 5445912092466899959 v1 Revised
+انتظري حتى يعطيك غوستاف المزيد من التصاميم للمعرض.
+
+key: quests/owl.hoursaboardquest_3._descriptionloc 1002492829457694326 v1 Revised
+انتظري حتى يعطيك غوستاف المزيد من التصاميم للمعرض.
+
+key: quests/owl.maininventoryquest._descriptionloc 8155739517119299357 v1 Revised
+احصلي على ((المطبوعة الخشبية)) المفقودة من الجامعة للتحف.
+
+key: quests/owl.owl._talktodescription -2130944418600992629 v1 Revised
+تحدثي إلى غوستاف.
+
+key: quests/owl.paywoodworker._descriptionloc 4838447443330424597 v1 Revised
+ادفعي للنجار أجره البالغ 450,000 ((لمعة)).
+
+key: quests/owl.recruitowl._flavortextloc -7654489561079236096 v1 Revised
+شخص ما في ((فوروغاوا)) طلب مساعدتي بحماس لإكمال مجموعة من المطبوعات الخشبية التقليدية. لم أتعرف عليه، لكن يبدو أنه يعرفني جيدا.
+
+key: quests/owl.recruitowl._namekeyloc 5890182437744707434 v1 Revised
+خمس لوحات لجبل فوروغاوا
+
+key: quests/owl.spiritprogressquest._descriptionloc 6489888575227669983 v1 Revised
+اصحبي غوستاف إلى ((الباب الأبدي)).
+
+key: quests/owl.talktogirlfriend._descriptionloc -6510098298721206838 v1 Revised
+اعثري على شريكة النجار في مقهى في ((أوكسبري)).
+
+key: quests/owl.talktogirlfriendagain._descriptionloc 1401151349187340567 v1 Revised
+لا تخبري شريكة النجار في ((أوكسبري)).
+
+key: quests/owl.talktoowldenizen2._descriptionloc -8016130866378128371 v1 Revised
+أبلغي جامع الأعمال الفنية بما حدث.
+
+key: quests/owl.talktoowldenizen3._descriptionloc -5213296729136808888 v1 Revised
+((أعطي)) ((المطبوعة الخشبية)) إلى جامع الأعمال الفنية في ((فوروغاوا)).
+
+key: quests/owl.talktoshopkeeper._descriptionloc 9049049255727376752 v1 Revised
+اسألي صاحب المتجر عن المطبوعة المفقودة.
+
+key: quests/owl.talktowoodworker._descriptionloc -7933398457672888415 v1 Revised
+اعثري على النجار الذي يتسكع في ((حديقة أمبرتاون)).
+
+key: quests/owl.talktowoodworkeragain._descriptionloc 8754712364891979837 v1 Revised
+أخبري النجار أن شريكته ستقبل عودته.
+
+key: quests/owl.useforge._descriptionloc -6837561956274172187 v1 Revised
+استخدمي ((الحدادة)).
+

@@ -1,0 +1,39 @@
+key: quests/butterflies.butterflies._talktodescription 698062726980352901 v1 Revised
+تحدثي إلى ليلي.
+
+key: quests/butterflies.memory1._descriptionloc 6086069607667874581 v1 Revised
+قابلي ليلي عند ((مزار هامينغبرغ))، في ((الليل)).
+
+key: quests/butterflies.memory1._flavortextloc 8797308394592967994 v1 Revised
+أسمع صوت ليلي. إنها معي هنا، بطريقة ما. لنتوجه إلى ((هامينغبرغ)). أريد أن أسمع صوتها من جديد.
+
+key: quests/butterflies.memory1._namekeyloc 9150096479699130342 v1 Revised
+وقت في الغربة
+
+key: quests/butterflies.memory2._descriptionloc -3427873794151500811 v1 Revised
+قابلي ليلي عند ((مزار فوروغاوا))، في ((الليل)).
+
+key: quests/butterflies.memory2._flavortextloc 7439828589075838629 v1 Revised
+لا أتذكر كل هذه الأشياء. لقد مر وقت طويل. سماع صوت ليلي أشبه بأغنية حلوة.
+
+key: quests/butterflies.memory2._namekeyloc -725141245111922749 v1 Revised
+شق طريقي وحدي
+
+key: quests/butterflies.memory3._descriptionloc -7273829417208348773 v1 Revised
+قابلي ليلي عند ((مزار أوكسبري))، في ((الليل)).
+
+key: quests/butterflies.memory3._flavortextloc -66086822971122940 v1 Revised
+لا أريد أن أتوقف، حتى لو كان سماع هذه الأشياء مؤلما. ليلي، علينا أن نواصل.
+
+key: quests/butterflies.memory3._namekeyloc 7567560001779447132 v1 Revised
+روابط العائلة
+
+key: quests/butterflies.memory4._descriptionloc -8191173350999833538 v1 Revised
+قابلي ليلي عند ((مزار قمم الضباب الرمادي))، في ((الليل)).
+
+key: quests/butterflies.memory4._flavortextloc 1190101258169956730 v1 Revised
+آه يا ليلي. أعرف أن هذا مؤلم لك. لقد اقتربنا... معا.
+
+key: quests/butterflies.memory4._namekeyloc -5874878615723616128 v1 Revised
+إلى التندرا
+

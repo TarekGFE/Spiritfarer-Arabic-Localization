@@ -1,0 +1,30 @@
+key: items/recipe.recipe_01_01_nicefishdish.description 2528701225707068195 v1 Placeholder
+وصفة لطبق سمك لذيذ
+
+key: items/recipe.recipe_01_01_nicefishdish.displayname 4968249740283787367 v1 Placeholder
+وصفة طبق سمك لذيذ
+
+key: items/recipe.recipe_01_02_veggieplatter.description -7414773193597574065 v1 Placeholder
+وصفة لوجبة طبق خضار مشكل
+
+key: items/recipe.recipe_01_02_veggieplatter.displayname 8027766959149630658 v1 Placeholder
+وصفة طبق الخضار المشكل
+
+key: items/recipe.recipe_01_03_popcorn.description -1692933075495462794 v1 Placeholder
+وصفة لبعض الفشار
+
+key: items/recipe.recipe_01_03_popcorn.displayname 403417233666678756 v1 Placeholder
+وصفة الفشار
+
+key: items/recipe.recipe_01_04_nicegrilledfish.description -3277645415050014865 v1 Placeholder
+وصفة لسمكة مشوية لذيذة
+
+key: items/recipe.recipe_01_04_nicegrilledfish.displayname -3381975887304292918 v1 Placeholder
+وصفة سمكة مشوية لذيذة
+
+key: items/recipe.recipe_01_05_roastedveggie.description 625608564612914446 v1 Placeholder
+وصفة لبعض الخضار المحمصة
+
+key: items/recipe.recipe_01_05_roastedveggie.displayname -2802592412265684353 v1 Placeholder
+وصفة الخضار المحمصة
+

@@ -1,0 +1,321 @@
+key: quests/frog.bigmeal.description 4770153881206334463 v1 Revised
+يريد أتول تنظيم وليمة كبيرة.
+
+key: quests/frog.bigmeal.flavortext -390769579457979992 v1 Revised
+عشاء عائلي كبير فكرة رائعة. لم يبق إلا أن أتولى العمل كله بنفسي.
+
+key: quests/frog.bigmeal.name -7372857449623162388 v1 Revised
+على الطريقة العائلية
+
+key: quests/frog.buildbuildings.description -6554368357230750834 v1 Revised
+أضيفي ((منشرة)) لأتول على قاربك.
+
+key: quests/frog.buildbuildings.flavortext 5305616164464275105 v1 Revised
+يظن أتول أن قاربي خال من دون منشرة. كلما زاد العدد زادت البهجة، أليس كذلك؟
+
+key: quests/frog.buildbuildings.name 3575523345952318978 v1 Revised
+أعمال الخشب
+
+key: quests/frog.buyadecoration-desk.description 1203165370758553229 v1 Revised
+((حسني)) بيت أتول بإضافة ((مكتب)).
+
+key: quests/frog.buyadecoration-frame.description 3809186968876285954 v1 Revised
+((حسني)) بيت أتول بإضافة ((إطار صورة)).
+
+key: quests/frog.buyadecoration-shower.description -2178593123583157141 v1 Revised
+((حسني)) بيت أتول بإضافة ((دش)).
+
+key: quests/frog.buyatulhouse.description -3039138857825345937 v1 Revised
+((ابني)) بيتا لأتول.
+
+key: quests/frog.buyatulhouse.flavortext 2314466728603847848 v1 Revised
+حان وقت مساعدة عمي العجوز. المعنويات على القارب متدنية جدا بسبب شخيره. قد يحل بيت عازل للصوت المشكلة.
+
+key: quests/frog.buyatulhouse.name -5124617486769182456 v1 Revised
+ورشة أتول
+
+key: quests/frog.buyworkbench.description 3610094937313313201 v1 Revised
+((ابني)) ((منشرة)).
+
+key: quests/frog.compositequest._descriptionloc -1532801882690799429 v1 Revised
+يشتهي أتول طبقا محددا جدا.
+
+key: quests/frog.compositequest._flavortextloc -5627702201428686519 v1 Revised
+الطعام مرة أخرى. ما التالي؟
+
+key: quests/frog.compositequest._namekeyloc 3935425283048905768 v1 Revised
+رحلة صيد
+
+key: quests/frog.decorations.description -5765580599416543874 v1 Revised
+((حسني)) بيت أتول.
+
+key: quests/frog.decorations.flavortext 6821264650316377524 v1 Revised
+يرى أتول أن علي أن أخصص بعض الوقت من أجل ((تحسين)) بيته.
+
+key: quests/frog.decorations.name 5515286139673508911 v1 Revised
+أضيفي نكهة إلى حياتك
+
+key: quests/frog.dinnertime._descriptionloc -8414413891871096820 v1 Revised
+اذهبي وتناولي عشاءكم العائلي.
+
+key: quests/frog.dinnertime._flavortextloc 2325963672218857153 v1 Revised
+المائدة جاهزة وكل شيء معد لعشائنا.
+
+key: quests/frog.dinnertime._namekeyloc 7227274743812800856 v1 Revised
+أو بيه دو غرونوي
+
+key: quests/frog.fedatul.description -968716898935554110 v1 Revised
+يشتهي أتول طبقا محددا جدا.
+
+key: quests/frog.fedatul.flavortext -3745726536212769773 v1 Revised
+أتفهم ذلك. فأنا أيضا أشتهي أطعمة بعينها أحيانا.
+
+key: quests/frog.fedatul.name 7884208906891292991 v1 Revised
+ليلة السينما
+
+key: quests/frog.fedatul2._descriptionloc 2962819198010262764 v1 Revised
+يشتهي أتول طبقا محددا جدا.
+
+key: quests/frog.fedatul2._flavortextloc 6769926951997193629 v1 Revised
+مزيد من الطعام! أتول لا يشبع أبدا.
+
+key: quests/frog.fedatul2._namekeyloc 1794175922667349059 v1 Revised
+النقابة المحلية 2187
+
+key: quests/frog.fedspirits._descriptionloc -8036624234909941274 v1 Revised
+حضري طعام الجميع.
+
+key: quests/frog.fedspirits._flavortextloc -4992771163467418051 v1 Revised
+يبدو أن علي تحضير الطعام وتقديمه لأتول. يا له من يوم.
+
+key: quests/frog.fedspirits._namekeyloc 121700143080351434 v1 Revised
+مساعدة الطاهي الاستثنائية
+
+key: quests/frog.findlemon._descriptionloc 2393145218518130867 v1 Revised
+استعيدي الليمونة التي أضاعها صديقك الجديد.
+
+key: quests/frog.findlemon._flavortextloc 7324592254376251219 v1 Revised
+هذا الرجل الغريب يريدني أن أقفز في بركة من أجل ليمونة.
+
+key: quests/frog.findlemon._namekeyloc 275691923304638835 v1 Revised
+خفة يد
+
+key: quests/frog.fishingtime.description 5023526090676203630 v1 Revised
+اصطادي السمك لعمك أتول.
+
+key: quests/frog.fishingtime.flavortext -2359639232967115006 v1 Revised
+بحسب عمي، كان كرسي الصيد عندي معطلا. علي أن أجربه الآن.
+
+key: quests/frog.fishingtime.name 6378131620919931995 v1 Revised
+سيد البحر 2000
+
+key: quests/frog.fishingtrip.description -4599211922054580321 v1 Revised
+((أعطي)) أتول بعض ((الدجاج المقلي)).
+
+key: quests/frog.flagquest._namekeyloc 5025172363373799641 v1 Revised
+كاسحة الجليد
+
+key: quests/frog.frog._talktodescription -7357931627466120272 v1 Revised
+تحدثي إلى أتول.
+
+key: quests/frog.gatherspirits.description 408429186026335738 v1 Revised
+ادعي الجميع إلى العشاء.
+
+key: quests/frog.gotobr1._descriptionloc 3144561132560799656 v1 Revised
+توجهي إلى ((هامينغبرغ)).
+
+key: quests/frog.itemgiftquest._descriptionloc 1612003607065780965 v1 Revised
+((أعطي)) ((القهوة السوداء)) لأتول.
+
+key: quests/frog.itemgiftquest_1._descriptionloc 3738637480716521299 v1 Revised
+((أعطي)) ((السلطة الخضراء)) لأتول.
+
+key: quests/frog.itemgiftquest_1_1._descriptionloc 5927625661668142290 v1 Revised
+((أعطي)) ((فطيرة التفاح)) لأتول.
+
+key: quests/frog.itemgiftquest_1_1_1._descriptionloc 8229282120255455489 v1 Revised
+((أعطي)) ((الدجاج المشوي)) لأتول.
+
+key: quests/frog.itemgiftquest_1_1_1_1._descriptionloc -5891651801338650969 v1 Revised
+((أعطي)) ((حساء النودلز)) لأتول.
+
+key: quests/frog.itemgiftquest_1_1_2._descriptionloc 4566546623712199191 v1 Revised
+((أعطي)) ((خبز الثوم)) لأتول.
+
+key: quests/frog.itemgiftquest_1_2._descriptionloc -4049646387035612000 v1 Revised
+((أعطي)) ((تونة تاتاكي)) لأتول.
+
+key: quests/frog.itemgiftquest_1_2_1._descriptionloc 7173850767061750767 v1 Revised
+((أعطي)) ((اللاكسا)) لأتول.
+
+key: quests/frog.itemgiftquest_2._descriptionloc -7840262321434005922 v1 Revised
+((أعطي)) ((الطاجن)) لأتول.
+
+key: quests/frog.itemgiftquest_2_1._descriptionloc -2117300304334143290 v1 Revised
+((أعطي)) ((الكورن دوغ)) لأتول.
+
+key: quests/frog.itemgiftquest_2_1_1._descriptionloc 6298470500662762372 v1 Revised
+((أعطي)) ((البويابيس)) لأتول.
+
+key: quests/frog.itemgiftquest_2_2._descriptionloc -5459561320063429407 v1 Revised
+((أعطي)) ((فطيرة قدر الخضار)) لأتول.
+
+key: quests/frog.itemgiftquest_3._descriptionloc 6588966022254303726 v1 Revised
+((أعطي)) ((البطاطا المقلية)) لأتول.
+
+key: quests/frog.itemgiftquest_3_1._descriptionloc 3475046166188934055 v1 Revised
+((أعطي)) ((الشاي الحلو)) لأتول.
+
+key: quests/frog.localunion.description -6723819947898907686 v1 Revised
+((أعطي)) أتول بعض ((قطع لحم الخنزير)).
+
+key: quests/frog.maininventoryquest._descriptionloc -6735791742899894036 v1 Revised
+((اطبخي)) ((الطاجن)) لباك.
+
+key: quests/frog.maininventoryquest_1._descriptionloc 6871925148255185502 v1 Revised
+((اطبخي)) ((فطيرة التفاح)) لداريا.
+
+key: quests/frog.maininventoryquest_1_1._descriptionloc 1438527977176207359 v1 Revised
+((اطبخي)) ((الدجاج المشوي)) لتشو.
+
+key: quests/frog.maininventoryquest_1_1_1._descriptionloc 2720046420681294215 v1 Revised
+((اطبخي)) ((خبز الثوم)) لجاكي.
+
+key: quests/frog.maininventoryquest_1_1_1_1._descriptionloc 746079402991467434 v1 Revised
+((اطبخي)) ((تونة تاتاكي)) لغوستاف.
+
+key: quests/frog.maininventoryquest_1_1_1_1_1._descriptionloc 8901586311319305220 v1 Revised
+((اطبخي)) ((اللاكسا)) لبيفرلي.
+
+key: quests/frog.maininventoryquest_1_2._descriptionloc 3804653608935378133 v1 Revised
+((اطبخي)) ((السلطة الخضراء)) لإيلينا.
+
+key: quests/frog.maininventoryquest_1_2_1._descriptionloc 9047326676494970787 v1 Revised
+((اطبخي)) ((حساء النودلز)) لأستريد.
+
+key: quests/frog.maininventoryquest_2._descriptionloc 8520947645897246779 v1 Revised
+((اطبخي)) ((الكورن دوغ)) لبروس وميكي.
+
+key: quests/frog.maininventoryquest_2_1._descriptionloc -7621964799227694078 v1 Revised
+((اطبخي)) ((فطيرة قدر الخضار)) لأليس.
+
+key: quests/frog.maininventoryquest_2_1_1._descriptionloc 1523338446145800149 v1 Revised
+((اطبخي)) ((البطاطا المقلية)) لستانلي.
+
+key: quests/frog.maininventoryquest_2_1_1_1._descriptionloc 7142114135054798368 v1 Revised
+((اطبخي)) ((الشاي الحلو)) لسمر.
+
+key: quests/frog.maininventoryquest_3._descriptionloc -8848443923704732178 v1 Revised
+((اطبخي)) ((القهوة السوداء)) لغوين.
+
+key: quests/frog.maininventoryquest_3_1._descriptionloc 2263927206730761584 v1 Revised
+((اطبخي)) ((البويابيس)) لجيوفاني.
+
+key: quests/frog.movienight.description 5809485412627688705 v1 Revised
+((أعطي)) أتول بعض ((الفشار)).
+
+key: quests/frog.openbottle._descriptionloc 874172933143280115 v1 Revised
+يريد أتول بشدة أن تفتحي زجاجة جاءت من البحر.
+
+key: quests/frog.openbottle._flavortextloc 1326850645668718453 v1 Revised
+زجاجة من البحر. رسالة من مكان بعيد. علي أن أفتحها.
+
+key: quests/frog.openbottle._namekeyloc 7224994177461987709 v1 Revised
+ساقي النبيذ
+
+key: quests/frog.spiritprogressquest_1_1_1_1_1_1_1_1._descriptionloc 5901507914267121644 v1 Revised
+اسألي بيفرلي عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_1_1_1_1_2_1._descriptionloc 5502672784290692369 v1 Revised
+اسألي سمر عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_1_1_1_2_1_1._descriptionloc -7708998557996546979 v1 Revised
+اسألي بروس وميكي عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_1_1_1_3_1._descriptionloc 586208263598315240 v1 Revised
+اسألي جاكي عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_1_1_2_1_1_1._descriptionloc 2538685565904774309 v1 Obsolete
+اسألي تشو عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_1_1_2_2_1._descriptionloc -6668123832937534426 v1 Revised
+اسألي جيوفاني عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_1_2_1_1_1._descriptionloc 4513245178010651299 v1 Revised
+اسألي ستانلي عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_1_2_2_1_1._descriptionloc 4301721709352117674 v1 Revised
+اسألي باك عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_1_2_3_1._descriptionloc -1030199906944120037 v1 Revised
+اسألي إيلينا عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_2_1_1_1_1._descriptionloc 601794302187140323 v1 Revised
+اسألي غوستاف عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_2_1_2_1_1._descriptionloc -760184024820808038 v1 Obsolete
+اسألي داريا عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_2_1_3_1._descriptionloc -3387976738481020426 v1 Revised
+اسألي أليس عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_3_1_1_1_1._descriptionloc 4394312113241880260 v1 Revised
+اسألي غوين عن مكان أتول
+
+key: quests/frog.spiritprogressquest_1_3_1_2_1._descriptionloc -9032248288244300560 v1 Revised
+اسألي أستريد عن مكان أتول
+
+key: quests/frog.toast.description 8062110903223658694 v1 Revised
+ارفعي نخب هذا العشاء الرائع!
+
+key: quests/frog.unclegone._descriptionloc -5852835108258920215 v1 Revised
+أتول ليس على متن القارب.
+
+key: quests/frog.unclegone._flavortextloc 8749590429546587373 v1 Revised
+ربما علي أن أسأل الآخرين إن كان أحد قد رأى عمي.
+
+key: quests/frog.unclegone._namekeyloc -4775888025831898379 v1 Revised
+هل اختفى العم؟
+
+key: quests/frog.upgradeboatice._descriptionloc -8113168976381125097 v1 Revised
+أضيفي تطوير ((كاسحة الجليد)) إلى قاربك.
+
+key: quests/frog.upgradeboatice._flavortextloc -7371203772808123725 v1 Revised
+يقول أتول إن بإمكاني تطوير قاربي في ((حوض ألبرت لبناء السفن)).
+
+key: quests/frog.upgradekitchen._descriptionloc 5504957450415768312 v1 Revised
+((حسني)) ((المطبخ)) بموقد مطور.
+
+key: quests/frog.upgradekitchen._flavortextloc 4203634970586500449 v1 Revised
+يرى أتول أن ((مطبخك)) ليس على المستوى المطلوب. عليك أن ترتقي بمهاراتك في الطبخ.
+
+key: quests/frog.upgradekitchen._namekeyloc 6013008900370111431 v1 Revised
+الموقد الكبير
+
+key: quests/frog.upgradeworkbench.description 5113112856499394585 v1 Revised
+جربي ((المنشرة)).
+
+key: quests/frog.upgradeyourblueprintstation._descriptionloc 2099514382387307968 v1 Revised
+((طوري)) طاولة المخططات مرة أخرى في ((حوض ألبرت لبناء السفن))
+
+key: quests/frog.upgradeyourblueprintstation._flavortextloc 3932549033842340303 v1 Revised
+يقول أتول إن بإمكاني تطوير قاربي في ((حوض ألبرت لبناء السفن)).
+
+key: quests/frog.upgradeyourblueprintstation._namekeyloc 2665625729107147460 v1 Revised
+لوحة الرسم
+
+key: quests/frog.welcomefrog.description -1789763919666821570 v1 Revised
+رحبي براكبك الجديد.
+
+key: quests/frog.welcomefrog.name 4862260080219124593 v1 Revised
+مرحبا بك على متن القارب
+
+key: quests/frog.workbenchin.description -3362401045333672502 v1 Revised
+يريد أتول أن يريك حيلة مع ((المنشرة))
+
+key: quests/frog.workbenchin.flavortext 729984939060578616 v1 Revised
+قد لا تكتفي هذه المنشرة بإخراج نشارة الخشب بعد الآن.
+
+key: quests/frog.workbenchin.name 2556729849869662560 v1 Revised
+قس مرتين واقطع مرة
+

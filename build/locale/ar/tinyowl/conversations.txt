@@ -1,0 +1,1165 @@
+key: tinyowl/conversations.foodaccept.loctext 103292047269359645 v1 Revised
+{Eat}شكرا لك.
+
+key: tinyowl/conversations.foodrefuse.loctext 3145745613101930874 v1 Revised
+لست جائعة الآن.
+
+key: tinyowl/conversations.foodrefuse_inedible.loctext -2303057554482071245 v1 Revised
+هذا لا يؤكل.
+
+key: tinyowl/conversations.foodrefuse_same.loctext 2082257919542303035 v1 Revised
+تناولت هذا مؤخرا. ألديك شيء آخر؟
+
+key: tinyowl/conversations.tinyowl_favorite_laksa.loctext -4136504358261095103 v1 Revised
+{Expression_Positive|Expression_Surprise}((لاكسا))!
+{Expression_Positive|Expression_Happy}لا أستطيع التوقف عن تناولها.
+أشعر بمعدتي تقوى مع كل رشفة.
+إنها تدفئ الدم حقا.
+وتمنحني شعورا رائعا.
+أظن أن ((اللاكسا)) هي سر أنني لا أمرض أبدا.
+طعامك ((المفضل)) هو خير درع يحميك من كل ما تلقيه الحياة في طريقك.
+{Eat}وخاصة الطعام الحار.
+
+key: tinyowl/conversations.tinyowl_favorite_laksa_fallback01.loctext -6081746882721712033 v1 Revised
+{Expression_Positive|Expression_Happy}طبق آخر من ((اللاكسا))!
+{Expression_Positive|Expression_Happy}مثالي.
+{Eat}فمي في أحسن حال.
+
+key: tinyowl/conversations.tinyowl_favorite_laksa_fallback02.loctext -5881034992135434458 v1 Revised
+{|Expression_Pensive}هل تحاولين إيذائي؟
+{|Expression_Pensive}لأن ذلك لا ينجح.
+{Eat}ستبقى ((اللاكسا)) صديقتي إلى الأبد.
+
+key: tinyowl/conversations.tinyowl_lastvoyage_fallback1.loctext 1029444054363738102 v1 Revised
+لنذهب...
+
+key: tinyowl/conversations.tinyowl_lastvoyage_fallback2.loctext 7440261636685826142 v1 Revised
+إلى أين يمكن أن نذهب؟
+
+key: tinyowl/conversations.tinyowl_lastvoyage_tendersequence_a.loctext 7534791224611741753 v1 Revised
+أنا...
+أعرف...
+أنا...
+أتذكر...
+هل تذكرين؟
+الحي؟
+
+key: tinyowl/conversations.tinyowl_lastvoyage_tendersequence_b.loctext 2374337873682897934 v1 Revised
+نحن...
+كنا...
+هناك...
+مع...
+الأزهار.
+
+key: tinyowl/conversations.tinyowl_lastvoyage_tendersequence_c.loctext -8692211199371791271 v1 Revised
+كنا...
+هناك...
+في ذلك...
+ذلك المبنى...
+تقريبا...
+بابا بباب...
+أنت وأنا...
+كنا...
+كنا...
+جارتين.
+
+key: tinyowl/conversations.tinyowl_lastvoyage_tendersequence_d.loctext -6657696621819268576 v1 Revised
+كنت...
+دائما هناك...
+هناك...
+هناك من أجلي...
+ستيلا.
+
+key: tinyowl/conversations.tinyowl_lastvoyage_tendersequence_e.loctext -758065818333532662 v1 Revised
+وداعا...
+
+key: tinyowl/conversations.tinyowl_lastvoyage_tendersequence_f.loctext 2884561756762074101 v1 Revised
+يا حلوتي.
+
+key: tinyowl/conversations.tinyowl_like_exotic.loctext -715449215142885591 v1 Revised
+{Expression_Positive|Expression_Happy}أوه، شكرا لك يا حلوتي.
+أشعر بتحسن كبير الآن.
+هذا ما يفعله الطعام ((الغريب)).
+{Eat}بطانية دافئة في لحظة!
+
+key: tinyowl/conversations.tinyowl_like_exotic_fallback01.loctext 8396050794354760625 v1 Revised
+{Expression_Positive|Expression_Happy}يوم مثالي آخر لبعض الطعام ((الغريب)).
+وحين أقول يوما، أعني أيضا الصباح، وبعد الظهر، وآخر الليل...
+{Eat}أي وقت يناسبني.
+
+key: tinyowl/conversations.tinyowl_like_exotic_fallback02.loctext 7766783450233242997 v1 Revised
+{Expression_Positive|Expression_Happy}هذا مثالي.
+{Eat}الطعام ((الغريب)) يؤدي الغرض دائما.
+
+key: tinyowl/conversations.tinyowl_like_oldfashioned.loctext 4556110086188691924 v1 Revised
+لطالما أحببت كلمتي "الطراز" و"القديم"، يا حلوتي.
+فالقديم راق وحكيم.
+وما له طراز فهو أنيق يواكب أحدث صيحة.
+وهذا ما أريده من وجباتي.
+{Eat}سأستمتع بهذه الوجبة على ((الطراز القديم))!
+
+key: tinyowl/conversations.tinyowl_like_oldfashioned_fallback01.loctext 3451156302378744458 v1 Revised
+إن كان على ((الطراز القديم))، فهو مجرب ومضمون.
+{Eat}لا شيء يضاهي ما يمكن الاعتماد عليه، يا حلوتي.
+
+key: tinyowl/conversations.tinyowl_like_oldfashioned_fallback02.loctext 7674378822585366150 v1 Revised
+حسنا، حسنا...
+مذاقه مألوف وأصيل جدا.
+{Eat}لا بد أنه على ((الطراز القديم)).
+
+key: tinyowl/conversations.tinyowl_readytoleave_accept.loctext -1723664923086494547 v1 Revised
+{Expression_Apathetic|Expression_Empathy}[Start]شكرا لك.
+
+key: tinyowl/conversations.tinyowl_readytoleave_question._independenttextbubbleloc -3628646129215604053 v1 Revised
+ستيلا.
+
+key: tinyowl/conversations.tinyowl_readytoleave_question.loctext -6389388145205973697 v1 Revised
+{Expression_Apathetic|Expression_Empathy}[Particles]هل تذكرين؟
+{Expression_Apathetic|Expression_Empathy}تذكرين تلك الأزهار؟
+{Expression_Apathetic|Expression_Empathy}لا... أستطيع...
+{Expression_Apathetic|Expression_Empathy}...
+{Expression_Apathetic|Expression_Empathy}أظن... أن الوقت قد حان...
+{Expression_Apathetic|Expression_Empathy}حان الوقت لأعترف...
+{Expression_Apathetic|Expression_Empathy}لم أعد أستطيع المواصلة... أكثر من هذا.
+{Expression_Apathetic|Expression_Empathy}أتعرفين إلى أين يجب أن نذهب يا جارتي؟
+
+key: tinyowl/conversations.tinyowl_readytoleave_refuse.loctext 3999221179975852822 v1 Revised
+{Expression_Apathetic|Expression_Empathy}...
+
+key: tinyowl/conversations.tinyowl_refuse_acquiredtaste.loctext 2523771033556650394 v1 Revised
+أوه، واو.
+لا، شكرا لك.
+لنضع هذا على الرف.
+مجازيا وحرفيا.
+لا رغبة لي في تذوق شيء مئة مرة لأعرف إن كنت سأحبه أخيرا.
+{Expression_Negative}تبدو تلك تجربة مريعة.
+{Expression_Negative}الطعام ذو ((الذوق المكتسب)) ليس أمرا حسنا دائما.
+
+key: tinyowl/conversations.tinyowl_refuse_acquiredtaste_fallback01.loctext -4832376429815221466 v1 Revised
+هذا مجددا؟
+اسمعي، أنا منفتحة على تجربة الأشياء الجديدة والمثيرة.
+{Expression_Negative|}لكنني أضع حدا عند كل ما هو ((ذوق مكتسب)).
+
+key: tinyowl/conversations.tinyowl_refuse_acquiredtaste_fallback02.loctext -2221508154365132838 v1 Revised
+عليك أن تكفي عن نظرية ((الذوق المكتسب)) هذه.
+{Expression_Negative|}حين يقول أحدهم لا، فهذا يعني لا.
+
+key: tinyowl/conversations.tinyowl_refuse_stimulant.loctext 1375535941184082290 v1 Revised
+أوه، لا!
+لا يمكنني أن ألمس أي شيء ((منبه)).
+إن كنت تظنينني متحمسة أكثر من اللازم، فهذه الأشياء تجعلني أبدو مجنونة!
+ليس الأمر أنني لا أحبها.
+أنا فقط لا أحب الشعور الذي تسببه لي.
+أنا أصلا بالجرعة المثالية من بيف!
+
+key: tinyowl/conversations.tinyowl_refuse_stimulant_fallback01.loctext -8603213245036103627 v1 Revised
+((المنبهات)) ليست لي ببساطة.
+لست بحاجة إلى دفعة نشاط إضافية.
+
+key: tinyowl/conversations.tinyowl_refuse_stimulant_fallback02.loctext 3658794538458612581 v1 Revised
+أستمد ما يكفي من الحيوية من روتيني اليومي.
+((المنبهات)) لن تفعل سوى أن تفسد علي متعة يومي.
+
+key: tinyowl/conversations.tinyowlcall.loctext 436653318114291528 v1 Revised
+يا حلوتي!
+
+key: tinyowl/conversations.tinyowlconversation-acetateone.loctext -1960959514222489030 v1 Revised
+أوه، واو!
+كان ديفيد مدرس رياضيات.
+درس في ثانوية تشيلسي عشرين عاما.
+تعارفنا في موعد مدبر.
+في البلدة الصغيرة، سرعان ما يخطف العازب الجديد.
+صديقتي بولين هي من جمعتنا.
+كانت سكرتيرة المدرسة.
+لولاها لعمت الفوضى تلك المدرسة.
+كانت أول من رآه، واتصلت بي ما إن غاب عن ناظريها.
+"بيف، لقد قابلت للتو حب حياتك."
+ما رأيك في هذا؟
+كانت محقة... إلى حد ما.
+كنت أنا حب حياته.
+أما هو فرحل أسرع من أن يصير حب حياتي.
+لم ألتق قط بأحد مميز مثله.
+كان فيه دفء لم أجده ثانية أبدا.
+حسنا...
+إلام ننظر؟
+لا بد أنها معادلة أو ما شابه.
+...
+لم أكن بارعة في الرياضيات قط.
+تختلط الأرقام في رأسي.
+أشترك في هذا مع...
+همم...
+أخبرتني أنها ليست بارعة في...
+...
+أنا متعبة فحسب.
+أشعر بذلك في عظامي.
+لا تكبري أبدا يا ستيلا.
+فالشيخوخة لن تليق بك.
+
+key: tinyowl/conversations.tinyowlconversation-acetatethree.loctext -1775090933784015462 v1 Revised
+ما هذا؟
+يا له من منظر!
+أحب شكل هذه البيوت.
+إنها جميلة جدا.
+كان أبي مولعا بفن العمارة.
+كان من قدامى المحاربين.
+سافر إلى ما وراء البحار ووقع في حب مبانيها.
+حتى في ساحة المعركة، كان يعلق آلة تصويره ذات الأفلام حول عنقه.
+كان يلتقط الصور طوال الوقت.
+أتصدقين ذلك؟
+رغم كل ذلك العنف والمجازر، ظل يجد الجمال.
+رؤية تلك المباني تنهار تركت فيه أثرا عميقا.
+لم يكن يتحدث عن ذلك كثيرا.
+عن الحرب، أعني.
+صارت العمارة أكثر من مجرد...
+كان يتحدث عنها طوال الوقت.
+هل أخبرتك من قبل أنني أضعت حقيبة يدي وفيها دفتر عناويني ودبوس زينة أمي؟
+لا أظن ذلك.
+حسنا... تلك الحقيبة كانت فيها تلك الصورة!
+كنت أخرجها من...
+همم...
+دعيني آخذ استراحة قصيرة.
+
+key: tinyowl/conversations.tinyowlconversation-acetatetwo.loctext -6789439163321993251 v1 Revised
+انظري إلى هذا!
+هذا ليس روبوتا عملاقا.
+هذه أنا.
+أبدو صغيرة جدا.
+أوه، واو.
+كان يرسمني وأنا أحيك على ذلك الكرسي.
+أوه، هنري.
+جعل منه الكبر فتى لطيفا جدا.
+أما قبل ذلك، فكان وحشا صغيرا.
+من أولئك الأطفال الذين يصخبون أثناء البرنامج ويهدؤون أثناء الإعلانات.
+ثم ذات يوم...  هدأ فجأة.
+كان ذلك...
+غريبا.
+بين ليلة وضحاها، صار نسخة من أبيه.
+عبقريا و...
+هادئا.
+هادئا جدا.
+انطوى على أفكاره.
+يا له من أمر غريب أن...
+أن... نفكر فيه برؤوسنا ليلا؟
+أن...
+همم...
+نحلم.
+أجل... نحلم به.
+
+key: tinyowl/conversations.tinyowlconversation-archiveintroduction._independenttextbubbleloc 6429759829556647025 v1 Revised
+يا حلوتي!
+
+key: tinyowl/conversations.tinyowlconversation-archiveintroduction.loctext -1531880034921140681 v1 Revised
+{Expression_Insist|Expression_Pensive}وقعت على خيط يقود إلى شيء مذهل.
+{|Expression_Pensive}أمر ضخم.
+{|Expression_Pensive}أصغي جيدا.
+{Expression_Insist|Expression_Pensive}يبدو أن هناك فتى في ((حديقة أمبرتاون)) يوزع نسخا من دفتر التوفير الخارق!
+{Expression_Insist|Expression_Pensive}...
+{Expression_Insist|Expression_Pensive}لا رد فعل؟
+{Expression_Insist|Expression_Pensive}لا شيء؟
+{Expression_Negative|Expression_Unhappy}واو.
+{Expression_Negative|Expression_Unhappy}آه منكم يا شباب هذه الأيام!
+{Expression_Negative|Expression_Unhappy}كل قرش مهم!
+{Expression_Negative|Expression_Unhappy}لا يمكنك أن تبددي راتبك هكذا.
+{Expression_Negative|Expression_Unhappy}عليك أن تكوني ذكية في طريقة إنفاق مالك.
+{Expression_Positive}دعي بيف تريك الطريق.
+{|Expression_Pensive}لنقل إنك تريدين شراء شيء ما.
+{|Expression_Pensive}هل ستدفعين ثمنه كاملا؟
+{Expression_Insist|Expression_Surprise}مستحيل! عليك أن تلاحقي العروض.
+هذا ما كانت أمي تقوله.
+وهذا ما أقوله لك.
+{Expression_Insist}كل ما تحتاجينه هو الصبر لتنقضي في اللحظة المناسبة.
+{|Expression_Headnod}عليك أن تكوني أشبه بالنمر يا حلوتي.
+لنقل إنك تتطلعين إلى ((غرفة الأرشيف ب-2522)) لقاربك.
+راندي في ((حارة إدجبورو)) هو الوحيد الذي يملك مخططها.
+{Expression_Insist}هل ستذهبين إليه ببساطة وتدفعين الثمن كاملا؟
+
+key: tinyowl/conversations.tinyowlconversation-askaboutfrogvalidation.loctext -5968546414839620915 v1 Revised
+{Expression_Positive|Expression_Pensive}نمت نوما هانئا الليلة الماضية.
+{Expression_Positive|Expression_Pensive}لا شخير على القارب، على ما يبدو.
+
+key: tinyowl/conversations.tinyowlconversation-askaboutplayvalidation.loctext -5816641795527585810 v1 Revised
+{Expression_Negative|}كان بإمكاني البقاء في البيت ومشاهدة المحيط.
+
+key: tinyowl/conversations.tinyowlconversation-behindmybackintroduction._independenttextbubbleloc -1321763838439360027 v1 Revised
+بسسس!
+
+key: tinyowl/conversations.tinyowlconversation-behindmybackintroduction.loctext -6719770131107313744 v1 Revised
+-=يا حلوتي.=-
+لا بد أنك تساءلت أين كنت مؤخرا.
+كنت مختبئة في بيتي.
+لم أرغب في الخروج.
+وكما في أي بلدة صغيرة، الأخبار تنتشر.
+{|Expression_Empathy}و... تبدأ الثرثرة.
+{|Expression_Empathy}جدراني ليست سميكة إلى هذا الحد.
+{|Expression_Empathy}ما زلت أسمع الناس يتحدثون.
+{|Expression_Empathy}يتحدثون عني.
+هذا النوع من الأمور، أعني الثرثرة التي لا مبرر لها.
+كان يحدث طوال الوقت، هناك في البلدة.
+يبدو أن الناس لا يتغيرون.
+إحدى صديقاتي المقربات كانت دائما ألطف الناس معي.
+كانت تمدح تسريحة شعري دائما، أو طريقة لباسي.
+لم تكن المجاملات تتوقف.
+وكان ذلك حين فقدت أخي للتو.
+أتذكرين؟ حكيت لك عن تمدد الأوعية الدموية المفاجئ في دماغه.
+المسكين.
+{|Expression_Surprise}كان يتمشى مع الكلب ثم... فجأة... على الأرض.
+حسنا، كان ذلك في تلك الفترة تقريبا.
+ذات يوم، كنت في بيتها لحضور حفلة في الحديقة، واضطررنا للمغادرة مبكرا.
+لم يكن زوجي على ما يرام.
+أفرط في الكوكتيلات.
+كان لا يحتمل الشراب أبدا.
+حسنا، غادرنا على عجل، لكنني نسيت حقيبة يدي.
+عدت بعد أقل من خمس عشرة دقيقة، ومن الرصيف سمعت...
+حسنا، كانت تتحدث عني من وراء ظهري.
+{|Expression_Surprise}تتحدث عن أنني ارتديت الفستان نفسه في حفلتين متتاليتين.
+{|Expression_Surprise}قالت ذلك بلامبالاة شديدة.
+{|Expression_Empathy}كأنها تقرر حقيقة.
+{|Expression_Empathy}"الجميع يعرف أن..."
+{|Expression_Empathy}"كان يجدر بها أن تعرف أن..."
+{|Expression_Empathy}هذا ما أتذكره...
+{|Expression_Empathy}الشعور الذي تركه ذلك في نفسي.
+{|Expression_Empathy}لم يعجبني.
+{|Expression_Empathy}وهذا ما أشعر به الآن.
+{|Expression_Empathy}لا أحد يحب أن يركل وهو واقع.
+{|Expression_Empathy}أشعر وكأنني أفقد عقلي.
+{|Expression_Empathy}وفوق ذلك، هناك آخرون على هذا القارب يتحدثون عني من وراء ظهري.
+لا أريد أن أضعك في موقف حرج، لكن هل يمكنك المساعدة؟
+ربما تقومين بجولة وترين بنفسك ما يجري.
+سأكون ممتنة لك.
+شكرا لك يا حلوتي.
+
+key: tinyowl/conversations.tinyowlconversation-behindmybackvalidation._independenttextbubbleloc -4433613912102311302 v1 Revised
+يا حلوتي.
+
+key: tinyowl/conversations.tinyowlconversation-behindmybackvalidation.loctext 6338261539303081755 v1 Revised
+لم أنم جيدا الليلة الماضية.
+كان ظهري يؤلمني بشدة.
+{Expression_Insist}ماذا تفعلين؟
+{Expression_Insist}هل أنت مشغولة الآن؟
+
+key: tinyowl/conversations.tinyowlconversation-behindmybackvalidation-chainconversation.loctext -4576002916870053963 v1 Revised
+{Expression_Negative}لم أطلب منك ذلك!
+[HideBubbleAndWait]{Expression_Negative|Expression_Pensive}...
+[ShowBubble]{|Expression_Pensive}لم أتحدث مع أحد.
+{|Expression_Pensive}هل كان الناس يتحدثون من وراء ظهري؟
+{|Expression_Pensive}لا أظن أنه كان لديهم وقت ليكونوا رأيا عني.
+{Expression_Negative|Expression_Pensive}أمتأكدة أنني طلبت منك ذلك؟
+{|Expression_Pensive}يبدو هذا شيئا قد تفعلينه من تلقاء نفسك.
+{|Expression_Pensive}ربما أذهب لأعرفهم بنفسي الآن.
+{Expression_Negative|Expression_Pensive}آمل ألا تكوني قد أفسدت سمعتي حتى الآن.
+{|Expression_Pensive}أوه، يا حلوتي.
+{|Expression_Pensive}تحاولين المساعدة دائما.
+
+key: tinyowl/conversations.tinyowlconversation-behindmybackvalidation-noanswer_conversation.loctext 1813676493061657526 v1 Revised
+{Expression_Negative}أوه!
+
+key: tinyowl/conversations.tinyowlconversation-behindmybackvalidation-yesanswer_conversation.loctext 5115421048974036089 v1 Revised
+{Expression_Positive}ماذا؟
+
+key: tinyowl/conversations.tinyowlconversation-buildarchiveroomvalidation._independenttextbubbleloc -4001883889461032506 v1 Revised
+ليس سيئا.
+
+key: tinyowl/conversations.tinyowlconversation-buildarchiveroomvalidation.loctext 29442518456010888 v1 Revised
+{Expression_Positive}تبدو رائعة.
+تذكرني قليلا بفصل زوجي الراحل ديفيد.
+{|Expression_Pensive}لم تقابليه بالطبع، لكنك كنت تعرفين أنه مدرس في المدرسة الثانوية.
+{|Expression_Headnod}كنت تعرفين ذلك من قبل!
+الغرفة...
+إنها فقط... تشبهه كثيرا.
+عليك أن تدخلي وتلقي نظرة.
+وربما ترين إن كان جهاز العرض ما زال يعمل.
+
+key: tinyowl/conversations.tinyowlconversation-buildtinyowlhousereminder.loctext -1186531800356276302 v1 Revised
+{Expression_Negative}لا أستطيع إخراج ذلك البيت المسخ من رأسي.
+{Expression_Negative}أحتاج إلى بيتي القديم.
+{Expression_Negative}تماما كما وصفته لك.
+
+key: tinyowl/conversations.tinyowlconversation-buyarchiveroomblueprintvalidation._independenttextbubbleloc -1151998917493818619 v1 Revised
+ها!
+
+key: tinyowl/conversations.tinyowlconversation-buyarchiveroomblueprintvalidation-chainconversation.loctext 7885819776678735366 v1 Revised
+على أي حال، عليك أن تمضي قدما و((تبني)) ((غرفة الأرشيف ب-2522)).
+{Expression_Insist}لقد اشتريتها!
+{Expression_Insist}لقد استحققتها!
+
+key: tinyowl/conversations.tinyowlconversation-buyarchiveroomblueprintvalidation-conditionalchainconversations_couponbookacquired_conversation.loctext 3063707355888942214 v1 Revised
+{Expression_Positive}أحسنت يا حلوتي.
+{Expression_Positive}تعلمت الدرس.
+{Expression_Positive}انتظرت فأثمر صبرك.
+{Expression_Positive}أنا فخورة بك.
+
+key: tinyowl/conversations.tinyowlconversation-buyarchiveroomblueprintvalidation-conditionalchainconversations_couponbookmissing_conversation.loctext 7341396791721988914 v1 Revised
+{Expression_Negative|Expression_Unhappy}خاب أملي فيك كثيرا يا ستيلا.
+{Expression_Negative|Expression_Unhappy}أنت مستعجلة دائما.
+{Expression_Negative|Expression_Unhappy}لو كان بإمكانك أن تضغطي زرا وتطلبي أي شيء، لفعلت، حتى بسعر باهظ!
+
+key: tinyowl/conversations.tinyowlconversation-commentaboutplay01.loctext -1438320280255882593 v1 Revised
+جميل.
+
+key: tinyowl/conversations.tinyowlconversation-cookfavouritefoodvalidation._independenttextbubbleloc 1250172021904208236 v1 Revised
+أوه!
+
+key: tinyowl/conversations.tinyowlconversation-cookfavouritefoodvalidation.loctext 8827494430836352477 v1 Revised
+{Expression_Positive|Expression_Happy}أصبت في التوابل كلها!
+{Expression_Positive|Expression_Happy}رائحتها مذهلة.
+{Expression_Positive|Expression_Happy}حسنا، دعيني ((أجربها)).
+{|Expression_Pensive}صارت معدتي أشبه بفلفلة حارة في هذه المرحلة؛ يمكنني تحملها.
+
+key: tinyowl/conversations.tinyowlconversation-cookfoodintroduction._independenttextbubbleloc -4693828582188038139 v1 Revised
+ستيلا!
+
+key: tinyowl/conversations.tinyowlconversation-cookfoodintroduction.loctext -6776156157149971778 v1 Revised
+يا له من قارب!
+لقد صار في هذه المرحلة قرية مبحرة بحق.
+مجتمع حقيقي!
+{|Expression_Pensive}أتذكرين دانا؟
+{|Expression_Pensive}فتاة الزهور ذات الشعر الأحمر الطويل الجميل.
+{Expression_Insist|Expression_Pensive}تعرفينها، +=دانا=+!
+ذهبت إلى الصحراء مع بعض الأصدقاء.
+كانوا جميعا يتبعون أينما ذهب رجلا بثوب طويل وشعر حريري.
+كانوا جميعا ينادونه جيمي جيم.
+وكان هذا يبدو لي غريبا دائما.
+{|Expression_Look_Up}هل كان جيمي تصغيرا لجيمس؟
+{|Expression_Look_Up}هل كان جيم اسم عائلته؟
+لم يكن سلسا على اللسان.
+{|Expression_Surprise}قد يظن المرء أن زعيم طائفة سيكون أبرع في اختيار الأسماء.
+{|Expression_Pensive}ظلت دانا تخبرني أنهم يبحثون عن نوع جديد من الماء.
+{|Expression_Pensive}وأن ماء المدن ملوث أكثر من اللازم.
+{|Expression_Pensive}مليء بعرق المدينة والفأل السيئ.
+وأنهم بحاجة إلى إيجاد مصدر ماء أفضل وأنظف في الصحراء.
+ظلت تلح علي لأذهب معهم.
+تقول لي إن هذا الماء الجديد سيشفي كل شيء.
+وإن مجتمعهم الجديد سيكون جميلا.
+الجميع في انسجام مع بعضهم ومع الطبيعة.
+{Expression_Insist|Expression_Unhappy}حسنا... لم يطل الأمر حتى أصيب الجميع بالجفاف.
+{|Expression_Unhappy}البئر التي حفروها صمدت بضعة أسابيع، ثم بدأ الجميع يتشاجرون على الماء.
+أظن أن كل ما أقصده أنني أعرف أنك مشغولة.
+لديك أمور ترعينها.
+وأناس تلتقينهم.
+وأماكن تقصدينها.
+لا أريد أن أكون عبئا.
+{Expression_Insist}لكن لا مفر لي من ذلك!
+كنت أفكر في طريقة أرد بها جميلك على كل هذا الركض.
+أظن أن لدي فكرة جيدة جدا، لكنني أحتاج مساعدتك في اللمسة الأخيرة.
+كنت أتحدث مع أحد الأشخاص على هذا القارب.
+أنا سيئة جدا في تذكر الأسماء.
+{|Expression_Pensive}حسنا، الأسماء الجديدة.
+{|Expression_Pensive}يبدو أنني لا أستطيع تذكر ركابك.
+لا بد أنها كثرة القدوم والرحيل.
+حسنا، كانوا يقولون إن القارب يعبر أحيانا سربا من اليراعات.
+وأحيانا تكون في بطونها ((بذور جمر الوهج)).
+
+key: tinyowl/conversations.tinyowlconversation-cookfoodintroduction-conditionalchainconversations_array_hasfireglowseeds_conversation.loctext -6781127330597111619 v1 Revised
+وهي لديك أصلا!
+رائع.
+والآن...
+
+key: tinyowl/conversations.tinyowlconversation-cookfoodintroduction-conditionalchainconversations_array_nofireglowseeds_conversation.loctext 3382542678215740863 v1 Revised
+لا أريد أن أقول المزيد.
+لا أريد أن أفسد المفاجأة.
+{Expression_Positive}إن حصلت على بعض ((بذور جمر الوهج)) الطازجة، فسنطبخ...
+{Expression_Positive}أوه، لا، لقد قلت أكثر مما ينبغي.
+
+key: tinyowl/conversations.tinyowlconversation-cookfoodintroduction-conditionalchainconversations_hasfireglow_conversation.loctext -7496066124602902947 v1 Revised
+انظري إلى هذا!
+لديك بعض ((جمر الوهج)) بالفعل!
+لا حاجة لكل ذلك العناء إذن!
+
+key: tinyowl/conversations.tinyowlconversation-cookfoodintroduction-conditionalchainconversations_nofireglow_conversation.loctext -2460049130415384183 v1 Revised
+لا أريد أن أقول المزيد.
+لا أريد أن أفسد المفاجأة.
+
+key: tinyowl/conversations.tinyowlconversation-cookfoodintroduction-fireglowseedchainconversation.loctext 1654393742739001650 v1 Revised
+الآن عليك فقط أن تزرعي تلك ((البذور)) في ((الحديقة)) لتحصلي على ((جمر الوهج)).
+
+key: tinyowl/conversations.tinyowlconversation-fireflieseventvalidation._independenttextbubbleloc -4210099555473885994 v1 Revised
+عمل رائع!
+
+key: tinyowl/conversations.tinyowlconversation-fireflieseventvalidation.loctext -7906818210487666571 v1 Revised
+كان ذلك عرضا مذهلا!
+لم أر قط هذا العدد من الأضواء في وقت واحد.
+وقد زرت موقع تصوير فيلم ذات مرة.
+جاء فريق فيلم اسمه "السيدة كايوتي" ليصور بعض المشاهد في البلدة.
+كانوا بحاجة إلى مزرعة مهجورة، وكانت هناك واحدة مثالية بجوار بيت أهلي.
+كانوا يصورون ليلا.
+احتاجوا إلى مصابيح عملاقة ليبدو الأمر وكأن القمر يسطع.
+كان مشهدا مبهرا.
+لا أظن أنني نمت طوال تلك الليلة.
+كان الضوء يتسلل عبر نافذة غرفة نومي.
+كنا قريبين لدرجة أنني كنت أسمع الممثلين يرددون حواراتهم.
+{|Expression_Look_Up}ما كان اسم تلك الممثلة؟
+{|Expression_Look_Up}كان شعرها أشقر مجعدا.
+{Expression_Insist|Expression_Look_Up}كانت صاحبة المزرعة في الفيلم.
+{Expression_Insist|Expression_Look_Up}مزرعة يختبئ فيها الخارجون عن القانون.
+{|Expression_Headnod}أوه، لا يهم.
+المهم أنك حصلت على بعض ((بذور جمر الوهج))!
+{Expression_Positive|Expression_Happy}أحسنت صنعا يا حلوتي.
+لكن ((البذور)) وحدها لا تنفعني بشيء.
+عليها أن تمضي بعض الوقت تحت التراب.
+{Expression_Positive}عليك أن تزوري ((حديقتك)) لتحصلي على نتيجة حارة!
+{Expression_Positive}أوه...
+{Expression_Positive}انظري إلي، لا أستطيع إمساك لساني.
+
+key: tinyowl/conversations.tinyowlconversation-givefavouritefoodmanualconversation._independenttextbubbleloc 4734408373114794834 v1 Revised
+واو!
+
+key: tinyowl/conversations.tinyowlconversation-givefavouritefoodmanualconversation.loctext 531915605221398640 v1 Revised
+{Expression_Positive|Expression_Happy}-=إنها الحرقة المثالية للسان!=-
+أعني...
+{Expression_Positive|Expression_Happy}هذا مذهل!
+{Expression_Positive|Expression_Happy}لم تفقدي مهارتك في المطبخ.
+{Expression_Positive|Expression_Happy}واو!
+{Expression_Positive|Expression_Happy}أشعر بجيوبي الأنفية تنفتح.
+{Expression_Positive|Expression_Happy}شكرا لك يا حلوتي.
+أظنني انجرفت قليلا.
+{|Expression_Unhappy}آسفة، لم يتبق لك شيء.
+{Expression_Insist}لا تقلقي، سأعوضك.
+أعرف، أعرف، كان يفترض أن تكون هذه متعة لك أيضا.
+في المرة القادمة!
+{|Expression_Pensive}حسنا إذن...
+{Expression_Insist}هل لديك دقيقة؟
+كما كنت أقول، يراودني هذا الحلم.
+لا تقلقي: لست وحشا.
+{Expression_Insist}لن أبدأ بسرد أحلامي عليك.
+حسنا، ربما قليلا.
+إذن، في حلمي، كنت أستخدم جهاز العرض في ((غرفة الأرشيف ب-2522)).
+ثم انتقلت إلى داخل الصور.
+{|Expression_Pensive}الصورة الأولى كانت...
+{|Expression_Pensive}لنر...
+{|Expression_Pensive}...
+{|Expression_Happy}أوه، تذكرت.
+ذهبنا في جولة سياحية في المدينة.
+استأجرنا شقة للعائلة كلها.
+كانت فاخرة جدا.
+كنا قد خططنا للأسبوع كله.
+متاحف، حدائق، مطاعم...
+{|Expression_Empathy}وبالطبع، مرض هنري في اليوم الأول.
+{|Expression_Empathy}أتذكر أنني بقيت بجانبه أحيك.
+{|Expression_Empathy}الشيء الوحيد الذي استطاع فعله هو الرسم.
+{|Expression_Empathy}المسكين.
+كان مهووسا حقا بمسلسل رسوم متحركة في ذلك الوقت.
+على الأرجح مجرد روبوتات عملاقة ورجال بملابس ضيقة.
+كانت الشقة في مكان ما في ((الحي المركزي القديم)).
+كان يفترض أن تكون بيتنا الثاني.
+لأسبوع على الأقل.
+...
+وطوال الوقت، كنت آكل من كيس عملاق من الذرة الحلوة.
+هكذا هي الأحلام!
+دائما ضبابية بعض الشيء.
+{|Expression_Headnod}آمل، إن وجدت تلك ((الشريحة الشفافة))، أن تنعش ذاكرتي أكثر.
+{Expression_Positive}شكرا مجددا يا حلوتي.
+{Expression_Positive}أنت منقذتي.
+
+key: tinyowl/conversations.tinyowlconversation-givefavouritefoodmanualconversation-chainconversation.loctext -4517238814861090613 v1 Revised
+{Expression_Insist}لا يجدر بك أبدا أن تدفعي الثمن كاملا لأي شيء!
+{Expression_Insist}ستنتظرين وتجدين طريقة لتدفعي أقل قليلا.
+{Expression_Insist|Expression_Headnod}وإن كان هذا يعني أن تعرجي على ((حديقة أمبرتاون)) قبل شراء شيء من ((حارة إدجبورو))...
+{Expression_Insist}فليكن!
+{Expression_Insist}لا تذهبي وتشتري ((غرفة الأرشيف ب-2522)) تلك فورا.
+لن تستحق ذلك.
+ليس قبل أن تقتطعي بضع ((لمعات)) من السعر المطلوب.
+
+key: tinyowl/conversations.tinyowlconversation-givefavouritefoodmanualconversation-noanswer_conversation.loctext -6276018461705956475 v1 Revised
+جيد!
+
+key: tinyowl/conversations.tinyowlconversation-givefavouritefoodmanualconversation-yesanswer_conversation.loctext 3049370636600831279 v1 Revised
+{Expression_Negative|Expression_Unhappy}آمل أنك تقصدين "لا" حين تقولين "نعم".
+
+key: tinyowl/conversations.tinyowlconversationhungry01.loctext -8349169763406683339 v1 Revised
+لا أمانع في وجبة خفيفة.
+
+key: tinyowl/conversations.tinyowlconversationhungry02.loctext -2722587045780818156 v1 Revised
+أنا جائعة حقا.
+لا بد أن السبب هو أنني لم آكل منذ مدة.
+
+key: tinyowl/conversations.tinyowlconversationhungry03.loctext 5078625650484809120 v1 Revised
+آمل أن يكون لديك شيء في متناولك لتطعميني!
+
+key: tinyowl/conversations.tinyowlconversationhungrymaster._commenttext -2658352236388973855 v1 Revised
+يا حلوتي!
+
+key: tinyowl/conversations.tinyowlconversation-invitetinyowlintroduction.loctext 3387908144641190509 v1 Revised
+{Expression_Positive|Expression_Positive}يبدو هذا لطيفا يا عزيزتي.
+نشاهد عرضا، وربما نتناول مشروبا.
+تبدو أمسية رائعة.
+
+key: tinyowl/conversations.tinyowlconversation-islandnarrative_trashisland_default.loctext -9147067766460344962 v1 Revised
+ظلت رائحة الليمون عالقة بسرواله حتى آخر الموعد!
+
+key: tinyowl/conversations.tinyowlconversation-islandnarrative_trashisland_main._commenttext -7714780813888501125 v1 Revised
+أوه!
+
+key: tinyowl/conversations.tinyowlconversation-islandnarrative_trashisland_main.loctext 7764204153739774543 v1 Revised
+مرحبا يا حلوتي.
+{|Expression_Empathy}كنت أفكر في زوجي الراحل ديفيد مجددا.
+{|Expression_Empathy}من الطريف كيف يعود ذهني دائما إلى تلك الأيام.
+هل أخبرتك من قبل عن أحد مواعيدنا الأولى؟
+كنت متوترة جدا.
+وحتى اليوم، لا أعرف السبب!
+ربما كنت أعرف في أعماقي أنه الرجل المناسب لي منذ اللحظة التي رأيته فيها؟
+ربما أكلت شيئا فاسدا على الغداء؟
+على أي حال، كنت منتبهة جدا لكل حركة صغيرة أقوم بها.
+لا أظن أنني سمعت كلمة واحدة مما قاله.
+{Expression_Insist|Expression_Pensive}كنت أسأل نفسي أشياء مثل "لماذا تتحرك يداي هكذا؟"
+{Expression_Insist|Expression_Pensive}أو "هل يسمع صوت أنفاسي العالي؟"
+كنا قد طلبنا مشروبات.
+وفي اللحظة التي تلامست فيها كأسانا...
+{Expression_Insist|Expression_Surprise}+=انسكب نصف مشروبي في حجره.=+
+كنت أصرخ في داخلي!
+أما هو فاكتفى بالضحك.
+ومن تلك اللحظة، استطعت أن أسترخي.
+فلم يكن بوسعي أن أبدو أكثر حماقة من ذلك.
+سألته عن الأمر بعد بضع سنوات.
+لم يكن يتذكره.
+{|Expression_Pensive}لم يترك الأمر عنده أي أثر... ولا حتى بقعة!
+وما زلت أفكر فيه حتى اليوم...
+وأجد في ذلك عزاء.
+
+key: tinyowl/conversations.tinyowlconversation-moremorestoriesintroduction._independenttextbubbleloc 3510909393168781832 v1 Revised
+أوه...
+
+key: tinyowl/conversations.tinyowlconversation-moremorestoriesintroduction.loctext -3692277155985409575 v1 Revised
+{|Expression_Pensive}اسمعي يا ستيلا، أعرف أنك تدركين أن شيئا ما ليس على ما يرام معي.
+{|Expression_Pensive}مع ذاكرتي...
+{|Expression_Pensive}مع طريقة تفكيري في الأشياء...
+{Expression_Apathetic|Expression_Empathy}أنا...
+{Expression_Apathetic|Expression_Empathy}لم أعد أستطيع التفكير كما كنت.
+{Expression_Apathetic|Expression_Empathy}الأمر صعب حقا.
+{Expression_Apathetic}لكنك هنا... وهذا يساعدني.
+{|Expression_Pensive}أتعرفين؟
+{|Expression_Pensive}لا تشغلي بالك بهذا.
+{Expression_Apathetic|Expression_Empathy}...
+{|Expression_Pensive}صحيح! إذن...
+تذكرت المزيد من ذلك الحلم الذي حدثتك عنه في ذلك اليوم.
+{|Expression_Pensive}تعرفين، حلم جهاز العرض والذرة الحلوة؟
+{|Expression_Pensive}تماما!
+{|Expression_Happy}في ذلك الحلم، كنت أنظر إلى شريط سالب قديم من أفلام أبي.
+كان من أيام خدمته في أوروبا.
+لا أتذكر أين بالضبط.
+لم يكن يتحدث عن تجاربه كثيرا.
+ربما كان نقيضي تماما.
+لكنه ذكر أنه رأى بيوتا جميلة.
+وكان يقول دائما إنه كان علينا أن نبني بيتنا على ذلك الطراز.
+ما كان اسم ذلك المكان؟
+((نوردفايلر))؟
+يبدو ذلك صحيحا.
+آمل، إن وجدت تلك ((الشريحة الشفافة))، أن تساعدني على تذكر المزيد.
+أوه، وخذي هذا.
+أنا متأكدة أنه سيفيدك.
+شكرا مجددا يا حلوتي.
+
+key: tinyowl/conversations.tinyowlconversation-openedprojectorvalidation._independenttextbubbleloc 5450747340636459706 v1 Revised
+أوه!
+
+key: tinyowl/conversations.tinyowlconversation-openedprojectorvalidation.loctext 2167669217938624189 v1 Revised
+لا شيء لعرضه؟
+{Expression_Insist}يمكنك تجربة هذه.
+{|Expression_Pensive}كانت بين أغراض عمل زوجي.
+{|Expression_Pensive}ربما تنجح.
+
+key: tinyowl/conversations.tinyowlconversation-plantfireglowseedsvalidation._independenttextbubbleloc -378352983442764111 v1 Revised
+انظري إلى هذا!
+
+key: tinyowl/conversations.tinyowlconversation-plantfireglowseedsvalidation.loctext 1677426445558279657 v1 Revised
+{Expression_Positive|Expression_Happy}بعض ((جمر الوهج)) الجميل، بالحرارة المثالية تماما.
+{Expression_Positive|Expression_Happy}أوه، وما الضير!
+{Expression_Positive}لا أستطيع إبقاء الأمر سرا أكثر من ذلك.
+{|Expression_Headnod}أتذكرين حين انتقلت إلى المبنى أول مرة؟
+كنت أسكن هناك منذ سنوات.
+{|Expression_Empathy}بعت البيت بعد بضعة أشهر من وفاة ديفيد.
+{|Expression_Empathy}انفطرت قلوب الأولاد في البداية.
+{|Expression_Empathy}مع أنهم لم يكونوا يأتون أبدا.
+{|Expression_Empathy}أرادوا فقط أن تبقى غرفهم القديمة على حالها تماما، على ما أظن.
+حسنا، لنعد إليك...
+تعطلت ثلاجتك في اليوم الأول!
+مسكينة.
+كان واضحا لي أنك مفلسة ولا تستطيعين شراء طعام جاهز.
+{|Expression_Pensive}أتذكرين ما حدث؟
+
+key: tinyowl/conversations.tinyowlconversation-plantfireglowseedsvalidation-chainconversation.loctext 8445823207757936676 v1 Revised
+{Expression_Insist}أعددت لك حساء.
+{Expression_Insist}وليس أي حساء.
+{Expression_Insist}بل حسائي ((المفضل)) في الدنيا كلها!
+كان حساء ((لاكسا)).
+كان أول ما أكلته حين انتقلت إلى المدينة الكبيرة، وحيدة.
+انتقلت إلى هنا لأكون أقرب إلى أختي.
+كانت رحلة طويلة.
+استغرقت بضعة أيام.
+حسنا، حين وصلت، دعتني جارتي أرانيا من الشقة 32ب إلى العشاء.
+{Expression_Apathetic|Expression_Pensive}كان الجيران أكثر ودا في تلك الأيام.
+قدمت لي ((لاكسا)).
+{Expression_Positive}لم أكن قد تذوقتها من قبل، لكنني وقعت في حبها على الفور.
+طوال سنة كاملة، لا بد أنني دعوت نفسي إلى العشاء عندهم مرة في الأسبوع على الأقل.
+أرجو أنني لم أثقل عليهم.
+{Expression_Positive}كانت عائلتها لطيفة جدا.
+{Expression_Insist}على أي حال، صار الطعام الحار اختباري الأكبر للصداقة.
+{Expression_Insist}إن استطعت أن تهضميه، فستستطيعين أن تهضميني.
+{Expression_Positive|Expression_Happy}وقد نجحت فيه بامتياز.
+لم أستطع مساعدتك في ثلاجتك، لكنني استطعت ألا أدعك جائعة.
+هديتي لك هي وصفة عائلة أرانيا.
+{|Expression_Empathy}لم أعد أستطيع إعدادها.
+حسنا... هذا ليس صحيحا.
+{|Expression_Empathy}كل ما في الأمر أنني أؤمن أنني في عمري هذا طبخت ما يكفي لعمر كامل.
+حان الوقت ليمسك أحد غيري بزمام الأمور.
+إن ((طبخت)) ((لاكسا))، فربما نتشاركها.
+عليك فقط أن تضعي ((جمر الوهج)) و...
+همم...
+((جمر الوهج)) و... ذلك المسحوق اللذيذ من الحبوب.
+آسفة... لا بد أن الأمر غاب عن ذهني.
+عليك أن تكتشفي ذلك بنفسك، على ما أظن.
+لو كان أمامي طبق ((لاكسا))، لتذكرت!
+{Expression_Positive}ألن يكون ذلك رائعا؟
+
+key: tinyowl/conversations.tinyowlconversation-plantfireglowseedsvalidation-noanswer_conversation.loctext 1963153710976727414 v1 Revised
+{Expression_Negative}هذا مؤسف.
+
+key: tinyowl/conversations.tinyowlconversation-plantfireglowseedsvalidation-yesanswer_conversation.loctext 7021653869356589763 v1 Revised
+{Expression_Positive}هذا صحيح!
+
+key: tinyowl/conversations.tinyowlconversation-returntooxburyreminder.loctext -2539826689927836276 v1 Revised
+{Expression_Negative}لنذهب إلى ((أوكسبري)).
+{Expression_Negative}لا أستطيع العيش في ذلك البيت.
+
+key: tinyowl/conversations.tinyowlconversation-returntooxburyvalidation._independenttextbubbleloc -3028531269521185285 v1 Revised
+يا حلوتي!
+
+key: tinyowl/conversations.tinyowlconversation-returntooxburyvalidation.loctext 364189337609865481 v1 Revised
+آمل أن تفكري في تعويضي.
+كان بيتي القديم مهما جدا.
+وحتى لا يبقى أي التباس، هكذا يجب أن يبدو:
+{Expression_Insist|Expression_Blueprint}كنا نعيش في مزرعة.
+{Expression_Insist|Expression_Blueprint}كانت الطبيعة تحيط بنا من كل جانب.
+{Expression_Insist|Expression_Blueprint}كانت الكلاب والماعز تركض في كل مكان.
+{Expression_Insist|Expression_Blueprint}كان بيتا ريفيا صغيرا ساحرا.
+{Expression_Insist|Expression_Blueprint}لم يكن متهالكا... بل كانت له شخصية.
+{Expression_Insist|Expression_Blueprint}كان كبيرا بما يكفي للعائلة كلها.
+أفضل؟
+لا بد أن الأمر صار واضحا وضوح الشمس!
+{|Expression_Unhappy}آمل أن يكون صحيحا هذه المرة.
+وارفعي رأسك يا حلوتي.
+{|Expression_Headnod}إنها مجرد عثرة.
+{Expression_Insist|Expression_Look_Up}كما تعرفين، يحق لي أن أكون متسلطة، لأنني عجوز جدا.
+
+key: tinyowl/conversations.tinyowlconversation-rewelcometinyowlvalidation._independenttextbubbleloc 5693038963241223236 v1 Revised
+أحسنت!
+
+key: tinyowl/conversations.tinyowlconversation-rewelcometinyowlvalidation.loctext 3050785858714233174 v1 Revised
+{|Expression_Headnod}أوه، واو، لقد بذلت قصارى جهدك حقا.
+كنت أعرف أنني أستطيع الاعتماد عليك لتبني لي هذا البيت.
+{|Expression_Unhappy}استغرق الأمر محاولات أكثر مما تخيلت، لكن لا بأس.
+وجودك بقربي متعة حقيقية.
+{Expression_Negative|Expression_Empathy}أولادي لا يزورونني بالقدر الذي أتمناه.
+{Expression_Negative|Expression_Empathy}إنهم مشغولون بحياتهم.
+{Expression_Negative|Expression_Empathy}ولم أعد جزءا منها.
+حسنا...
+{|Expression_Headnod}هذا ما وجد الجيران من أجله.
+{Expression_Positive|Expression_Happy}أنا سعيدة لأنك سكنت في الطابق العلوي.
+{Expression_Positive|Expression_Happy}لطالما كنت يد العون.
+وأنت ودافوديل هادئان جدا.
+وهذا ما يجعلك مستمعة رائعة.
+حسنا إذن...
+دعيني أستقر.
+أنا وذلك البيت بحاجة إلى بعض الوقت لنتآلف من جديد.
+{|Expression_Headnod}ليلة نوم هانئة في سريري القديم ستصنع بي العجائب.
+سنتحدث قريبا.
+
+key: tinyowl/conversations.tinyowlconversation-sitonchair-island.loctext -2226480324678997479 v1 Revised
+أليس هذا مريحا جدا؟ يمكنني الجلوس هنا لساعات.
+
+key: tinyowl/conversations.tinyowlconversation-sleepingoutside.loctext 7497833706886352353 v1 Revised
+يا حلوتي!
+لا أريد النوم في الخارج ليلا.
+
+key: tinyowl/conversations.tinyowlconversationstarving01.loctext -559597612259753114 v1 Revised
+{Expression_Negative}لا أستطيع الاستمرار هكذا.
+{Expression_Negative}أحتاج إلى شيء آكله، وكان يجب أن يصلني بالأمس!
+
+key: tinyowl/conversations.tinyowlconversationstarving02.loctext -8644245574915722334 v1 Revised
+{Expression_Negative}في بلدتي، ما كان أحد ليترك أحدا يتضور جوعا هكذا!
+
+key: tinyowl/conversations.tinyowlconversationstarving03.loctext 1245804176113296139 v1 Revised
+{Expression_Negative}لست بارعة في التسول، ولن أبدأ في عمري هذا.
+{Expression_Negative}لكنني ما زلت بحاجة إلى من يطعمني.
+
+key: tinyowl/conversations.tinyowlconversationstarvingmaster._commenttext 4729367305798281917 v1 Revised
+ستيلا!
+
+key: tinyowl/conversations.tinyowlconversation-talkconfused2validation._independenttextbubbleloc -3079451330866453451 v1 Revised
+أوه!
+
+key: tinyowl/conversations.tinyowlconversation-talkconfused2validation.loctext 8520226322261468802 v1 Revised
+تذكرت ما أردت أن أخبرك به!
+كان في بلدتي رجل، وكان واحدا من اثنين فقط من سماسرة العقارات هناك.
+كان قد بدأ عمله للتو ويريد أن يترك انطباعا.
+كان له شارب ضخم، ولا يرتدي إلا بدلة السهرة.
+كان أمرا غريبا بعض الشيء.
+المهم، تبين أنه لا يستطيع بيع بيت واحد ولو كانت حياته متوقفة على ذلك، لكن...
+ظل أفضل بائع في منطقته عامين متتاليين.
+فكتبت عنه الصحيفة المحلية مقالا كبيرا.
+{|Expression_Surprise}واكتشفوا أن زوجته هي من كانت تشتري كل تلك العقارات.
+{|Expression_Surprise}كان باسمها ما يقارب 20 بيتا.
+{|Expression_Pensive}صار الحي كله شبه خال.
+{|Expression_Pensive}وكانت تملك المال لذلك.
+{|Expression_Pensive}فأبوها كان قد أثرى من النفط.
+{|Expression_Pensive}وهذا يثبت لك...
+{Expression_Apathetic|Expression_Empathy}أنه لا يمكنك الحكم على... من...
+[HideBubbleAndWait]{Expression_Apathetic|Expression_Empathy}...
+[ShowBubble]{Expression_Apathetic|Expression_Empathy}...
+{|Expression_Pensive}حسنا إذن...
+
+key: tinyowl/conversations.tinyowlconversation-talktodenizentinyowlintroduction._commenttext 1855059671403591607 v1 Revised
+أوه، أوه!
+
+key: tinyowl/conversations.tinyowlconversation-talktodenizentinyowlintroduction.loctext 4727548870070240255 v1 Revised
+هلا ساعدتني يا جارتي؟
+{|Expression_Pensive}يبدو أنني أضعت مفاتيحي مرة أخرى.
+لا يمكن أن تكون بعيدة.
+إن لم أجدها بسرعة، فستذوب مثلجاتي.
+وعندها ستحل الفوضى.
+...
+{|Expression_Pensive}آه، أين تلك المفاتيح؟
+{|Expression_Unhappy}انظري إليك، لا تساعدينني حتى!
+{|Expression_Unhappy}حسنا...
+لقد أصغيت إلى ثرثرتي على الأقل.
+وهذا شيء يا حلوتي.
+...
+تبدين كأنك رأيت شبحا!
+هل أنت بخير؟
+
+key: tinyowl/conversations.tinyowlconversation-talktodenizentinyowlintroduction-answer_conversation-chainconversation.loctext -6527281874323754731 v1 Revised
+هذا ما يفعله الجيران يا عزيزتي.
+كنت سأدعوك إلى الداخل، لكن لا مفاتيح يعني لا أريكة!
+تلك الأريكة مريحة جدا: وسائدها مهترئة بالقدر المثالي تماما.
+بل مدعوسة في الحقيقة!
+أذكر هنري وسارة وهما يقفزان عليها صعودا وهبوطا.
+{|Expression_Surprise}ذات مرة، في بيتنا القديم، سقط هنري وارتطم رأسه بتلك الطاولة الزجاجية.
+{|Expression_Surprise}كان يصرخ بأعلى صوته.
+{|Expression_Surprise}والدم في كل مكان.
+{|Expression_Pensive}وفي الطريق إلى المستشفى، سألني إن كان سيموت.
+لم أتمالك نفسي: انفجرت ضاحكة.
+"لا يا صغيري، ستكون بخير!"
+...
+{|Expression_Empathy}ليتني ما زلت أعيش في ذلك البيت.
+{|Expression_Empathy}اضطررت إلى بيعه حين رحل ديفيد.
+{|Expression_Empathy}ثم إن الأولاد كانوا قد انتقلوا جميعا إلى مدن أخرى.
+كان أكبر من أن تسكنه عجوز صغيرة مثلي.
+وتلك المرجة!!!
+لم أرد أن أتصبب عرقا كل يوم أحد بعد الظهر وأنا أجز العشب.
+البيت... هل كنت تعلمين أننا طلبنا تصميمه خصيصا؟
+{|Expression_Surprise}على يد مهندس معماري محترف.
+كان أنيق الهندام جدا.
+يرتدي الأسود دائما، وله شارب لامع مصفف.
+{|Expression_Look_Up}كنت معجبة به قليلا، إعجابا بريئا.
+{|Expression_Look_Up}أعرف، أعرف.
+أنا واثقة أنني لو صادفته فلن يعرفني.
+أو ربما يعرفني.
+فقد ذكر مرة أن ذاكرته فوتوغرافية.
+أتعرفين؟
+ربما علي أن أتصل به.
+وأقول شيئا مثل...
+{|Expression_Pensive}"عزيزي أنتوني، أود كثيرا أن أحصل على المخططات الأصلية لبيتي القديم."
+{|Expression_Pensive}"لقد أضعتها في انتقالي الأخير وأرغب في نسخة منها."
+{|Expression_Pensive}"هل يمكنني المرور لأخذها؟"
+لحظة!
+بل الأفضل أن تذهبي أنت لرؤيته.
+وانظري إن كان ما يزال وسيما كما في أحلامي.
+وإن عدت بأخبار سيئة، وفرت علي المشوار.
+كان مكتبه في مكان ما في ((هامينغبرغ)).
+لا أعرف العنوان.
+{|Expression_Empathy}تذكرين أنني أضعت حقيبتي، وفيها دفتر العناوين ودبوس أمي.
+{|Expression_Empathy}آه، لا أريد التفكير في ذلك.
+{|Expression_Empathy}كان ذلك الدبوس كل حديثها.
+...
+{|Expression_Headnod}هيا، لا تقفي هكذا.
+اذهبي واسألي في أرجاء ((هامينغبرغ)).
+بابتسامتك هذه، لن يقف شيء في طريقك.
+
+key: tinyowl/conversations.tinyowlconversation-talktodenizentinyowlintroduction-noanswer_conversation.loctext 1199583510611881078 v1 Revised
+حسنا، لا بأس.
+دعي بيف العجوز الصغيرة تعتني بك.
+
+key: tinyowl/conversations.tinyowlconversation-talktodenizentinyowlintroduction-yesanswer_conversation.loctext -7917640975805800673 v1 Revised
+يا للأسف.
+كنت أريد حقا أن أعتني بك.
+
+key: tinyowl/conversations.tinyowlconversation-talktotinyowlagainvalidation._commenttext -8710937959716554964 v1 Revised
+يا حلوتي!
+
+key: tinyowl/conversations.tinyowlconversation-talktotinyowlagainvalidation.loctext -4167637622862646777 v1 Revised
+{Expression_Insist}هل جئت لتعتذري بشأن البيت؟
+
+key: tinyowl/conversations.tinyowlconversation-talktotinyowlagainvalidation-chainconversation.loctext -5902144364364589302 v1 Revised
+{Expression_Insist|Expression_Pensive}من الواضح أن المذنب الحقيقي هنا هو أنتوني!
+{Expression_Insist|Expression_Pensive}قد يكون مهندسا معماريا محترفا، لكنه هاو في حفظ السجلات.
+{Expression_Insist|Expression_Pensive}إن كان يظن أن ذلك البيت كان لعائلتي، فلا بد أنه يستخف بي كثيرا.
+{Expression_Insist|Expression_Surprise}يا للسخافة!
+لن يسمع مني كلمة بعد اليوم!
+{|Expression_Headnod}الرجال، من يحتاج إليهم؟
+حسنا إذن...
+هيا نصعد إلى القارب.
+لا أطيق صبرا حتى أرى بيتي.
+{|Expression_Unhappy}البيت الصحيح هذه المرة!
+
+key: tinyowl/conversations.tinyowlconversation-talktotinyowlagainvalidation-noanswer_conversation.loctext 5860215798239786333 v1 Revised
+{Expression_Insist}جيد!
+{Expression_Insist}ليس لديك ما تعتذرين عنه.
+
+key: tinyowl/conversations.tinyowlconversation-talktotinyowlagainvalidation-yesanswer_conversation.loctext -8962902021856249219 v1 Revised
+{Expression_Insist}إذن لا تفعلي.
+{Expression_Insist}هذا لطف منك، لكن تذكري:
+{Expression_Insist}لا تعتذري أبدا لمجرد أن أحدا طلب منك ذلك.
+
+key: tinyowl/conversations.tinyowlconversation-talktotinyowlvalidation._commenttext 8544200113861308302 v1 Revised
+يا حلوتي!
+
+key: tinyowl/conversations.tinyowlconversation-talktotinyowlvalidation.loctext -570877163843017192 v1 Revised
+{Expression_Insist|Expression_Surprise}فعلت ماذا؟
+{Expression_Positive|Expression_Happy}يا لها من مفاجأة رائعة!
+{Expression_Positive|Expression_Happy}لا أطيق صبرا حتى أرى كيف أعدت بناء بيتي القديم.
+{Expression_Positive|Expression_Happy}لن يكون مليئا بالذكريات، لكننا سنصنع ذكريات جديدة!
+{Expression_Positive|Expression_Happy}آه يا حلوتي.
+{Expression_Positive|Expression_Happy}لقد فعلت أكثر بكثير مما يلزم.
+{|Expression_Pensive}والأهم من ذلك...
+{|Expression_Pensive}كيف كان الأمر؟
+{|Expression_Look_Up}كيف كان أنتوني؟
+{|Expression_Look_Up}أما زال فيه ذلك البريق؟
+{|Expression_Look_Up}ذلك السحر الخفي الذي لا يوصف؟
+{|Expression_Look_Up}أوه!
+أتعرفين؟
+{|Expression_Headnod}لا تخبريني.
+أفضل أن أراه بنفسي.
+فكلماتك لن تنصفه.
+{|Expression_Pensive}أتذكرين صديقتي من بلدتي، كارول؟
+{|Expression_Pensive}تلك التي لديها أربعة أولاد.
+{|Expression_Pensive}تلك التي تعرضت لحادث السيارة.
+{Expression_Insist|Expression_Look_Up}كارول.
+كانت دائما تتحدث عمن تعجب بهم.
+وتطيل الحديث بلا توقف عن أولئك الآلهة الإغريق.
+{|Expression_Pensive}ثم حين تراهم على حقيقتهم، تجدهم جميعا نحيلين كأعواد الكرفس ومحدودبي الظهور.
+لم يكن فيهم ما يستحق الذكر.
+{Expression_Insist|Expression_Pensive}كان ذوق كارول في الرجال سيئا.
+ولم يكن زوجها الصيد الثمين الذي كانت تزعمه.
+{Expression_Insist|Expression_Pensive}كفانا حديثا عن كارول واختياراتها البائسة، علينا أن نذهب لرؤية أنتوني.
+{Expression_Positive}سآخذك معي... لتكوني رقيبة على هذه المغامرة الصغيرة!
+
+key: tinyowl/conversations.tinyowlconversation-tinyowlbigmealfoodintroduction.loctext -7227255921650836119 v1 Revised
+عشاء مع أتول؟
+على جزيرة؟
+{Expression_Positive|Expression_Happy}سيكون ذلك شرفا لي.
+سآخذ طبق ((لاكسا)) فحسب، من فضلك.
+
+key: tinyowl/conversations.tinyowlconversation-tinyowlcomplainsvalidation._independenttextbubbleloc -2759363637344748911 v1 Revised
+ستيلا!
+
+key: tinyowl/conversations.tinyowlconversation-tinyowlcomplainsvalidation.loctext 1788843083613632528 v1 Revised
+{Expression_Negative|Expression_Surprise}+=ما هذا؟=+
+{Expression_Negative|Expression_Surprise}هذا ليس بيتي القديم.
+{Expression_Negative|Expression_Unhappy}هذا... خرابة.
+{Expression_Negative|Expression_Unhappy}هل رأيت بيتا في حياتك من قبل؟
+{Expression_Negative|Expression_Unhappy}يبدو كرسمة طفل لبيت.
+{Expression_Negative|Expression_Unhappy}يبدو كأن كلبا هو من بناه.
+{Expression_Insist|Expression_Unhappy}أهذه مزحة يا ستيلا؟
+{Expression_Insist|Expression_Unhappy}إن كانت كذلك، فهي مزحة سخيفة.
+{Expression_Negative|Expression_Unhappy}أشعر بالخزي لأنك تريدين مني أن أعيش في هذا.
+{Expression_Negative|Expression_Unhappy}لأنك تظنين أن هذا كان بيتي، وبيت أولادي، وبيت زوجي.
+{Expression_Negative|Expression_Unhappy}كنا نعيش في بيت ريفي صغير دافئ.
+{Expression_Negative|Expression_Unhappy}أعرف أن ذلك كان قبل سنوات من انتقالي إلى المدينة ولقائنا، لكن...
+{Expression_Negative|Expression_Unhappy}هذا ليس إلا ساعة عملاقة في داخلها بقايا قش.
+{|Expression_Unhappy}أنا...
+{|Expression_Unhappy}أنا...
+{Expression_Insist}أعرف أنك بذلت قصارى جهدك، لكن هذا خطأ.
+{Expression_Negative}لا أستطيع البقاء هنا.
+{Expression_Negative}لا أستطيع مواصلة الرحلة معك، خصوصا مع +=ذلك الشيء=+ بيتا لي.
+{Expression_Negative|Expression_Look_Up}وفوق ذلك كله، لا أصدق أن أنتوني أعطاك المخططات الخاطئة.
+علي أن أعود إلى ((أوكسبري)).
+هيا بنا!
+
+key: tinyowl/conversations.tinyowlconversation-tinyowlconfused01.loctext -7997384114416194536 v1 Revised
+[HideBubbleAndWait]{Expression_Negative|Expression_Pensive}...
+[ShowBubble]{Expression_Negative|Expression_Pensive}ما الذي أقوله؟!
+{Expression_Negative|Expression_Pensive}لقد فعلت ذلك من أجلي من قبل.
+{Expression_Negative|Expression_Pensive}...
+{Expression_Insist|Expression_Pensive}كنت أختبرك فحسب.
+{Expression_Insist|Expression_Pensive}لأرى إن كنت سريعة البديهة!
+وكما أرى، ما زلت حادة الذهن.
+وهذا يذكرني بأن علي أن أشحذ سكاكين مطبخي.
+وهذا بالضبط ما لم يفعله صديق طفولتي، داريل.
+كان يقطع الخضار ذات يوم و... هكذا فجأة...
+{|Expression_Surprise}انثنى النصل، وانكسر، وتطاير شظايا في كل مكان.
+{|Expression_Surprise}ومعظمها في وجهه.
+فصار وجهه مغطى بالضمادات من كثرة الجروح.
+{|Expression_Surprise}ثم هجرته زوجته، هانا.
+{|Expression_Pensive}لا بسبب الجروح، بل لأنه كانت له عائلة سرية على بعد بلدتين.
+وهذا يثبت أنه لا يمكنك أن تثقي برجل لا يشحذ سكاكينه.
+{Expression_Apathetic|Expression_Empathy}حسنا، سوف...
+{Expression_Apathetic|Expression_Empathy}أمم.
+{Expression_Apathetic|Expression_Empathy}أظن أنني سأعود إلى البيت.
+
+key: tinyowl/conversations.tinyowlconversation-tinyowlconfused02.loctext -7362966973526864701 v1 Revised
+[HideBubbleAndWait]{Expression_Apathetic|Expression_Empathy}...
+[ShowBubble]{Expression_Negative|Expression_Pensive}أوه!
+{Expression_Negative|Expression_Pensive}بيتي الريفي الصغير.
+{Expression_Insist|Expression_Pensive}هذا صحيح.
+{Expression_Insist|Expression_Pensive}إنه هناك تماما.
+{Expression_Positive|Expression_Pensive}حسنا، عمل متقن مرة أخرى.
+ليس الجميع بارعين في أمور البيوت...
+
+key: tinyowl/conversations.tinyowlconversation-tinyowlconfused03.loctext 4383292646736812686 v1 Revised
+[HideBubbleAndWait]{Expression_Apathetic|Expression_Empathy}...
+[ShowBubble]{Expression_Apathetic|Expression_Empathy}...
+
+key: tinyowl/conversations.tinyowlconversation-tinyowlconfusedmaster._independenttextbubbleloc 8098276571050630044 v1 Revised
+يا حلوتي!
+
+key: tinyowl/conversations.tinyowlconversation-tinyowlconfusedmaster.loctext 7268867368858565019 v1 Revised
+يسعدني حقا أن أكون على هذا القارب.
+كنت أتساءل...
+{|Expression_Pensive}هل يمكنك أن ((تبني)) لي بيتا؟
+{|Expression_Pensive}تذكرين... كنت أعيش مع الأولاد وديفيد في مزرعة.
+{|Expression_Pensive}كانت الطبيعة تحيط بنا من كل جانب.
+{|Expression_Pensive}وكانت لدينا كلاب وماعز.
+{|Expression_Pensive}كان بيتا ريفيا صغيرا دافئا.
+{|Expression_Pensive}لم يكن شيئا يذكر... لكنه كان لنا.
+{|Expression_Pensive}...
+
+key: tinyowl/conversations.tinyowlconversation-toast.loctext 8518405026421702745 v1 Revised
+ذقت ما هو أفضل.
+
+key: tinyowl/conversations.tinyowlconversation-toastreminder.loctext 911771591604577176 v1 Revised
+يا لها من أمسية رائعة!
+
+key: tinyowl/conversations.tinyowlconversation-trystory2introduction._independenttextbubbleloc -7144304950188354794 v1 Revised
+أوه!
+
+key: tinyowl/conversations.tinyowlconversation-trystory2introduction.loctext 3287332879425799430 v1 Revised
+{Expression_Apathetic}مرحبا يا ستيلا.
+{Expression_Apathetic}أشعر بذلك في عظامي:
+{Expression_Apathetic}الفصل على وشك أن يتبدل.
+{Expression_Apathetic}علينا أن نلقي نظرة على الأزهار.
+[HideBubbleAndWait]{Expression_Apathetic|Expression_Empathy}...
+[ShowBubble]{Expression_Apathetic|Expression_Empathy}ألا...
+{Expression_Apathetic|Expression_Empathy}تذكرين؟
+{Expression_Apathetic|Expression_Empathy}حين كنا جارتين...
+{Expression_Apathetic|Expression_Empathy}كانت في حديقتنا شقائق نعمان حمراء جميلة.
+{Expression_Apathetic|Expression_Empathy}كنت تبدين مندهشة جدا كلما تفتحت في كل ربيع.
+{Expression_Apathetic|Expression_Empathy}لعلك ظننت...
+{Expression_Apathetic|Expression_Empathy}أنه سحر أو ما شابه.
+{Expression_Apathetic|Expression_Empathy}كانت على وجهك نظرة تقول: "كيف صمدت طوال الشتاء؟"
+[HideBubbleAndWait]{Expression_Apathetic|Expression_Empathy}...
+[ShowBubble]{Expression_Apathetic|Expression_Empathy}حسنا...
+{Expression_Apathetic|Expression_Empathy}الأزهار صلبة لا تستسلم.
+{Expression_Apathetic|Expression_Empathy}تتذكر أنها تريد أن تنمو.
+{Expression_Apathetic|Expression_Empathy}أن ترى ضوء الشمس.
+{Expression_Apathetic|Expression_Empathy}أن تشعر بدفئها.
+{Expression_Apathetic|Expression_Empathy}وهذا أكثر ما أحبه فيك يا حلوتي.
+{Expression_Apathetic|Expression_Empathy}كنت دائما أبهى ما في يومي.
+{Expression_Apathetic|Expression_Empathy}يسعدني أننا كنا جارتين.
+{Expression_Apathetic|Expression_Empathy}جارتين.
+
+key: tinyowl/conversations.tinyowlconversation-trystory3introduction._independenttextbubbleloc -3121406628908970123 v1 Revised
+أوه...
+
+key: tinyowl/conversations.tinyowlconversation-trystory3introduction.loctext 6254635811563384216 v1 Revised
+{Expression_Apathetic}مرحبا... أنت.
+{Expression_Apathetic}أشعر بذلك في عظامي:
+{Expression_Apathetic}الطقس... يتبدل
+{Expression_Apathetic}علينا أن نلقي نظرة على الأزهار.
+[HideBubbleAndWait]{Expression_Apathetic|Expression_Empathy}...
+[ShowBubble]{Expression_Apathetic|Expression_Empathy}ألا...
+{Expression_Apathetic|Expression_Empathy}تذكرين؟
+{Expression_Apathetic|Expression_Empathy}حين كنا جارتين...
+{Expression_Apathetic|Expression_Empathy}كانت لدينا تلك... الأزهار الجميلة.
+{Expression_Apathetic|Expression_Empathy}كنت تبدين مندهشة جدا كلما نمت.
+{Expression_Apathetic|Expression_Empathy}لعلك ظننت...
+{Expression_Apathetic|Expression_Empathy}حسنا، لست متأكدة.
+[HideBubbleAndWait]{Expression_Apathetic|Expression_Empathy}...
+[ShowBubble]{Expression_Apathetic|Expression_Empathy}الأزهار قوية.
+{Expression_Apathetic|Expression_Empathy}تتذكر أنها تريد أن تنمو.
+{Expression_Apathetic|Expression_Empathy}أن تشعر بالشمس.
+{Expression_Apathetic|Expression_Empathy}وهذا أكثر ما أحبه فيك.
+{Expression_Apathetic|Expression_Empathy}كنت دائما هناك..
+{Expression_Apathetic|Expression_Empathy}يسعدني أننا كنا...
+{Expression_Apathetic|Expression_Empathy}جارتين.
+{Expression_Apathetic|Expression_Empathy}ربما...
+{Expression_Apathetic|Expression_Empathy}نجد لي...
+{Expression_Apathetic|Expression_Empathy}نجد لي مكانا جديدا أعيش فيه.
+
+key: tinyowl/conversations.tinyowlconversation-welcomereminder.loctext 4542990575845463644 v1 Revised
+لا أطيق صبرا حتى أسمع ما كان أنتوني يفعله طوال هذا الوقت!
+
+key: tinyowl/conversations.tinyowlfoodsamefood.loctext 230727995840195073 v1 Revised
+{Expression_Sad|Expression_Idle_Neutral}هذا لطيف، لا أنكر.
+{Expression_Sad|Expression_Idle_Neutral}إن لم تنتبهي، فقد أكلت هذا مؤخرا.
+{Expression_Sad|Expression_Idle_Neutral}أحبه، لكن ليس في كل وجبة.
+
+key: tinyowl/conversations.tinyowlfoodsamefood_fallback01.loctext -3002406185982363340 v1 Revised
+محاولة جيدة يا حلوتي.
+هذه الوجبة نفسها التي أكلناها أمس!
+
+key: tinyowl/conversations.tinyowlfoodsamefood_fallback02.loctext 5952346290854583716 v1 Revised
+أليس لديك شيء آخر؟
+ينبغي أن يكون هدفك إضافة بعض التنوع في المطبخ.
+
+key: tinyowl/conversations.tinyowl-givefireglow._commenttext 7380256775995344961 v1 Revised
+هدية!
+
+key: tinyowl/conversations.tinyowl-givefireglow.loctext 9188000678250988783 v1 Revised
+إليك بعض ((جمر الوهج)).
+لا تخجلي... اصنعي لي شيئا حارا جدا، من فضلك!
+
+key: tinyowl/conversations.tinyowl-givewool._commenttext -2280129742250580879 v1 Revised
+أوه!
+
+key: tinyowl/conversations.tinyowl-givewool.loctext 110641945283261397 v1 Revised
+حكت هذا لك منذ قليل.
+سيبقيك دافئة إن ساء الطقس يوما ما.
+
+key: tinyowl/conversations.tinyowlhugaccept.loctext -1941919200696902949 v1 Revised
+هكذا يا حلوتي.
+
+key: tinyowl/conversations.tinyowlhugaccept01.loctext -7982090791948185688 v1 Revised
+كان ذلك لطيفا.
+
+key: tinyowl/conversations.tinyowlhugaccept02.loctext -3124902105615939580 v1 Revised
+كنا بحاجة إلى ذلك كلتانا!
+
+key: tinyowl/conversations.tinyowlhugrefuse.loctext 3238049765427697552 v1 Revised
+أوه! عظامي ليست في مزاج لذلك.
+
+key: tinyowl/conversations.tinyowlhugrefuse01.loctext 2304390268893870442 v1 Revised
+لنؤجل ذلك قليلا.
+
+key: tinyowl/conversations.tinyowlhugrefuse02.loctext -1522958845549442015 v1 Revised
+لا بأس أبدا.
+لست في مزاج للعناق الآن.
+
+key: tinyowl/conversations.tinyowl-knitting.loctext 4551710248640411212 v1 Revised
+أنا مشغولة قليلا.
+أحيك شيئا.
+لن أخبرك ما هو... إنها مفاجأة.
+تعالي إلي لاحقا، فقد يكون لدي شيء لك.
+
+key: tinyowl/conversations.tinyowl-sad.loctext -7612516485402065107 v1 Revised
+أشعر بتوعك بسيط اليوم.
+
+key: tinyowl/conversations.tinyowl-sitonchair.loctext -289765808809860538 v1 Revised
+آخذ استراحة صغيرة وأريح ساقي.
+هل تحتاجين إلى هذا الكرسي؟
+
+key: tinyowl/conversations.tinyowl-sitonchair-noanswer_giveupchair.loctext -2981728942409043691 v1 Revised
+ممتاز.
+مزيد من وقت الجلوس لي!
+
+key: tinyowl/conversations.tinyowl-sitonchair-yesanswer_giveupchair.loctext -572896557457670828 v1 Revised
+حسنا... إذن.
+خذي مقعدي.
+
+key: tinyowl/conversations.tinyowlwelcome.loctext -5314813856660000129 v1 Revised
+ابقي بعيدة.
+
+key: tinyowl/conversations.tinyowlwelcomeend.loctext 336988617586848822 v1 Revised
+{SitTalk}هنا في الأسفل!
+{SitTalk}واو، كان ذلك شيئا مذهلا.
+{SitTalk}لم أشعر بهذه الحيوية منذ سنوات.
+{SitTalk}قبل أن نخوض مغامرة صغيرة، علي أن ألقي نظرة على ذلك البيت.
+

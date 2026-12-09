@@ -1,0 +1,6 @@
+key: achievements/many_items_sold.description -6601776694939626486 v1 Revised
+بيعي 200 غرض على الأقل.
+
+key: achievements/many_items_sold.name 3614072041648692581 v1 Revised
+إخراج القمامة
+

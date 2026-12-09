@@ -1,0 +1,20 @@
+# --- never publish: game files, decompiled code, English source text, personal saves ---
+original/
+extracted/
+backups/
+translation/batches/
+translation/manifest.json
+translation_memory/
+# third-party downloads (fetched by the setup notes) and local tooling
+downloads/
+tools/.venv/
+__pycache__/
+# build output (the Arabic locale and font atlases are kept)
+build/*
+!build/locale/
+!build/font/
+build/font/*.json
+release/
+bin/
+obj/
+*.user

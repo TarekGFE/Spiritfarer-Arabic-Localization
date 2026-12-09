@@ -1,0 +1,4 @@
+key: prompts/conversations.interact-stellalastvoyagemanualconversation.loctext -4726917209381663879 v1 Revised
+من هذه اللحظة فصاعدا، لا مجال للعودة.
+هل تريدين المتابعة؟
+

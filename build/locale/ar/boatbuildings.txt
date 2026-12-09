@@ -1,0 +1,279 @@
+key: boatbuildings.building_basilisk_data._componentdescriptionloc 2383350379663662393 v1 Revised
+فيه كل المقتنيات والألعاب التي قد يتمناها أي فتى مراهق.
+
+key: boatbuildings.building_basilisk_data._componentnameloc -7033555074283025875 v1 Revised
+عرين باك العجيب
+
+key: boatbuildings.building_bat_data._componentdescriptionloc 1946631767804542246 v1 Obsolete
+KEY TO ADD HERE
+
+key: boatbuildings.building_bat_data._componentnameloc -8927635340328270821 v1 Obsolete
+بيت داريا
+
+key: boatbuildings.building_bull_data._componentdescriptionloc -96009229863373335 v1 Revised
+لم يراوغ بروس وميكي قط حين قالا إنهما يريدان قصرا.
+
+key: boatbuildings.building_bull_data._componentnameloc 7124747565857074560 v1 Revised
+وكر بروس وميكي
+
+key: boatbuildings.building_butterflies_data._componentdescriptionloc 935671016861818688 v1 Obsolete
+KEY TO ADD HERE
+
+key: boatbuildings.building_butterflies_data._componentnameloc -1144811041631969347 v1 Obsolete
+بيت الفراشات
+
+key: boatbuildings.building_clocktower_data._componentdescriptionloc 6758013059562921673 v1 Revised
+ستكونين دائما في الموعد!
+
+key: boatbuildings.building_clocktower_data._componentnameloc -2877987790907781930 v1 Revised
+برج ساعة الوقواق
+
+key: boatbuildings.building_deer_data._componentdescriptionloc -2228231476948070345 v1 Revised
+يضم كل وسائل الرفاهية التي تحتاجها غوين لتنجو في عرض البحار.
+
+key: boatbuildings.building_deer_data._componentnameloc -619525518875564573 v1 Revised
+نزل غوين
+
+key: boatbuildings.building_dog_data._componentdescriptionloc 8971098029845449011 v1 Revised
+لا يترك مجالا للخيال.
+
+key: boatbuildings.building_dog_data._componentnameloc 8387696797252122756 v1 Revised
+حجرة إيلينا
+
+key: boatbuildings.building_frog_data._componentdescriptionloc -2459508161279057904 v1 Revised
+ورشة مفروشة بالكامل مع كبسولة نوم مسجلة ببراءة اختراع تعمل بالمياه العذبة.
+
+key: boatbuildings.building_frog_data._componentnameloc 3146822400878783792 v1 Revised
+ورشة أتول
+
+key: boatbuildings.building_guesthouse_data._componentdescriptionloc 2779811962428551842 v1 Revised
+بيت ضيافة جديد لجميع أصدقائك.
+
+key: boatbuildings.building_guesthouse_data._componentnameloc 893115221531153999 v1 Revised
+بيت ضيافة آخر
+
+key: boatbuildings.building_hedgehog_data._componentdescriptionloc 9076484530202461480 v1 Revised
+مكان مريح تستجم فيه أليس.
+
+key: boatbuildings.building_hedgehog_data._componentnameloc 3997439567774312463 v1 Revised
+كوخ أليس
+
+key: boatbuildings.building_hyena_data._componentdescriptionloc 2447140002862436243 v1 Revised
+غرفة مملة جدا بلا أي ميزة تشفع لها.
+
+key: boatbuildings.building_hyena_data._componentnameloc -8641206288292397012 v1 Revised
+غرفة مناوبة جاكي
+
+key: boatbuildings.building_lion_data._componentdescriptionloc -7679090339145609083 v1 Obsolete
+KEY TO ADD HERE
+
+key: boatbuildings.building_lion_data._componentnameloc -5206570454050019394 v1 Obsolete
+بيت جيوفاني
+
+key: boatbuildings.building_lynx_data._componentdescriptionloc 6092815493192077792 v1 Revised
+بارك الله في هذه الفوضى.
+
+key: boatbuildings.building_lynx_data._componentnameloc 8604483949994893347 v1 Revised
+بنغل أستريد
+
+key: boatbuildings.building_mushroom_data._componentdescriptionloc 6160300043586799126 v1 Revised
+حول بيت الضيافة إلى بيته الشجري الصغير.
+
+key: boatbuildings.building_mushroom_data._componentnameloc 6039030370611580955 v1 Revised
+غرفة ألعاب ستانلي
+
+key: boatbuildings.building_owl_data._componentdescriptionloc 8622777013196120088 v1 Revised
+مساحة صممت لتكون معرضا ومكتبا في آن واحد. وفيها شيء ما عن الإتروسكان أيضا.
+
+key: boatbuildings.building_owl_data._componentnameloc -1730089936070351561 v1 Revised
+معرض غوستاف
+
+key: boatbuildings.building_snake_data._componentdescriptionloc 5368792279223969153 v1 Revised
+مريح وهادئ ومرطب بما يكفي.
+
+key: boatbuildings.building_snake_data._componentnameloc -3213425497457254224 v1 Revised
+ملاذ سمر
+
+key: boatbuildings.building_stella_data._componentdescriptionloc 4725331633097336348 v1 Revised
+الوطن حيث يكون دافوديل!
+
+key: boatbuildings.building_stella_data._componentnameloc 1051274582252888658 v1 Revised
+بيت ستيلا
+
+key: boatbuildings.building_temphousing_data._componentdescriptionloc 3928338739801547735 v1 Revised
+الجميع مرحب بهم في بيت الضيافة.
+
+key: boatbuildings.building_temphousing_data._componentnameloc 5017386839329512669 v1 Revised
+بيت الضيافة
+
+key: boatbuildings.building_tinyowl_data._componentdescriptionloc 6955585327655487617 v1 Revised
+دافئ ومثالي لقيلولة قصيرة.
+
+key: boatbuildings.building_tinyowl_data._componentnameloc 1975947748262700683 v1 Revised
+بيت بيفرلي الريفي
+
+key: boatbuildings.common_archiveroom_data._componentdescriptionloc -3373657506763313813 v1 Revised
+مكان تستعيدين فيه ذكرياتك المفضلة.
+
+key: boatbuildings.common_archiveroom_data._componentnameloc -6298769973852054616 v1 Revised
+غرفة الأرشيف ب-2522
+
+key: boatbuildings.common_archiveroom_data1._componentdescriptionloc 3975102390913607755 v1 Revised
+مكان تستعيدين فيه ذكرياتك المفضلة.
+
+key: boatbuildings.common_archiveroom_data1._componentnameloc 487574601042261948 v1 Revised
+غرفة الأرشيف ب-2522
+
+key: boatbuildings.common_diningroom_data._componentdescriptionloc -5346589965867364591 v1 Obsolete
+مكان لتناول وجبة خفيفة والاسترخاء.
+
+key: boatbuildings.common_diningroom_data._componentnameloc 2735157729519628383 v1 Obsolete
+غرفة الطعام
+
+key: boatbuildings.common_lounge_data._componentdescriptionloc 6738287640453799529 v1 Revised
+استرخي. تناولي مشروبا. واستمعي إلى لحن.
+
+key: boatbuildings.common_lounge_data._componentnameloc 7111604519859349797 v1 Revised
+الصالة
+
+key: boatbuildings.common_lounge_data1._componentnameloc -9112753829417774759 v1 Revised
+الصالة
+
+key: boatbuildings.common_musichall_data._componentdescriptionloc -8020580134566159241 v1 Obsolete
+استمتعي بالموسيقى.
+
+key: boatbuildings.common_musichall_data._componentnameloc 4568134144540309734 v1 Obsolete
+قاعة الموسيقى
+
+key: boatbuildings.common_sundeck_data._componentdescriptionloc 4003096652899074581 v1 Revised
+استمتعي بالشمس.
+
+key: boatbuildings.common_sundeck_data._componentnameloc 3853959701464738939 v1 Revised
+سطح الشمس
+
+key: boatbuildings.misc_airdraft_data._componentdescriptionloc -4208522710649688114 v1 Revised
+أخيرا، يمكنك الذهاب لمشاهدة بعض الغيوم.
+
+key: boatbuildings.misc_airdraft_data._componentnameloc -5091043436720023939 v1 Revised
+المنطاد
+
+key: boatbuildings.misc_bouncy_data._componentdescriptionloc -9127859720203255748 v1 Revised
+اقفزي! اقفزي! اقفزي!
+
+key: boatbuildings.misc_bouncy_data._componentnameloc -8185140693720250415 v1 Revised
+النطاط
+
+key: boatbuildings.misc_junkpile_data._componentdescriptionloc 3258886195006177847 v1 Revised
+كومة من القمامة.
+
+key: boatbuildings.misc_junkpile_data._componentnameloc 4669077626533287086 v1 Revised
+كومة الخردة
+
+key: boatbuildings.misc_mailbox_data._componentdescriptionloc -177326494419666632 v1 Revised
+خذي بعض الوقت لتكتبي إلى أصدقائك بالمراسلة.
+
+key: boatbuildings.misc_mailbox_data._componentnameloc -7132795716367318707 v1 Revised
+صندوق البريد
+
+key: boatbuildings.misc_zipline_data._componentdescriptionloc -8090585684383927293 v1 Revised
+هيا بنا نركب.
+
+key: boatbuildings.misc_zipline_data._componentnameloc 5856236201961513726 v1 Revised
+الحبل المنزلق
+
+key: boatbuildings.station_beehive_data._componentdescriptionloc 3447278582626226998 v1 Obsolete
+ماذا قد يسوء؟
+
+key: boatbuildings.station_beehive_data._componentnameloc 586901065841419834 v1 Obsolete
+خلية النحل
+
+key: boatbuildings.station_churn_data._componentdescriptionloc 9049490680525684509 v1 Obsolete
+الوصول إلى الزبدة رحلة مخض طويلة.
+
+key: boatbuildings.station_churn_data._componentnameloc -3230307020061909140 v1 Obsolete
+المخضة
+
+key: boatbuildings.station_coop_data._componentdescriptionloc -7042838965894801433 v1 Revised
+هنا تتعاون الدجاجات وتتقاسم النتائج.
+
+key: boatbuildings.station_coop_data._componentnameloc 8996278473789644066 v1 Revised
+قن الدجاج
+
+key: boatbuildings.station_cow_data._componentdescriptionloc 5830070397734253238 v1 Revised
+حيث تأوي الأبقار إلى فراشها.
+
+key: boatbuildings.station_cow_data._componentnameloc -2866164759651156420 v1 Revised
+حظيرة الأبقار
+
+key: boatbuildings.station_crusher_data._componentdescriptionloc 9098489742887915154 v1 Revised
+حان الوقت لتحطيم بعض ((الصخور)) إلى أنعم ((غبار))!
+
+key: boatbuildings.station_crusher_data._componentnameloc -756933669245372214 v1 Revised
+الكسارة
+
+key: boatbuildings.station_field_data._componentdescriptionloc -1111503150122932077 v1 Revised
+بقليل من الماء والعناية، ستنمو ((بذور الحبوب)) وتصير نباتات في وقت قصير!
+
+key: boatbuildings.station_field_data._componentnameloc 7099943047703125162 v1 Revised
+الحقل
+
+key: boatbuildings.station_forge_data._componentdescriptionloc -3371725443191692074 v1 Revised
+أطلقي الحداد الكامن في داخلك.
+
+key: boatbuildings.station_forge_data._componentnameloc -3437938900651334855 v1 Revised
+الحدادة
+
+key: boatbuildings.station_garden_data._componentdescriptionloc -6155592275552608248 v1 Revised
+المكان المثالي لرعاية ((بذور الخضار)) حتى تصير خضرة يانعة!
+
+key: boatbuildings.station_garden_data._componentnameloc -7794192459022061505 v1 Revised
+الحديقة
+
+key: boatbuildings.station_kitchen_data._componentdescriptionloc -6962445301966743217 v1 Revised
+لكل احتياجاتك في الطهي!
+
+key: boatbuildings.station_kitchen_data._componentnameloc 6683725025685860061 v1 Revised
+المطبخ
+
+key: boatbuildings.station_loom_data._componentdescriptionloc 18272117596905447 v1 Revised
+حان وقت نسج تلك ((الألياف)) إلى ((خيوط)) لامعة!
+
+key: boatbuildings.station_loom_data._componentnameloc -8396022744840084639 v1 Revised
+النول
+
+key: boatbuildings.station_mill_data._componentdescriptionloc 2723589679234992008 v1 Revised
+سخري قوة الرياح لإنتاج أجود أنواع ((الطحين)).
+
+key: boatbuildings.station_mill_data._componentnameloc -766732710387697463 v1 Revised
+الطاحونة
+
+key: boatbuildings.station_orchard_data._componentdescriptionloc -6044219748725783614 v1 Revised
+سجلي في تقويمك موعد ((الفاكهة)): حان وقت الحصاد!
+
+key: boatbuildings.station_orchard_data._componentnameloc -6267700373445524481 v1 Revised
+البستان
+
+key: boatbuildings.station_sawmill_data._componentdescriptionloc -2467513256765145783 v1 Revised
+من ((الجذوع)) إلى ((الألواح)): هيا نقطع بعض الخشب!
+
+key: boatbuildings.station_sawmill_data._componentnameloc -5443996106234745177 v1 Revised
+المنشرة
+
+key: boatbuildings.station_sheepenclosure_data._componentdescriptionloc -2655227266820516469 v1 Revised
+مكان يمنع أغنامك من التهام محاصيلك كلها.
+
+key: boatbuildings.station_sheepenclosure_data._componentnameloc 6087048603798517597 v1 Revised
+حظيرة الأغنام
+
+key: boatbuildings.station_shelf_data._componentdescriptionloc -2902995420566376735 v1 Revised
+ملاذ التخمير.
+
+key: boatbuildings.station_shelf_data._componentnameloc -6431620747849845080 v1 Revised
+القبو
+
+key: boatbuildings.station_smelter_data._componentdescriptionloc 3161834593861489378 v1 Revised
+صهري ((الخامات)) إلى ((سبائك))، أو أذيبي همومك!
+
+key: boatbuildings.station_smelter_data._componentnameloc 4524744322507094135 v1 Revised
+المسبك
+

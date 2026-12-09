@@ -1,0 +1,108 @@
+key: quests/bat.basequest._namekeyloc -6154247124942251252 v1 Revised
+الحراسة الليلية
+
+key: quests/bat.bat._talktodescription -8476302253266378219 v1 Revised
+تحدثي إلى داريا.
+
+key: quests/bat.completeallmindpalaceevents._descriptionloc -5758854918262452253 v1 Revised
+اشتري أغراضا جديدة من ((آلة البيع)).
+
+key: quests/bat.completeallmindpalaceevents._flavortextloc 1328265367065332368 v1 Revised
+كانت تجربة داريا مذهلة حقا، لكنني أظنها تساعدها. فربما إن ساعدت في تحسين ((أوفربروك)) تتحسن حالتها أكثر؟
+
+key: quests/bat.completeallmindpalaceevents._namekeyloc -1552977695410548488 v1 Revised
+الأيام الجبارة
+
+key: quests/bat.completemonkeyerrand._descriptionloc -2804875296912500120 v1 Revised
+أنجزي مشوار فرانسيس لتحصلي على ((الآلة الغريبة)).
+
+key: quests/bat.findstaff._descriptionloc -7349192002852778250 v1 Revised
+أنجزي ((مقالب)) المشرف لملء الوظائف الشاغرة في ((أوفربروك)).
+
+key: quests/bat.findstaff._flavortextloc -1558227626978318514 v1 Revised
+بعد رحيل جاكي، صارت مشكلة نقص الموظفين في ((أوفربروك)) واضحة. علي أن أساعد المشرف في إيجاد موظفين جدد ليعتنوا بالمرضى على نحو أفضل.
+
+key: quests/bat.findstaff._namekeyloc 8094681887934724391 v1 Revised
+الحراسة الليلية
+
+key: quests/bat.getbatinstrumentcomposite._flavortextloc -1690088746355647057 v1 Revised
+طلبت مني داريا آلة موسيقية غريبة: "مركب رشيق، صواريه من البلور وأشرعته من فولاذ ملتو." ربما يعرف ((فرانسيس)) شيئا عنها؟
+
+key: quests/bat.getbatinstrumentcomposite._namekeyloc 3035254038974745103 v1 Revised
+منظر ساكن حار لستة ألوان
+
+key: quests/bat.itemgiftquest._descriptionloc -287830233368707320 v1 Revised
+((أعطي)) داريا ((الآلة الغريبة)) في ((أوفربروك)).
+
+key: quests/bat.leaveisland._descriptionloc -8109198489610211792 v1 Revised
+تحدثي إلى داريا في ((أوفربروك)).
+
+key: quests/bat.maininventoryquest._descriptionloc -16671701830277817 v1 Revised
+جدي طريقة لإيقاظ "المريضة الصعبة".
+
+key: quests/bat.meetbat._descriptionloc 3817061850953064604 v1 Revised
+((اعزفي)) اللحن الغريب في غرفة "المريضة الصعبة".
+
+key: quests/bat.meetbatcomposite._flavortextloc 8722006467888982119 v1 Revised
+لم يكن جاكي في مكانه المعتاد، فتمكنت من دخول غرفة "المريضة الصعبة". تبدو غير مستجيبة، لكن ربما أستطيع إخراجها من حالتها؟
+
+key: quests/bat.meetbatcomposite._namekeyloc -7696359246469781050 v1 Revised
+عازف الغيتار العجوز
+
+key: quests/bat.mindpalace_breakroom._descriptionloc 2473191781383881601 v1 Revised
+((اعزفي)) أغنية داريا في مكان ما قرب آلة البيع في ((أوفربروك)).
+
+key: quests/bat.mindpalace_breakroom._flavortextloc -1199513609854949975 v1 Revised
+صارت المنطقة حول آلة البيع في ((أوفربروك)) أجمل بكثير الآن. علي أن أجرب عزف أغنية داريا هناك.
+
+key: quests/bat.mindpalace_breakroom._namekeyloc -340770879134463461 v1 Revised
+غرف على البحر
+
+key: quests/bat.mindpalace_cafeteria._descriptionloc -173324820314556679 v1 Revised
+((اعزفي)) أغنية داريا في مكان ما داخل المقصف في ((أوفربروك)).
+
+key: quests/bat.mindpalace_cafeteria._flavortextloc -8153513408737405941 v1 Revised
+صارت المنطقة حول المقصف في ((أوفربروك)) أجمل بكثير الآن. علي أن أجرب عزف أغنية داريا هناك.
+
+key: quests/bat.mindpalace_cafeteria._namekeyloc -6756913739813594016 v1 Revised
+العشاء الأخير
+
+key: quests/bat.mindpalace_ruins._descriptionloc 8859276033505633170 v1 Revised
+((اعزفي)) أغنية داريا في مكان ما قرب محطة الكهرباء في ((أوفربروك)).
+
+key: quests/bat.mindpalace_ruins._flavortextloc 7243546775202748689 v1 Revised
+صارت المنطقة حول محطة الكهرباء في ((أوفربروك)) أجمل بكثير الآن. علي أن أجرب عزف أغنية داريا هناك.
+
+key: quests/bat.mindpalace_ruins._namekeyloc 2389787216279636382 v1 Revised
+الموجة العظيمة
+
+key: quests/bat.mindpalace_tower._descriptionloc 8319948824038436456 v1 Revised
+((اعزفي)) أغنية داريا خارج غرفة داريا في ((أوفربروك)).
+
+key: quests/bat.mindpalace_tower._flavortextloc 5161185036283787463 v1 Revised
+داريا، على عادتها، طلبت مني بغموض أن أعزف أغنيتها خارج غرفتها مباشرة. علي أن أجرب ذلك!
+
+key: quests/bat.mindpalace_tower._namekeyloc -2566672159277162376 v1 Revised
+طوف الميدوزا
+
+key: quests/bat.releasebatcomposite._flavortextloc -8640277732005495032 v1 Revised
+وصلتني رسالة من مشرف ((أوفربروك)). داريا تريد أن تراني. علي أن أسرع.
+
+key: quests/bat.releasebatcomposite._namekeyloc -2620158791306571809 v1 Revised
+انطباع، شروق الشمس
+
+key: quests/bat.spiritprogressquest._descriptionloc -6767908851460061736 v1 Revised
+أوصلي داريا إلى ((الباب الأبدي)).
+
+key: quests/bat.spiritprogressquest._flavortextloc -5621644202615458058 v1 Revised
+داريا مستعدة للرحيل إلى ((الباب الأبدي)). لا أظنها تحب القارب كثيرا، لذا علي أن أوصلها بسرعة.
+
+key: quests/bat.talktobat._descriptionloc 8089842330994109812 v1 Revised
+تحدثي إلى داريا في غرفتها في ((أوفربروك)).
+
+key: quests/bat.talktobat._flavortextloc -8067723599595313399 v1 Revised
+وصلتني رسالة من مشرف داريا. إنها ترغب في رؤيتي.
+
+key: quests/bat.talktoonionmonkey._descriptionloc -1095015741534636149 v1 Revised
+اسألي فرانسيس التاجر المتجول عن طلب داريا الغريب.
+

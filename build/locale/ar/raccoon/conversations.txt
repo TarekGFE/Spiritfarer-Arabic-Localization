@@ -1,0 +1,133 @@
+key: raccoon/conversations.owl_talktoshopkeeper_validation.loctext 6862709208172812569 v1 Revised
+أهلا وسهلا بزبونتنا العزيزة!
+ألم تعجبك تشكيلتنا؟
+أم أنك تبحثين عن بضائع... من نوع خاص؟
+{|Expression_Headnod}أوه، مطبوعة خشبية، تقولين؟
+{|Expression_Pensive}نعم، نعم، أعرفها. بقيت في مخزوني الخاص دهرا كاملا، ثم فجأة صار الجميع يبحث عنها!
+{|Expression_Pensive}في البداية جاءني شخص متحذلق. وقح جدا!
+والأسوأ أنه كان يساوم على كل شيء!
+{|Expression_Unhappy}لم أخبره بأمر المطبوعة أصلا. أعطيته بعض الخردة بدلا منها.
+{|Expression_Pensive}ثم بعد ذلك دخلت سيدة عملاقة من فصيلة الفظ، وطالبتني بأن أبيعها إياها.
+{|Expression_Pensive}خطر لي أن أفتح باب المزايدة عليها.
+{|Expression_Surprise}لكنها عرضت علي مبلغا محترما جدا.
+تلك السيدة، صدقيني، كانت <nobr>غ-ن-ي-ة ج-د-ا.</nobr>
+على أي حال، هذا كل ما أعرفه عنها.
+{|Expression_Headnod}لا أستطيع مساعدتك بشأن المطبوعة، لكن تفضلي وتجولي بين بضائعي!
+
+key: raccoon/conversations.raccoonconversation-afterbargain.loctext 8754210987396150888 v1 Revised
+اسمعي، لا أريد أي مشاكل.
+سمعت بما فعلته أنت وصديقك بزميلي.
+لست بحاجة إلى هذا التوتر.
+بيع البضائع مهنة شاقة.
+{|Expression_Headnod}ستعكس أسعاري دائما ولاءك لعلامة شركة الراكون التجارية.
+
+key: raccoon/conversations.raccoonconversation-b4-welcomedefault.loctext -4504003331517116851 v1 Revised
+ألقي نظرة على خرائطنا وكتيباتنا لتعرفي أحدث الجولات.
+{|Expression_Headnod}ستستكشفين العالم في لمح البصر!
+
+key: raccoon/conversations.raccoonconversation-b4-welcomefurogawa.loctext 8267155884097419379 v1 Revised
+أنت على موعد مع متعة حقيقية.
+أنت تقفين في الفرع الوحيد للمشروع المشترك بين شركة الراكون وجولات فوروغاوا.
+{|Expression_Happy}حيث العطلة تعني التسوق!
+لا تنسي أن تتصفحي أحدث كتيباتنا وخرائطنا لتستكشفي أرضنا العظيمة هذه.
+
+key: raccoon/conversations.raccoonconversation-c3-couponbookwarning._commenttext -3317775854979495528 v1 Revised
+لا!!!
+
+key: raccoon/conversations.raccoonconversation-c3-couponbookwarning.loctext -3552707350707457387 v1 Revised
+{Expression_Sad|Expression_Idle_Neutral}من أين حصلت على دفتر القسائم هذا؟
+{Expression_Sad|Expression_Idle_Neutral}+=قلت لابن أخي أن يكف عن توزيعها.=+
+والآن أنا ملزم بخصم مدى الحياة لكل زبون على وجه الأرض!
+{|Expression_Pensive}"راندي، لم لا تعطي كلود وظيفة؟"
+{|Expression_Pensive}هذه آخر مرة أستمع فيها إلى زوجة أخي!
+{Expression_Sad|Expression_Idle_Neutral}...
+{Expression_Sad|Expression_Idle_Neutral}حسنا، حسنا.
+{|Expression_Headnod}إن لم تخبري أحدا، فستحصلين على الخصم.
+على كل شيء.
+-=وكأن لدي خيارا في الحالتين.=-
+استمتعي بتجربة التسوق، يا زبونتنا الكريمة.
+{|Expression_Pensive}وتذكري دائما...
+{|Expression_Pensive}اسمي راندي، وبضاعتي لا تقهر.
+{|Expression_Pensive}-=إلا على يديك، على ما يبدو!=-
+
+key: raccoon/conversations.raccoonconversation-c3-welcomedefault.loctext -8903779278568844812 v1 Revised
+عدت لتشتري المزيد، أليس كذلك؟
+راندي في خدمتك!
+
+key: raccoon/conversations.raccoonconversation-c3-welcomefirst._commenttext -6607440288338811076 v1 Revised
+أنت، يا هذه.
+
+key: raccoon/conversations.raccoonconversation-c3-welcomefirst.loctext 3393271343809216712 v1 Revised
+{|Expression_Pensive}اسمي راندي.
+{|Expression_Pensive}أعرف، أعرف.
+{|Expression_Pensive}"أليس من المفترض أن يكون اسم كل التجار أمثالك ثيودور؟"
+{|Expression_Pensive}بلى.
+{|Expression_Surprise}لكن ليس إذا توقف المرء عن دفع رسوم الامتياز إلى ((شركة الراكون)).
+اسمعي.
+أعيريني أذنك.
+أعرف ما الذي تفكرين فيه.
+هذا الرجل يبدو مشبوها.
+حسنا، أنت محقة.
+{|Expression_Unhappy}ولهذا أنا مستعد لأن أقطع ذراعي وساقي لأحصل لك على أفضل الأسعار.
+{|Expression_Unhappy}وليس أفضل الأسعار فحسب...
+بل أفضل البضائع.
+{|Expression_Pensive}ألقي نظرة وتذكري...
+{|Expression_Pensive}اسمي راندي، وبضاعتي لا تقهر.
+
+key: raccoon/conversations.raccoonconversation-d1-gettingstocksoon.loctext -2328907064857871704 v1 Revised
+شكرا لأنك حللت نزاعات العمال تلك.
+ثيودور لا يحب أن يعلق في خضمها.
+ستصلني بضاعة قريبا.
+
+key: raccoon/conversations.raccoonconversation-d1-nostock.loctext 5871450964176084793 v1 Revised
+زبونتي الغالية!
+{Expression_Sad|Expression_Pensive}ليس لدي أي بضاعة.
+{Expression_Sad|Expression_Pensive}الذنب ذنب هؤلاء المحتجين الملاعين!
+{Expression_Sad|Expression_Pensive}إنهم يقطعون سلسلة إمداداتي!
+{Expression_Sad|Expression_Pensive}بل إن أحدهم نعتني بالخنزير الرأسمالي...
+{Expression_Sad|Expression_Pensive}أنا أحاول كسب رزقي فحسب، أتفهمين؟
+باختصار، ليس لدي ما أبيعه في الوقت الحالي.
+
+key: raccoon/conversations.raccoonconversation-d1-nostockgeneric.loctext -4230830778201811568 v1 Revised
+ليس لدي أي بضاعة.
+والسبب هو الاحتجاج هناك في الأعلى.
+
+key: raccoon/conversations.raccoonconversation-d1-stockedup._commenttext -1615350350895446166 v1 Revised
+عدت إلى العمل!
+
+key: raccoon/conversations.raccoonconversation-d1-stockedup.loctext -5146921893085943035 v1 Revised
+وصلتني مؤخرا شحنة جديدة كليا.
+{|Expression_Happy}الأحوال تتحسن لثيودور العجوز.
+تفضلي.
+ألقي نظرة.
+
+key: raccoon/conversations.raccoonconversation-d1-welcomedefault.loctext -9135147393620918397 v1 Revised
+مرحبا بك في شركة الراكون.
+نخدم ((شركة بوتوم لاين)) منذ الأزل.
+لديك ((اللمعات))، ولدي البضائع.
+{|Expression_Headnod}تقدمي، تفضلي!
+
+key: raccoon/conversations.raccoonconversation-welcomecanal.loctext -5503621514011761004 v1 Revised
+تقدمي، تفضلي، يا زبونتنا المحتملة!
+مرحبا بك في شركة الراكون.
+نخدم ((هامينغبرغ)) منذ الأزل.
+لديك ((اللمعات))، ولدي البضائع.
+لدي كل ما يلزم لأجعلك تنفقين ((لمعاتك)) التي تعبت في جمعها.
+{|Expression_Headnod}تقدمي، تفضلي!
+
+key: raccoon/conversations.raccoonconversation-welcomedefault1.loctext 3018989222286969844 v1 Revised
+أنت ستيلا، إن لم تخني الذاكرة؟
+أنا لا أنسى وجها أبدا، خاصة إن كان صاحبه يحمل ((لمعات)) براقة.
+{|Expression_Headnod}لا تخجلي، ألقي نظرة إن شئت.
+
+key: raccoon/conversations.raccoonconversation-welcomedefault2.loctext 7966026196802056901 v1 Revised
+البائع الممتاز يحمل دائما ما يحتاجه الزبون.
+إذن، يا زبونتي الميسورة... بماذا أخدمك، أو بالأحرى، بكم تخدمينني؟
+
+key: raccoon/conversations.raccoonconversation-welcomeshirakawago.loctext 3038792556395677932 v1 Revised
+مرحبا بالجميع.
+لقد جئتم إلى المكان الصحيح!
+أنتم في شركة الراكون، وتجارتنا هي البضائع.
+قد تكون ((فوروغاوا)) مكانا هادئا.
+{|Expression_Happy}لكن لا داعي لأن تكونوا هادئين وأنتم تتسوقون.
+

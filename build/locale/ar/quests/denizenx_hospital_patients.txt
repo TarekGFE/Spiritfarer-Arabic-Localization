@@ -1,0 +1,27 @@
+key: quests/denizenx_hospital_patients.brokenleg._descriptionloc 224919307825549725 v1 Revised
+أحضري بعض الإمدادات.
+
+key: quests/denizenx_hospital_patients.brokenleg._flavortextloc -4202970483183179777 v1 Revised
+يا لسوء الحظ: أن تكسر ساقك في المستشفى. لنر إن كنا نستطيع إيجاد ما يحتاج إليه، حتى لو بدا كل ذلك غريبا بعض الشيء.
+
+key: quests/denizenx_hospital_patients.brokenleg._namekeyloc -4042664463173255671 v1 Revised
+ذراع وساق
+
+key: quests/denizenx_hospital_patients.escape._descriptionloc 1548194294783899132 v1 Revised
+جدي بعض ((قماش الكتان)).
+
+key: quests/denizenx_hospital_patients.escape._flavortextloc -7877666778916655012 v1 Revised
+يبدو مصمما بشدة على الهرب من هذا المكان. ماذا أفعل؟ أجد له ((قماش الكتان)) أم أذهب لأتحدث إلى الأطباء؟
+
+key: quests/denizenx_hospital_patients.escape._namekeyloc 5737088349642066301 v1 Revised
+لعبة الحبل العالي
+
+key: quests/denizenx_hospital_patients.findlightbulb._descriptionloc -3975717438789565074 v1 Revised
+((اصطادي)) في مياه ((أوفربروك)).
+
+key: quests/denizenx_hospital_patients.findlightbulb._flavortextloc 6216730342289133607 v1 Revised
+مهلا! هل هناك ناقلو أرواح آخرون حول العالم؟ الأفضل أن أذهب وأصطاد ذلك النور الأبدي الضائع.
+
+key: quests/denizenx_hospital_patients.findlightbulb._namekeyloc -8281482404162718954 v1 Revised
+ناقل الأرواح الحقيقي
+

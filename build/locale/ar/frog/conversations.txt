@@ -1,0 +1,1306 @@
+key: frog/conversations.askcancelworkbench.loctext -4797975017805328428 v1 Revised
+هل أتوقف؟
+
+key: frog/conversations.askcancelworkbench-noanswer_conversation.loctext -7064138447361053130 v1 Revised
+سأواصل النشر إذن!
+
+key: frog/conversations.askcancelworkbench-yesanswer_conversation.loctext 8727324957418159425 v1 Revised
+يبدو أنني سأذهب لأفعل شيئا آخر إذن!
+
+key: frog/conversations.doingupbuildingsconversation.loctext 7858718324547529903 v1 Revised
+كان هذا المبنى بحاجة إلى بعض الإصلاحات.
+أنا مستعد دائما لشيء من العمل اليدوي!
+أرجو فقط أن يقدر الآخرون ذلك.
+
+key: frog/conversations.foodrefuse_inedible.loctext -242103175812491193 v1 Revised
+هذه قمامة ساخنة. يع...
+
+key: frog/conversations.frog_d1_industry_conversation_loop.loctext -4832378955839634861 v1 Revised
+يا لها من فوضى في هذا المكان.
+
+key: frog/conversations.frog_favorite_porkchops.loctext 312963901362623023 v1 Revised
+{Expression_Panic|Expression_Idle_Neutral}((قطع لحم الخنزير))!!!
+{Expression_Panic|Expression_Idle_Neutral}هذه ((قطع لحم الخنزير))!!!
+{Expression_Panic|Expression_Idle_Neutral}ستيلا!!
+{Expression_Panic|Expression_Happy}هذا مذهل!
+مذهل ولذيذ!
+{Expression_VeryHappy}لا أصدق ذلك!
+{Expression_VeryHappy}هذا طبقي ((المفضل))!
+{Eat}شكرا لك أيتها القبطانة!
+شكرا لك!
+
+key: frog/conversations.frog_favorite_porkchops_fallback01.loctext 2095307831562940640 v1 Revised
+{Expression_VeryHappy}((قطع لحم الخنزير))، طبقي ((المفضل))!
+{Eat}يا لها من متعة!
+
+key: frog/conversations.frog_favorite_porkchops_fallback02.loctext 6400604819703586675 v1 Revised
+{Eat}لا أشبع أبدا من ((قطع لحم الخنزير))!
+
+key: frog/conversations.frog_like_edible.loctext -4959767199327304344 v1 Revised
+{Expression_Panic}يا سلام!
+{Conversation}أنا أعشق الطعام!
+{Conversation}هاتي المزيد!
+{Eat}لا أشبع منه أبدا!
+
+key: frog/conversations.frog_like_edible_fallback01.loctext -4056342819508168717 v1 Revised
+{Eat}لذيذ! كنت أشتهي هذا بالضبط.
+
+key: frog/conversations.frog_like_edible_fallback02.loctext 2076493125008428412 v1 Revised
+{Eat}الخدمة على هذه السفينة لا تصدق.
+
+key: frog/conversations.frogconversation-askaboutplayvalidation.loctext -4158165465510277999 v1 Revised
+أجل، كانت ممتعة!
+ذكرتني بالمسرحية التي يقدمها أولادي كل عام.
+{|Expression_Idle_Neutral}وهي ليست جيدة أبدا.
+لكن مشاهدة هؤلاء الصغار ممتعة دائما على أي حال!
+
+key: frog/conversations.frogconversation-basiliskfoodmanualconversation.loctext 3843432181506151487 v1 Revised
+{Expression_Happy|Expression_Idle_Neutral}أنا واثق أن باك سيحب هذا.
+وربما أكثر من اللازم!
+
+key: frog/conversations.frogconversation-batfoodmanualconversation.loctext -2615662708487759064 v1 Obsolete
+هذا مثالي.
+{Expression_Happy|Expression_Idle_Neutral}ستكون داريا سعيدة جدا.
+
+key: frog/conversations.frogconversation-bigmealintro._independenttextbubbleloc 4360979216390423313 v1 Revised
+ستيلا!
+
+key: frog/conversations.frogconversation-bigmealintro.loctext 7664222907451760316 v1 Revised
+أظن أن علينا تنظيم عشاء كبير لكل من على متن السفينة.
+أنا لا أمزح.
+حسنا، ليس للجميع!
+لبضعة أشخاص فقط، ربما.
+أظن أن ذلك سيرفع المعنويات!
+عليك أن تدعي الجميع وتسأليهم عما يريدونه على العشاء.
+لنقل ثلاثة من رفاق العشاء المفضلين لديك!
+ما رأيك؟
+
+key: frog/conversations.frogconversation-bigmealreminder._commenttext 5846979091223599983 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversation-bigmealreminder.loctext 3050086601623398114 v1 Revised
+{|Expression_Idle_Neutral}هل تحدثت إلى كل من تريدين دعوتهم إلى عشائنا؟
+
+key: frog/conversations.frogconversation-buildbuildingintro._independenttextbubbleloc 6351624141651096534 v1 Revised
+سأفقد صوابي على هذه السفينة.
+
+key: frog/conversations.frogconversation-buildbuildingintro.loctext -2328533300062092338 v1 Revised
+{Expression_Panic|Expression_Idle_Neutral}ليس لدي ما أفعله.
+{|Expression_Idle_Neutral}لدي كل هذا الفائض من الطاقة.
+{Conversation|Expression_Idle_Neutral}أحتاج إلى أن أشغل يدي بشيء.
+{Expression_Happy|}هلا أسديت لي خدمة؟
+{Expression_Happy|Expression_Headnod}لطالما كنت ابنة أخي المفضلة، تعرفين ذلك.
+{|Expression_Idle_Neutral}أظن أنني بحاجة إلى مكان أصب فيه هذه الطاقة.
+{|Expression_Idle_Neutral}في ((منشرة)).
+{|Expression_Idle_Neutral}أجل.
+{|Expression_Idle_Neutral}ينقصك فقط بعض المكونات الأساسية.
+{|Expression_Idle_Neutral}المواد!
+{|Expression_Pensive}وأنا واثق أنك ستجدينها في الجزر القريبة.
+{|Expression_Headnod}أعتمد عليك في مساعدتي.
+{Conversation|Expression_Unhappy}لا أظنك تريدين أن ينام عمك العجوز على سطح السفينة.
+{Expression_Happy|Expression_Unhappy}أليس كذلك؟
+
+key: frog/conversations.frogconversation-buildingbuildingvalidation._independenttextbubbleloc 3726634373276905610 v1 Revised
+واو!
+
+key: frog/conversations.frogconversation-buildingbuildingvalidation.loctext 7853445389991771490 v1 Revised
+{|Expression_Happy}تبدو مذهلة.
+{|Expression_Headnod}شكرا لأنك ساعدتني يا ستيلا.
+{Expression_Panic|}هذه ((المنشرة)) ضخمة جدا!
+يا لها من تحفة!
+{|Expression_Idle_Neutral}هناك مشكلة واحدة فقط.
+{|Expression_Idle_Neutral}والآن، لا تغضبي.
+{|Expression_Surprise}ليس لدي أي مال لأرد لك الجميل.
+أظن أن هذا سبب تسميته جميلا، لا دينا.
+{Expression_Happy|}هل لاحظت ما فعلته هنا؟
+{|Expression_Headnod}شكرا مجددا يا برعمتي.
+
+key: frog/conversations.frogconversation-bullfoodmanualconversation.loctext -6891696625690452437 v1 Revised
+واو، ((كورن دوغ))!
+{Expression_Happy|Expression_Idle_Neutral}اختيار موفق يا شباب.
+
+key: frog/conversations.frogconversation-butterfliesfoodmanualconversation.loctext -244754067846166943 v1 Obsolete
+لم أكن أعرف أن تشو تحب الدجاج المشوي.
+من الجيد معرفة ذلك.
+
+key: frog/conversations.frogconversation-buyadecoration-showerreminder._commenttext 4605938231830402209 v1 Revised
+همم...
+
+key: frog/conversations.frogconversation-buyadecoration-showerreminder.loctext 3086818247400179448 v1 Revised
+سيكون دش جديد أمرا لطيفا.
+
+key: frog/conversations.frogconversation-buyadecoration-showerskipconversation._independenttextbubbleloc 7415813192629547252 v1 Revised
+انظري إلى هذا!
+
+key: frog/conversations.frogconversation-buyadecoration-showerskipconversation.loctext -1494275438885323255 v1 Revised
+لقد بدأت بالفعل في ((التحسينات)).
+واصلي.
+
+key: frog/conversations.frogconversation-buyatulhouseintroduction._independenttextbubbleloc -6368601618437864148 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversation-buyatulhouseintroduction.loctext 2282523449814636315 v1 Revised
+{Expression_Panic}لقد كنت تقطعين الخشب في ((المنشرة))!
+يعجبني هذا.
+العمل ينجز!
+ومهارة جديدة تتعلمينها!
+والآن بعد أن صارت لديك بعض المواد...
+ربما تستطيعين بناء بيت لي.
+{|Expression_Pensive}دعيني أرسم شيئا على عجل.
+{Architecting|Expression_Pensive}انظري، إنه ليس شيئا فاخرا.
+{Architecting|Expression_Pensive}إنه بسيط جدا، مع بضع مفصلات هنا...
+{Architecting|Expression_Pensive}وبضعة مسامير هناك...
+{Idle}أوه!
+لديك بالفعل ما يكفي من المواد لتبني لي شيئا جميلا.
+لا أطلب هذا من أجلي فقط، بل من أجل الطاقم أيضا.
+{|Expression_Idle_Neutral}يبدو أنني أشخر في الليل.
+{|Expression_Unhappy}وبصوت عال، بحسب صديقتك غوين.
+
+key: frog/conversations.frogconversation-buyatulhousereminder._commenttext 8790862338567130020 v1 Revised
+لا تنسي!
+
+key: frog/conversations.frogconversation-buyatulhousereminder.loctext -1414260486859131340 v1 Revised
+إذن... ماذا عن بيتي؟
+بيت الضيافة ذاك لم يعد يفي بالغرض.
+
+key: frog/conversations.frogconversation-buyatulhouseskipconversation._independenttextbubbleloc 893558269719413593 v1 Revised
+أوه!
+
+key: frog/conversations.frogconversation-buyatulhouseskipconversation.loctext -629279687112693407 v1 Revised
+لقد قرأت أفكاري.
+
+key: frog/conversations.frogconversation-buyatulhousevalidation._independenttextbubbleloc 6145092067510607291 v1 Revised
+هل ترين هذا؟
+
+key: frog/conversations.frogconversation-buyatulhousevalidation.loctext -8862553457362173677 v1 Revised
+إنه مثالي يا برعمتي.
+إنه ضخم.
+كل هذه المساحة لي أنا الصغير وحدي.
+لا أطيق صبرا حتى أغفو قليلا.
+هذا رائع حقا.
+شكرا جزيلا لك.
+لن أنسى هذا أبدا.
+
+key: frog/conversations.frogconversation-buyworkbenchreminder._commenttext -6950083223235340435 v1 Revised
+أوه!
+
+key: frog/conversations.frogconversation-buyworkbenchreminder.loctext 562710964118955791 v1 Revised
+هناك نقص فادح في الأدوات الكهربائية هنا.
+ربما تلك ((المنشرة)) التي حدثتك عنها؟
+أجل، ستفي بالغرض.
+
+key: frog/conversations.frogconversation-call.loctext 8419013922279257942 v1 Revised
+ستيلا!
+
+key: frog/conversations.frogconversationcall-stormobligated._independenttextbubbleloc -2119475080061871605 v1 Revised
+ستيلا! بسرعة، تعالي إلى هنا!
+
+key: frog/conversations.frogconversationcall-stormobligated.loctext 8615352095684685956 v1 Revised
+[CancelTimer]{Expression_Panic|Expression_Surprise}هذا ما أسميه عاصفة!
+{|Expression_Idle_Neutral}ما من شخص محترم يترك صديقه يصعقه البرق.
+{Expression_Happy|Expression_Surprise}لكنني أرى أن عليك أن تجربي!
+{|Expression_Pensive}معك النور الأبدي، وسيحميك.
+{|Expression_Idle_Neutral}ستظهر شرارات في المواضع التي توشك الصواعق أن تضربها، فأسرعي نحوها!
+{|Expression_Pensive}آه، كدت أنسى: هل لديك زجاجات فارغة؟
+{|Expression_Pensive}إن ضربك البرق وأنت تحملين زجاجة فارغة، فستحصلين على ((برق في زجاجة))!
+{Expression_Panic|Expression_Unhappy}أليس هذا جنونا؟
+{Expression_Panic|Expression_Unhappy}يا له من عالم!
+البرق في الزجاجات مورد مفيد جدا، فتعالي مستعدة.
+وكبداية، إليك بضع زجاجات.
+لكن لا تقلقي، فالحصول عليها سهل جدا.
+{|Expression_Headnod}استعدي لأكثر مغامرة مثيرة في حياتك!
+
+key: frog/conversations.frogconversationcall-stormtutorial01._independenttextbubbleloc 4469423476356678686 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversationcall-stormtutorial01.loctext -627376058660930541 v1 Revised
+[CancelTimer]{Expression_Happy|Expression_Idle_Neutral}عاصفة!
+{Expression_Happy|Expression_Idle_Neutral}لنحاول التقاط بعض البرق.
+{Expression_Happy|Expression_Idle_Neutral}تذكري: نورك الأبدي سيحميك.
+ما رأيك؟
+
+key: frog/conversations.frogconversationcall-stormtutorial02._independenttextbubbleloc 3130360396193371160 v1 Revised
+ستيلا!
+
+key: frog/conversations.frogconversationcall-stormtutorial02.loctext 7802413001533655727 v1 Revised
+[CancelTimer]{Expression_Happy|Expression_Idle_Neutral}انظري إلى هذا.
+{Expression_Happy|Expression_Idle_Neutral}لقد هبت عاصفة رعدية.
+{Expression_Happy|Expression_Idle_Neutral}في الأحوال العادية كنت سأطلب منك أن تحتمي في الداخل، لكن نورك الأبدي سيلتقط ومضات الضوء هذه.
+هل أنت مستعدة للتحدي؟
+
+key: frog/conversations.frogconversationcall-stormtutorial03._independenttextbubbleloc 2328414299501132131 v1 Revised
+بسرعة!
+
+key: frog/conversations.frogconversationcall-stormtutorial03.loctext -3753572606001209098 v1 Revised
+[CancelTimer]{Expression_Happy|Expression_Idle_Neutral}عاصفة برقية!
+{Expression_Happy|Expression_Idle_Neutral}لا تخافي.
+هل تريدين التقاط أكبر عدد ممكن من الصواعق؟
+
+key: frog/conversations.frogconversationcall-stormtutorialno.loctext -4970958670000952021 v1 Revised
+هذا مؤسف يا برعمتي.
+ربما في المرة القادمة.
+
+key: frog/conversations.frogconversationcall-stormtutorialyes.loctext 162123783048618972 v1 Revised
+هذه هي الروح المطلوبة.
+قفي تحت كل ضربة فحسب.
+
+key: frog/conversations.frogconversation-commentaboutplay01.loctext -9094384800020339674 v1 Revised
+مذهل!
+
+key: frog/conversations.frogconversation-cookingbad._independenttextbubbleloc -3678253514741501993 v1 Revised
+ستيلا!
+
+key: frog/conversations.frogconversation-cookingbad.loctext -1630020036177082816 v1 Demo
+ماذا تفعلين هناك؟
+أرجوك لا تطعميني تلك القمامة.
+لدي معايير، حتى في سبيل تقدم العلم.
+
+key: frog/conversations.frogconversation-cookingintro._independenttextbubbleloc 749645310518248732 v1 Demo
+أوه، صحيح!
+
+key: frog/conversations.frogconversation-cookingintro.loctext 5917470471354075312 v1 Demo
+الآن وقد فكرت في الأمر...
+لا بد أنك أتقنت الصيد الآن.
+وهذا يعني أنك تستطيعين شي تلك الأسماك وإطعامي.
+لا بد أن هناك مطبخا في مكان ما على هذا القارب.
+أنا أقول هذا فقط.
+فقد أشعر بالجوع.
+في الدقائق القليلة القادمة.
+
+key: frog/conversations.frogconversation-cookingreminder.loctext -4996329643668085814 v1 Demo
+المطبخ هو المكان المثالي لطهي السمك الطازج الذي اصطدته.
+
+key: frog/conversations.frogconversation-cookingvalidation._independenttextbubbleloc -6058009931535880824 v1 Demo
+واو!
+
+key: frog/conversations.frogconversation-cookingvalidation.loctext 1283595196436150383 v1 Demo
+رائحته شهية!
+يمكنك دائما أن ((تطعميني)) من تجاربك في الطبخ.
+سأكون فأر تجاربك.
+كل شيء في سبيل علم الطعام!
+
+key: frog/conversations.frogconversation-decorationdeskintro._independenttextbubbleloc -6147527677653513642 v1 Revised
+حسنا!
+
+key: frog/conversations.frogconversation-decorationdeskintro.loctext 4429720832641402586 v1 Revised
+أتعرفين ما الذي يحتاجه بيتي؟
+{Expression_Happy|Expression_Idle_Neutral}مكتب!
+{Expression_Happy|Expression_Idle_Neutral}وبعض الأدوات!
+أجل، هذا هو.
+أعرف أن المساحة ليست كبيرة على هذا القارب...
+لكن هذا صار حلما من أحلامي نوعا ما.
+سريري بجوار أدواتي.
+{Expression_Panic}سيكون كأنني أعيش في الخيال!
+يمكنني العمل على مشاريعي الخاصة.
+وربما أصنع شيئا لابنتي آشلي.
+{Expression_Sad|Expression_Empathy}...
+{Expression_Sad|Expression_Empathy}أجل، ولكن ما الفائدة؟
+{Expression_Sad|Expression_Empathy}ليس الأمر وكأنني سأراها مجددا.
+{Expression_Sad|Expression_Empathy}علي أن أكف عن أحلام اليقظة هذه.
+{Expression_Sad|Expression_Empathy}أنا عالق هنا فحسب.
+{Expression_Sad|Expression_Empathy}أتعرفين ما الذي ليس مضحكا؟
+{Expression_Sad|Expression_Empathy}أنني لم أعد أتذكر حتى وجهها.
+{|Expression_Idle_Neutral}...
+{|Expression_Idle_Neutral}فلنحضر ذلك المكتب إذن، وسأفكر لاحقا فيما سأصنعه.
+
+key: frog/conversations.frogconversation-decorationframeintro._independenttextbubbleloc -3507462499698497432 v1 Revised
+ستيلا.
+
+key: frog/conversations.frogconversation-decorationframeintro.loctext -4241002873097561970 v1 Revised
+{Expression_Sad|Expression_Empathy}لست على ما يرام الآن.
+{Expression_Sad|Expression_Empathy}هناك الكثير مما يشغل بالي.
+لا أكف عن التفكير في صديقتي زازي.
+{|Expression_Idle_Neutral}هل التقيت بها يوما؟
+{|Expression_Idle_Neutral}كنا ننظم المسيرات معا حين كنا أصغر سنا.
+{|Expression_Idle_Neutral}هذه الصورة التي تجمعني بها هي الصورة الوحيدة في محفظتي.
+{|Expression_Idle_Neutral}أحتفظ بها منذ أكثر من أربعين عاما.
+{|Expression_Idle_Neutral}تبا.
+{|Expression_Idle_Neutral}لو عرفت زوجة عمك فيف أنني لا أحمل ولو صورة واحدة لأولادنا لقتلتني.
+{|Expression_Idle_Neutral}وقد كانت تعشق زاز.
+{|Expression_Idle_Neutral}الجميع كانوا يعشقونها.
+ربما علينا أن نعلقها في بيتي.
+لن يزيل ذلك الطيات منها، لكنها على الأقل لن تتبلل بالماء.
+
+key: frog/conversations.frogconversation-decorationshowerintro._independenttextbubbleloc 7035389317518406396 v1 Revised
+مرحبا يا برعمتي!
+
+key: frog/conversations.frogconversation-decorationshowerintro.loctext -5953627924644708912 v1 Revised
+كنت أفكر أن بيتي جميل وكل شيء.
+لكنني فكرت في إضافة دش في تلك الزاوية هناك.
+{|Expression_Idle_Neutral}نشارة الخشب المتطايرة من المنشرة تسبب لي الحكة.
+{|Expression_Unhappy}ما زلت أحب نشارة الخشب.
+{|Expression_Unhappy}لا تخبري نشارة الخشب أنني قلت عنها كلمة سوء.
+
+key: frog/conversations.frogconversation-decorationsintro._independenttextbubbleloc -5682102585457684574 v1 Revised
+لدي فكرة يا برعمتي.
+
+key: frog/conversations.frogconversation-decorationsintro.loctext 6277148639368839484 v1 Revised
+كنت أتأمل بيتي.
+{|Expression_Idle_Neutral}إنه عار بعض الشيء.
+{|Expression_Idle_Neutral}وبصفتي حرفيا هاويا، هذا لا يناسبني أبدا.
+{|Expression_Headnod}ربما علينا أن ((نحسنه)).
+{|Expression_Headnod}نضيف بعض اللمسات المبهرجة!
+لا أعرف ماذا بالضبط.
+دعيني ألقي نظرة.
+{Conversation}اتبعيني!
+
+key: frog/conversations.frogconversation-decorationsreminder.loctext -6117223124692786024 v1 Revised
+عليك حقا أن ((تحسني)) بيتي ببعض الزينة.
+شيء يمكن أن يضيء أيامنا معا.
+
+key: frog/conversations.frogconversation-decorationsskipconversation._independenttextbubbleloc 6479421177228217352 v1 Revised
+هل ترين هذا؟
+
+key: frog/conversations.frogconversation-decorationsskipconversation.loctext 751037294697107302 v1 Revised
+{Expression_Panic}لقد بذلت قصارى جهدك من أجلي!!
+
+key: frog/conversations.frogconversation-decorationsvalidation._independenttextbubbleloc -4733480652727432444 v1 Revised
+أحسنت يا برعمتي!
+
+key: frog/conversations.frogconversation-decorationsvalidation.loctext -1276391483163996740 v1 Revised
+{Conversation}كل هذا يبدو مذهلا!
+{Expression_Panic}لقد أحضرت كل شيء!
+لم يبد بيتي أجمل من هذا قط.
+{|Expression_Idle_Neutral}أنا واثق أن الركاب الآخرين يشعرون بالغيرة منذ الآن.
+{Conversation|Expression_Unhappy}لكن دعينا لا نتباهى أمامهم.
+
+key: frog/conversations.frogconversation-deerfoodmanualconversation.loctext -6450270044475211174 v1 Revised
+{Expression_Happy|Expression_Idle_Neutral}((قهوة سوداء))، تبدو مناسبة تماما لغوين.
+
+key: frog/conversations.frogconversation-dinnertimeintroduction._independenttextbubbleloc 5585673514938235193 v1 Revised
+عمل رائع!
+
+key: frog/conversations.frogconversation-dinnertimeintroduction.loctext -6588272499200645743 v1 Revised
+نحتاج الآن فقط إلى مكان نأكل فيه.
+لا أظن أن سطح السفينة هو المكان المناسب لوليمة من خمسة أطباق.
+ما رأيك في المدينة الكبيرة: ((هامينغبرغ))؟
+{|Expression_Headnod}تلك الجزيرة التي فيها المزار والطاولات الجميلة.
+{|Expression_Idle_Neutral}ليست فاخرة جدا، لكنها سهرة في المدينة على أي حال.
+{|Expression_Idle_Neutral}سأجهز لنا مكانا لطيفا.
+فلنتوجه إلى هناك.
+
+key: frog/conversations.frogconversation-dogfoodmanualconversation.loctext -3955228831812441772 v1 Revised
+يا له من اختيار غريب من إيلينا!
+أرجو أن يعجبها.
+
+key: frog/conversations.frogconversation-everyonefedvalidation._independenttextbubbleloc 7351671740765607523 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversation-everyonefedvalidation.loctext -6885487463202342280 v1 Revised
+{|Expression_Idle_Neutral}لقد جهزت وجبات الجميع.
+{|Expression_Idle_Neutral}فلنتوجه إلى ((هامينغبرغ)).
+{|Expression_Idle_Neutral}تلك القرية الكبيرة.
+ستكون مكانا رائعا للعشاء.
+
+key: frog/conversations.frogconversationfavouritefoodhint._independenttextbubbleloc -2226856792009035661 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversationfavouritefoodhint.loctext 7793062530915452191 v1 Revised
+عليك أن تساعديني!
+أنا أتحرق شوقا للعثور على شواية.
+أعرف أنك لا تستطيعين إضافة واحدة إلى القارب.
+خطر الحريق!
+لكنني أحتاج إلى شيء آكله فيه عظم.
+قطعة لحم شهية.
+لطالما كنت من عشاق لحم الخنزير.
+
+key: frog/conversations.frogconversation-fedatulintro._independenttextbubbleloc 2475881619300476002 v1 Revised
+مرحبا يا ستيلا.
+
+key: frog/conversations.frogconversation-fedatulintro.loctext -3830202810791416785 v1 Revised
+كما تعرفين، أنا أجوع كثيرا.
+{|Expression_Headnod}هذه حقيقة من حقائق الحياة.
+{Conversation|Expression_Pensive}وأحيانا، حين أجوع، أشتهي أشياء محددة جدا.
+{Conversation|Expression_Pensive}زوجة عمك فيف كانت تسمي ذلك "معدة بتركيز الليزر".
+{|Expression_Pensive}لا تسيئي فهمي.
+{|Expression_Pensive}سآكل تقريبا أي شيء تضعينه أمامي.
+{|Expression_Pensive}لكنني أود فقط أن تبذلي بعض الجهد في هذه المرة.
+سأناديك حين تراودني شهوة لشيء ما.
+{|Expression_Unhappy}أرجو ألا أطلب شيئا مبالغا فيه.
+{|Expression_Unhappy}لا أحد يعرف ما قد تطلبه شهية كهذه.
+{|Expression_Unhappy}لقد أعذر من أنذر يا برعمتي.
+
+key: frog/conversations.frogconversation-fedspiritsintroduction._independenttextbubbleloc -433921878613212342 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversation-fedspiritsintroduction.loctext 7123328949033849554 v1 Revised
+والآن يأتي الجزء الصعب.
+{|Expression_Headnod}أحتاج إلى مساعد طاه.
+{|Expression_Headnod}شخص يساعدني في تحضير كل الوجبات.
+وراء كل طاه ماهر فريق ماهر.
+{|Expression_Idle_Neutral}صدقيني يا ستيلا.
+{|Expression_Headnod}نحن فريق رائع.
+سأدون فقط ما طلبه كل واحد.
+{|Expression_Unhappy}وعليك أنت أن تحضري كل شيء.
+{|Expression_Unhappy}العمل الشاق، كما تعرفين!
+
+key: frog/conversations.frogconversation-fedspiritsreminder._commenttext -5651054942994821236 v1 Revised
+لا تنسي!
+
+key: frog/conversations.frogconversation-fedspiritsreminder.loctext 5337172671200218007 v1 Revised
+{|Expression_Unhappy}عليك أن تحضري وجبة كل واحد وتعطيني إياها.
+{|Expression_Unhappy_to_Idle}وبعدها يمكننا أن نبدأ عشاءنا.
+
+key: frog/conversations.frogconversation-findathunderstormreminder.loctext 6363517973249012051 v1 Obsolete
+أنا واثق أن بعض العواصف الرعدية تتربص في مكان غير بعيد من هنا.
+
+key: frog/conversations.frogconversation-findlemonreminder._commenttext -5417232538991789057 v1 Revised
+ابحثي في تلك البركة!
+
+key: frog/conversations.frogconversation-findlemonreminder.loctext 5703094841114894408 v1 Revised
+لا بد أن ليمونتي في الأسفل هناك!
+
+key: frog/conversations.frogconversation-findlemonskipconversation._independenttextbubbleloc -937482582408602124 v1 Revised
+ليمونتي!
+
+key: frog/conversations.frogconversation-findlemonskipconversation.loctext -8548606217816975220 v1 Revised
+لقد وجدتها!
+
+key: frog/conversations.frogconversation-fishingintro._independenttextbubbleloc -3605870827002966287 v1 Demo
+أهلا يا برعمتي!
+
+key: frog/conversations.frogconversation-fishingintro.loctext 676050918867384125 v1 Demo
+إن رغبت، يمكنك دائما أن تجربي الصيد عند حافة القارب.
+ربما تصطادين لنا بضع سمكات؟
+ستكون بداية رائعة ليومك!
+
+key: frog/conversations.frogconversation-fishingreminder.loctext 5492387094041566478 v1 Demo
+إن رغبت، يمكنك دائما أن تجربي كرسي الصيد ذاك عند حافة القارب.
+ربما تصطادين لنا بضع سمكات.
+اليوم يبدو مثاليا!
+
+key: frog/conversations.frogconversation-fishingreminderintroduction._independenttextbubbleloc 7218689676955323033 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversation-fishingreminderintroduction.loctext 4058535283276321307 v1 Revised
+{|Expression_Pensive}لماذا لم تعودي تصطادين؟
+إنه مريح للأعصاب حقا.
+ترمين الخيط وتنتظرين فحسب.
+هدوء تام... ثم تجدين نفسك في معركة العمر!
+تضعين فيها قلبك كله.
+{Expression_Panic}كيف لا يحب المرء شيئا كهذا!
+
+key: frog/conversations.frogconversation-fishingtimeintro._independenttextbubbleloc -50985154118722356 v1 Revised
+كنت أعرف!
+
+key: frog/conversations.frogconversation-fishingtimeintro.loctext -1562990080305987532 v1 Revised
+{Expression_Panic|Expression_Surprise}هذا "سيد البحر 2000"!
+{Panic_To_Idle|Expression_Pensive}في الحقيقة، لم أره يعمل من قبل.
+{|Expression_Pensive}سمعت عنه الشائعات فقط.
+{|Expression_Idle_Neutral}يقال إنه يمكنك أن تصطادي به أكبر الأسماك وأكثرها لمعانا.
+{|Expression_Idle_Neutral}واو يا ستيلا.
+{Expression_Happy}أنت تعرفين حقا كيف تدللين نفسك.
+{Expression_Panic}مهلا لحظة!
+{|Expression_Surprise}تنقصه بعض البراغي.
+{|Expression_Pensive}دعيني أخمن.
+{|Expression_Surprise}كان معظم ما اصطدته قمامة.
+{Build|Expression_Happy}[Wait]حسنا، ليس بعد الآن.
+{Idle|Expression_Happy}سترين الفرق على الفور.
+{|Expression_Headnod}جربيه إكراما لأحد معجبيك.
+
+key: frog/conversations.frogconversation-fishingtimereminder._commenttext -4453207560122955823 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversation-fishingtimereminder.loctext -8270464939267489112 v1 Revised
+جربي كرسي الصيد هذا.
+سيذهلك، صدقيني!
+
+key: frog/conversations.frogconversation-fishingtimevalidation._independenttextbubbleloc 6490036611827935393 v1 Revised
+عمل رائع يا برعمتي!
+
+key: frog/conversations.frogconversation-fishingtimevalidation.loctext -617658827997741328 v1 Revised
+لم تكن لها أي فرصة.
+أنت حقا لا تضيعين الوقت.
+وهذا ما يجعلك محترفة.
+كل هذا الصيد الاحترافي أشعل حماسي.
+وهذا يذكرني بشيء.
+{|Expression_Surprise}كان معي هذا الشيء اللامع في جيبي على الجزيرة.
+ليست لدي أدنى فكرة عما يفعله.
+{|Expression_Headnod}ربما يمكنك الاحتفاظ به.
+ليبقى في أمان، على ما أظن.
+{|Expression_Idle_Neutral}يا إلهي...
+{|Expression_Idle_Neutral}أحتاج إلى أن ألتقط أنفاسي.
+{|Expression_Idle_Neutral}أوه، وبالمناسبة...
+{|Expression_Unhappy}ربما يدفعك الفضول، وربما جربت ذلك بالفعل، لكن نعم، الماء مالح جدا.
+{|Expression_Idle_Neutral}حسنا، سأذهب لألقي نظرة في الأرجاء.
+{|Expression_Headnod}يمكنك أن تصطادي ما شئت، إن أردت!
+
+key: frog/conversations.frogconversation-fishingtripintro._independenttextbubbleloc 7561318275114358569 v1 Revised
+أنا جائع جدا.
+
+key: frog/conversations.frogconversation-fishingtripintro.loctext 5242830999068940637 v1 Revised
+أعرف أنني أكثرت من الطلبات مؤخرا.
+{Conversation}شهيتي كبيرة.
+{Conversation}وهي تليق تماما بحبي للطعام!
+لكن أتعرفين ما الذي أشتهيه الآن؟
+دلوا من ((الدجاج المقلي))!
+سيعيدني ذلك إلى الماضي.
+لأن ألذ أنواع الطعام هو ما يأتي في دلاء.
+يبدو الطبخ صعبا أحيانا.
+لكنه في هذه الحالة سهل جدا.
+
+key: frog/conversations.frogconversation-fishingtripreminder._commenttext 1260409073478972911 v1 Revised
+لا تنسي!
+
+key: frog/conversations.frogconversation-fishingtripreminder.loctext 1139208145686353745 v1 Revised
+{Conversation}أظن أنني بحاجة إلى دلو من ((الدجاج المقلي)) أمامي مباشرة.
+
+key: frog/conversations.frogconversation-fishingtripvalidation._independenttextbubbleloc -3153420927322014667 v1 Revised
+واو!
+
+key: frog/conversations.frogconversation-fishingtripvalidation.loctext -664206165624064149 v1 Revised
+{Eat}هذا يذكرني دائما بأبي.
+{Eat}كان يحب تحضير الطعام.
+كان عبقريا حقيقيا في المطبخ.
+كانت وجباته تخرج دائما في غاية الإتقان.
+لكن... أثناء تحضيرها...
+كان غاضبا.
+لم يكن بإمكانك أن تشتت تركيزه عن الطبخ.
+كأنه كان يحاول ترويض المطبخ أو ما شابه.
+كانت معركة حتى الموت.
+وكان ينتصر دائما.
+قد تستغرق منه الوجبة ساعات حتى تصبح كما يريد تماما.
+كان يستغرق وقتا طويلا جدا.
+أتذكر أنني كنت طفلا، وحين تجهز الوجبة، لم أكن أبالي بما يوضع أمامي.
+كان يمكن أن تكون حبوب إفطار، ولن يفرق الأمر معي.
+{Expression_Sad|Expression_Empathy}كنت أكره مشاهدته وهو يطبخ في تلك الأيام.
+{Expression_Sad|Expression_Empathy}الانتظار لساعات.
+{Expression_Sad|Expression_Empathy}من أجل وجبة لم أكن أبالي بها.
+{Expression_Sad|Expression_Empathy_to_Idle}لكن في كل مرة آكل فيها هذا...
+لا يبدو الأمر بذلك السوء.
+...
+حسنا...
+شكرا يا برعمتي.
+
+key: frog/conversations.frogconversation-fishingvalidation._independenttextbubbleloc -4440431665450645613 v1 Revised
+عمل رائع يا برعمتي!
+
+key: frog/conversations.frogconversation-fishingvalidation.loctext 5104476155988695160 v1 Revised
+أنا فخور بك جدا!
+يمكنك الآن أن تصطادي ما شئت!
+
+key: frog/conversations.frogconversation-floatingcratesvalidation._independenttextbubbleloc -4743932644227223071 v1 Revised
+رائع... قمامة بحرية!
+
+key: frog/conversations.frogconversation-floatingcratesvalidation.loctext -2737014890793757276 v1 Revised
+بسرعة، اقفزي في الماء.
+هناك حطام.
+أنا واثق أنك ستجدين فيه بعض المواد المفيدة.
+
+key: frog/conversations.frogconversation-gotob1reminder._commenttext 5967253211726354913 v1 Revised
+هل وصلنا؟
+
+key: frog/conversations.frogconversation-gotob1reminder.loctext -281808485113610904 v1 Revised
+تبدو ((هامينغبرغ)) المكان المثالي لوجبتنا العائلية.
+
+key: frog/conversations.frogconversation-gwenismissingreminder.loctext -5389295857208287931 v1 Revised
+{|Expression_Pensive}همم...
+{|Expression_Pensive}كانت غوين هنا قبل لحظة، ثم اختفت.
+{|Expression_Pensive}ترى أين يمكن أن تكون؟
+{|Expression_Pensive}ربما ذهبت في رحلة لتصفي ذهنها؟
+{|Expression_Pensive}عليك أن تبحثي عن صديقتك يا ستيلا.
+
+key: frog/conversations.frogconversation-hedgehogfoodmanualconversation.loctext -4315254026902441812 v1 Revised
+((فطيرة قدر الخضار)) لأليس.
+{Expression_Happy|Expression_Idle_Neutral}أنا واثق أنها ستطير فرحا.
+
+key: frog/conversations.frogconversationhungry01.loctext 524566480630106591 v1 Revised
+{Conversation}معدتي تحاول أن تقول شيئا.
+
+key: frog/conversations.frogconversationhungry02.loctext -5838820834759342438 v1 Revised
+{Conversation}أي طعام لذيذ سيفي بالغرض في هذه اللحظة.
+
+key: frog/conversations.frogconversationhungry03.loctext 2454543479217202826 v1 Revised
+{Conversation}أنا أحلم بوجبة لذيذة!
+
+key: frog/conversations.frogconversationhungrymaster._commenttext -5642872097280062039 v1 Revised
+أحتاج إلى طعام!
+
+key: frog/conversations.frogconversation-hyenafoodmanualconversation.loctext -4831284277563805278 v1 Obsolete
+((خبز الثوم)) ليس وجبة.
+{Expression_Happy|Expression_Idle_Neutral}لكنه يستحق أن يكون!
+
+key: frog/conversations.frogconversation-icezonevalidation._independenttextbubbleloc 1364214351144874157 v1 Revised
+هذا جبل ضخم!
+
+key: frog/conversations.frogconversation-icezonevalidation.loctext 1402050874910646869 v1 Revised
+{|Expression_Idle_Neutral}أوه، واو.
+{Expression_Panic|Expression_Idle_Neutral}مستحيل أن يعبر قاربنا من هنا!
+{|Expression_Pensive}ربما لدى ألبرت شيء في جعبته.
+{Expression_Panic|Expression_Unhappy}بعض الديناميت أو ما شابه!
+
+key: frog/conversations.frogconversationindenpendant-fishing.loctext 1627486160812849352 v1 Obsolete
+انظري إلى كل هذه السمكات الصغيرة!
+
+key: frog/conversations.frogconversation-invitefrogintroduction.loctext -6258828018788218764 v1 Revised
+{|Expression_Idle_Neutral}مسرحية للأطفال؟
+{|Expression_Idle_Neutral}هنا؟
+{|Expression_Happy}بالتأكيد، سأحضر!
+
+key: frog/conversations.frogconversation-islandnarrative_d1_default.loctext 7368428642853103648 v1 Revised
+{|Expression_Pensive}انظري إلى علبة الصمامات تلك!
+زجاجها محطم تماما!
+{|Expression_Headnod}هذا مخالف لمعايير السلامة.
+لو كنت قائد نقابتهم، صدقيني...
+{|Expression_Surprise}لجعلت ذلك المدير الجشع يأكل حذاءه.
+
+key: frog/conversations.frogconversation-islandnarrative_d1_main.loctext -6265347725926023867 v1 Revised
+{|Expression_Pensive}انظري إلى علبة الصمامات تلك!
+زجاجها محطم تماما!
+{|Expression_Headnod}هذا مخالف لمعايير السلامة.
+لو كنت قائد نقابتهم، صدقيني...
+{|Expression_Surprise}لجعلت ذلك المدير الجشع يأكل حذاءه.
+
+key: frog/conversations.frogconversation-lemonintro._commenttext -22680612627878849 v1 Revised
+مرحبا!
+
+key: frog/conversations.frogconversation-lemonintro.loctext 709521515331897783 v1 Revised
+{|Expression_Surprise}أوه!
+{|Expression_Surprise}رائع!
+{|Expression_Surprise}لقد جئت!
+{|Expression_Pensive}اسمعي.
+{|Expression_Pensive}لقد أوقعت للتو ليمونة في تلك البركة.
+{|Expression_Pensive}كانت أصابعي لزجة تماما.
+فانزلقت مني هكذا.
+لماذا؟
+سؤال وجيه!
+{|Expression_Unhappy}كنت آكل توتا لذيذا طوال اليوم.
+{|Expression_Unhappy}انظري إلى يدي، أقسم لك.
+{|Expression_Unhappy}كنت أجري بعض التجارب.
+أردت أن أعصر قليلا من الحمضيات على هذه الثمار البرية.
+والآن، صار مجرد توت بلا أي نكهة مميزة.
+إلا إذا...
+إنها هناك في الأسفل فحسب.
+في الماء.
+كنت سأنزل لأحضرها بنفسي، لكن علي الاعتناء بهذه الثمار الطرية.
+
+key: frog/conversations.frogconversation-lemonreminder.loctext 6917870656668701405 v1 Revised
+لا بد أنها في تلك البركة هناك في الأسفل.
+
+key: frog/conversations.frogconversation-lemonvalidation._independenttextbubbleloc 8382083486513023958 v1 Revised
+هذه هي!
+
+key: frog/conversations.frogconversation-lemonvalidation.loctext 7365307288062635886 v1 Revised
+{|Expression_Idle_Neutral}أحتاج فقط إلى منديل أو شيء من هذا القبيل.
+{|Expression_Idle_Neutral}لا أريد أن ألطخها بعصير التوت.
+{|Expression_Idle_Neutral}لا عليك.
+{|Expression_Headnod}احتفظي لي بهذه الليمونة فحسب.
+{|Expression_Idle_Neutral}ولا تعصريها.
+{|Expression_Idle_Neutral}مهلا لحظة...
+{|Expression_Pensive}ربما يمكنك مساعدتي؟
+{|Expression_Pensive}لقد نفد الطعام من هذه الجزيرة.
+{|Expression_Pensive}أشعر بأن معدتي فارغة دائما.
+{|Expression_Happy}وربما أستطيع حتى أن أساعد على متن سفينتك.
+{|Expression_Happy}في الطبخ والصيد والبناء.
+توابلي وأدواتي ليست معي، لكنني سأتدبر أمري.
+لا تفكري في الأمر كثيرا!
+{|Expression_Happy}هيا بنا إلى قاربك فحسب.
+
+key: frog/conversations.frogconversation-lightninghard01._independenttextbubbleloc -2773277961260465971 v1 Revised
+ما هذا؟!!!
+
+key: frog/conversations.frogconversation-lightninghard01.loctext -7943605238717097358 v1 Revised
+{Expression_Panic|Expression_Idle_Neutral}هذه ليست عاصفة رعدية عادية.
+{Expression_Panic|Expression_Idle_Neutral}هذا أعنف من أن نحتمله، أنا وأنت.
+{Expression_Panic|Expression_Idle_Neutral}فلنخرج من هنا.
+{Expression_Panic|Expression_Idle_Neutral}بسرعة.
+{Expression_Panic_to_Idle|Expression_Idle_Neutral}لن أدع ابنة أخي تمر بهذا.
+
+key: frog/conversations.frogconversation-lightninghard02._independenttextbubbleloc -1790796830752304482 v1 Revised
+آآآه!
+
+key: frog/conversations.frogconversation-lightninghard02.loctext 4161925432438583299 v1 Revised
+{Expression_Panic|Expression_Idle_Neutral}فلنخرج من هنا.
+{Expression_Panic_to_Idle|Expression_Idle_Neutral}هذه العاصفة الرعدية أكثر مما نحتمل.
+
+key: frog/conversations.frogconversation-lionfoodmanualconversation.loctext -6375649834919486680 v1 Revised
+{Expression_Happy|Expression_Idle_Neutral}شكرا لك على ((البويابيس)).
+يا لها من مائدة عامرة!
+
+key: frog/conversations.frogconversation-localunionintro._independenttextbubbleloc 275141305910279076 v1 Revised
+ماذا على العشاء؟
+
+key: frog/conversations.frogconversation-localunionintro.loctext -7460588583681686491 v1 Revised
+{|Expression_Idle_Neutral}معدتي تقرقر.
+أرى أن لديك معدات جديدة في مطبخك.
+لديك من الأدوات ما يكفي لإطعام جيش.
+{|Expression_Headnod}أحتاج إلى شيء ينعشني قليلا.
+شيء يبقيني نشيطا لساعات.
+بعض قطع لحم الخنزير، ربما؟
+لو كان بإمكاني الوصول إلى مطبخي وتوابلي وسوق الحي في بلدي، لأعددت شيئا في لمح البصر.
+لكنني لا أعرف ما الممكن هنا.
+عليك أن ترتجلي وأنت تمضين.
+{|Expression_Idle_Neutral}هذا هو الطبخ: كذب لا يرتد على صاحبه.
+{|Expression_Idle_Neutral}كلمات حكيمة قالتها لي جدة والدك ذات مرة.
+{|Expression_Idle_Neutral}يا لها من سيدة.
+
+key: frog/conversations.frogconversation-localunionreminder._commenttext 5004316530236019004 v1 Revised
+أنا أفكر...
+
+key: frog/conversations.frogconversation-localunionreminder.loctext 7564838339047569987 v1 Revised
+((قطع لحم الخنزير)) هي الطريق إلى قلبي.
+
+key: frog/conversations.frogconversation-localunionvalidation._independenttextbubbleloc -3887751785399799486 v1 Revised
+لقد شبعت تماما!
+
+key: frog/conversations.frogconversation-localunionvalidation.loctext -845813451571732443 v1 Revised
+{Expression_Panic}ماذا!؟!؟
+{Expression_Panic}((قطع لحم الخنزير))!؟!؟
+{Expression_VeryHappy}يا سلام، يا سلام، يا سلام!!!
+{Expression_VeryHappy}أنا +=متحمس جدا=+!
+{Conversation}تبدو شهية للغاية!
+{Eat}وهي كذلك فعلا!
+{Eat}أنت معجزة يا برعمتي، أتعرفين ذلك؟
+{Eat}أوه، هذا لذيذ جدا...
+{Eat}...
+ها، أشعر الآن ببعض الذنب.
+وأنا آسف لأنك تقضين كل هذه المهمات المطبخية من أجلي.
+...
+اسمعي، كان هناك شاب في العمل.
+اسمه كريغ.
+{|Expression_Idle_Neutral}كانت لدينا مفاوضات نقابية طويلة وعسيرة.
+{|Expression_Idle_Neutral}نسهر فيها الليل بطوله.
+{|Expression_Idle_Neutral}وكان الجميع يصلون إلى طريق مسدود.
+{|Expression_Idle_Neutral}الجميع جائعون، وكل المطاعم مغلقة.
+{|Expression_Idle_Neutral}فكنت أرسل كريغ في جولات لا تنتهي على متاجر البقالة التي تفتح 24 ساعة.
+{|Expression_Idle_Neutral}وأطلب منه أشياء يستحيل إيجادها: الزعفران، أو السماق، أو حتى اليانسون.
+{|Expression_Idle_Neutral}وكانت الساعة نحو الثانية صباحا.
+كان هدفنا أن نعد ألذ قطع لحم في العالم.
+وجبة للجميع.
+من كلا طرفي الطاولة.
+لتهدئة العقول وإرضاء البطون.
+الجزء الأول لم ينجح دائما، لكن الجميع كانوا يشبعون دائما.
+{|Expression_Pensive}لا أعرف كيف كان يفعلها، لكن كريغ كان يجد دائما كل ما في قائمتي.
+{|Expression_Pensive}كنت أمازحه وأقول إنه لا بد يقتحم بيوت الناس ليحضر هذه الأشياء.
+{|Expression_Pensive_to_Idle}يا إلهي، ربما فعل ذلك حقا.
+لا أعرف كيف فعلتها يا برعمتي.
+لقد جعلت طعمها كطعم البيت.
+نخبك أنت وكريغ.
+
+key: frog/conversations.frogconversation-lynxfoodmanualconversation.loctext -4158475707996845724 v1 Revised
+حساء!
+{Expression_Happy|Expression_Idle_Neutral}أحسنت يا أستريد.
+
+key: frog/conversations.frogconversation-movienightintro._independenttextbubbleloc -6931906353530550705 v1 Revised
+مرحبا يا ستيلا.
+
+key: frog/conversations.frogconversation-movienightintro.loctext 1261700825344199284 v1 Revised
+أنت تعرفينني.
+{Conversation}لا أمانع أبدا في وجبة خفيفة.
+{|Expression_Pensive}شيء مالح.
+{|Expression_Pensive}شيء بالزبدة.
+{|Expression_Pensive}شيء له نكهة.
+أوه، يا إلهي.
+{|Expression_Pensive}أتعرفين ما الذي سيكون مثاليا؟
+{Expression_Panic}كيس كبير من الفشار لي وحدي!
+{Expression_Happy|Expression_Headnod}هيا، سخني بعض الذرة.
+
+key: frog/conversations.frogconversation-movienightreminder._commenttext -8570056923024245001 v1 Revised
+تذكري...
+
+key: frog/conversations.frogconversation-movienightreminder.loctext 7503529704343458396 v1 Revised
+{Conversation}أشتهي الفشار في هذه اللحظة بالذات!
+
+key: frog/conversations.frogconversation-movienightvalidation._independenttextbubbleloc -5493915973909398826 v1 Revised
+أوه...
+
+key: frog/conversations.frogconversation-movienightvalidation.loctext -2141532809986619521 v1 Revised
+{Eat}همم...
+{Eat}لم يشبعني هذا حقا.
+لكنه جعلني أشتاق إلى أولادي كثيرا.
+كنت أعد لهم أكياس الفشار في ليالي الأفلام.
+حتى مع رفع صوت التلفاز، لم يكن بالإمكان سماع حوار الممثلين.
+كانت القرمشة عالية جدا.
+كانت الطريقة الوحيدة لتهدئة هؤلاء الوحوش الصغار.
+نشاهد تلك الأفلام الرديئة للأطفال.
+{Expression_Sad|Expression_Empathy}ليتني ما زلت هناك.
+{Expression_Sad|Expression_Empathy}لأراهم يضحكون.
+{Expression_Sad|Expression_Empathy}ولينام هؤلاء الصغار في حضني.
+شكرا لك على هذا الفشار.
+كنت أتفقد مطبخك البارحة.
+لا بأس به.
+{|Expression_Idle_Neutral}لا شيء مميز.
+{|Expression_Idle_Neutral}يذكرني بمطبخي الأول.
+{|Expression_Idle_Neutral}في شقتي البائسة.
+{|Expression_Idle_Neutral}لم أكن أعرف ما أفعله هناك.
+{|Expression_Idle_Neutral}كنت مهملا جدا مع التوابل.
+{|Expression_Idle_Neutral}لم أكن أضع ما يكفي من الملح.
+{|Expression_Happy}على أي حال، إليك شيئا صغيرا ليضفي البهجة على هذه الفوضى.
+{|Expression_Idle_Neutral}لا تقلقي، ليس رفا للتوابل.
+{|Expression_Idle_Neutral}سيكون عليك أن تبذلي بعض الجهد، لكنه سيستحق العناء.
+{|Expression_Idle_Neutral}((حسني)) مطبخك فحسب بإضافة فرن آخر.
+{|Expression_Happy}سيبدو مطبخك كما يجب في وقت قصير!
+
+key: frog/conversations.frogconversation-mushroomfoodmanualconversation.loctext -6510391797284465224 v1 Revised
+{Expression_Happy|Expression_Idle_Neutral}بالطبع، ستانلي يحب ((البطاطا المقلية)).
+
+key: frog/conversations.frogconversation-narrativemoment_one_2introduction._commenttext 4397090534388137704 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversation-narrativemoment_one_2introduction.loctext -6368406733055929753 v1 Revised
+يبدو أن هناك وجوها جديدة كثيرة على متن السفينة.
+يعجبني ذلك، لا تسيئي فهمي.
+{|Expression_Idle_Neutral}لا أريدك فقط أن تنسي عمك العجوز أتول.
+{Conversation|Expression_Idle_Neutral}أنت تعرفينني، أنا "السيد خفة دم".
+أستطيع أن أتفاهم مع أي أحد، في أي مكان، وفي أي وقت.
+لكنني لم أتوقع أن أضطر إلى تكوين صداقات جديدة في عمري هذا.
+لا داعي لأن تقلقي.
+{Expression_Happy}سأكون بخير.
+{|Expression_Idle_Neutral}آسف لأنني فتحت الموضوع أصلا.
+{|Expression_Idle_Neutral}سأذهب لأقف عند حافة القارب وأتأمل هذا البهاء... أتعرفين؟
+{Expression_Sad|Expression_Unhappy}أرجو ألا تطير أي حشرة إلى فمي... فهذا ليس ممتعا أبدا.
+
+key: frog/conversations.frogconversation-narrativemoment_two_2introduction._commenttext -3108159666658960089 v1 Revised
+ستيلا.
+
+key: frog/conversations.frogconversation-narrativemoment_two_2introduction.loctext 5140695084728674892 v1 Revised
+كنت أقلب الأمر في رأسي.
+واستغرق مني وقتا حتى أفهمه.
+{Expression_Sad|Expression_Idle_Neutral}لا أظنني سعيدا هنا.
+{Expression_Sad|Expression_Idle_Neutral}أشتاق إلى عائلتي.
+{Expression_Sad|Expression_Idle_Neutral}أشتاق إلى رائحة البيت قبل عشاء كبير.
+{Expression_Sad|Expression_Idle_Neutral}أعرف أنني لا أستطيع العودة إلى البيت.
+{Expression_Sad|Expression_Idle_Neutral}هذا ببساطة غير ممكن.
+{Expression_Sad|Expression_Idle_Neutral}لكنني لا أريد البقاء هنا بعد الآن.
+{Expression_Sad|Expression_Idle_Neutral}أعرف أن هذا يعني ألا أكون معك.
+{Expression_Sad|Expression_Idle_Neutral}لكنني أريد أن أكون وحدي لبعض الوقت.
+{Expression_Sad|Expression_Idle_Neutral}أن آخذ بعض الوقت لنفسي.
+{Expression_Sad|Expression_Idle_Neutral}وربما أنعم ببعض الهدوء، إن كان ذلك ممكنا أصلا.
+{Expression_Sad|Expression_Headnod}شكرا لأنك أصغيت إلي يا برعمتي.
+أعرف أنني أنفعل أحيانا، لكنني لا أريد أن أضغط عليك.
+أرجو ألا يكون هذا قد أثقل عليك.
+
+key: frog/conversations.frogconversation-narrativemoment_twointroduction._commenttext -8939946124452601154 v1 Revised
+مرحبا يا أنت.
+
+key: frog/conversations.frogconversation-narrativemoment_twointroduction.loctext 9157274010576404831 v1 Revised
+هل اخترت مساعدا أول بعد؟
+{Conversation|Expression_Headnod}إن لم تفعلي، فأنا أتطوع!
+{Conversation}من الواضح أن مؤهلاتي ممتازة.
+فهذا شيء متوارث في العائلة.
+{Expression_Sad|Expression_Unhappy}بصراحة، لا أريد فقط أن أتلقى الأوامر من القط.
+...
+ستيلا، أنت لا تتوقفين عن الركض أبدا!
+تقضين كل هذه المهمات من أجل الجميع.
+وتضعين الآخرين قبل احتياجاتك.
+حين أنظر إليك، أرى شيئا من نفسي.
+هل كنت تعرفين ذلك؟
+{Expression_Happy}لكنني أريد أن أطلعك على سر صغير!
+ربما تحبين الركض هنا وهناك ومساعدة كل هؤلاء الناس.
+لكن عليك أن تأخذي بعض الوقت لنفسك.
+افعلي شيئا من أجلك أنت وحدك.
+{|Expression_Idle_Neutral}وهذا شيء لم تتح لي الفرصة لفعله قط.
+{|Expression_Idle_Neutral}وأظن أن هذا سبب وجودي هنا.
+{|Expression_Empathy}في هذا العالم، على هذا القارب.
+{|Expression_Empathy}وهذا سبب أن فيف وبناتي لم يعدن يجدنني بينهن.
+حسنا...
+على الأقل، لدينا بعضنا يا برعمتي.
+
+key: frog/conversations.frogconversation-narrativemoment-oneintroduction._commenttext -7867439248892365095 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversation-narrativemoment-oneintroduction.loctext -1483938404215598716 v1 Revised
+{Expression_Happy|Expression_Idle_Neutral}يا إلهي، كم هي ساحرة المناظر هنا!
+{Expression_Happy|Expression_Idle_Neutral}البحر، والشمس، والنسيم على جلدي!
+{Expression_Happy|Expression_Idle_Neutral}أشعر أن كل شيء في مكانه!
+أنا سعيد لأنني على متن هذه السفينة.
+معك أنت، يا ابنة أخي.
+ليت زوجة عمك فيف تستطيع رؤيتك الآن.
+وأنت تقودين سفينتك بنفسك.
+وتساعدين هذه الأرواح التائهة.
+هذا يدفئ القلب حقا.
+أنا سعيد لأنك أخذتني من تلك الجزيرة.
+سأحاول أن أكون أقل الركاب إزعاجا على هذا القارب.
+{Expression_Happy|Expression_Unhappy}باستثناء الطعام.
+{Expression_Happy|Expression_Unhappy}لن أكف أبدا عن طلب الوجبات اللذيذة.
+
+key: frog/conversations.frogconversation-openbottleintroduction._independenttextbubbleloc -7192579163398500397 v1 Revised
+صيد موفق يا برعمتي!
+
+key: frog/conversations.frogconversation-openbottleintroduction.loctext 4778356006379724129 v1 Revised
+{|Expression_Surprise}لقد اصطدت للتو زجاجة من البحر.
+{|Expression_Pensive}هذه ليست قمامة.
+{|Expression_Pensive}قد يكون في داخلها أي شيء.
+{|Expression_Idle_Neutral}سفينة صغيرة، نبيذ معتق، سلطعون رضيع...
+{|Expression_Unhappy}نعم، نعم... قد تكون قمامة أيضا.
+{Conversation|Expression_Headnod}هيا، افتحيها.
+
+key: frog/conversations.frogconversation-openbottlereminder._commenttext -6295914968115038712 v1 Revised
+لم تفتحيها بعد؟
+
+key: frog/conversations.frogconversation-openbottlereminder.loctext 5707572359561799155 v1 Revised
+عليك حقا أن تفتحي تلك الزجاجة يا برعمتي.
+أنا واثق أنك لن تصابي بخيبة أمل.
+
+key: frog/conversations.frogconversation-owlfoodmanualconversation.loctext -581815439157789041 v1 Revised
+{Expression_Happy|Expression_Idle_Neutral}ذوق غوستاف الرفيع يتألق دائما في اختياراته للطعام.
+
+key: frog/conversations.frogconversation-rain01.loctext -4578973675063141278 v1 Revised
+أوه يا برعمتي، كم أحب المطر!
+يمكنني البقاء تحته أياما!
+
+key: frog/conversations.frogconversation-rain02.loctext 5873833881553800181 v1 Revised
+{Eat}أحاول التقاط قطرات المطر بلساني.
+
+key: frog/conversations.frogconversation-rain03.loctext 7808828335124831458 v1 Revised
+هل تعرفين أنك تستطيعين اصطياد أسماك مختلفة حين تمطر؟
+ربما تحب أن تصعد لتشرب الماء العذب المتساقط؟
+أمر رائع، أليس كذلك؟
+
+key: frog/conversations.frogconversation-rainingintro._independenttextbubbleloc -2434019766012647204 v1 Revised
+هل تعرفين؟
+
+key: frog/conversations.frogconversation-rainingintro.loctext 6867064320366773480 v1 Revised
+يمكنك اصطياد أسماك مختلفة حين تمطر.
+ربما تحب أن تصعد لتشرب الماء العذب المتساقط؟
+أمر رائع، أليس كذلك؟
+
+key: frog/conversations.frogconversation-showfloor-thunderstormvalidation._independenttextbubbleloc -1853797146047301052 v1 Revised
+يا لها من إثارة!
+
+key: frog/conversations.frogconversation-showfloor-thunderstormvalidation.loctext 7515027245352372179 v1 Demo
+كان ذلك شيئا لا يوصف.
+
+الأصوات! الأضواء!
+
+عمل رائع يا برعمتي!
+
+key: frog/conversations.frogconversation-sleepingoutside.loctext -2638026345800913619 v1 Revised
+سماء الليل رائعة يا برعمتي... لكنني أشعر ببعض التعب.
+
+key: frog/conversations.frogconversation-snakefoodmanualconversation.loctext 7231120114400302185 v1 Revised
+بعض ((الشاي الحلو)).
+{Expression_Happy|Expression_Idle_Neutral}يا له من اختيار لطيف.
+
+key: frog/conversations.frogconversation-specialfoodreminder.loctext -7633495771887509755 v1 Revised
+أنا أنتظر فقط وجبة خفيفة.
+وجبة خفيفة طازجة من الفرن!
+
+key: frog/conversations.frogconversation-specialfoodvalidation._independenttextbubbleloc 3767910360846600144 v1 Revised
+واو!
+
+key: frog/conversations.frogconversation-specialfoodvalidation.loctext 1675734729700201451 v1 Revised
+يا سلام!
+طعمه رائع.
+كنت أعرف أنك ستنجحين.
+شكرا يا برعمتي!
+
+key: frog/conversations.frogconversationstarving01.loctext -2985115920937537580 v1 Revised
+{Expression_Panic|Expression_Idle_Neutral}أحشائي تعوي!
+{Expression_Panic|Expression_Idle_Neutral}أي شيء... هاتي، هاتي!
+
+key: frog/conversations.frogconversationstarving02.loctext 6646232074170213946 v1 Revised
+{|Expression_Idle_Neutral}أليس لديك وجبة خفيفة لأتول المفضل لديك؟
+{|Expression_Idle_Neutral}أنت تعرفينني.
+{|Expression_Idle_Neutral}لست صعب الإرضاء حين يتعلق الأمر بالطعام اللذيذ.
+
+key: frog/conversations.frogconversationstarving03.loctext -3704997846135085055 v1 Revised
+كنت أحاول تدريب دافوديل على صيد السمك.
+لكن هناك من لا يصغي إلي.
+ربما تستطيعين إقناع صديقك القط بأن يرمي إلي ببعضه.
+{Expression_Sad|Expression_Idle_Neutral}أنا جائع جدا.
+
+key: frog/conversations.frogconversationstarvingmaster._commenttext -7653427176812664170 v1 Revised
+معدتي!
+
+key: frog/conversations.frogconversation-talktofrogabouttinyowlintroduction.loctext -4037567698927924610 v1 Revised
+يا برعمتي!
+{|Expression_Pensive}+=كيف خطر لك هذا؟=+
+أنا أحب بيف!
+إنها رائعة.
+لديها قصص.
+وتحب الوجبات الحارة.
+إنها تجمع كل شيء!
+أبلغيها حبي.
+
+key: frog/conversations.frogconversation-thunderstormvalidation._independenttextbubbleloc 4665042528261713185 v1 Revised
+أوه، الحمد لله!
+
+key: frog/conversations.frogconversation-thunderstormvalidation.loctext 6745196781950665144 v1 Revised
+{|Expression_Idle_Neutral}للحظة هناك، لم أكن متأكدا أنك ستنجين.
+{|Expression_Idle_Neutral}لقد أفزعت عمك العجوز.
+{|Expression_Headnod}هل شعرت بذلك الهدير؟
+{Expression_Panic}يا لها من إثارة!
+بدوت رائعة وأنت تلتقطين ومضات البرق تلك في أنحاء القارب.
+{Expression_Happy}شكرا لأنك أفضل قبطانة كنت أتمنى أن أحظى بها!
+
+key: frog/conversations.frogconversation-tinyowlfoodmanualconversation.loctext 3507513636948559762 v1 Revised
+واو.
+((لاكسا))!
+بيف تحب طعامها لاذعا قليلا بالتأكيد.
+
+key: frog/conversations.frogconversation-toastintro._independenttextbubbleloc -4691303140624179955 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversation-toastintro.loctext 6403198865876234746 v1 Revised
+يبدو هذا رائعا.
+{Expression_Happy|Expression_Happy}كنت أعرف أنك ستنجحين.
+والجميع حضروا.
+هل أنت مستعدة للأكل؟
+
+key: frog/conversations.frogconversation-toast-no.loctext -4958059952569570259 v1 Revised
+سأنتظر حتى تكوني مستعدة.
+
+key: frog/conversations.frogconversation-toastreminder.loctext 4774293240147795462 v1 Revised
+إذن، هل أنت مستعدة الآن؟
+
+key: frog/conversations.frogconversation-toast-yes.loctext 1957698582354159333 v1 Revised
+حسنا.
+
+key: frog/conversations.frogconversation-trybenchoncereminder._commenttext -178916858620439395 v1 Revised
+مرحبا يا برعمتي!
+
+key: frog/conversations.frogconversation-trybenchoncereminder.loctext 653874410843100586 v1 Revised
+أتذكرين تلك ((المنشرة))؟
+عليك أن تجربيها.
+السلامة أولا!
+
+key: frog/conversations.frogconversation-upgradekitchenreminder._commenttext -8485907198238057441 v1 Revised
+مهلا!
+
+key: frog/conversations.frogconversation-upgradekitchenreminder.loctext -7963858397702608377 v1 Revised
+هل نسيت أمر ذلك المطبخ؟
+إنه بحاجة ماسة إلى ((تحسين))!
+
+key: frog/conversations.frogconversation-upgradekitchenvalidation._independenttextbubbleloc 1845479349125637211 v1 Revised
+يبدو رائعا!
+
+key: frog/conversations.frogconversation-upgradekitchenvalidation.loctext 3413195598346140072 v1 Revised
+{Expression_Happy}أنجزت ذلك بسرعة يا برعمتي!
+شكرا لأنك خصصت له الوقت.
+{|Expression_Headnod}((المطبخ)) الجيد استثمار جيد.
+سترين.
+لن تندمي.
+أعدك.
+{Expression_Happy|Expression_Headnod}ولا معدتي أيضا.
+{Expression_Happy}شكرا.
+
+key: frog/conversations.frogconversation-upgradeprojectorintroduction._independenttextbubbleloc 685119576938270126 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversation-upgradeprojectorintroduction.loctext -6932779739638200179 v1 Revised
+{Expression_Panic|Expression_Surprise}لقد طورت قاربك!
+{Panic_To_Idle|Expression_Pensive}همم... هذا غريب.
+{|Expression_Pensive}لا تخبري ألبرت، لكنه ترك بعض البراغي مفكوكة.
+{|Expression_Pensive}لا بد أنه كان على عجلة من أمره!
+{Build|Expression_Happy}[Wait]أعطيني ثانية، ها نحن أولاء!
+{Idle|Expression_Happy}يا سلام!
+كان أثر ذلك أكبر مما توقعت!
+لنر ما لدينا هنا...
+{|Expression_Surprise}واو، صار لهذا القارب خيارات متقدمة الآن.
+أولا، يمكنك السفر بأمان وتجنب كل الأخطار التي يخبئها البحر.
+حين تستخدمين خريطتك، ما عليك سوى تفعيل ((وضع السفر الآمن)).
+الأمر بهذه البساطة.
+ولا تقلقي، لن يبقى مفعلا إلى الأبد.
+في المرة القادمة التي تختارين فيها وجهة، لن يكون مفعلا.
+أرجو أن يفيدك هذا.
+ماذا لدينا هنا أيضا؟
+{|Expression_Surprise}أوه، صحيح، لقد تم تعزيز المحرك!
+يمكنك الآن تحديد عدة وجهات.
+هذا مفيد جدا!
+يمكنك أن تحددي مسارك وتتركي الريح تقوم بعملها.
+{|Expression_Headnod}وعدا ذلك، إنه مجرد قارب أكبر بمساحة أوسع.
+{|Expression_Headnod}حسنا، استمتعي!
+
+key: frog/conversations.frogconversation-upgradeyourblueprintstationintroduction._independenttextbubbleloc -3883461439874669508 v1 Revised
+يا برعمتي!
+
+key: frog/conversations.frogconversation-upgradeyourblueprintstationintroduction.loctext -210748040437051209 v1 Revised
+{|Expression_Headnod}ألقيت نظرة على طاولة المخططات لديك.
+{|Expression_Unhappy}إنها لطيفة، على ما أظن.
+{|Expression_Pensive}لكن أتعرفين ما الذي سيجعلها أروع؟
+{Expression_Panic|Expression_Surprise}مخططات أكثر! مبان أكبر! أقلام أفضل!
+أنا أقول هذا فقط.
+{|Expression_Headnod}أنا واثق أن ألبرت في ((حوض ألبرت لبناء السفن)) يستطيع مساعدتك.
+
+key: frog/conversations.frogconversation-welcomefrogreminder01.loctext 1165458083674571901 v1 Revised
+أنا واثق أنك ستحتاجين في وقت ما إلى من يصلح لك قاربك.
+
+key: frog/conversations.frogconversation-welcomefrogreminder02.loctext 7552174298858465468 v1 Revised
+سأكون راكبك الجديد المفضل.
+انتظري وسترين.
+
+key: frog/conversations.frogconversation-welcomenewspirit01.loctext 1718755275851951297 v1 Revised
+أهلا بك على متن السفينة.
+
+key: frog/conversations.frogconversation-welcomenewspirit02.loctext -1245132106750416411 v1 Revised
+كلما كثر العدد، زاد المرح.
+
+key: frog/conversations.frogconversation-welcomenewspirit03.loctext 9126024691720346346 v1 Revised
+صديق جديد!
+
+key: frog/conversations.frogconversation-workbenchingintro._independenttextbubbleloc 7417915891219739171 v1 Revised
+أنت تفعلين ذلك بطريقة خاطئة تماما!
+
+key: frog/conversations.frogconversation-workbenchingintro.loctext 3014123391847555918 v1 Revised
+{|Expression_Idle_Neutral}دعيني أساعدك.
+{|Expression_Pensive}حين تقطعين الجذوع، عليك أن تتأكدي من دقة قياساتك.
+{|Expression_Pensive}ثم تقطعين.
+{|Expression_Pensive}قيسي مرتين، ثم اقطعي.
+{|Expression_Headnod}عليك فقط أن تبقي نصل المنشار ثابتا على خط القطع.
+{|Expression_Unhappy}إن لم تفعلي ذلك كما يجب، فستخسرين خنصرا أو ذراعا.
+{|Expression_Unhappy}أو ما هو أسوأ.
+{Build|Expression_Headnod}[Wait](Sawmill_Repair)وضربة من المطرقة القديمة لجلب الحظ.
+{Idle|Expression_Headnod}جربي الآن أيتها المشاكسة.
+
+key: frog/conversations.frogconversation-workbenchingvalidation._independenttextbubbleloc 1750009776968008369 v1 Revised
+هل ترين هذا؟
+
+key: frog/conversations.frogconversation-workbenchingvalidation.loctext 2995709277639191882 v1 Revised
+أحسنت صنعا.
+أنت مستعدة لتقطيع الخشب كالبطلة.
+{|Expression_Idle_Neutral}تذكري فقط أن تتوخي الحذر مع هذه ((المنشرة)).
+{|Expression_Idle_Neutral}لا تعبثي بنصال المنشار الخطرة.
+{|Expression_Unhappy}وجود خشب فائض لديك لا يعني أن تقطعي يدك.
+
+key: frog/conversations.frogconversation-workbenchinreminder._commenttext 7353424213076522178 v1 Revised
+أسرعي!
+
+key: frog/conversations.frogconversation-workbenchinreminder.loctext 8038863928619868729 v1 Revised
+أريد أن أرى ((منشرتنا)) التي جددناها للتو.
+
+key: frog/conversations.frogfoodaccept01.loctext -2440825305893026440 v1 Revised
+{Eat}شكرا جزيلا لك يا برعمتي.
+طعمه رائع!
+
+key: frog/conversations.frogfoodaccept02.loctext 102960949891007031 v1 Revised
+{Eat}لذيذ! كنت أشتهي هذا بالضبط.
+
+key: frog/conversations.frogfoodaccepthappy01.loctext 6355662560013578417 v1 Revised
+{Eat}هذا يعيد إلي الكثير من الذكريات.
+
+key: frog/conversations.frogfoodaccepthappy02.loctext 1485079856276003593 v1 Revised
+{Eat}واو! هذا خيالي.
+لم أتذوق شيئا بهذه اللذة قط.
+
+key: frog/conversations.frogfoodacceptsame.loctext 5982378072155527074 v1 Revised
+{Eat}لا أريد أن آكل هذا، لكن ليس لدي خيار آخر.
+
+key: frog/conversations.frogfooddislikes01.loctext 4880179490086399671 v1 Revised
+أرجوك يا ستيلا، أحتاج إلى شيء أفضل من الفتات.
+
+key: frog/conversations.frogfooddislikes02.loctext -1869414281768120317 v1 Revised
+أف... طعمه ليس كالدجاج بالتأكيد.
+
+key: frog/conversations.frogfooddislikes03.loctext 6726723822013337668 v1 Revised
+لماذا تصرين على إعطائي هذه القمامة؟
+
+key: frog/conversations.frogfoodrefuse01.loctext -6616359918375874802 v1 Revised
+ما زلت أهيئ معدتي لوجبة خفيفة.
+
+key: frog/conversations.frogfoodrefuse02.loctext -4487259940232904103 v1 Revised
+معدتي لا تقرقر.
+...
+ليس بعد.
+
+key: frog/conversations.frogfoodsame.loctext 3883140307907089070 v1 Revised
+ما هذا؟
+شيئا آخر من فضلك.
+
+key: frog/conversations.frogfoodsame_fallback01.loctext 7515532166224746855 v1 Revised
+{|Expression_Idle_Neutral}من القواعد عندي ألا آكل الطبق نفسه مرتين متتاليتين!
+{|Expression_Idle_Neutral}ففي الدنيا أصناف كثيرة من الطعام تغني عن التكرار.
+
+key: frog/conversations.frogfoodsame_fallback02.loctext -3632322835965679284 v1 Revised
+{|Expression_Idle_Neutral}لا، وألف لا يا برعمتي.
+{|Expression_Idle_Neutral}يمكنك أن تفكري في شيء آخر.
+
+key: frog/conversations.froghug.loctext -4112560151064156267 v1 Revised
+عناق صغير يضيء يومي دائما.
+
+key: frog/conversations.froghughappy.loctext -6528282968952134172 v1 Revised
+ألم يكن رائعا يا ابنة أخي المفضلة؟
+
+key: frog/conversations.froghugrefuse.loctext -153044432578635492 v1 Revised
+{|Expression_Idle_Neutral}لا أشعر برغبة في ذلك الآن، حقا.
+
+key: frog/conversations.froghugrefuse1.loctext 403515806247571909 v1 Revised
+{|Expression_Idle_Neutral}ليس هذا أفضل وقت للعناق.
+
+key: frog/conversations.froghugrefuse2.loctext -8298400023766370420 v1 Revised
+{|Expression_Idle_Neutral}عندي شيء يشغل بالي.
+{|Expression_Idle_Neutral}أمهليني دقيقة.
+
+key: frog/conversations.frogrefusedefault01.loctext 4696494665401314682 v1 Revised
+لا، شكرا.
+
+key: frog/conversations.frogrefusedefault02.loctext -7514215341059196441 v1 Revised
+أنا بخير من دون ذلك.
+
+key: frog/conversations.frogrefusedefault03.loctext -769398216146090937 v1 Revised
+لا بأس يا ستيلا.
+
+key: frog/conversations.frogshowfloorconversation-cookingskipconversation._independenttextbubbleloc -6724424603727005679 v1 Revised
+رائع!
+
+key: frog/conversations.frogshowfloorconversation-cookingskipconversation.loctext 2427962856492737284 v1 Revised
+أنت بالفعل أستاذة في الشواء!
+
+key: frog/conversations.frogshowfloorconversation-fishingskipconversation._independenttextbubbleloc -2657989265101486631 v1 Revised
+مذهل!
+
+key: frog/conversations.frogshowfloorconversation-fishingskipconversation.loctext 4905336538329944924 v1 Revised
+أرى أنك جربت حظك في الصيد بالفعل.
+
+key: frog/conversations.frogwelcome.loctext -18140150376563295 v1 Revised
+أوه، يا للروعة.
+هذا القارب مذهل.
+وهنا المفاجأة الكبرى يا شقية.
+استعدي لجمع شمل العائلة!
+
+key: frog/conversations.frogwelcomeend.loctext 4979107317607228371 v1 Revised
+هذا أنا يا ستيلا!
+{|Expression_Surprise}عمك أتول.
+{|Expression_Surprise}متفاجئة؟
+{|Expression_Happy}أرجو أن تكوني سعيدة!
+لقد مكثت على تلك الجزيرة مدة طويلة.
+لا أطيق صبرا لأرى المناظر والبحر معك.
+كانت الوحدة موحشة، لم يكن معي سوى أفكاري.
+{|Expression_Headnod}والآن صرت معي يا برعمتي!
+{|Expression_Headnod}هيا نبحر في مغامرة عظيمة.
+إلى الأمام.
+{|Expression_Pensive}انتظري لحظة!
+{Expression_Panic|Expression_Pensive}هل...
+{Expression_Panic|Expression_Pensive}ذلك...
+{Expression_Panic|Expression_Pensive}...
+
+key: frog/conversations.giveallberriestostella._commenttext -8275536406833933958 v1 Revised
+عندي مفاجأة!
+
+key: frog/conversations.giveallberriestostella.loctext -8904179556980442146 v1 Revised
+كنت جائعا كالعادة.
+فقررت أن أفعل شيئا حيال ذلك.
+خرجت من القارب وجمعت بعض التوت.
+لكنني بالغت قليلا.
+فصار عندي الكثير.
+تفضلي.
+{Expression_Happy}أتمنى لك يوما رائعا!
+
+key: frog/conversations.giveallplankstostella._commenttext -4926955994724396733 v1 Revised
+حصلت على ألواح!
+
+key: frog/conversations.giveallplankstostella.loctext -429760811129204690 v1 Revised
+{|Expression_Surprise}+=ألواح! ألواح! من يريد ألواحا؟=+
+{|Expression_Surprise}صنعت لك بعض الألواح يا ستيلا.
+{|Expression_Surprise_to_Idle}بالهناء والشفاء!
+
+key: frog/conversations.harvestingberries._commenttext -5000102522388407558 v1 Revised
+واو، توت!
+
+key: frog/conversations.harvestingberries.loctext 725087068038975199 v1 Revised
+تبدو مذهلة.
+كنت أحلم بها قبل قليل.
+
+key: frog/conversations.harvestingwood._commenttext 4796116915189740802 v1 Revised
+انظري إلى كل هذه الأشجار!
+
+key: frog/conversations.harvestingwood.loctext 7527430183436035226 v1 Revised
+{Expression_Happy}سأجمع بعض الخشب!
+{Idle}آمل أن أشتغل عليه لاحقا.
+
+key: frog/conversations.lionfoodsame.loctext -7131529063016688789 v1 Revised
+ما زلت أهيئ معدتي لوجبة خفيفة.
+
+key: frog/conversations.verysadconversation.loctext -8102296615794480210 v1 Revised
+{Expression_Sad}أنا حزين جدا فلا أقدر على فعل شيء في الوقت الحالي.
+
