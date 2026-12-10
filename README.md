@@ -12,9 +12,9 @@ It adds **العربية** to the game's own language menu, with properly connec
 
 ## ⬇️ Download / التحميل
 
-**[Download the latest release](../../releases/latest)**: get the file `Spiritfarer-Arabic-Farewell-Edition-v1.0.zip`.
+**[Download the latest release](../../releases/latest)**: get the file `Spiritfarer-Arabic-Farewell-Edition-v….zip`.
 
-**[حمّل آخر إصدار من هنا](../../releases/latest)**: نزّل الملف `Spiritfarer-Arabic-Farewell-Edition-v1.0.zip`.
+**[حمّل آخر إصدار من هنا](../../releases/latest)**: نزّل الملف `Spiritfarer-Arabic-Farewell-Edition-v….zip`.
 
 ## Install in 3 steps
 

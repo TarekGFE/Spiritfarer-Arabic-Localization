@@ -23,7 +23,7 @@ namespace SpiritfarerArabic
     public class Plugin : BaseUnityPlugin
     {
         public const string Guid = "local.spiritfarer.arabic";
-        public const string Version = "1.0.0";
+        public const string Version = "1.0.1";
 
         internal static ManualLogSource Log;
         internal static ConfigEntry<bool> FlipAlignment;
@@ -52,7 +52,10 @@ namespace SpiritfarerArabic
             if (!File.Exists(forms)) { Log.LogError("arabic_forms.txt missing next to plugin; Arabic shaping disabled."); return; }
             ArabicText.LoadForms(forms);
 
-            new Harmony(Guid).PatchAll(typeof(TextPatches));
+            var harmony = new Harmony(Guid);
+            harmony.PatchAll(typeof(TextPatches));
+            try { harmony.PatchAll(typeof(PromptPatches)); }
+            catch (Exception e) { Log.LogWarning("Button prompt patches not applied: " + e.Message); }
             StartCoroutine(FontLoop(dir));
             Log.LogInfo("Spiritfarer Arabic " + Version + " loaded.");
         }
@@ -141,6 +144,7 @@ namespace SpiritfarerArabic
                 }
             }
             catch (Exception e) { Plugin.Log.LogError("Arabic conversion failed: " + e); }
+            PromptPatches.OnTextChanged(t, value);
             return value;
         }
 

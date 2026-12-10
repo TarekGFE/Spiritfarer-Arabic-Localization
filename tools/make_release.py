@@ -3,7 +3,7 @@ import os
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-NAME = "Spiritfarer-Arabic-Farewell-Edition-v1.0"
+NAME = "Spiritfarer-Arabic-Farewell-Edition-v1.0.1"
 OUT = os.path.join(ROOT, "release", NAME + ".zip")
 
 SOURCES = [

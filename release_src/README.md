@@ -1,4 +1,4 @@
-# Spiritfarer: Farewell Edition — Arabic (العربية) v1.0
+# Spiritfarer: Farewell Edition — Arabic (العربية) v1.0.1
 
 An unofficial, fan-made Arabic localization mod for **Spiritfarer: Farewell Edition** (PC, Steam).
 It adds a native **العربية** entry to the game's own language menu. English and every original language stay available.
