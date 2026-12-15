@@ -20,7 +20,7 @@ LEAD_CMD = re.compile(r"^(?:\s*(?:\{[^{}]*\}|\[[^\[\]]*\]|\((?!\()[^()\s]*\)))*"
 CODE_PAREN = re.compile(r"(?<!\()\((?!\()[A-Za-z0-9_|]*\)(?!\))")
 DEV_PLACEHOLDER = re.compile(r"KEY TO ADD HERE|TODO|^\?+$|Placeholder", re.I)
 ALLOWED_LATIN = {"Spiritfarer", "Thunder", "Lotus", "Games", "Steam", "Xbox", "PlayStation", "Nintendo", "Switch",
-                 "Netflix", "Etc", "XP", "VO", "OK", "DLC", "PC", "HDR", "FPS", "Unity", "Rewired", "Mac", "Windows"}
+                 "Netflix", "Etc", "XP", "VO", "OK", "DLC", "PC", "HDR", "FPS", "Unity", "Rewired", "Mac", "Windows", "GameChat", "QR"}
 
 
 def parse_batch(path):

@@ -23,7 +23,7 @@ namespace SpiritfarerArabic
     public class Plugin : BaseUnityPlugin
     {
         public const string Guid = "local.spiritfarer.arabic";
-        public const string Version = "1.0.1";
+        public const string Version = "1.0.2";
 
         internal static ManualLogSource Log;
         internal static ConfigEntry<bool> FlipAlignment;

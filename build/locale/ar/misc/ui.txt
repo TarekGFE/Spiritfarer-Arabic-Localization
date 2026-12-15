@@ -61,6 +61,45 @@ key: misc/ui.assets_completed 4454784963481746443 v1 Revised
 key: misc/ui.assets_downloading 1708363152591184524 v1 Revised
 جار التنزيل
 
+key: misc/ui.assets_error_accessdenied -6395821483835052214 v1 Revised
+لا يملك التطبيق إذنا بتنزيل حزم الأصول.
+
+key: misc/ui.assets_error_apinotavailable -1552481111225472046 v1 Revised
+واجهة تسليم الأصول البرمجية غير متاحة.
+
+key: misc/ui.assets_error_appnotowned -7223635690354351354 v1 Revised
+المستخدم لا يملك التطبيق على هذا الجهاز.
+
+key: misc/ui.assets_error_appunavailable 5656070438899468410 v1 Revised
+هذا التطبيق غير متاح في متجر غوغل بلاي.
+
+key: misc/ui.assets_error_contactsupport -3804836053084803123 v1 Revised
+يرجى إعادة تشغيل التطبيق. وإذا استمرت المشكلة، يرجى التواصل مع خدمة العملاء.
+
+key: misc/ui.assets_error_downloadnotfound 6904727012017889253 v1 Revised
+لم يتم العثور على التنزيل المطلوب.
+
+key: misc/ui.assets_error_insufficientstorage -6609098914921193906 v1 Revised
+لا توجد مساحة تخزين كافية على الجهاز.
+
+key: misc/ui.assets_error_internalerror 1323045913114737803 v1 Revised
+حدث خطأ غير معروف أثناء تنزيل حزمة أصول.
+
+key: misc/ui.assets_error_invalidrequest 8828020011659167683 v1 Revised
+الطلب غير صالح.
+
+key: misc/ui.assets_error_networkerror 7692709924340024998 v1 Revised
+حدث خطأ في الاتصال بالشبكة.
+
+key: misc/ui.assets_error_networkunrestricted 266332775120514434 v1 Revised
+طلب التطبيق استخدام بيانات الجوال مع أنه لا توجد حزم أصول أندرويد بانتظار شبكة واي فاي.
+
+key: misc/ui.assets_error_packunavailable -7727623672102366825 v1 Revised
+حزمة أصول أندرويد المطلوبة غير متاحة.
+
+key: misc/ui.assets_error_playstorenotfound -8151737684481965449 v1 Revised
+لم يتم تثبيت تطبيق متجر بلاي على الجهاز، أو أن النسخة المثبتة غير رسمية.
+
 key: misc/ui.assets_failed -2855142559153407897 v1 Revised
 فشل
 
@@ -72,6 +111,9 @@ key: misc/ui.assets_pending -9110040965468168083 v1 Revised
 
 key: misc/ui.assets_transferring 9033200755268202043 v1 Revised
 جار النقل
+
+key: misc/ui.assets_waitingforwifi 8139367828915447391 v1 Revised
+بانتظار شبكة واي فاي...
 
 key: misc/ui.auto_saves 197369353696158250 v1 Revised
 الحفظ التلقائي
@@ -853,7 +895,7 @@ key: misc/ui.inventory_empty 7642892251072186526 v1 Revised
 لا توجد أغراض
 
 key: misc/ui.joystick_option 7394736584805308530 v1 Revised
-لوحة تحكم عائمة
+عصا تحكم عائمة
 
 key: misc/ui.load_prompt 3763078228822953157 v1 Revised
 تحميل
@@ -1095,6 +1137,12 @@ key: misc/ui.main_menu.mailing_list.no_email_or_name 4534426131369176470 v1 Revi
 key: misc/ui.main_menu.mailing_list.no_internet 3137109781438882029 v1 Revised
 لا يوجد اتصال بالإنترنت.
 
+key: misc/ui.main_menu.mailing_list.qr_instruction -6124637928863958912 v0 Rush
+امسح <b>رمز QR</b> بهاتفك الذكي أو جهازك الذكي للاشتراك في <b>نشرتنا الإخبارية</b>
+
+key: misc/ui.main_menu.mailing_list.qr_question 387601337315056713 v0 Rush
+أتريد متابعة آخر أخبار Spiritfarer؟
+
 key: misc/ui.main_menu.mailing_list.success -6282141587254456678 v1 Revised
 تم اشتراك المستخدم في القائمة البريدية بنجاح!
 
@@ -1181,6 +1229,18 @@ key: misc/ui.main_menu.skipintro -6081501149313638843 v1 Revised
 
 key: misc/ui.main_menu.spirits_saved -4153153051951307771 v1 Revised
 الأرواح
+
+key: misc/ui.main_menu.switch.coop_internetgameshare 8409593951876630710 v2 Rush
+مشاركة اللعبة عبر GameChat
+
+key: misc/ui.main_menu.switch.coop_localgameshare -5472463701627395184 v0 Rush
+مشاركة اللعبة مع مستخدمين محليين
+
+key: misc/ui.main_menu.switch.gameshare_title -1399258646196311062 v2 Rush
+مشاركة اللعبة
+
+key: misc/ui.main_menu.switch.start_gameshare 3321742849162033404 v1 Rush
+بدء مشاركة اللعبة
 
 key: misc/ui.main_menu.thanks_for_playing 8356157774741647820 v1 Revised
 شكرا لك على اللعب!
@@ -1760,6 +1820,15 @@ key: misc/ui.pausescreen.zoomout 5791497226498495603 v1 Revised
 
 key: misc/ui.plant_prompt -5191393676740700111 v1 Revised
 زرع
+
+key: misc/ui.player_support_qr_question -5300982429003583143 v1 Revised
+أتواجه مشكلات في Spiritfarer؟
+
+key: misc/ui.player_support_qr_text 4832383448413819113 v1 Revised
+امسح رمز QR بهاتفك الذكي أو جهازك الذكي للوصول إلى صفحة خدمة العملاء.
+
+key: misc/ui.player_support_qr_title -7537102808140047253 v1 Revised
+خدمة العملاء
 
 key: misc/ui.purchase -7510933477520724908 v1 Revised
 شراء

@@ -97,6 +97,9 @@ key: hints.interact_prompt.message 8761352771455304295 v1 Revised
 key: hints.interact_prompt_to_continue.message -796972931143290581 v1 Revised
 اضغطي $INTERACT$
 
+key: hints.interact_prompt_to_continue.message_mobile 7094397645860963547 v1 Revised
+المسي أي مكان على الشاشة
+
 key: hints.jump_tutorial.message -8103842912241083467 v1 Revised
 اضغطي $JUMP$ للقفز.
 اضغطي مطولا على $JUMP$ لتقفزي أعلى.

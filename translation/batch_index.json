@@ -584,7 +584,6 @@
   "words": 1517,
   "keys": [
    "butterflies/conversations.butterflies_memory1.loctext",
-   "butterflies/conversations.butterflies_memory2.loctext",
    "butterflies/conversations.butterflies_memory3.loctext",
    "butterflies/conversations.butterflies_memory4.loctext",
    "butterflies/conversations.butterflies_reveal.loctext"
@@ -4229,7 +4228,6 @@
    "misc/ui.inventory",
    "misc/ui.inventory_confirm",
    "misc/ui.inventory_empty",
-   "misc/ui.joystick_option",
    "misc/ui.load_prompt",
    "misc/ui.loom",
    "misc/ui.main_menu.apply",
@@ -6183,7 +6181,6 @@
    "outfits/shirt.thora._name",
    "outfits/shirt.yellow._name",
    "outfits/shoes.dark._name",
-   "outfits/shoes.default._name",
    "outfits/shoes.eshe._name",
    "outfits/shoes.pastel._name",
    "outfits/shoes.periwinkle._name",
@@ -7694,6 +7691,46 @@
    "turtle/conversations.turtleconversation-sisterthree-greeting01.loctext",
    "turtle/conversations.turtleconversation-sistertwo-talkintro._independenttextbubbleloc",
    "turtle/conversations.turtleconversation-sistertwo-talkintro.loctext"
+  ]
+ },
+ {
+  "batch": "b043",
+  "files": [
+   "hints.txt",
+   "butterflies/conversations.txt",
+   "misc/ui.txt",
+   "outfits/shoes.txt"
+  ],
+  "entries": 27,
+  "words": 555,
+  "keys": [
+   "hints.interact_prompt_to_continue.message_mobile",
+   "butterflies/conversations.butterflies_memory2.loctext",
+   "misc/ui.assets_error_accessdenied",
+   "misc/ui.assets_error_apinotavailable",
+   "misc/ui.assets_error_appnotowned",
+   "misc/ui.assets_error_appunavailable",
+   "misc/ui.assets_error_contactsupport",
+   "misc/ui.assets_error_downloadnotfound",
+   "misc/ui.assets_error_insufficientstorage",
+   "misc/ui.assets_error_internalerror",
+   "misc/ui.assets_error_invalidrequest",
+   "misc/ui.assets_error_networkerror",
+   "misc/ui.assets_error_networkunrestricted",
+   "misc/ui.assets_error_packunavailable",
+   "misc/ui.assets_error_playstorenotfound",
+   "misc/ui.assets_waitingforwifi",
+   "misc/ui.joystick_option",
+   "misc/ui.main_menu.mailing_list.qr_instruction",
+   "misc/ui.main_menu.mailing_list.qr_question",
+   "misc/ui.main_menu.switch.coop_internetgameshare",
+   "misc/ui.main_menu.switch.coop_localgameshare",
+   "misc/ui.main_menu.switch.gameshare_title",
+   "misc/ui.main_menu.switch.start_gameshare",
+   "misc/ui.player_support_qr_question",
+   "misc/ui.player_support_qr_text",
+   "misc/ui.player_support_qr_title",
+   "outfits/shoes.default._name"
   ]
  }
 ]
